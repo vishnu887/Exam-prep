@@ -4668,6 +4668,17 @@
   "count": 55
  },
  {
+  "id": "upsc-nda-2018-1",
+  "exam": "UPSC NDA and NA",
+  "title": "NDA and NA 2018 (I): General Ability Test",
+  "language": "English",
+  "date": "2018-01-01",
+  "keyType": "Final",
+  "paper": "https://www.upsc.gov.in/uploads/2026/07/general-ability-test-15.pdf",
+  "key": "https://web.archive.org/web/20210508104805id_/https://www.upsc.gov.in/sites/default/files/AnsKey-GAT-NDA-I-2018.pdf",
+  "count": 68
+ },
+ {
   "id": "upsc-csp-2024",
   "exam": "UPSC Civil Services Prelims",
   "title": "Civil Services Prelims 2024: General Studies Paper I",
@@ -4676,7 +4687,7 @@
   "keyType": "Final",
   "paper": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-i-4-1.pdf",
   "key": "https://web.archive.org/web/20250821071944id_/https://www.upsc.gov.in/sites/default/files/AnsKey-CivilServicesPExam-2024-GeneralStudies-I-210525.pdf",
-  "count": 78
+  "count": 79
  },
  {
   "id": "upsc-csp-2022",
@@ -4734,6 +4745,28 @@
   "count": 74
  },
  {
+  "id": "upsc-cds-2024-1",
+  "exam": "UPSC CDS",
+  "title": "CDS 2024 (I): General Knowledge",
+  "language": "English",
+  "date": "2024-01-01",
+  "keyType": "Final",
+  "paper": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-6-1.pdf",
+  "key": "https://web.archive.org/web/20250113223403id_/https://www.upsc.gov.in/sites/default/files/AnsKey-CDS-I-2024-GeneralKnowledge-130125.pdf",
+  "count": 86
+ },
+ {
+  "id": "upsc-cds-2023-1",
+  "exam": "UPSC CDS",
+  "title": "CDS 2023 (I): General Knowledge",
+  "language": "English",
+  "date": "2023-01-01",
+  "keyType": "Final",
+  "paper": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-9-1.pdf",
+  "key": "https://web.archive.org/web/20240325062135id_/https://www.upsc.gov.in/sites/default/files/AnsKey-CDSE-I-23-GenKnw-010224.pdf",
+  "count": 86
+ },
+ {
   "id": "upsc-cds-2022-2",
   "exam": "UPSC CDS",
   "title": "CDS 2022 (II): General Knowledge",
@@ -4787,5 +4820,38 @@
   "paper": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-28.pdf",
   "key": "https://web.archive.org/web/20170918055245id_/https://www.upsc.gov.in/sites/default/files/ANSKEY-CDS-II-2016-2016-GK.pdf",
   "count": 82
+ },
+ {
+  "id": "upsc-capf-2025",
+  "exam": "UPSC CAPF Assistant Commandants",
+  "title": "CAPF Assistant Commandants 2025: General Ability and Intelligence",
+  "language": "English",
+  "date": "2025-01-01",
+  "keyType": "Final",
+  "paper": "https://www.upsc.gov.in/uploads/2026/07/general-ability-and-intelligence-8.pdf",
+  "key": "https://web.archive.org/web/20260904223554id_/https://www.upsc.gov.in/sites/default/files/AnsKey-CAPFACs-Exam-2025-GAI-110826.pdf",
+  "count": 78
+ },
+ {
+  "id": "upsc-capf-2019",
+  "exam": "UPSC CAPF Assistant Commandants",
+  "title": "CAPF Assistant Commandants 2019: General Ability and Intelligence",
+  "language": "English",
+  "date": "2019-01-01",
+  "keyType": "Final",
+  "paper": "https://www.upsc.gov.in/uploads/2026/07/general-ability-and-intelligence-5.pdf",
+  "key": "https://web.archive.org/web/20240628151932id_/https://www.upsc.gov.in/sites/default/files/AnsKey-CAPF-2019-270922_0.pdf",
+  "count": 76
+ },
+ {
+  "id": "upsc-capf-2017",
+  "exam": "UPSC CAPF Assistant Commandants",
+  "title": "CAPF Assistant Commandants 2017: General Ability and Intelligence",
+  "language": "English",
+  "date": "2017-01-01",
+  "keyType": "Final",
+  "paper": "https://www.upsc.gov.in/uploads/2026/07/general-ability-and-intelligence-7.pdf",
+  "key": "https://web.archive.org/web/20180826142529id_/https://www.upsc.gov.in/sites/default/files/AnsKey-CAPF-2017.pdf",
+  "count": 55
  }
 ]
