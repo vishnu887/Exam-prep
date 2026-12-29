@@ -1,0 +1,977 @@
+[
+{
+"id": "psc-96-2023-1",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The best technique to determine the electrolytes in human plasma is",
+"options": [
+"GC",
+"dTA",
+"AAS",
+"mS"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-2",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How much heat is required to vaporize one mole of a substance that has a measured vapor pressure of 0.032 atm at 0°C and 0.178 atm at 52°C ?",
+"options": [
+"24.37 kJ/mol",
+"26.54 kJ/mol",
+"24.32 kJ/mol",
+"26.45 kJ/mol"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-4",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "micelle formation occurs when the substance is",
+"options": [
+"Amphoteric",
+"Hydrophilic",
+"Amphipathic",
+"Hydrophobic"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-6",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is not connected to zeta potential ?",
+"options": [
+"Electrophoresis",
+"dynamic light scattering",
+"Energy dispersive X-ray",
+"Interfacial double layer"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-7",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Average translational energy of colloidal particles is of the order",
+"options": [
+"(3/2)kT per mole",
+"(1/2) kT per mole",
+"(1/2) kT per particle",
+"(3/2)kT per particle"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-8",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "lattice spacings of inorganic materials can be analyzed using",
+"options": [
+"AFm",
+"HR-TEm",
+"SEm",
+"dlS"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-9",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Accumulation of nutrients in lakes and water bodies is called",
+"options": [
+"Greenhouse effect",
+"Eutrophication",
+"Humification",
+"Toxification"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-11",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Ozone layer can be found",
+"options": [
+"10-30 kms above earth surface",
+"50-100 kms above earth surface",
+"At lithosphere",
+"At Troposphere"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-12",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Acidity of rain is best described by presence of",
+"options": [
+"Ammonium compounds",
+"S and N compounds",
+"S, N and ammonium compounds",
+"S or N compounds"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-13",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "To protect ozone layer and to retain properties of CFC, the latter is largely replaced by",
+"options": [
+"Methyl chloride",
+"Hydrofluorocarbon",
+"Fluoromethane",
+"methane"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-14",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The main species causing photochemical smog is",
+"options": [
+"Oxygen radical",
+"NO radical",
+"Ozone",
+"Hydroxide radical"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-15",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "most radioactive element is",
+"options": [
+"Thorium",
+"Uranium",
+"Plutonium",
+"Radium"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-16",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Pyrethrin is a natural",
+"options": [
+"Pesticide",
+"Herbicide",
+"Fungicide",
+"Insecticide"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-17",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Oxidation using potassium dichromate is for determining",
+"options": [
+"BOd",
+"COd",
+"Radioactive pollution",
+"Toxicity"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-24",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Consider a column chromatogram with 2 peaks of width 1.11 and 1.21. The retention time (in minutes) for the first signal is 16.4 and for the second is 17.6. What is the\ncolumn resolution ?",
+"options": [
+"1.2",
+"1.07",
+"1.06",
+"1.01"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-26",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A biopesticide",
+"options": [
+"2,4 d",
+"Glyphosate",
+"Poly d Glucosamine",
+"Aminopyralid"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-28",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Cells capable of producing antibodies",
+"options": [
+"T lymphocytes",
+"B lymphocytes",
+"NK cells",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-30",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "monoprotic acid",
+"options": [
+"Phosphoric acid",
+"Citric acid",
+"Succinic acid",
+"lactic acid"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-31",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Smallest virus",
+"options": [
+"Pox virus",
+"Adeno virus",
+"mimi virus",
+"mama virus"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-32",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Termination codon",
+"options": [
+"UGA",
+"UGG",
+"AUG",
+"GAU"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-34",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "metacyc is",
+"options": [
+"model organism database",
+"meta database",
+"microarray database",
+"Primary database"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-36",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Hydrogen can be used as biofuel and can be produced directly using sugars and fatty acids by",
+"options": [
+"Chlamydomonas",
+"Clostridium",
+"Saccharomycetes",
+"Trichoderma"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "One gene one enzyme hypothesis is proposed by",
+"options": [
+"Frederick Griffith",
+"Beadle and Tatum",
+"Sanger",
+"lederberg and Tatum"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-38",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In Bioreactors\ni. Aeration system is one of the very important parts of a fermentor.\nii. Impeller can reduce proper aeration.\niii. Impeller blades helps to reduce the size of air bubbles.\niv. A foam-controlling device is mounted on top of the fermentor to control contamination.",
+"options": [
+"i and ii are correct",
+"i and iii are correct",
+"i and iii are incorrect",
+"i and iv are incorrect"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-40",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Nutritional edible mushrooms\ni. Volvariella volvacea and Agaricus bisporus\nii. Flammulina velutipes and Lentinula edodes\niii. Boletus edulis and Lentinula edodes\niv. Volvariella volvacea and Auricularia heimuer",
+"options": [
+"i and ii",
+"ii and iii",
+"ii and iv",
+"i, ii, iii and iv"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-42",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Incomplete antigens",
+"options": [
+"Haptens",
+"Epitopes",
+"mitogens",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-43",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Amino acid with OH side chain",
+"options": [
+"Serine",
+"Aspartic acid",
+"Glycine",
+"Alanine"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Find true statements.\ni. RFlP is based on polymorphism.\nii. PCR based molecular markers are cheap, but time consuming.\niii. RAPd is a PCR based method.\niv. PCR is not needed for dAF.",
+"options": [
+"i and ii",
+"ii and iii",
+"iii and iv",
+"i and iii"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-46",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In Industrial scale, ergosterol can be produced by",
+"options": [
+"Corynebacterium glutamicum",
+"Pseudomonas",
+"Erwinia herbicola",
+"Saccharomyces cerevisiae"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Transfer of CGTase to potato leading to production of",
+"options": [
+"Human C Protein",
+"legumin",
+"Glutelin",
+"Alpha and Beta cyclodextrins"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Cytochromes are",
+"options": [
+"Oxygen acceptors",
+"Electron donors",
+"Electron acceptors",
+"Proton and electron donors"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-50",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Volatile organic compounds can be removed by",
+"options": [
+"Biotrickle filters",
+"Bioscrubbers",
+"Biofilters",
+"All of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-51",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which fluorescent dye is used to stain bacterial nucleic acids in fluorescence microscopy ?",
+"options": [
+"Cyanoditolyl Tetrazolium Chloride (CTC)",
+"Auramine",
+"Rhodamine",
+"Acridine Orange"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-53",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which step of the Gram staining process is responsible for the differentiation of Gram-positive and Gram-negative bacteria ?",
+"options": [
+"Application of crystal violet",
+"decolorization with ethanol or acetone",
+"Application of iodine",
+"Counterstaining with safranin"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-55",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which biotyping method focuses on the identification of specific surface antigens or markers on microorganisms ?",
+"options": [
+"Phage typing",
+"Serotyping",
+"Genotypic typing",
+"Biochemical typing"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-56",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following antibiotic inhibits folic acid synthesis by competitively inhibiting the enzyme dihydropteroate synthase ?",
+"options": [
+"Penicillin",
+"Vancomycin",
+"Gentamicin",
+"Trimethoprim"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-59",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following diagnostic media is used to identify Salmonella in clinical and food samples ?",
+"options": [
+"Brilliant Green Agar",
+"Eosin methylene Blue Agar (EmB)",
+"mac Conkey Agar",
+"mannitol-Salt Agar"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-60",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which process involves the movement of dNA segments from one location to another within the genome, contributing to genetic variation in bacteria ?",
+"options": [
+"Transcription",
+"Translation",
+"Transposition",
+"Translocation"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-62",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following tests is used to detect the presence of specific pathogens such as Salmonella and Shigella in water samples ?",
+"options": [
+"Membrane filter test",
+"Heterotrophic plate count",
+"Serological test",
+"Polymerase Chain Reaction (PCR)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-63",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which among the following diseases is caused by a fungus that is primarily transmitted through inhalation of fungal spores in the air ?",
+"options": [
+"Scrapie",
+"Histoplasmosis",
+"Ehrlichiosis",
+"listeriosis"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-64",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which among the following is a sulphate-reducing bacterium ?",
+"options": [
+"Desulfovibrio",
+"Desulfomonas",
+"Desulfotomaculum",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-66",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the major advantage of using a membrane bioreactor in wastewater treatment compared to conventional activated sludge processes ?",
+"options": [
+"Higher effluent quality",
+"Lower energy consumption",
+"Smaller footprint",
+"Reduced sludge production"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which microbial process involves the enzymatic conversion of Polychlorinated Biphenyls (PCBs) to more readily degradable forms ?",
+"options": [
+"Oxidation",
+"Reduction",
+"Hydrolysis",
+"dechlorination"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Chemolithotrophic acidophilic bacterium Thiobacillus ferrooxidans is used in biomining due to its ability to oxidize",
+"options": [
+"Iron",
+"Copper",
+"Sulphur",
+"metallic oxides"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-69",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is the advantage of employing microbial biosensors for environmental monitoring ?",
+"options": [
+"Real-time monitoring",
+"Wide range of analyte detection",
+"High sensitivity",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-70",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following bioreactor designs offer improved oxygen supply for efficient waste treatment ?",
+"options": [
+"membrane bioreactor",
+"Trickle bed bioreactor",
+"Plug flow bioreactor",
+"Packed bed bioreactor"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-72",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following microorganisms is responsible for spoilage of canned food as they can withstand the canning process and cause bulging of the cans and food spoilage ?",
+"options": [
+"Clostridium perfringens",
+"Lactobacillus acidophilus",
+"Pseudomonas aeruginosa",
+"Bacillus stearothermophilus"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-73",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is not a hard cheese ?",
+"options": [
+"Camembert",
+"Gruyere",
+"Parmesan",
+"Romano"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is the active antimicrobial ingredient in bleaching powder ?",
+"options": [
+"Bromide",
+"Hydrochloride",
+"Hypochlorite",
+"Phenol"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-76",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Who proposed the pH scale ?",
+"options": [
+"Soren Sorenson",
+"Robert Boyle",
+"dmitri mendeleev",
+"John dalton"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-78",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Chernobyl disaster is classified as a _______ event on the international nuclear event scale.",
+"options": [
+"Level seven",
+"Level one",
+"Level fifty",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-79",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Read the statements below :\ni. Carbon dioxide, methane and other trace gases are known as green gases.\nii. Release of huge quantities of nitrogen and sulphur oxide into air combine with moisture and causes the acid rain.\niii. The main component of photochemical smog is hydrogen. Which of the above statement/s is/are correct ?",
+"options": [
+"Both i and ii are correct",
+"Only i is correct",
+"Only iii is correct",
+"Both i and iii are correct"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-80",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Identify the technique where m-RNA is separated by electrophoresis.",
+"options": [
+"Western blot",
+"Southern blot",
+"Eastern blot",
+"None of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-82",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The Hsp 60 chaperons sometimes called",
+"options": [
+"Homodimer",
+"Chaperonins",
+"Aggregates",
+"Proproteins"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-84",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "___________ chemical substances that persist in the environment bio-accumulate through the food web and pose a risk causing adverse effects to human health.",
+"options": [
+"Autogenic organic pollutants",
+"Persistant organic pollutants",
+"limnonic organic pollutants",
+"Nectonic organic pollutants"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-85",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The cofactor for the enzyme reaction in PCR is",
+"options": [
+"Sulphur dioxide",
+"HCl",
+"magnesium and potassium",
+"Taq polymerase"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-86",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Read the following statements.\ni. Solutions are homogenous mixture of two or more substances such as solids, liquids or gases.\nii. According to Henry’s law, the solubility of a gas in a liquid is directly proportional to the partial pressure of the gas over the solution. Choose the correct option :",
+"options": [
+"Only i is correct",
+"Only ii is correct",
+"Both are incorrect",
+"Both are correct"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-87",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Find out the odd one.",
+"options": [
+"Nucleic acid",
+"dacron",
+"Cellulose",
+"Rubber"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-88",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Read the statements.\ni. Before staining all the bacteria are colourless.\nii. Afterwards gram positive bacteria are stained red.\niii. Afterwards gram negative bacteria are stained violet.\niv. In gram staining of bacteria lugol’s iodine is used as mordent. Choose the correct option :",
+"options": [
+"All the statements are correct",
+"Both i and ii are correct",
+"Both ii and iii are incorrect",
+"All the statements are wrong"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-89",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "‘Silent Spring’ was written by",
+"options": [
+"Ellen Swallow Richards",
+"Rachel Carson",
+"Gifford Pinchot",
+"Aldo leopold"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-93",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Identify the bacterium chiefly responsible for the leaching of metal sulphides.",
+"options": [
+"Thiobacillus methylotrophus",
+"Thiobacillus notatum",
+"Thiobacillus ferroxidans",
+"Thiobacillus chrysogenum"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-94",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Eutrophication in aquatic system is due to the release of",
+"options": [
+"Nitrate and phosphate",
+"Nitrate and sodium",
+"Phosphate only",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-96",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "From the following identify the disease caused due to eating of infected canned or smoked food.",
+"options": [
+"Tetanus",
+"Syphilis",
+"Botulism",
+"diphtheria"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-97",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "___________ has developed a system of classifying protected areas that ranges from minimal to intensive use of the habitat by humans, with six categories.",
+"options": [
+"ENVIS",
+"CITES",
+"IUCN",
+"WWF"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-96-2023-99",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which is the first chlorinated organic insecticide came into wide commercial use, during Second World War ?",
+"options": [
+"Endosulphan",
+"Furadan",
+"Carbofuran",
+"ddT"
+],
+"answer": 3,
+"explanation": ""
+}
+]

@@ -1,0 +1,542 @@
+[
+{
+"id": "psc-162-2024-2",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following set of quantum numbers is possible for the valence electron of sodium atom ?",
+"options": [
+"n = 3, l = 0, m = 0, s = 0",
+"n = 3, l = 1, m = 1, s = – 1/2",
+"n = 3, l = 0, m = 0, s = +1/2",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-162-2024-3",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Correct order of the first ionisation energies of the following elements",
+"options": [
+"li < Be < B < C < N",
+"li > Be > B > C > N",
+"li < B < C < Be < N",
+"li < B < Be < C < N"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-162-2024-4",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Bridge bond in diborane is a",
+"options": [
+"3c-2e bond",
+"3c-3e bond",
+"2c-2e bond",
+"2c-3e bond"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-162-2024-6",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Helium does not form quinol clathrate because",
+"options": [
+"Helium is too large to fit in quinol",
+"Helium is too small to fit in quinol",
+"Helium reacts with quinol",
+"Helium does not react with quinol"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-162-2024-7",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Fajan’s rules summarize the factors favouring",
+"options": [
+"Ionisation energy and bonding",
+"Electron affinity and bonding",
+"Ionisation energy and covalency",
+"Polarization and covalency"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-162-2024-10",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "F-centres are produced in",
+"options": [
+"Schottky defect",
+"Frenkel defect",
+"Metal excess defect",
+"Metal deficiency defect"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-162-2024-11",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Identify the correct statement.",
+"options": [
+"EdTA is a bi-dentate ligand.",
+"Ethylenediamine is a mono-dentate ligand.",
+"EdTA is a hexa-dentate ligand.",
+"Oxalate is a mono-dentate ligand."
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-162-2024-15",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is an ore of lead ?",
+"options": [
+"Pyrolusite",
+"Sphalerite",
+"Bauxite",
+"Galena"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-162-2024-16",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which electrolyte is used in the electrolytic reduction of Aluminium ?",
+"options": [
+"Cryolite",
+"Aluminium sulphate",
+"Aluminium nitrate",
+"Aluminium chloride"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-162-2024-17",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the initial step in the Kroll’s process ?",
+"options": [
+"Chlorination of Titanium ore",
+"Reduction of Titanium chloride",
+"Distillation of Titanium metal",
+"Purification of Titanium metal"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-162-2024-18",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The metal ion centre present in Carbonic anhydrase is",
+"options": [
+"magnesium",
+"Zinc",
+"Copper",
+"Iron"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-162-2024-20",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the ratio of Sodium to Potassium ions transported by the Sodium – Potassium pump for every ATP breakdown ?",
+"options": [
+"1 : 1",
+"2 : 1",
+"3 : 2",
+"4 : 3"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-162-2024-23",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements about Wilkinson’s catalyst is correct ?\nI. It contains Rhodium in the + 1 oxidation state.\nII. It is used for alkene hydrogenation.\nIII. It works via a mechanism involving oxidative addition and reductive elimination.",
+"options": [
+"Only I",
+"Only II and III",
+"Only I and II",
+"All are correct"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-162-2024-24",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements is correct about Fischer-Tropsch synthesis ?\nI. It converts syngas into hydrocarbons.\nII. It uses cobalt or iron as catalysts.\nIII. It produces acetaldehyde from ethene.",
+"options": [
+"Only I and II",
+"Only II and III",
+"Only III",
+"I, II and III"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-162-2024-25",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "match the following compounds with their descriptions.\n1. Ferrocene | a. Organometallic compound with a sandwich structure\n2. Zeise’s salt | b. Catalyst for alkene hydrogenation\n3. Wilkinson’s catalyst | c. Tetrameric structure with alkyl bridges\n4. methyl lithium | d. Organometallic compound of platinum with ethylene",
+"options": [
+"1 – c, 2 – b, 3 – d, 4 – a",
+"1 – a, 2 – d, 3 – b, 4 – c",
+"1 – b, 2 – d, 3 – c, 4 – a",
+"1 – d, 2 – a, 3 – c, 4 – b"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-162-2024-26",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements is correct about the Wacker process ?\nI. The process converts ethylene to acetaldehyde.\nII. Palladium (II) chloride is reduced to metallic palladium in the reaction.\nIII. Copper (II) chloride regenerates the palladium (II) catalyst.",
+"options": [
+"Only I and II",
+"Only II and III",
+"Only I and III",
+"All are correct"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-162-2024-27",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements is false regarding Ziegler-Natta polymerization ?\nI. It is used for producing highly branched polymers.\nII. It involves coordination-insertion polymerization.\nIII. Tetraethylaluminium serves as a co-catalyst.",
+"options": [
+"Only I",
+"Only II",
+"Only I and II",
+"Only III"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-162-2024-28",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following ion is identified using the Chromyl chloride test ?",
+"options": [
+"Potassium",
+"Barium",
+"lead",
+"Chloride"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-162-2024-29",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In Thermo Gravimetric Analysis (TGA), what does a weight loss plateau indicate ?",
+"options": [
+"Sample decomposition",
+"Sample stability",
+"Water evaporation",
+"Instrument error"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-162-2024-32",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Match the following flame colour with their descriptions.\n1. Apple green | a. Potassium\n2. Brick red | b. Barium\n3. Violet | c. Strontium\n4. Crimson red | d. Calcium",
+"options": [
+"1 – a, 2 – b, 3 – c, 4 – d",
+"1 – c, 2 – a, 3 – d, 4 – a",
+"1 – d, 2 – b, 3 – d, 4 – c",
+"1 – b, 2 – d, 3 – a, 4 – c"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-162-2024-34",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Identify the correct statements regarding complexometric titrations.\nI. EdTA forms stable complexes with most metal ions.\nII. The indicator used changes color when it binds to metal ions.\nIII. EdTA titrations are unaffected by pH changes.",
+"options": [
+"Only I",
+"Only I and II",
+"Only I and III",
+"I, II and III"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-162-2024-40",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The absolute configuration of a chiral centre in a molecule is assigned as R or S based on",
+"options": [
+"The orientation of substituents around a double bond",
+"The clockwise or counterclockwise arrangement of substituents according to Cahn-Ingold-Prelog rules",
+"The presence of optical activity",
+"The D/L configuration of the molecule"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-162-2024-47",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In the diels-Alder reaction, the diene component must be in which conformation for the reaction to occur effectively ?",
+"options": [
+"Anti-periplanar",
+"S-trans",
+"S-cis",
+"E-trans"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-162-2024-48",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements are correct ?\ni. Intramolecular Hydrogen bonding exists in ortho-nitro phenol but not in meta and para-nitro phenols.\nii. due to intermolecular H-bond simple phenols exist as associated molecules with higher boiling point.\niii. The boiling point of o-nitrophenol is lower compared to its meta and para isomers.",
+"options": [
+"Only i and ii",
+"Only i and iii",
+"Only ii and iii",
+"i, ii and iii"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-162-2024-52",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "When vapours of secondary alcohols are passed over copper at a very high temperature of 300°C, the product formed due to dehydrogenation is",
+"options": [
+"Aldehyde",
+"Alkene",
+"Ketone",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-162-2024-58",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Among these 3 heterocyclic compounds, which is the correct order of aromaticity ?",
+"options": [
+"Thiophene > Pyrrole > Furan",
+"Pyrrole > Furan > Thiophene",
+"Furan < Pyrrole > Thiophene",
+"Pyrrole > Thiophene > Furan"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-162-2024-59",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Formaldehyde reacts with the Grignard reagent - methyl magnesium iodide – to form",
+"options": [
+"n-propyl alcohol",
+"Ethyl alcohol",
+"Isopropyl alcohol",
+"Tert-butyl alcohol"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-162-2024-61",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following product is formed when cyclohexanone undergoes Baeyer-Villiger oxidation ?",
+"options": [
+"Caprolactone",
+"Cyclohexanol",
+"Adipic acid",
+"Hexanoic acid"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-162-2024-62",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a mixed Cannizzaro reaction involving benzaldehyde and formaldehyde, which of the following will be the major products ?",
+"options": [
+"Benzoic acid and methanol",
+"Benzyl alcohol and formic acid",
+"Phenol and formic acid",
+"Benzoic acid and formic acid"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-162-2024-69",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following instruments is commonly used to measure surface tension ?",
+"options": [
+"Barometer",
+"Stalagmometer",
+"Calorimeter",
+"Viscometer"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-162-2024-71",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Number of atoms present in a body centred cubic (bcc) unit cell",
+"options": [
+"1",
+"2",
+"3",
+"4"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-162-2024-75",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The vapour pressure of a pure liquid A at 298 K is 50 mbar. When a solution B is prepared in A at the same temperature, the vapour pressure is found to be 25 mbar. The mole fraction of A in solution is",
+"options": [
+"0.35",
+"0.75",
+"0.5",
+"0.25"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-162-2024-83",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A substance has a heat capacity of 200 J/°C. If 2 kJ of heat is added to this substance, what will be the increase in temperatures ?",
+"options": [
+"20",
+"10",
+"0.01",
+"0.001"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-162-2024-85",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The minimum amount of energy that the reacting molecules should possess to produce effective collision is",
+"options": [
+"Free energy",
+"Internal energy",
+"Threshold energy",
+"Activation energy"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-162-2024-89",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The half life of a reaction is halved as the initial concentration of the reactant is doubled. What is the order of the reaction ?",
+"options": [
+"1",
+"2",
+"0",
+"Fractional"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-162-2024-97",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "From the list given below, which of the following elements can oxidise fluoride to fluorine ?",
+"options": [
+"mn",
+"Co",
+"Zn",
+"None of the above"
+],
+"answer": 3,
+"explanation": ""
+}
+]

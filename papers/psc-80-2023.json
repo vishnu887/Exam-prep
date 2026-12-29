@@ -1,0 +1,647 @@
+[
+{
+"id": "psc-80-2023-5",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In an ac series RLC circuit, the voltage across R and L is 20 V, voltage across L and C is 9 V and voltage across RLC is 15 V. What is the voltage across C?",
+"options": [
+"7 V",
+"12 V",
+"16 V",
+"21 V"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-10",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A ring-shaped coil with fixed number of turns of it carries a current of certain magnitude. If an iron core is threaded into the coil without any change in coil dimensions, the magnetic induction density will :",
+"options": [
+"Remain unaffected",
+"Reduce",
+"Unpredictable",
+"Increase"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-11",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the main difference between first order LPF and second order LPF?",
+"options": [
+"Second order LPF has High cut off frequency",
+"Second order LPF has Low cut off frequency",
+"Lower voltage gain",
+"Higher voltage gain"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-13",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The electric field inside a perfectly conducting media is :",
+"options": [
+"Infinite",
+"Zero",
+"Dependent upon the value of charge",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-17",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The Stoke’s theorem can be used to find which of the following?",
+"options": [
+"Area enclosed by a function in the given region",
+"Volume enclosed by a function in the given region",
+"Linear distance",
+"Curl of the function"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-25",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A 125 V, 50 Hz, single phase transformer has rated eddy current loss of 125 W. If the transformer is operated from 200 V, 40 Hz supply mains, then new eddy current loss is :",
+"options": [
+"125 W",
+"160 W",
+"250 W",
+"320 W"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-26",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A 500 kVA transformer with 0.05 p.u. reactance is connected in parallel with a 250 kVA transformer with 0.04 p.u. reactance. The secondary voltage of each transformer is 400 V on no-load. Find the common load they can share without over loading any transformer at unity power factor :",
+"options": [
+"600 kVA",
+"625 kVA",
+"650 kVA",
+"675 kVA"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-27",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A rectangular coil loop with effective conductor side length l , axial radius of the loop r , rotating at an angular velocity w , in a steady magnetic flux density B , then the e.m.f. induced in the loop is given by :",
+"options": [
+"B l w",
+"2 Blw",
+"B l w r",
+"2 B l w r"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-32",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Identify the incorrect statement related to synchronous machine :",
+"options": [
+"A largely Over Excited Synchronous Generator delivers P and Q, with lagging power factor",
+"A largely Over Excited Synchronous Motor consumes P, but delivers Q, with leading power factor",
+"A largely Under Excited Synchronous Generator delivers P, but consumes Q, with leading power factor",
+"A largely Under Excited Synchronous Motor delivers P and consumes Q, with lagging power factor"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-33",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The commutator pitch for 4 pole, 50 commutator segment, retrogressive, Duplex-wave wound DC machine is :",
+"options": [
+"12",
+"14",
+"24",
+"26"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-34",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If a squirrel cage induction motor, when started with 50% tapping in case of auto-transformer starter and stator reactor starter, then the ratio of starting currents respectively is :",
+"options": [
+"0.25",
+"0.50",
+"1",
+"2"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-39",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The per unit impedance of a 400 MVA, 200 kV/400 kV transformer is 0.1. If the Base quantities on h.v. side of the transformer are given as 100 MVA and 100 kVA, then the per unit impedance of the transformer on new base quantities is :",
+"options": [
+"0.025 p.u",
+"0.04 p.u",
+"0.40 p.u",
+"0.10 p.u"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-43",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Identify the correct and incorrect statements, which refer to protective relays :\nI. The ratio of reset to pickup value in case of electromagnetic attraction type relays is higher than that of electromagnetic induction type relays.\nII. Induction cup type relay is more sensitive than induction disk type relay, and can be used for high speed application.\nIII. The actuating torque in induction type relays is proportional to cosine of the angle between the two fluxes.\nIV. The rotation of the disk in an induction disk relay, is from unshaded pole to shaded pole.",
+"options": [
+"Only I is incorrect",
+"I, III are correct, but II, IV are incorrect",
+"II, IV are correct, but I, III are incorrect",
+"Only IV is incorrect"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Match the following properties and applications of distance relays :\n(i) Impedance relay (i) Voltage restrained directional relay | (i) Long length lines\n(ii) Reactance relay (ii) Directional restrained over current relay (ii) Medium length lines\n(iii) Mho relay | (iii) Voltage restrained over current relay | (iii) Short length lines",
+"options": [
+"(i)-(i)-(ii), (ii)-(ii)-(i), (iii)-(iii)-(iii)",
+"(i)-(i)-(i), (ii)-(iii)-(iii), (iii)-(ii)-(ii)",
+"(i)-(iii)-(ii), (ii)-(ii)-(i), (iii)-(i)-(iii)",
+"(i)-(iii)-(ii), (ii)-(ii)-(iii), (iii)-(i)-(i)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Identify the correct statement referring to Specific Energy Consumption (SEC) of an electric train :",
+"options": [
+"SEC increases with, increase in maximum speed and distance between the stops",
+"SEC increases with, increase in maximum speed and decrease in distance between the stops",
+"SEC increases with, decrease in maximum speed and increase in distance between the stops",
+"SEC decreases with, decrease in maximum speed and distance between the stops"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Of the following statements (i-iv) about protective devices, choose the correct option among those listed :\n(i) Interrupting rating of MCBs is upto 1800 A and that of MCCBs ranges from 10000A to 2,00,000A\n(ii) The current rating of an MCB is upto 100 amperes, while an MCCB has a current rating of between 10 to 200 amperes\n(iii) MCBs contain a movable tripping circuit while MCCBs have fixed tripping circuit.\n(iv) Both MCBs and MCCBs protect circuits against overloading and short circuit.",
+"options": [
+"(i), (ii), (iii) are correct",
+"(ii), (iii), (iv) are correct",
+"(i), (ii), (iv) are correct",
+"(i), (iii), (iv) are correct"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-50",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Choose the right option from those listed concerning statements (i-iv) about protective devices :\n(i) RCCB disconnects an electric circuit as soon as it detects earth leakage current.\n(ii) MCB affords over current and earth leakage protection.\n(iii) The short circuit current rating of a 16 A, ‘C’ type MCB is approximately 10 kA.\n(iv) Incorrect short circuit withstand capacity of a circuit breaker can cause fire and can be fatal.",
+"options": [
+"(i), (ii), (iii) are correct",
+"(ii), (iii), (iv) are correct",
+"(i), (ii), (iv) are correct",
+"(i), (iii), (iv) are correct"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-51",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Compute the ratio of illuminance at a point 5 metres just below a lamp emitting 100 candelas to the illuminance at a point 5 metres away from the first point on the same horizontal plane :",
+"options": [
+"1:2",
+"2.83:1",
+"1:2.83",
+"2:1"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-56",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For a type 1 system, the intersection of initial slope of Bode plot with 0 dB axis gives :",
+"options": [
+"Steady state error",
+"Static error constant",
+"Phase margin",
+"Gain crossover frequency"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Phantom loading for testing energy meters is used :",
+"options": [
+"To isolate pressure coil and current coil circuits",
+"To reduce power loss during loading",
+"To test energy meters with low current rating",
+"To test energy meters with large current rating"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-66",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A spring controlled moving iron voltmeter draws a current of 1 milliampere for full scale value of 100 V. If it draws a current of 0.5 milliampere, the meter reading is :",
+"options": [
+"25 V",
+"50 V",
+"100 V",
+"200 V"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A clamp-on ammeter measures 50 A, when wrapped around a current carrying conductor. If the winding turns on the jaws of the meter equal 8, what is the actual value of conductor current?",
+"options": [
+"400 A",
+"50 A",
+"12.5 A",
+"6.25 A"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A single phase energy meter operating on 230 V and 5 A for 5 hours makes 1940 revolutions. If the energy meter constant is 400, power factor of the load is :",
+"options": [
+"1",
+"0.8",
+"0.7",
+"0.6"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-69",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If the secondary winding of a current transformer is opened when the primary winding is carrying current, which of the following occurs?",
+"options": [
+"Transformer will burn immediately",
+"High induced emf is produced in the secondary winding",
+"Flux density in core gets weakened",
+"High current is produced in secondary winding"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-70",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Match List 1 with List 2 :\nList 1 | List 2\n(a) Haybridge | (i) Capacitance\n(b) Maxwell bridge (ii) Frequency\n(c) Schering bridge (iii) High Q coil\n(d) Wein bridge (iv) Medium Q coil",
+"options": [
+"(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+"(a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)",
+"(a)-(iv), (b)-(ii), (c)-(i), (d)-(iii)",
+"(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-71",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statements are not correct about BJT Biasing?\n(i) Biasing is needed so that thermal runaway cannot take place.\n(ii) Biasing is done to operate BJT in saturation region.\n(iii) Fixed Bias circuit has very high stability factor so it is highly stable biasing circuit.",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"All the above are correct"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-72",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Consider the following statements :\n(i) h-parameters of BJT can be used over wide range of frequencies.\n(ii) h-parameters represent input resistance and output conductance when output is shorted.\n(iii) h-parameters represent forward voltage gain and reverse current gain of BJT at certain conditions.\n(iv) Input resistance of CE amplifier is high compared to CB amplifier.\n(v) Output conductance of CC amplifier is high compared to CB amplifier. Which of above statements are correct?",
+"options": [
+"Only (i), (ii) and (iii)",
+"Only (ii), (iii) and (iv)",
+"Only (ii), (iv) and (v)",
+"Only (i), (ii) and (iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-75",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Consider the following statements with respect to op-amp and VCO :\n(i) The input offset voltage in op-amp is due to mismatch in transistor parameters\n(ii) Op-amp is a voltage controlled current source\n(iii) The output frequency of VCO depends on timing resistor and inductor only\n(iv) The voltage to frequency conversion factor of VCO is given by 4fo/Vcc Which of the above statements are not correct?",
+"options": [
+"Only (i), (ii) and (iii)",
+"Only (ii), (iii) and (iv)",
+"Only (i), (iii) and (iv)",
+"All the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-77",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "To avoid race around condition occurring in J-K flipflop :",
+"options": [
+"Propagation delay must be equal to clock pulse duration and clock time period",
+"Propagation delay should be less than clock pulse duration and more than clock time period",
+"Propagation delay should be more than clock pulse duration and less than clock time period",
+"Propagation delay should be equal to clock pulse duration and more than clock time period"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-78",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A 5 Bit synchronous counter uses flip-flops with propagation delay time of 20 ns each. The maximum possible time required for change of state will be :",
+"options": [
+"40 ns",
+"20 ns",
+"80 ns",
+"100 ns"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-79",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement about multiplexer is correct?",
+"options": [
+"A multiplexer is also called a data distributor and parallel to serial converter",
+"A 16 : 1 multiplexer can be implemented using four 4 : 1 multiplexers",
+"Two 2 : 1 MUX are required to implement universal gates",
+"All the above are correct"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-82",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statements regarding sample and hold circuit is correct?",
+"options": [
+"Sample and hold circuit is must in digital to analog conversion",
+"The hold mode time of sample and hold circuit is less than the conversion time of the converter",
+"A good Sample and hold circuit has high input impedance and low output impedance",
+"All the above are correct"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-83",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statements are correct about IGBT?\n(i) Flow of current in IGBT is due to electrons only.\n(ii) IGBT is faster than BJT and MOSFET.\n(iii) On state losses of IGBT are less than MOSFET.\n(iv) It has high input impedance.",
+"options": [
+"Only (iii) and (iv)",
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (ii) and (iv)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-85",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Consider the following statements on triggering circuits for thyristors :\n(i) RC triggering can be used for automatic control systems\n(ii) The maximum firing angle is limited to 90° in R triggering circuit\n(iii) UJT triggering can be used for feedback control systems Which of the statements are correct?",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"All the above are correct"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-87",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statements is correct?",
+"options": [
+"In sinusoidal pulse width modulation, the carrier wave frequency is less than reference wave frequency",
+"The ratio of reference wave voltage to carrier wave voltage is called modulation index",
+"In sinusoidal pulse width modulation, the carrier wave frequency is equal to reference wave frequency",
+"All the above statements are not correct"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-89",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The percentage content of 7th harmonic with respect of fundamental output in single phase inverter is :",
+"options": [
+"14.28 %",
+"18.18 %",
+"25.46 %",
+"33.33 %"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-90",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Consider the following statements :\n(i) Type A chopper is also called as step-down chopper.\n(ii) Type B chopper is also called as step-up chopper.\n(iii) Two quadrant type A chopper always have a positive voltage.\n(iv) Two quadrant type B chopper always have a positive voltage. Which of the statements are correct?",
+"options": [
+"Only (i), (ii) and (iii)",
+"Only (i), (ii) and (iv)",
+"Only (ii), (iii) and (iv)",
+"All the above are correct"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-92",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A Buck regulator, input voltage is 20V, time period is 10 seconds and duty ratio is 0.5. The inductor and capacitors are 1 Henry and 1 Farad respectively. The peak-to-peak current ripple of inductor will be :",
+"options": [
+"20 A",
+"40 A",
+"50 A",
+"60 A"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-93",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statements about SMPS is correct?",
+"options": [
+"SMPS provides good quality of efficient AC power supply",
+"SMPS is a two-stage conversion supply",
+"In second stage of SMPS devices used are MOSFET and IGBT",
+"All the above statements are correct"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-95",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statements are correct about interrupts in 8085 microprocessors?\n(i) RST-7.5, RST-6.5, RST-4.5 and RST-5.5 are software interrupts\n(ii) RST-4.5 interrupt has highest priority and only non-maskable interrupt\n(iii) RST-7.5 interrupt has highest priority and only maskable interrupt",
+"options": [
+"Only (iii)",
+"Only (ii)",
+"Only (i)",
+"All are correct"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-96",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Consider the following statements on memories\n(i) PROM is cheaper, permanent and simple to use\n(ii) EPROM is used to store data for long time\n(iii) EPROM is also called UV-ROM and it is permanent Which of the above statements are correct?",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"All the above are correct"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-97",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The 7’s compliment of octal number 6245 is",
+"options": [
+"5426",
+"5427",
+"1532",
+"1533"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-80-2023-98",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statements is correct?",
+"options": [
+"MSB represents the sign of numbers",
+"– 64 is represented by 1100 0000",
+"– 14 is represented by 1000 1110",
+"All the above statements are correct"
+],
+"answer": 3,
+"explanation": ""
+}
+]

@@ -1,0 +1,752 @@
+[
+{
+"id": "psc-148-2025-6",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "An electric stove with four burners and an oven is used in preparing a meal as follows. Burner 1 : 10 minutes, Burner 2 : 50 minutes, Burner 3 : 25 minutes, Burner 4 : 35 minutes and Oven : 30 minutes If each burner is rated at 1.8 kW and the oven at 1.2 kW, and electricity costs 6 rupees per kWh, What is the cost of electricity used in preparing the meal?",
+"options": [
+"25.2 rupees",
+"22.5 rupees",
+"52.2 rupees",
+"20 rupees"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-9",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The RMS value of the phase to neutral voltage of a 415V, 3Phase, 50 Hz, 4 wire system is :",
+"options": [
+"338.85 V",
+"293.5 V",
+"239.6 V",
+"415 V"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-12",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The ability of a material to conduct magnetic flux through it is referred to as :",
+"options": [
+"permeance",
+"reluctance",
+"permeability",
+"none of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-15",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider an iron ring with a small air gap, with a coil wound on a portion of it. The portion of the flux in the air gap that diverges outside the main air gap is referred to as :",
+"options": [
+"Leakage flux",
+"Fringing flux",
+"Demagnetising flux",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-16",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "When placed in a non-uniform magnetic field, this material tends to move from high field region to low field region. This material is :\n(i) Diamagnetic\n(ii) Paramagnetic\n(iii) Ferromagnetic",
+"options": [
+"(i)",
+"(ii)",
+"(iii)",
+"(ii) or (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-17",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A magnetic needle is kept in a non-uniform magnetic field. It experiences :",
+"options": [
+"a force and a torque",
+"a force but not a torque",
+"a torque but no force",
+"neither a force nor a torque"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-18",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A charged particle is released from rest in a region or steady and uniform electric and magnetic field which are parallel to each other. The particle will move in a :",
+"options": [
+"a straight line",
+"a circle",
+"a helix",
+"a cuboid"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-19",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which among the following material have linear B-H characteristics?\n(i) Air\n(ii) Vacuum\n(iii) Ferromagnetic\n(iv) Ferrimagnetic",
+"options": [
+"(i) and (ii)",
+"(ii) and (iii)",
+"(iii) and (iv)",
+"All the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-20",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A magnetic saturation is observed by varying Voltage. Then current will be :",
+"options": [
+"constant",
+"linearly varying",
+"drastically varying",
+"none of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-23",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The phase sequence of a three phase alternator is reversed if :",
+"options": [
+"the field current is reversed keeping the direction of rotation same",
+"the field current remains same but the direction of rotation is reversed",
+"the field current is reversed and the number of poles is doubled",
+"the number of poles is doubled without reversing the field current"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-24",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The range of slip for operation of an induction machine during plugging in motor mode is from :",
+"options": [
+"0 to 1",
+"1 to 2",
+"–1 to 0",
+"–2 to –1"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-25",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A 3 phase, 500 hp, 440 V, 50 Hz, 6 pole induction motor is running at 950 rpm. The frequency of rotor emf is :",
+"options": [
+"1.5 Hz",
+"2.0 Hz",
+"2.5 Hz",
+"50 Hz"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-26",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A 5 kVA, 50 V / 100 V, single phase transformer has a secondary terminal voltage of 95 V when loaded. The regulation of the transformer is :",
+"options": [
+"5%",
+"10%",
+"7.5%",
+"2.5%"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-27",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In Scott connected transformers, the voltage rating of primary winding of main transformer is 100 V. Then the voltage rating of primary winding of teaser transformer is :",
+"options": [
+"57.7 V",
+"100 V",
+"50 V",
+"86.6 V"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-28",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "An over excited synchronous motor is called :",
+"options": [
+"Synchronous generator",
+"Induction generator",
+"Synchronous condenser",
+"Induction motor"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-30",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The power delivered to the rotor of a 3-phase, 400 V, 50 Hz, 6 pole squirrel cage induction motor running at 950 rpm is 2500 W. Then the rotor copper loss is :",
+"options": [
+"125 W",
+"150 W",
+"1250 W",
+"2375 W"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-33",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "To build a mod 8 counter, you need to cascade a mod 4 counter with another",
+"options": [
+"mod 4 counter",
+"mod 8 counter",
+"mod 2 counter",
+"mod 3 counter"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-34",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "An 8 bit DAC has a full scale voltage range from 0 V to 16 V. If the digital input is 1000 0000, the analog voltage output of the DAC (rounded to one decimal place is) is :",
+"options": [
+"4 V",
+"6 V",
+"8 V",
+"12 V"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-36",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "While executing a nested ‘CALL’ instruction, the address of the return instruction is stored in :",
+"options": [
+"Link register",
+"Memory",
+"Stack",
+"Internal registers"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-39",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The number of T states during the execution of LDA instruction in 8085 is :",
+"options": [
+"4 T states",
+"7 T states",
+"10 T states",
+"13 T states"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-40",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Daisy chaining is a :",
+"options": [
+"Bus arbitration technique for processing interrupts",
+"Bus arrangement technique",
+"A chaining technique for interrupt masking",
+"A chaining technique for disabling interrupts"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-42",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Shackle insulators are used as strain insulators for voltages :",
+"options": [
+"> 33 kV",
+"< 11 kV",
+"> 110 kV",
+"> 400 kV"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-43",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A 66 kV overhead transmission line having six units in the string of insulators. The voltage across string is :",
+"options": [
+"66 kV",
+"11 kV",
+"38.1 kV",
+"114.3 kV"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-44",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The rate of rise of restriking voltage is ______________ when the short circuit occurs near the power station busbar.",
+"options": [
+"high",
+"low",
+"zero",
+"none of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-45",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The primary and secondary of current transformer used to protect delta (primary)/star(secondary) transformer is :",
+"options": [
+"delta, delta",
+"delta, star",
+"star, star",
+"star, delta"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-48",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The steady state stability of a two machine system depends on :",
+"options": [
+"inertia",
+"input power",
+"per unit reactance of the system",
+"none of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-49",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The inertia constant H of a machine of 200 MVA is 2 pu. Its value corresponding to 400 MVA is ______________ pu.",
+"options": [
+"4",
+"0.5",
+"1",
+"0.25"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-50",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The corona effect is reduced when the spacing between conductors :",
+"options": [
+"increased",
+"decreased",
+"not affected",
+"none of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-51",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "For a third order type 1 system which of the following statement is correct?",
+"options": [
+"Steady state error for unit step input is not zero",
+"Steady state error for unit ramp input is not zero",
+"Steady state error for unit parabolic input is zero",
+"Steady state error for all standard test signals is zero"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-61",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "An SCR with a latching current of 50mA is used to control an inductive RL load. If the load inductance is increased, the minimum duration of the gate pulse necessary to ensure turn on of the SCR:",
+"options": [
+"Decreases",
+"Increases",
+"May increase or decrease depending on the holding current",
+"Remains the same"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-62",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The advantage of a half-controlled rectifier over a fully controller rectifier is that :",
+"options": [
+"It has better dynamics",
+"It avoids discontinuous conduction",
+"It has regenerative braking action",
+"It has better power factor"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-63",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The forward voltage drop of SCR during on-state :",
+"options": [
+"Increases slightly with load current",
+"Decreases slightly with load current",
+"Varies linearly with load current",
+"Remains unchanged"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-64",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The anode current through a conducting SCR is 10A. If its gate current is reduced to half, the anode current will be :",
+"options": [
+"1.25A",
+"2.5A",
+"5A",
+"10A"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-66",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Forward break over voltage of a thyristor decreases with increase in :",
+"options": [
+"Load current",
+"Anode Current",
+"Gate current",
+"Reverse voltage"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-69",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A single-phase half-bridge inverter is connected to a 400 V dc source which is feeding an RL load. Determine the RMS output voltage :",
+"options": [
+"400 V",
+"360 V",
+"200 V",
+"180V"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-70",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "CMRR of an OP-AMP should be :",
+"options": [
+"Close to zero",
+"As large as possible",
+"Less than Slew rate",
+"Close to unity"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-72",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Torque-weight ratio of an instrument indicates :",
+"options": [
+"Accuracy",
+"Sensitivity",
+"Selectivity",
+"Fidelity"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-75",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A water boiler is switched ON to the ac supply of 230 V at 50 Hz. The frequency of instantaneous power consumed by the boiler is :",
+"options": [
+"0 Hz",
+"25 Hz",
+"50 Hz",
+"100 Hz"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-76",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Identify the correct statement :\n(i) TOD meter is designed to track the demand, time and energy consumption of electricity\n(ii) TOD metering involves dividing the day into tariff slots with higher rates at peak load periods and low tariff rates at off peak hours.",
+"options": [
+"(i) only",
+"(ii) only",
+"both (i) and (ii) are true",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-78",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "An energy meter having meter constant of 1200 rev/kWh makes 20 revolutions in 30 seconds for a constant load. Then the load is :",
+"options": [
+"2 W",
+"200 W",
+"2000 W",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-79",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In an oscilloscope screen, linear sweep is applied at the :",
+"options": [
+"origin",
+"vertical axis",
+"horizontal axis",
+"both horizontal and vertical axis"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-86",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "An aliasing effect is caused in s system when :",
+"options": [
+"Sampling frequency equal to the message signal",
+"Sampling frequency greater to the message signal",
+"Sampling frequency less to the message signal",
+"Sampling frequency greater than or equal to the message signal"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-87",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements is correct for a system with gain margin close to unity or a phase margin close to zero?",
+"options": [
+"The system is relatively stable",
+"The system is highly stable",
+"The system is highly oscillators",
+"The system is stable"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-91",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The working principle of LVDT is based on :",
+"options": [
+"Hall effect",
+"Electromagnetic induction",
+"Piezoelectric effect",
+"Magnetostriction"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-93",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The instrument which is used to measure the specific gravity of battery electrolyte?",
+"options": [
+"Hygrometer",
+"Hydrometer",
+"Barometer",
+"Anemometer"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-94",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Determine the charging current for a 50 Ah battery when charged at a 0.2 C rate :",
+"options": [
+"10 A",
+"20 A",
+"40 A",
+"80 A"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-95",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A 24 V,60 Ah lead-acid battery is charged at a constant current of 0.1 C. If the battery is fully discharged, estimate how long it will take to fully charge it, assuming the charging efficiency is 80%?",
+"options": [
+"12.5 Hours",
+"10.0 Hours",
+"15.0 Hours",
+"17.5 Hours"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-96",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The main objective of earthing in an electrical installation is :",
+"options": [
+"To provide a return path for current under normal conditions",
+"To increase the voltage level of the system",
+"To reduce the power consumption of the system",
+"To ensure safety against electric shock"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-97",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the minimum required length of pipe in a pipe electrode earthing system?",
+"options": [
+"5.0 m",
+"1.5 m",
+"2.0 m",
+"2.5 m"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-148-2025-98",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The maximum permissible total connected load for a 15 A power sub-circuit in a domestic installation, as per standard wiring practices, is :",
+"options": [
+"800 W",
+"5000 W",
+"2000 W",
+"3000 W"
+],
+"answer": 3,
+"explanation": ""
+}
+]

@@ -1,0 +1,1172 @@
+[
+{
+"id": "psc-124-2023-1",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A 20 m chain was used to measure the length of line and was found as 500 m. later it was found that the chain was 0.05 m too long. What is the true length of line ?",
+"options": [
+"500.25",
+"498.75",
+"499.75",
+"501.25"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-2",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Primary line plotted on paper is called",
+"options": [
+"Tie line",
+"Check line",
+"Base line",
+"Boundary line"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-3",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The line normal to a level surface is known as",
+"options": [
+"level line",
+"Plumb line",
+"line of collimation",
+"Horizontal line"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-4",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is/are principle/s of plane table surveying ?\ni. An unknown point can be fixed by knowing its directions from two known positions.\nii. The whole plot is divided into right angled triangles and trapezium, computing individual areas and adding these areas together to get the area of whole plot.",
+"options": [
+"i only",
+"ii only",
+"i and ii",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-5",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is/are errors due to the external forces in compass survey ?\ni. Variations in declination\nii. Incorrect centering\niii. local attraction",
+"options": [
+"i only",
+"ii and iii only",
+"iii only",
+"i and iii only"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-6",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The line joining the optical center of object glass to the center of the eye piece is known as",
+"options": [
+"Axis of level tube",
+"Horizontal axis",
+"Axis of telescope",
+"line of sight"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-7",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Tellurometer uses __________ of Em spectrum.",
+"options": [
+"light waves",
+"Radio waves",
+"Infrared rays",
+"Gamma rays"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-8",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The outer line of an object are drawn using _________ pencil.",
+"options": [
+"3H",
+"HB",
+"H",
+"2H"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-9",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The layout plan are drawn to a scale not less than",
+"options": [
+"1 : 2000",
+"1 : 500",
+"1 : 1000",
+"1 : 1400"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-10",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The horizontal clearance of building for low and medium voltage line is",
+"options": [
+"2.1 m",
+"3 m",
+"1.2 m",
+"2.5 cm"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-11",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The correct set of the combination of total station is",
+"options": [
+"Theodolite, Edm",
+"Electronic theodolite, Edm",
+"Edm, GPS",
+"Theodolite, Compass"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-12",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How many minimum satellites are operational in the constellation of GPS ?",
+"options": [
+"20",
+"24",
+"28",
+"32"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-13",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How many meridians are used in surveying ?",
+"options": [
+"6",
+"8",
+"3",
+"5"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-16",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The command used to draw an arc between two non parallel entities is called",
+"options": [
+"Stretch",
+"Array",
+"Fillet",
+"Extend"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-17",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following are draw commands used in AutoCAd ?\ni. Arc\nii. Hatch\niii. Text",
+"options": [
+"i only",
+"i and ii",
+"ii only",
+"i, ii and iii"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-18",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "When the projectors are parallel to each other and also perpendicular to the plane, the projection is called",
+"options": [
+"Isometric projection",
+"Orthographic projection",
+"Perspective projection",
+"Oblique projection"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-23",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statements are true ?\ni. Ability of a material to absorb energy within elastic limit is known as strain energy density.\nii. maximum instantaneous stress and elongation in case of impact loading is calculated by principles of work.\niii. Work done during non-elastic strain is spend in enhancing the cohesion of particles and energy expended appears as heat.",
+"options": [
+"i only",
+"i and ii",
+"ii and iii",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-25",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An I section of 200 mm deep and 160 mm wide has 16 mm thick flanges and 5 mm thick web. The beam is subjected to a shear force of 200 kN. The beam is kept at horizontal. Shear stress developed in the flange just above the web is 58.27 MPa. Calculate the shear stress developed in the web just at the junction.",
+"options": [
+"58.27 mPa",
+"9.55 mPa",
+"56.92 mPa",
+"9.32 mPa"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-26",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A circular shaft of diameter 200 mm is subjected to a torque of 78.54 kN–m. The maximum torsional stress induced is 50 mPa. Calculate torsional stress at a point situated at a radial distance of 40 mm from the center line of the shaft.",
+"options": [
+"30 mPa",
+"20 mPa",
+"40 mPa",
+"50 mPa"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-30",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Find the centre of gravity of a right circular solid cone of height 40 mm and radius 30 mm from the top vertex.",
+"options": [
+"1 cm",
+"3 cm",
+"1.3 cm",
+"2.7 cm"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-32",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Articles prepared from clay which is burnt at low temperature and cooled down slowly is known as",
+"options": [
+"Stoneware",
+"Porcelain",
+"Whiteware",
+"Earthenware"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-33",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following brick is prepared from clay containing a higher percentage of iron ?",
+"options": [
+"Fire brick",
+"Paving brick",
+"Curved sector brick",
+"Acidic brick"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-34",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following lime contains more than 30 percentage of clay ?",
+"options": [
+"Fat lime",
+"Hydraulic lime",
+"Poor lime",
+"Quick lime"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-35",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Identify the defect occurs to timber when it is converted to commercial form.",
+"options": [
+"Wane",
+"Sap strain",
+"Callus",
+"druxiness"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-36",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following scaffolding is preferred to do construction work on upper part of a multi-storeyed building ?",
+"options": [
+"Trestle scaffolding",
+"Needle scaffolding",
+"mason’s scaffolding",
+"Bricklayer’s scaffolding"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The external jamb of a door or a window opening at right angles to the wall face is known as",
+"options": [
+"Rebate",
+"Transome",
+"Reveal",
+"mullion"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-38",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "When the final coat of paint has not sufficient opacity, the background is clearly seen. This defect is known as",
+"options": [
+"Wrinkling",
+"Grinning",
+"Running",
+"Bloom"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-39",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "minimum point required by a project for GRIHA certification is",
+"options": [
+"25",
+"50",
+"60",
+"40"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-40",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statements about cavity walls are incorrect ?\ni. It provides good thermal and sound insulation.\nii. more costlier compared to solid walls.\niii. moisture gets collected in cavity and causes dampness.\niv. Outer efflorescence is prevented.\nv. Increase the weight on foundation due to two separate walls.",
+"options": [
+"i, iii, iv, v",
+"ii, iii, v",
+"i, ii, v",
+"i, ii, iv, v"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-41",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Identify the unit for estimating quantity of soling.",
+"options": [
+"sq.m",
+"m",
+"cu.m",
+"litres"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-42",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Find the years purchase for an interest rate of 5%.",
+"options": [
+"20",
+"100",
+"50",
+"25"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In which of the following method of land valuation the plot of land is divided into zones of varying rates ?",
+"options": [
+"Zonal method",
+"Comparative method",
+"Abstractive method",
+"Belting method"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A machine was purchased for Rs. 12,000/-. Assume its salvage value at the end of 6 years to be Rs. 3,000/-. determine the amount of depreciation for each year by straight line method.",
+"options": [
+"Rs. 1,500",
+"Rs. 2,000",
+"Rs. 1,300",
+"Rs. 1,700"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-46",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "mortar applied in raked, cleaned and wet joints in excess to form raised band is known as",
+"options": [
+"Weather pointing",
+"Flush pointing",
+"Trucked pointing",
+"Ruled pointing"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct ?\ni. The continuous length of dPC to be laid in a single day is limited to 6 m.\nii. Surface of mossaic flooring is to be covered with wet bags after about 2 hrs. of laying.\niii. For the application of oil distemper it is mixed with required amount of linsed oil and applied on the surface.\niv. Polish is pure shellac varying from pale orange to lemon yellow colour, free from resin, dirt dissolved in water at the rate of 0.15 kg of shellac to 1 l of water.",
+"options": [
+"iv only",
+"ii only",
+"i and iv",
+"ii and iii"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Amount charged by the engineering department when take up the work of other department for establishment, design, planning and supervision is",
+"options": [
+"work establishment charges",
+"untage charges",
+"execution charges",
+"supervisory charges"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-50",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The weight of 3 m length of 12 mm diameter steel bar is",
+"options": [
+"2.67 kg",
+"0.267 kg",
+"2.35 kg",
+"0.235 kg"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-51",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which among the below set of colours are generally known as the primary colours of light ?",
+"options": [
+"Red, Green, Blue",
+"White, yellow, Blue",
+"Red, Green, Black",
+"Black, White, Red"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-53",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is Value ?",
+"options": [
+"Colour unity",
+"The scale of lightness to darkness",
+"The vividness of a colour",
+"Analogous colours"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-54",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A heart has what type of balance ?",
+"options": [
+"Vertical",
+"Radial",
+"Symmetrical",
+"Asymmetrical"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-55",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is not a principle of design ?",
+"options": [
+"Scale",
+"Contrast",
+"Balance",
+"Colour"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-56",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is not a design element ?",
+"options": [
+"Value",
+"line",
+"Space",
+"movement"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-58",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is a transitional space ?",
+"options": [
+"Work area",
+"Corridor",
+"multipurpose hall",
+"drawing room"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-60",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Warm colours are usually associated with what kind of emotion ?",
+"options": [
+"laziness",
+"Peace",
+"Aggression",
+"Passiveness"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-61",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which highest gateway of India was built by Akbar ?",
+"options": [
+"delhi Gate",
+"Amarsing Gate",
+"lahore Gate",
+"Buland darwaza"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-62",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which dynasty gave India its famous temples of Khajuraho ?",
+"options": [
+"mauryas",
+"Paramara",
+"Chandelas",
+"Holkars"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-63",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following temple is an example of rock-cut architecture ?",
+"options": [
+"Rajarajeshwara Temple, Thanjavur",
+"Shore Temple, mamallapuram",
+"Jagannatha Temple, Puri",
+"Kailasa Temple, Ellora"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-64",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which among the following temples of India is known as Black pagoda ?",
+"options": [
+"meenakshi Temple, madurai",
+"Sun Temple, Konark",
+"lord Jagannath Temple, Puri",
+"Brihadeeswara Temple, Tanjore"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is not a world heritage sites ?",
+"options": [
+"Sanchi stupa",
+"mandu fort",
+"Khajuraho temples",
+"Bhimbetka rock shelters"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-66",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Who built the Red Fort at Agra ?",
+"options": [
+"Babar",
+"Shahjahan",
+"Akbar",
+"Bahadur Shah Zafar"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which architect became the first woman in history to be awarded the Pritzker prize ?",
+"options": [
+"Elisabeth diller",
+"Kazuyo Sejima",
+"Zaha Hadid",
+"Renzo Piano"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-69",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The main block of the Supreme Court building of India was designed by which of the following architects ?",
+"options": [
+"Anant damodar Raje",
+"Vasanth Kamath",
+"Achyut Purushotham Kanvinde",
+"Ganesh Bhikaji deolalikar"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-70",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The Statue of Unity in India is the world’s tallest statue of",
+"options": [
+"Vinoba Bhave",
+"dr. B. R. Ambedkar",
+"Sardar Vallabhbhai Patel",
+"m. K. Gandhi"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-71",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A Public Sector Company, under the ministry of Housing and Urban Affairs (moHUA), which is a key partner with the Government in building assets for the nation ?",
+"options": [
+"HUdCO",
+"HIl",
+"HOC",
+"HdFC"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-73",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "According to direction growth of town is studied under",
+"options": [
+"Horizontal and vertical growth",
+"Concentric and ribbon growth",
+"Scattered and concentric growth",
+"Ribbon and scattered growth"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which among the following is not an aspect of zoning ?",
+"options": [
+"density",
+"Height",
+"Width",
+"Use"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-75",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which among the following is not a feature of precinct ?",
+"options": [
+"AlI roads within a precinct are local roads",
+"Precinct is planned and developed as residential unit only",
+"Buildings within a precinct do not face towards arterial or sub arterial roads",
+"Precinct diverts noise and bustle of traffic"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-76",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Arterial road on which fast urban traffic is allowed to move speedily and safely",
+"options": [
+"Collectors street",
+"Express way",
+"Outer ring road",
+"Inner ring road"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-77",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Arrangement of taking one road over another by means of a bridge is called",
+"options": [
+"Fly over",
+"Round about",
+"Traffic island",
+"Tunnel"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-78",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is not a grade interchange ?",
+"options": [
+"Clover leaf",
+"Rotary interchange",
+"3 way interchange",
+"Round about"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-79",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which type of parking is most preferred when width of street is limited ?",
+"options": [
+"45 degree parking",
+"60 degree parking",
+"Parallel parking",
+"Right angled parking"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-80",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The minimum area required for a medium size park is",
+"options": [
+"4 hectare",
+"8 hectare",
+"6 hectare",
+"12 hectare"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-81",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The method adopted for removing suspended solids during treatment of water",
+"options": [
+"Screening",
+"Filteration",
+"Adsorption",
+"Sedimentation"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-82",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Coagulation is adopted for removing",
+"options": [
+"Colour",
+"dissolved gases",
+"Colloidal solids",
+"Floating objects"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-83",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If the length of a sedimentation tank is 15 m and the detention period is 150 minutes the horizontal flow velocity is given by",
+"options": [
+"0.1 mm/minute",
+"100 mm/minute",
+"10 mm/minute",
+"1 mm/minute"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-84",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "JAR test is used determine",
+"options": [
+"dosage of coagulant",
+"dosage of disinfectant",
+"Size of sedimentation tank",
+"Hardness"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-85",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Name one method to remove permanent hardness.",
+"options": [
+"Boiling",
+"Adding lime",
+"Zeolite process",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-86",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The maximum permissible limit of turbidity of drinking water as per WHO is",
+"options": [
+"28 NTU",
+"25 NTU",
+"30 NTU",
+"27 NTU"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-87",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is not a stage in the refrigeration cycle ?",
+"options": [
+"Compression",
+"Condensation",
+"Expansion",
+"Exhaustion"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-88",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A type of waste disposal in which waste is isolated from environment until it is safe",
+"options": [
+"Composting",
+"Sanitary landfill",
+"Vermi composting",
+"Incineration"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-90",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which method of population forecasting is suitable for a large and old city ?",
+"options": [
+"Incremental increase method",
+"logistic curve method",
+"Geometric increase method",
+"Arithmetic increase method"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-92",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is a Project management Software Package ?",
+"options": [
+"AUTOCAd",
+"mS EXCEl",
+"PRImA VERA",
+"STAAd PRO"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-93",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which type of contract is also called unit price contract ?",
+"options": [
+"Piece work contract",
+"lumpsum contract",
+"Cost plus percentage contract",
+"Item rate contract"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-94",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Amount of money that is deposited by the contractor with the department inviting tender at the time of submitting tender to prevent future refusal by the contractor to accept tender is called",
+"options": [
+"Earnest money deposit",
+"Caution deposit",
+"Security deposit",
+"Non refundable deposit"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-95",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following comes under pre measurement ?",
+"options": [
+"Earth work excavation",
+"Brick work",
+"Painting",
+"Jungle clearance"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-96",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The stage of a construction project in which performance the structure is evaluated",
+"options": [
+"Briefing stage",
+"Planning stage",
+"Commissioning stage",
+"designing stage"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-97",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which among the following is an example of preliminary estimate ?",
+"options": [
+"Revised estimate",
+"Supplementary estimate",
+"Plinth area rate estimate",
+"Annual repair estimate"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-124-2023-99",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which among the following will tell you how much total time the critical tasks can be delayed before the entire project misses its completion target ?",
+"options": [
+"Event",
+"Float",
+"lag",
+"lead"
+],
+"answer": 1,
+"explanation": ""
+}
+]

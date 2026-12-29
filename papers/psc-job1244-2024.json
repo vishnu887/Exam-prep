@@ -1,0 +1,947 @@
+[
+{
+"id": "psc-job1244-2024-15",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Let G be an abelian group and E is a subgroup of G , then :",
+"options": [
+"E must be cyclic in G",
+"E must be normal in G",
+"E may or may not normal in G",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-16",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A cyclist pedals from his house to his college at a speed of 10 km/hr and back from the college to his house at a speed of 15 km/hr. Find the average speed.",
+"options": [
+"14",
+"12",
+"13.5",
+"12.5"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-18",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "If the regression coefficient of X on Y and Y on X are 0.9 and 0.4 respectively, then the correlation coefficient between X and Y is :",
+"options": [
+"0.36",
+"0.6",
+"0.18",
+"0.12"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-21",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following distribution has equal mean and variance?",
+"options": [
+"Normal",
+"Poisson",
+"Binomial",
+"Exponential"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-23",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Find the mode of the Binomial distribution for which mean is 4 and variance is 3.",
+"options": [
+"4.25",
+"5",
+"4",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-29",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Whether a test is one sided or two sided depends on :",
+"options": [
+"Null Hypothesis",
+"Alternative Hypothesis",
+"Composite Hypothesis",
+"All the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-31",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Ratio of tensile stress to tensile strain of a material is called :",
+"options": [
+"Young’s modulus",
+"Bulk modulus",
+"Rigidity modulus",
+"Poisson’s ratio"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-32",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of following is/are the application of Bernoulli’s theorem?\n(i) spray bottle\n(ii) spinning of ball\n(iii) venturi meter\n(iv) pyrometer",
+"options": [
+"(i) and (ii) are correct",
+"(iii) and (iv) are correct",
+"(i), (ii) and (iii) are correct",
+"All are correct"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-34",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Water is flowing through a horizontal tube of non-uniform cross section, at a place of the tube the radius is 1.0 cm, velocity of water is 2 m/s. What will be the velocity of flow at radius is 2.0 cm?",
+"options": [
+"0.4 m/s",
+"0.5 m/s",
+"0.6 m/s",
+"1 m/s"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-35",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Thermal radiation is :\n(i) electromagnetic\n(ii) travels with a speed of light\n(iii) wavelength in ultraviolet region",
+"options": [
+"(i) and (ii) are correct",
+"(i) and (iii) are correct",
+"(ii) and (iii) are correct",
+"All are correct"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-39",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "He-Ne laser is :",
+"options": [
+"Gas laser",
+"Liquid laser",
+"Solid laser",
+"Diode laser"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-40",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "An Optical fibre with refractive index of core and cladding are 1.55 and 1.50 respectively, numerical aperture of the fibre is nearly :",
+"options": [
+"0.25",
+"0.30",
+"0.35",
+"0.40"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-43",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Atom bomb is based on the principle of :",
+"options": [
+"Nuclear fission",
+"Nuclear fusion",
+"Both fission and fusion",
+"Radio activity"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-46",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the primary difference between accounting and book keeping?",
+"options": [
+"Book keeping involves analyzing financial data, while accounting involves recording transactions",
+"Book keeping focuses on day-to-day recording, while accounting involves interpreting financial data",
+"Accounting is only concerned with financial statements, while book keeping deals with ledger entries",
+"There is no difference between accounting and book keeping"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-47",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the purpose of a trial balance?",
+"options": [
+"To list all financial transactions of a company",
+"To record day-to-day business transactions",
+"To prepare financial statements",
+"To verify the accuracy of debit and credit entries in the ledger"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-48",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What does the debt-to-equity ratio indicate?",
+"options": [
+"A company’s liquidity",
+"The extent of a company’s leverage",
+"The efficiency of inventory management",
+"The company’s overall profitability"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-49",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What does the term “horizontal analysis” refer to in financial statement analysis?",
+"options": [
+"Comparing financial data over different time periods",
+"Comparing financial data with industry averages",
+"Analyzing data vertically within a financial statement",
+"Assessing the impact of economic conditions on financial data"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-50",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "When are revenues recognized under the accrual basis of accounting?",
+"options": [
+"When cash is received",
+"When invoices are sent",
+"When they are earned",
+"When services are provided"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-51",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the primary principle of sound lending for banks?",
+"options": [
+"Offering loans with high interest rates",
+"Ignoring borrower’s credit history",
+"Granting loans without collateral",
+"Minimizing credit risk while maximizing profits"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-52",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What distinguishes cash credit from other types of lending?",
+"options": [
+"Flexible withdrawal limits",
+"Fixed interest rate",
+"No need for collateral",
+"Short repayment duration"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-53",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which mode of charging security allows the lender to hold possession of the asset until the borrower repays the loan?",
+"options": [
+"Lien",
+"Mortgage",
+"Hypothecation",
+"Pledge"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-54",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What characterizes a standard asset in banking?",
+"options": [
+"Low credit rating",
+"Timely payment of dues",
+"Default on loan repayments",
+"Collateral offered for the loan"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-55",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What does a higher provision for bad and doubtful assets indicate for a bank?",
+"options": [
+"Strong asset quality",
+"Lower risk exposure",
+"Potential financial stress due to NPAs",
+"Higher profitability"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-56",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which document outlines the rules and regulations governing a cooperative society’s internal functioning?",
+"options": [
+"Memorandum of Association",
+"Articles of Association",
+"Bye-laws",
+"Prospectus"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-57",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which authority has the power to dissolve a cooperative society?",
+"options": [
+"Board of Directors",
+"General Body Meeting",
+"Government",
+"Registrar of Cooperative Societies"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-58",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the primary aim of the principle of autonomy and independence in cooperative societies?",
+"options": [
+"Ensuring self-reliance and freedom",
+"Promoting isolation from other organizations",
+"Encouraging political affiliations",
+"Avoiding regulatory compliance"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-59",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "How are funds from a reserve fund primarily utilized by a cooperative society?",
+"options": [
+"Daily operational expenses",
+"Members’ dividends",
+"Expansion projects",
+"Employee salaries"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-60",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the maximum number of directors required for the management of a cooperative society?",
+"options": [
+"25",
+"20",
+"21",
+"15"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-61",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is not a type modifier in C?",
+"options": [
+"Signed",
+"Long",
+"int",
+"short"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-62",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which function is appropriate to accept a line of text in C?",
+"options": [
+"getch( )",
+"getche( )",
+"scanf( )",
+"gets( )"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-64",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In an array x, &x[0] denotes the",
+"options": [
+"Name of the array",
+"Starting index position",
+"First element",
+"Base address of the array"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-65",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "If p is an integer pointer variable and if p = 4046, then p++ returns",
+"options": [
+"4047",
+"4048",
+"4046",
+"4050"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-66",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Stack works on the principle of :",
+"options": [
+"LIFO",
+"FIFO",
+"FILO",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-67",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The data structure used during a function call is :",
+"options": [
+"Queue",
+"Stack",
+"Linear List",
+"Array"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-70",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "For an AVL tree, the balance factor of each node is :",
+"options": [
+"–1",
+"0",
+"1",
+"Any of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-71",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The main characteristic of second-generation computers is :",
+"options": [
+"Transistors",
+"Vacuum tubes",
+"VLSI",
+"Integrated chips"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-72",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Small, fast and expensive memory that stores data that are accessed frequently :",
+"options": [
+"Secondary memory",
+"Cache memory",
+"Primary memory",
+"Magnetic tape"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-73",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which among the following is not a pointing device?",
+"options": [
+"Joystick",
+"Mouse",
+"Light pen",
+"Keyboard"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-74",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "OMR stands for :",
+"options": [
+"Optical Magnetic Reader",
+"Optical Mark Reader",
+"Optical Mark Recognition",
+"Optical Magnetic Recognition"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-76",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which is volatile?",
+"options": [
+"PROM",
+"Flash ROM",
+"RAM",
+"EPROM"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-77",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The concentric circles of magnetic disks are :",
+"options": [
+"Tracks",
+"Sectors",
+"Cylinders",
+"Circles"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-78",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which is the medium used in optical storage systems for reading and recording data?",
+"options": [
+"UV light",
+"Laser light",
+"High energy visible light",
+"Black light"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-79",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is known as mid-range computer?",
+"options": [
+"Micro computer",
+"Mini computer",
+"Super computer",
+"Main frame"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-80",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A memory often referred to as ‘‘imaginary memory’’ is :",
+"options": [
+"Primary memory",
+"Secondary memory",
+"Cache memory",
+"Virtual memory"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-81",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What role does the Dispatcher play in a multi-programming environment?",
+"options": [
+"Allocating memory to processes",
+"Switching control from one process to another",
+"Managing device drivers",
+"Handling file system operations"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-82",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which issue is addressed by the concept of ‘Admission Control’ in scheduling algorithms?",
+"options": [
+"Starvation",
+"Priority inversion",
+"Eliminating the convoy effect",
+"Ensuring that the system does not accept more processes than it can handle"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-83",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What does the term ‘‘Race Condition’’ mean in the context of thread synchronization?",
+"options": [
+"A situation where two or more threads access shared data concurrently without proper synchronization",
+"A condition where threads compete for system resources",
+"A condition where threads deadlock due to circular waiting",
+"A situation where threads have equal priority, leading to contention"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-84",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Three CPU-intensive processes have respective burst times of 5, 12 and 22 time units. They arrive at times 0, 4 and 9 respectively. If the operating system implements a Shortest Remaining Time First (SRTF) scheduling algorithm, how many context switches are required? Exclude the context switches at time zero and at the end of execution :",
+"options": [
+"1",
+"2",
+"3",
+"4"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-85",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which page replacement algorithm is more susceptible to Belady’s anomaly?",
+"options": [
+"Optimal Page Replacement",
+"LRU",
+"FIFO",
+"Both LRU and FIFO"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-86",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "How many superkeys can be formed for the relation schema R (E, B, C, D) where E is the key?",
+"options": [
+"11",
+"10",
+"9",
+"8"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-87",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "How would you describe the Relational Data Model?",
+"options": [
+"Data is organized within a table using rows and columns",
+"In this model, data, objects, and their relationships are logically represented",
+"Additionally, functions, encapsulation and object identity are taken into account, alongside the ER model",
+"These data models enable the definition of data specifications, where various attributes are specified for data items of the same type"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-88",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What technique is employed in RDBMS to create different classes of relations with the primary goal of preventing modification anomalies?",
+"options": [
+"Functional Dependencies",
+"Data integrity",
+"Referential integrity",
+"Normal Forms"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-89",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What does the result of the UNION operation between relation R1 and R2 include?",
+"options": [
+"All the tuples of R1",
+"All the tuples of R1 and R2",
+"All the tuples of R2",
+"All tuples in both R1 and R2 that share common columns."
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-90",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In the context of entity set refinement, what design process involves making distinctions explicit by refining from an initial entity set into successive levels of entity subgroupings?",
+"options": [
+"Top-down",
+"Bottom-up",
+"Hierarchy",
+"Radical"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-91",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "How many duplex links are there in a mesh topology network with four devices?",
+"options": [
+"Five",
+"Three",
+"Six",
+"Twelve"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-92",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What type of network is capable of transmitting voice, video, and data?",
+"options": [
+"Local Area Network",
+"Metropolitan Area Network",
+"Wide Area Network",
+"All the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-93",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What device is utilized to interconnect similar LANs with identical protocols?",
+"options": [
+"Gateways",
+"Bridges",
+"Switch",
+"Router"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-94",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What system exemplifies full-duplex communication?",
+"options": [
+"Radio",
+"Keyboard",
+"Telephone",
+"Speaker"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-95",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Identify the correct IPv4 address from the options provided.",
+"options": [
+"01.200.128.123",
+"300.142.210.64",
+"1011.32.16.8",
+"128.64.0.0"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-96",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What was the original name for the ‘Imitation game’ among the options provided?",
+"options": [
+"F-Test",
+"Omega test",
+"Turning Test",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-97",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the term for the process in Linguistic morphology that involves reducing inflected words to their root form?",
+"options": [
+"Splitting",
+"Stemming",
+"Sizing",
+"Parsing"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-98",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "“I saw her duck”, what ambiguity this statement has?",
+"options": [
+"Lexical ambiguity",
+"Syntax Level ambiguity",
+"Semantic ambiguity",
+"None of the Above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1244-2024-99",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What text parsing techniques in NLP are suitable for tasks such as noun phrase detection, verb phrase detection, subject detection and object detection?",
+"options": [
+"Part of speech tagging",
+"Skip Gram and N-Gram extraction",
+"Dependency Parsing and Constituency Parsing",
+"Continuous Bag of Words"
+],
+"answer": 2,
+"explanation": ""
+}
+]

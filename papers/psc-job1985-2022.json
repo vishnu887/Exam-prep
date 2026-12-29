@@ -1,0 +1,1262 @@
+[
+{
+"id": "psc-job1985-2022-5",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The vector field F defined by F = 2 x yz i + x z j + 3 x yz k is",
+"options": [
+"irrotational",
+"rotational",
+"solenoidal",
+"potential"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-11",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A simply supported beam I carries a point load at its mid span. Another identical beam II carries the same load but uniformly distributed over the entire span. The ratio of maximum deflections for I and II will be",
+"options": [
+"2/3",
+"3/2",
+"8/5",
+"2/5"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-12",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A body is said to be in equilibrium if,",
+"options": [
+"No force acts on it.",
+"Resultant of all the forces acting on it is zero.",
+"Algebraic sum of all the forces in the X direction, Y direction and moment of all the forces about any point is equal to zero.",
+"All the above."
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-13",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "For the principal axes of a section",
+"options": [
+"Sum of moment of inertia is zero.",
+"Difference of moment of inertia is zero.",
+"Product of inertia is zero.",
+"None of these."
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-14",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The maximum compressive strain in concrete at the outermost compression fibre in bending is",
+"options": [
+"0.002",
+"0.0035",
+"0.67",
+"0.42"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-15",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "According to IS 456-2000 the modulus of elasticity of concrete is",
+"options": [
+"directly proportional to compressive strength",
+"inversely proportional to compressive strength",
+"directly proportional to square root of compressive strength",
+"inversely proportional to square root of compressive strength"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-16",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "For a simply supported beam of span 8 m, the minimum effective depth to satisfy the vertical deflection limits should be",
+"options": [
+"400 mm",
+"310 mm",
+"450 mm",
+"600 mm"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-17",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Out of the following, select the most suitable type of bolt that can be used, when the bolts are subjected to reversal of stresses.",
+"options": [
+"Ordinary unfinished bolt",
+"Flange bolt",
+"Turned and fitted bolt",
+"High strength bolt"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-18",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Horizontal stiffener is provided in a plate girder to safe guard against",
+"options": [
+"Shear buckling of web plate",
+"Compression buckling of web plate",
+"Yielding",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-19",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The main function of alumina in brick earth is",
+"options": [
+"To impart plasticity",
+"To make the brick durable",
+"To prevent shrinkage",
+"To make the brick impermeable"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-20",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Le-Chateliers equipment is used for determining the",
+"options": [
+"Setting time of cement",
+"Soundness of cement",
+"Tensile strength of cement",
+"Compressive strength of cement"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-21",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A crack is formed in a RCC beam, when the material exceeds",
+"options": [
+"modulus of elasticity",
+"compressive stress",
+"modulus of rupture",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-22",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The type of pile recommended in places where the soil is soft and that reduces the risk of liquefaction",
+"options": [
+"Friction pile",
+"Pedestal pile",
+"Pressure pile",
+"Vibro pile"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-23",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which one of the following represents an event ?",
+"options": [
+"Fixing of door",
+"Concrete cured",
+"Selecting sites",
+"Plastering of walls"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-24",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The time by which a particular activity can be delayed without affecting the preceding and succeeding activities is known as",
+"options": [
+"Total float",
+"Interfloating float",
+"Free float",
+"Independent float"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-25",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Pick up the incorrect statement from the following.",
+"options": [
+"No deduction is made for the volume occupied for reinforcement.",
+"No deduction is made for the openings up to 0.1 sq.m.",
+"No deduction is made for the volumes occupied by pipes, not exceeding 100 sq.cm in cross-section.",
+"None of the above."
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-26",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Consistency of cohesive soils is related to its",
+"options": [
+"Density",
+"Moisture content",
+"Shear strength",
+"Porosity"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-27",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Sheep foot rollers are best suited for compacting which type of soil ?",
+"options": [
+"Granular soils",
+"Cohesive soils",
+"Hard rock",
+"Any type of soil"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-28",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In Mohr’s circle, a point located above Mohr’s envelope shows",
+"options": [
+"Imaginary condition",
+"Safe condition",
+"Imminent failure condition",
+"Condition of maximum obliquity"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-30",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The use of a surge tank is",
+"options": [
+"to control the pressure variations due to rapid changes in the pipe line flow.",
+"to eliminate water hammer possibilities.",
+"to regulate flow of water to turbines by providing necessary retarding head of water",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-31",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A standard Cipoletti weir is ______ in shape.",
+"options": [
+"Rectangular",
+"Triangular",
+"Trapezoidal",
+"Circular"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-32",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "For highway capacity design, what are the studies needed ?",
+"options": [
+"Origin and destination studies",
+"Parking and accident studies",
+"Speed and volume studies",
+"Accident studies"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-33",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In concrete pavements, tie bars are used in which joints ?",
+"options": [
+"Expansion joints",
+"Contraction joints",
+"Warping joints",
+"Longitudinal joints"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-34",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Mention the test done to find the extent of weathering of aggregates in a lab.",
+"options": [
+"Soundness test",
+"Crushing test",
+"Impact test",
+"Abrasion test"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-35",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The central location of bubble in a levelling instrument means the axis of the bubble tube is parallel to",
+"options": [
+"Line of sight",
+"Line of collimation",
+"Axis of the telescope",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-36",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which method is used to locate the position of a station with reference to three known points ?",
+"options": [
+"Intersection method",
+"Radiation method",
+"Resection method",
+"Three-point problem"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-37",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Solution of Three point problems can be obtained by",
+"options": [
+"mechanical method",
+"graphical method",
+"trial and error method",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-38",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Infiltration capacity depends upon",
+"options": [
+"rainfall intensity",
+"initial moisture condition of soil",
+"soil characteristics and ground slope",
+"All the above."
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-39",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The rim of a standard rain gauge is ___ above ground level.",
+"options": [
+"10 cm",
+"20 cm",
+"30 cm",
+"50 cm"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-40",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The ratio of the volume of water retained by the formation after it has been drained under gravity to the total volume of formation is known as",
+"options": [
+"yield",
+"porosity",
+"specific yield",
+"specific retention"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-41",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Coliforms which are the indicator organisms for microbiological pollution are",
+"options": [
+"Gram +ve bacilli",
+"Gram – ve bacilli",
+"Gram +ve cocci",
+"Gram – ve cocci"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-42",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Kjeldahl Nitrogen is a measure of",
+"options": [
+"Ammonia & Organic Nitrogen",
+"Nitrate & Nitrite",
+"Ammonia & Nitrite",
+"Nitrate & Organic Nitrogen"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-43",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "30 ml of sample is pipetted directly to 300 ml incubation bottle. The initial DO of the diluted sample is 8 mg/L and final DO is 1 mg/L. The initial DO of the dilution water is 9 mg/L and final DO is 8 mg/L. The temperature of incubation is 20°C for 5 days. What is the 5 day BOD of the sample ?",
+"options": [
+"180 mg/L",
+"600 mg/L",
+"61 mg/L",
+"80 mg/L"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-44",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "For slow sand filters the effective size of the sand ranges from",
+"options": [
+"0.45 mm – 0.55 mm",
+"0.5 mm – 0.6 mm",
+"0.09 mm – 1.0 mm",
+"0.25 mm – 0.35 mm"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-45",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Colloids become destabilized when",
+"options": [
+"Repulsive force >Van der Waals force",
+"Van der Waals force > Repulsive force",
+"Gravitational force > Viscous force",
+"Viscous Force > Gravitational force"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-46",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "On analysis for coliform group using 3 samples of 10 mL, 50 mL and 500 mL by membrane filter technique the results obtained are: 10 mL portion- 5, 6, 7, 8, 9; 50 mL portion- 30, 35, 26, 36, 38; and 500 mL portion- 300, 380, 340, 360, 320. The number of coliforms per 100 mL is",
+"options": [
+"100",
+"66",
+"320",
+"35"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-47",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Oxidation of nitrites to nitrates is done by",
+"options": [
+"Nitrobacter",
+"Nitrosomonas",
+"Pseudomonas",
+"Azetobacter"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-48",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Form of chlorine, which can prevent the formation of disinfection by products (DBP) some of which are carcinogens, is",
+"options": [
+"Bleaching powder",
+"Chlorine tablets",
+"Gaseous Chlorine",
+"Chloramines"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-49",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Determination of chemical elements that compose the solid waste is known as",
+"options": [
+"Proximate analysis",
+"Energy analysis",
+"Ultimate analysis",
+"Inert value analysis"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-50",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Type 2 settling is also known as",
+"options": [
+"Discrete settling",
+"Compressed settling",
+"Stage settling",
+"Flocculent settling"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-51",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Maximum runoff will be obtained for a rain having duration equal to",
+"options": [
+"Time of concentration",
+"Overland flow time",
+"Channel flow time",
+"Gutter flow time"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-52",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A city has a population of 20000 with an area of 1000000 Square metres. The average runoff coefficient is 0.72 and time of concentration 30 minutes. The maximum storm water discharge is",
+"options": [
+"1 Cumec",
+"10 Cumecs",
+"40 Cumecs",
+"4 Cumecs"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-53",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Streeter-Phelps equation gives",
+"options": [
+"Total organic content",
+"Biochemical oxygen demand",
+"Dissolved oxygen deficit",
+"Chemical oxygen demand"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-54",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Dairy wastes are mainly treated by",
+"options": [
+"Photocatalysis",
+"Chemical oxidation",
+"Activated sludge process",
+"Phytoremediation"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-55",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Major component contributing to total solids in Sulfite waste liquor is",
+"options": [
+"Calcium",
+"Sulphur",
+"Sugar",
+"Lignin"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-56",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The atmosphere is said to be unstable when",
+"options": [
+"Environmental lapse rate < Adiabatic lapse rate",
+"Environmental lapse rate = Adiabatic lapse rate",
+"Environmental lapse rate > Adiabatic lapse rate",
+"Environmental lapse rate does not have any relation with Adiabatic lapse rate"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-57",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "“Fanning” the spreading of plume horizontally occurs when the lapse rate is",
+"options": [
+"Negative",
+"Positive",
+"Neutral",
+"Adiabatic"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-58",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which among the following control device has the maximum particulate removal efficiency ?",
+"options": [
+"Cyclone separator",
+"Spray Tower",
+"Fabric Filter",
+"Cyclone scrubber"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-59",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The process of heating the solid wastes in an oxygen free atmosphere splitting the organic substances through thermal cracking and condensation is",
+"options": [
+"Incineration",
+"Gasification",
+"Spreader Stoking",
+"Pyrolysis"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-60",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "According to IS 10500:2012, the acceptable limit of turbidity is",
+"options": [
+"1 NTU",
+"5 NTU",
+"10 NTU",
+"2 NTU"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-61",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The most common disposal method for nuclear waste is:",
+"options": [
+"Microbial uptake",
+"Pyrolysis",
+"Incineration",
+"Burial in concrete containers"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-62",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The unit of frequency of sound is:",
+"options": [
+"Decibel (dB)",
+"Hertz (Hz)",
+"m/s",
+"Lambda"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-63",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Itai-Itai disease is caused by the heavy metal:",
+"options": [
+"Cadmium",
+"Mercury",
+"Chromium",
+"Lead"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-64",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "When the rate of deoxygenation is more than the rate of reaeration,",
+"options": [
+"DO increases",
+"DO deficit decreases",
+"DO deficit increases",
+"Ultimate BOD increases"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-65",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following sets out the criteria for an environmental management system and can be certified to ?",
+"options": [
+"ISO 18001",
+"ISO 14001",
+"ISO 9000",
+"ISO 9001"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-66",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The Kyoto Protocol is an international treaty that commits state parties to:",
+"options": [
+"reduce greenhouse gas emissions",
+"reduce ozone depleting substances",
+"reduce acid rain",
+"reduce photochemical smog"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-67",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The Montreal Protocol is an international treaty designed to:",
+"options": [
+"reduce greenhouse effect",
+"protect ozone layer",
+"reduce acid rain",
+"reduce photochemical smog"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-69",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "According to the environmental clearance process in India, Environmental Impact Assessment is not needed for projects which fall under:",
+"options": [
+"Category A",
+"Category B1",
+"Category B2",
+"Schedule I"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-70",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following Acts came into existence in India, to enact the decisions made in the United Nations Conference on the Human Environment held in Stockholm in June, 1972, in which India participated ?",
+"options": [
+"The Water (Prevention and Control of Pollution) Act, 1974",
+"The Air (Prevention and Control of Pollution) Act, 1981",
+"Forest Conservation Act, 1980",
+"The Environment (Protection) Act, 1986"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-71",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The process of capturing and storing atmospheric carbon dioxide is called:",
+"options": [
+"Global warming",
+"Carbon foot-printing",
+"Carbon crediting",
+"Carbon sequestration"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-72",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "How many Sustainable Development Goals (SDGs) have been adopted as 2030 Agenda ?",
+"options": [
+"5",
+"15",
+"17",
+"20"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-73",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is a popular Green building rating system, developed in India ?",
+"options": [
+"LEED",
+"BREEAM",
+"Green Globes",
+"GRIHA"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-74",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The permissible limit of lead (Pb) in drinking water as per IS 10500:2012 is:",
+"options": [
+"0.01 mg/l",
+"0.05 mg/l",
+"0.005 mg/l",
+"0.001 mg/l"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-75",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Using of plants to clean up contaminated environments is called:",
+"options": [
+"Bioremediation",
+"Phytoremediation",
+"Nanofiltration",
+"Root zone filtration"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-76",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Molarity of aqueous solution of acetic acid containing 30 weight percentage acid if density of solution is 1 g/cc is",
+"options": [
+"5",
+"2.5",
+"2",
+"0.05"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-77",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Wet leather with moisture content 60% enters a drier and leaves with 10% moisture. If output from the drier is 100 kg/h, amount of water removed in kg/h is",
+"options": [
+"225",
+"100",
+"200",
+"125"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-78",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Relative humidity of air can decrease in spite of increase in humidity if",
+"options": [
+"pressure is increased",
+"temperature is increased",
+"temperature is decreased",
+"cannot happen"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-79",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "At low concentration of a gas in a liquid, which of the following laws is most appropriate ?",
+"options": [
+"Raoult’s law",
+"Henry’s law",
+"Dalton’s law",
+"Amagat’s law"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-80",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Heat required to raise temperature of 1 kg solution, with mean specific heat capacity 3.5 kJ/kgK), from 300 K to 400 K is______",
+"options": [
+"700 kJ",
+"700 J",
+"350 J",
+"350 kJ"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-81",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Boiling point of a heterogeneous mixture is",
+"options": [
+"same as that of high boiling component",
+"same as that of low boiling component",
+"less than boiling point of all the components",
+"more than boiling point of all the components"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-82",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Temperature at which equilibrium vapour pressure of a liquid equals existing partial pressure of vapour in a mixture is the mixture’s",
+"options": [
+"dew point",
+"boiling point",
+"freezing point",
+"sublimation point"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-84",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Adiabatic flame temperature of a fuel, attained by burning the fuel with theoretically required amount of pure Oxygen is 1215 K. If theoretically required amount of air is used instead of pure Oxygen, the flame temperature can be",
+"options": [
+"1215 K",
+"more than 1215 K",
+"less than 1215 K",
+"cannot be predicted"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-85",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Pressure drop in a packed bed for high Reynolds number is given by",
+"options": [
+"Kozeny Carman equation",
+"Burke Plummer equation",
+"Bernoulli’s equation",
+"Hagen Poiseuille equation"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-86",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Third law of thermodynamics states that",
+"options": [
+"All spontaneous processes are accompanied by degradation of energy",
+"All spontaneous processes are to some extent irreversible",
+"Energy can neither be created nor destroyed",
+"At absolute zero, entropy of a pure crystalline substance is zero"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-87",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "If two Mixed Flow Reactors in series are used for a second order reaction, which of the following arrangements will perform better ?",
+"options": [
+"Smaller reactor first, followed by a larger reactor",
+"Larger reactor first, followed by a smaller reactor",
+"Two equal sized reactors in series",
+"All the above give same performance"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-91",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Pick out wrong statement.",
+"options": [
+"Maximum possible extent of a reaction is given by thermodynamics.",
+"Factors influencing rate of reaction are obtained from chemical kinetics.",
+"Heat liberated or absorbed during a reaction can be calculated from thermodynamic data.",
+"For all reactions, thermodynamic information alone is sufficient for design."
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-92",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Constant volume hydrometer is used to measure",
+"options": [
+"density",
+"viscosity",
+"pressure",
+"composition"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-93",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Pirani gauge is used for the measurement of",
+"options": [
+"atmospheric pressure",
+"high vacuum",
+"very high pressure",
+"moderate pressure"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-94",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following cannot be used for composition analysis ?",
+"options": [
+"hydrometer",
+"Mass spectrometer",
+"X-ray diffraction",
+"Thermal conductivity cell"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-95",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "If a reaction proceeds with increase in number of moles, presence of inert in the system will",
+"options": [
+"increase equilibrium yield",
+"decrease equilibrium yield",
+"not change equilibrium yield",
+"cannot be predicted"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-96",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Steps involved in a Carnot cycle are",
+"options": [
+"Two isothermals and two isobarics",
+"Two isothermal and two isentropics",
+"Two isobarics and two isochorics",
+"Two isentropics and two isobarics"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-97",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is an extensive property ?",
+"options": [
+"density",
+"specific heat capacity",
+"entropy",
+"molar entropy"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-98",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "For a system consisting of ‘p’ phases and ‘c’ components, if number of independent reactions involved are ‘r’, number of degrees of freedom is given by",
+"options": [
+"F = c – p + 2",
+"F = c – p + r + 2",
+"F = c – p – r – 2",
+"F = c – p – r + 2"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1985-2022-99",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Negative value of Joule -Thomson co-efficient indicates",
+"options": [
+"Decrease in temperature of gas on throttling",
+"Increase in temperature of gas on throttling",
+"Temperature of gas remains constant on throttling",
+"Joule -Thomson co-efficient is not related to temperature change"
+],
+"answer": 1,
+"explanation": ""
+}
+]

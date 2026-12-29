@@ -1,0 +1,887 @@
+[
+{
+"id": "psc-65-2023-2",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If one litre of a fluid has a mass of 6.5 kg then its specific gravity is",
+"options": [
+"0.65",
+"6.5",
+"65",
+"650"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-3",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In an inclined plane submerged in water, the centre of pressure is located",
+"options": [
+"above the centroid",
+"anywhere in the plane",
+"below the centroid",
+"at the centroid"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-5",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The type of flow in which the velocity at any given time does not change with respect to space is called",
+"options": [
+"Uniform flow",
+"Compressible flow",
+"Steady flow",
+"Rotational flow"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-6",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A venturimeter is preferred to an orifice plate because",
+"options": [
+"It is cheaper",
+"It is easy to install",
+"Energy loss is less",
+"It has very high life"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-10",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In fluid mechanics, the continuity equation is a mathematical statement embodying the principle of",
+"options": [
+"Conservation of momentum",
+"Conservation of weight",
+"Conservation of energy",
+"Conservation of mass"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-12",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A series of normal flat vanes are mounted on the periphery of a wheel, the vane speed being V. For maximum efficiency the speed of the liquid jet striking the vanes should be",
+"options": [
+"V/3",
+"V/2",
+"V",
+"2V"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-13",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The speed ratio of a Pelton wheel varies from",
+"options": [
+"0.6 to 0.7",
+"0.8 to 0.9",
+"0.45 to 0.5",
+"It cannot be defined"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-15",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The hydraulic efficiency of a turbine is the ratio of",
+"options": [
+"mechanical energy in the output shaft at coupling and hydrodynamic energy available from the fluid",
+"mechanical energy supplied by the rotor and hydrodynamic energy available from the fluid",
+"Useful hydrodynamic energy in the fluid at final discharge and mechanical energy supplied to the rotor",
+"Useful hydrodynamic energy in the fluid at final discharge and mechanical energy supplied to the shaft and coupling"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-16",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In reaction turbine, draft tube is used",
+"options": [
+"To transport water downstream without eddies",
+"For safety to turbine",
+"To convert the kinetic energy to flow energy by a gradual expansion of the flow cross-section",
+"To increase the flow rate"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-17",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "When a centrifugal pump is started, there will be no flow of water until the pressure rise in the impeller is large enough to overcome the",
+"options": [
+"manometric head",
+"Total head",
+"Static head",
+"Friction head"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-19",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a centrifugal pump the liquid enters the pump",
+"options": [
+"at the centre",
+"at the top",
+"at the bottom",
+"from sides"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-21",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Open system is one in which",
+"options": [
+"Only energy transfer",
+"Only mass transfer",
+"Both energy and mass transfer",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-23",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A series of state changes such that the final state is identical with the initial state is known as",
+"options": [
+"Thermodynamic cycle",
+"macroscopic property",
+"Intensive property",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-26",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Specific Enthalpy is",
+"options": [
+"Intensive property of the system",
+"Extensive property of the system",
+"Not a property",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-27",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Work is said to be a",
+"options": [
+"High grade energy",
+"low grade energy",
+"Not an energy",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-28",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "COP of Heat pump is",
+"options": [
+"0",
+"1",
+"COP of refrigerator + 1",
+"COP of refrigerator – 1"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-30",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Entropy of an isolated system can never",
+"options": [
+"increase",
+"decrease",
+"change",
+"none of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In case of reaction steam turbine degree of reaction is the ratio of",
+"options": [
+"heat drop at fixed blade to moving blade",
+"heat drop at moving blade to fixed blade",
+"heat drop at moving blade to total heat drop at moving and fixed blade",
+"heat drop at fixed blade to total heat drop at moving and fixed blade"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-41",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The centre of gravity of a solid hemisphere of radius r lies at a distance of",
+"options": [
+"(3/8)r from the base",
+"(8/3)r from the base",
+"(3/4)r from the base",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A beam extending beyond the supports is called",
+"options": [
+"Simply supported beam",
+"Overhanging beam",
+"Fixed beam",
+"Cantilever beam"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For a given material, the modulus of rigidity is 100 GPa and the Poisson’s ratio is 0.25. The value of modulus of elasticity is",
+"options": [
+"150 GPa",
+"225 GPa",
+"125 GPa",
+"250 GPa"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-46",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Within elastic limit in a loaded material, stress is",
+"options": [
+"Inversely proportional to strain",
+"directly proportional to strain",
+"Equal to strain",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "When a body is subjected to three mutually perpendicular stresses of equal intensity, the ratio of direct stress to the corresponding volumetric strain is known as",
+"options": [
+"Poisson’s ratio",
+"modulus of elasticity",
+"modulus of rigidity",
+"Bulk modulus"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-48",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A steel bar is heated from 15 ° C to 40 ° C and it is free to expand. The bar will induce",
+"options": [
+"Shear stress",
+"Tensile stress",
+"No stress",
+"Compressive stress"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "When a solid shaft is subjected to torsion, the shear stress induced in the shaft at its centre is",
+"options": [
+"Zero",
+"minimum",
+"maximum",
+"Average"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-50",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A column of length I is hinged at its both ends. Its equivalent length will be equal to",
+"options": [
+"2 I",
+"I",
+"0.5 I",
+"0.707 I"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-51",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The most abundant metal in the earth’s crust is",
+"options": [
+"Aluminium",
+"Iron",
+"Calcium",
+"Sodium"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-52",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is the primary element used for making stainless steel alloy ?",
+"options": [
+"Vanadium",
+"Indium",
+"Chromium",
+"Zirconium"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-53",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The heat treatment process used for softening hardened steel is",
+"options": [
+"Carburising",
+"Normalising",
+"Annealing",
+"Tempering"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-54",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The lower critical temperature for all steel is",
+"options": [
+"613 ° C",
+"723 ° C",
+"813 ° C",
+"923 ° C"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-56",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The process of heating steel to about 40 ° C above the upper critical temperature and cooling it in still air to room temperature is known as",
+"options": [
+"Hardening",
+"Annealing",
+"Normalizing",
+"Tempering"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-57",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following has a fine gold colour and is used for imitation jewellery ?",
+"options": [
+"Silicon bronze",
+"Aluminium bronze",
+"Gun metal",
+"Babbit metal"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-58",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Alloy of copper and zinc is known as",
+"options": [
+"Brass",
+"Nickle",
+"Bronze",
+"duralumin"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-60",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following carbides are used for cutting tools ?",
+"options": [
+"Silicon carbide",
+"Tungsten carbide",
+"Vanadium carbide",
+"Chromium carbide"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-61",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Following hammer is made up of wood",
+"options": [
+"Cross peen hammer",
+"Claw hammer",
+"mallet",
+"All of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-62",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is not included in scrap used for melting ?",
+"options": [
+"Risers",
+"Billets",
+"defective castings",
+"Gates"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-63",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Projection welding is a",
+"options": [
+"multi spot welding process",
+"Continuous spot welding process",
+"Arc welding process",
+"Process used for joining round bars"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-64",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Scribing block is used to",
+"options": [
+"Hold the round bars during marking",
+"Check the trueness of flat surfaces",
+"locate the centres of round bars",
+"Check the surface roughness"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The lip angle of a single point tool is usually",
+"options": [
+"20 ° to 40 °",
+"40 ° to 60 °",
+"60 ° to 80 °",
+"80 ° to 100 °"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-66",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A drill considered as a cutting tool having zero rake, is known as",
+"options": [
+"Flat drill",
+"Straight fluted drill",
+"Parallel shank twist drill",
+"Tapered shank twist drill"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The process of removing metal by a cutter which is rotated against the direction of travel of the workpiece",
+"options": [
+"Peripheral milling",
+"Face milling",
+"downmiling",
+"Upmilling"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Buffing wheels are made of",
+"options": [
+"Cotton fabric",
+"Softer metals",
+"Carbon",
+"Graphite"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-69",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In lapping operation, the amount of metal removed is",
+"options": [
+"0.01 to 0.1 mm",
+"0.05 to 0.1 mm",
+"0.005 to 0.01 mm",
+"0.5 to 1 mm"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-70",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The tool life increases with the",
+"options": [
+"decrease in back rake angle",
+"decrease in nose radius",
+"decrease in side rake angle",
+"Increase in end cutting edge angle"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-73",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which is/are not the central conic/s ?",
+"options": [
+"Ellipse",
+"Parabola",
+"Hyperbola",
+"All of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In the isometric projection of a cube how many non isometric lines have true lengths of the sides of the cube ?",
+"options": [
+"2",
+"3",
+"4",
+"5"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-76",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A screw which has threads at both ends is called",
+"options": [
+"Cap screw",
+"machine screw",
+"Stud",
+"Tap bolt"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-77",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Strap end of a connecting rod is usually connected by",
+"options": [
+"Cotter joint",
+"Flange coupling",
+"Knuckle joint",
+"Screwed joint"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-78",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which type of rivet heads are used for ship building ?",
+"options": [
+"Snap head",
+"Counter sunk head",
+"Ellipsoid head",
+"mushroom head"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-80",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Herringbone gears are",
+"options": [
+"Spiral gears",
+"Single helical gears",
+"double helical gears",
+"Bevel gears"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-84",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The difference of the work done in expelling the exhaust gases and the work done by the fresh charge during suction stroke in an IC engine is called",
+"options": [
+"Exhaust blow down loss",
+"Pumping loss",
+"Rubbing friction loss",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-86",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Externally fired boiler is",
+"options": [
+"lancashire boiler",
+"Cochran boiler",
+"Cornish boiler",
+"Babcock and Wilcox boiler"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-87",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Example for once through boiler is",
+"options": [
+"Benson boiler",
+"lamont boiler",
+"Babcock and Wilcox boiler",
+"locomotive boiler"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-89",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which boiler accessory is used for feed water heating by utilizing the heat of waste furnace gases ?",
+"options": [
+"Super heater",
+"Economizer",
+"Air preheater",
+"Feed pump"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-94",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Thermal radiation involves",
+"options": [
+"Ultra violet and Gamma rays",
+"Visible light and Infrared rays",
+"Infrared rays and Ultrasonic rays",
+"Ultra violet and X rays"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-96",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Energy performance ratio of a heat pump is",
+"options": [
+"less than 1",
+"Greater than 1",
+"Equal to 1",
+"Between 0 and 1"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-97",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "1 ton of refrigeration is equal to",
+"options": [
+"3.5 W",
+"3.5 kW",
+"211 kJ/sec",
+"50 cal/min"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-98",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Ammonia refrigerants are commonly used with",
+"options": [
+"Iron and Steel",
+"Copper and Brass",
+"Iron and Copper",
+"Steel and Brass"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-65-2023-99",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a psychrometric chart constant specific volume lines are",
+"options": [
+"Curved lines",
+"Horizontal straight lines",
+"Vertical straight lines",
+"Inclined straight lines"
+],
+"answer": 3,
+"explanation": ""
+}
+]

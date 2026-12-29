@@ -1,0 +1,1142 @@
+[
+{
+"id": "psc-job1889-2022-7",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which along the choice, listed the members of Electromagnetic spectrum in order of decreasing wave length?",
+"options": [
+"Radiowaves, Visible light, gamma rays, X-rays",
+"X-rays, gamma rays, visible light, radiowaves",
+"Radiowaves, visible light, X-rays, gamma rays",
+"Radiowaves, X-rays, visible light, gamma rays"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-8",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "SI unit of Radio activity :",
+"options": [
+"Gray",
+"Becquerel",
+"Sievert",
+"Tesla"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-9",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "X-ray tube is made of :",
+"options": [
+"Burmese glass",
+"Pyrex glass",
+"Duralex glass",
+"Gorilla glass"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-10",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which among the following is not correct?",
+"options": [
+"X-ray tube current refers to the number of electrons flowing per second from filament to target",
+"X-ray tube current refers to the number of electrons flowing per second from anode to cathode",
+"X-ray tube current of 200 mA produces twice as many X-rays as 100 mA",
+"All are correct"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-12",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The intensity of the X-ray beam that leaves the X-ray tube is not uniform throughout all portions of the beam due to :",
+"options": [
+"Saturation voltage",
+"Space charge",
+"Tube shielding",
+"Heel effect"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-13",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A step-up transformer :",
+"options": [
+"Increases voltage and decreases current",
+"Decreases voltage and increases current",
+"Increases voltage and current",
+"Decreases voltage and current"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-14",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A rectifier :",
+"options": [
+"Converts direct current to alternating current",
+"Rectify and stabilises fluctuation in voltage",
+"Allows current to flow in both directions",
+"Allows current to flow in one direction only"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-15",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Photoelectric effect yields :",
+"options": [
+"characteristic radiation",
+"a negative ion",
+"a positive ion",
+"all of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-16",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "All among the following increases attenuation except :",
+"options": [
+"Energy of radiation",
+"Density of absorber",
+"Atomic number of absorber",
+"Electrons per gram of absorber"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-17",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The amount of scatter radiation reaching an X-ray film increases with increasing :",
+"options": [
+"Field size",
+"Part thickness",
+"Kilovoltage",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-18",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Grid ratio is :",
+"options": [
+"Total radiation (primary and scatter) absorbed by a grid",
+"Primary radiation absorbed by a grid",
+"Scatter radiation absorbed by a grid",
+"Ratio of the height of lead strips to the distance between them"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-19",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Temporal filtering is a technique for :",
+"options": [
+"Noise smoothing",
+"Edge enhancement",
+"Subtraction",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-21",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In MRI, the slice thickness is selected by :",
+"options": [
+"Slice selection gradient",
+"Frequency of RF pulse",
+"Bandwidth of RF pulse",
+"All of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-22",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In MR imaging, short TR and short TE gives :",
+"options": [
+"T1 weighted images",
+"T2 weighted images",
+"Proton Density (PD) images",
+"FLAIR images"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-23",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which among the following is a non-contrast MR perfusion imaging technique?",
+"options": [
+"TOF",
+"SPACE",
+"ASL",
+"VIBE"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-24",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which among the following muscles help in neck flexion?",
+"options": [
+"Sternocleidomastoid",
+"Biceps",
+"Deltoid",
+"Pectoralis major"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-25",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Lateral end of uterine tube opens into :",
+"options": [
+"Cervix",
+"Uterine cavity",
+"Peritoneal cavity",
+"Fornix"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-26",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Shoulder joint is formed by —————— of scapula :",
+"options": [
+"Glenoid",
+"Coracoid",
+"Acromion",
+"Spinous process"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-27",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Regarding kidneys, which among the following is incorrect?",
+"options": [
+"Left kidney is at a lower level than right kidney",
+"Kidneys are located at T11-L3 level",
+"Kidneys are placed obliquely, with upper pole more medially placed than lower pole",
+"Renal hilum with pelvis is seen on medial side of kidney"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-28",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "There are —————— number of thoracic vertebra :",
+"options": [
+"2",
+"5",
+"7",
+"12"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-29",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "—————— law states that, a steady current flowing through a metallic conductor is proportional to the potential difference between its ends, provided the temperature remains constant :",
+"options": [
+"Faraday’s law",
+"Joule’s law",
+"Ohm’s law",
+"Lenz’s law"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-31",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "ICRP recommended effective dose limit for a occupational worker per year in mSv is :",
+"options": [
+"1",
+"10",
+"15",
+"20"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-32",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which among the following is correct as per AERB regulations?",
+"options": [
+"Wear TLD badge at below lead apron",
+"Wear TLD badge at wrist level",
+"TLD badge provide radiation safety to patient",
+"TLD badge can be stored in control console room of X-ray equipment"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-33",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which among the following is recommended by AERB for an X-ray technologist?",
+"options": [
+"Risk allowance",
+"Risk leave/radiation leave",
+"Maximum permissible working hours – 5 hours/day",
+"None of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-34",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Correct order of film processing :",
+"options": [
+"Development, washing, fixing, rinsing, drying",
+"Fixing, rinsing, development, washing, drying",
+"Development, rinsing, fixing, washing, drying",
+"Fixing, washing, development, rinsing, drying"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-35",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Ring artefact in CT scan is due to :",
+"options": [
+"Failure of detector",
+"Patient movement",
+"High density material in field",
+"Averaging of liner attenuation coefficient in a given voxel that is heterogenous in composition"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-36",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Mediators of defense in inflammation includes :",
+"options": [
+"Red Blood Cells",
+"Leucocytes",
+"Platelets",
+"Megakaryocyte"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-37",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is not a cardinal sign of inflammation as described by celsus?",
+"options": [
+"Rubor (Redness)",
+"Tumor (Swelling)",
+"Odor (Smell)",
+"Calor (Heat)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-38",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The central zone of necrosis in tuberculous infection is called :",
+"options": [
+"Infarct",
+"Caseous",
+"Osseous",
+"Hematoma"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-39",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The term neoplasia means :",
+"options": [
+"New growth",
+"New cancer",
+"New lesion",
+"New disease"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-40",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Ovulation occurs on —————— th day of a normal 28 day menstrual cycle :",
+"options": [
+"7",
+"14",
+"21",
+"28"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-41",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which among following is cytoplasmic organelle?",
+"options": [
+"Nucleus",
+"Peroxisome",
+"Ribosome",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-42",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which among the following is essential for maintaining blood calcium level?",
+"options": [
+"Thyroid gland",
+"Parotid gland",
+"Adrenal gland",
+"Parathyroid gland"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-43",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Most reliable discriminator of malignant and benign tumors is :",
+"options": [
+"Pleomorphism",
+"Metastasis",
+"Size",
+"Vascularity"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-44",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Programmed cell death under genetic control is called :",
+"options": [
+"Necrosis",
+"Apoptosis",
+"Infarct",
+"Hamartoma"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-45",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The most frequent cause of purulent inflammation is :",
+"options": [
+"Bacterial infection",
+"Malignancy",
+"Infarction",
+"Autoimmune"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-46",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about the filter material used in X ray tubes?",
+"options": [
+"The material chosen must be attenuate X rays principally by means of photoelectric effect",
+"Material must not have an absorption edge at an energy close to the energies of the photons that it is desired to use",
+"Thickness of the filter material used will be 1 mm",
+"Tiny pin holes in the filter will produce tiny completely unfiltered and unacceptable beams"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-47",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about the conventional x ray films?",
+"options": [
+"Silver bromide/silver iodide particles are suspended in gelatin",
+"Photographic effect of the silver bromide/silver iodide particles arises from those impurities present in the emulsion",
+"Blue dye is added to base for firm adhesion of emulsion to the base",
+"Super coat consists of clear gelatin"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-48",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about the development?",
+"options": [
+"Action of developer is to convert the crystals containing a latent image to black speck of silver",
+"Bromine barrier refers to the inability of the developer to reduce silver bromide/silver iodide crystal without any latent image to silver",
+"Sensitivity speck refers to built upmost successive silver atoms during development to metallic silver",
+"Extremely powerful developing agent can overcome the bromine barrier even in the absence of latent image"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-50",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about the Bennett’s fracture?",
+"options": [
+"One should include whole of 1st metacarpal in AP view of thumb",
+"Position the patient sitting along the side of the couch with neutral position of the hand and forearm",
+"Ensure that the hypothenar eminence is not superimposed over the 1st metacarpal",
+"Centering point is metacarpophalangeal joint of thumb"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-51",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about the Scaphoid fracture?",
+"options": [
+"PA wrist with ulnar deviation is used",
+"Place small pad under Metacarpophalangeal joint of hand to maintain wrist in close contact with film",
+"Centering point is radial styloid process",
+"Reexamination may be needed after 14 days of initial exposure"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-52",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about the trans thoracic lateral view of shoulder?",
+"options": [
+"Vertical bucky is used",
+"Raise the unaffected arm and rest on patients head",
+"Center at the head of humerus through opposite axilla",
+"Direction of central ray 10 degree cephalic tilt"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-54",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about the salivary gland?",
+"options": [
+"Parotid duct opens in the mouth on a papilla opposite second molar tooth",
+"AP view of parotid Sialogram centering on the angle of mandible on the same side",
+"Occlusal view is taken to see the Sub mandibular duct calculus (inferosuperior)",
+"Tube is rotated 25 degrees towards head in taking parotid lateral oblique view"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-55",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about the mastoids and petrous bone?",
+"options": [
+"35 degree fronto-occipital view is the single exposure technique to see both mastoids",
+"In occipitovertical view, the baseline to film angle is 50 degrees",
+"In Fronto-occipital view (per orbital view) centering is in midline between orbits.",
+"IAM demonstration is used for detection of Acoustic Neuromas"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-56",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about the anterior oblique view of chest?",
+"options": [
+"For left anterior oblique view, left shoulder is in contact with casette and rotate the right side away until the thorax is at an angle 60 degree to the film",
+"For right anterior oblique view, right shoulder is in contact with casette and rotate the left side away until the thorax is at an angle 60 degree to the film",
+"Center point is at medial border of scapula remote from the film at the level of T5",
+"Beam horizontal at 90 degree to the film"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-57",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about the lateral soft tissue view of neck?",
+"options": [
+"Patient sit /stand in the lateral position",
+"Tuck the chin to show the larynx to best advantage",
+"Centering at 1 inch above the cricoid cartilage",
+"Use 60 Kvp for maximum tissue contrast"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-58",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about the AP view of diaphragm?",
+"options": [
+"Double exposure technique is used to see the excursion of diaphragm",
+"Centering at mid line at the level of xiphoid sternum",
+"Direction of beam 15 degree caudal tilt",
+"In double exposure, each exposure should be half that normally used for a PA chest"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-59",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about the Optic foramen view?",
+"options": [
+"Patient lies prone at the centre of couch",
+"Place the orbit of the side under examination in mid line ,check nose and chin in contact with couch top",
+"Median sagital plane parallel to the film, and radiographic base line at 35 degree to the vertical",
+"Center through the orbit near the film"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-60",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about the anterior oblique view of sternum?",
+"options": [
+"Patient lies prone on center of couch, raise the opposite side of the trunk to 60 degree and turn the head to face raised side",
+"Centering point 10 cm from spinous process of T5 on the side remote from the film",
+"Central ray vertical at 90 degree to the film",
+"Long exposure method can be used to diffuse rib shadows"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-61",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about the AP open mouth view for C1-C3 vertebrae?",
+"options": [
+"Patient in supine position with neck slightly extended",
+"Central ray directed to center of open mouth",
+"Central ray vertical to the film",
+"Patient can be also examined either in supine or erect position"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-62",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about the SI joint view?",
+"options": [
+"AP/ PA view of sacrum is used to demonstrate SI joint",
+"For SI joint AP view central ray tilted 15-20 degree caudally",
+"Centering in mid line above pubic symphysis",
+"Smaller tilt angle used for male patients and larger angle for females"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-63",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about the Sub mento vertical view of cranium?",
+"options": [
+"Patient is facing the x ray tube with hyper extended neck",
+"Median sagital plane is at right angle and radiographic base line parallel to film",
+"Center at the chin midway between angle of mandible",
+"Horizontal beam with 15 degree cranial tilt"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-64",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about the occipito-frontal view for PNS?",
+"options": [
+"Also called Caldwel view",
+"Median sagital plane and radiographic base line are at right angle to the film",
+"Centering point at the external occipital protuberence",
+"Central ray horizontal with tube angled 20 degree caudal"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-65",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about the axial view of the calcaneum?",
+"options": [
+"Dorsiflex the ankle of the side of examination and place the heel on the film",
+"Centering at middle of plantar aspect of foot",
+"Vertical beam beam to the foot",
+"Dorsiflex the foot if fracture is not suspected"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-66",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about the tunnel view of the knee?",
+"options": [
+"Seat the patient on couch and flex the knee",
+"Flex the knee and rest the casette supported by sand bag",
+"Central ray 90 degree angulation to the shaft of tibia will demonstrate anterior aspect of inter condylar notch",
+"Centering point apex of patella"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-67",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about the AP view of symphysis view?",
+"options": [
+"Patient lying supine with legs extended and knees slightly flexed",
+"Centre in mid line to symphysis pubis",
+"Central ray directed vertical and tube angled 20 degree to the head",
+"In suspected subluxation, erect weight bearing view recommended (Ferguson’s view)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-70",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about Contrast media?",
+"options": [
+"Double contrast technique of Gastro intestinal tract uses both positive and negative contrast",
+"Water soluble iodinated contrast is more suitable in case of suspected tracheo- esophageal fistula",
+"Non ionic contrast can be used in patients with renal failure",
+"Overnight fasting is advised before IV contrast study to prevent aspiration of stomach contents in the setting of contrast reaction"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-71",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about barium studies?",
+"options": [
+"High density barium 250% weight/volume is used specifically for Double contrast study",
+"Demonstration of C-loop in barium meal study is with RAO position in over couch technique",
+"Per oral pneumocolon is the technique used for examining the descending colon",
+"Most important projection in suspected Hirshsprung’s disease is lateral view of rectum to visualize the narrow segment"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-72",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about IVU?",
+"options": [
+"Regarding patient preparation, only 4 hour fasting needed in children",
+"Nephrogram study means visualization of contrast in the renal parenchyma",
+"Compression is ideally given after the visualization of contrast in the urinary bladder",
+"Erect view is used in IVP to study renal ptosis"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-73",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct?",
+"options": [
+"About MCU study in children is contra indicated in acute urinary infection",
+"In RGU, contrast should be diluted to 1/4th",
+"Micturating film is taken in AP oblige view to see the urethra in profile",
+"In RGP, contrast is injected directly to the ureters through a catheter"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-74",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about HSG?",
+"options": [
+"Optimal timing of HSG is between 7-10 days from the 1st day of starting menses",
+"High osmolar contrast is relatively better in visualization of uterine cavity and Fallopian tubes",
+"Buscopan injection is given for relieving the spasm of Fallopian tubes preventing tubal spillage",
+"HSG using Foley’s catheter is much better than cannula technique to visualize the endocervical canal"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-75",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about T-tube cholangiogram?",
+"options": [
+"Ideal time of T-tube cholangiogram is 7-10 days after surgery",
+"Ideally contrast medium is diluted in order that small stones are not obscured",
+"Steep head down tilt is required to opacify the intra hepatic ducts in patients with sphincteroplasty",
+"Turning the patient towards right side will readily opacify left lobe ducts"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-76",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about barium enema?",
+"options": [
+"Air is insufflated when barium traverses splenic flexure",
+"Antispasmodic drug is indicated in any patient if marked /repeated spasm occurs during filling phase",
+"Additional view for sigmoid colon is prone film with tube angled cranially",
+"Delay of 7-10 days is advised after deep biopsy, snare polypectomy and acute colitis"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-78",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about IVP?",
+"options": [
+"Double dose IVP is used for emergency situations like trauma or colic without any prior preparations",
+"One minute nephrogram is ideally to be taken at the end of expiration",
+"For distal ureters supine oblique films are taken after voiding",
+"Limited IVU for follow up or prostatism includes control radio graph, 15 minute post contrast full length and full bladder film only"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-79",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about RGP?",
+"options": [
+"Undiluted contrast material is used",
+"Over distension of collecting system causes extravasation into renal parenchyma",
+"Is associates with more chance of infection than AGP",
+"Indicated to detail the anatomy which is not adequately demonstrated by IVP/CT/MRI"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-81",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about AGP?",
+"options": [
+"Determine the site of obstructive ureteric lesions that has not been defined by other non invasive techniques",
+"To demonstrate ureteral fistula and leaks",
+"To obtain upper tract urine for cytology/bacteriology",
+"Over distension of upper tract causes loin pain both in normal and transplant kidneys"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-85",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about PET scan?",
+"options": [
+"Modern non invasive imaging for quantification of radioactivity in vivo",
+"In PET scan imaging, quality of obtained data is poor/noisy and low spatial resolution",
+"Positron emitting isotope is administered to patient undergoes beta decay in the body to form positron and neutrino",
+"Standardized uptake Value (SUV) is calculated at the end of study"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-86",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about 4D CT?",
+"options": [
+"Refers to multi phase CT of neck used to locate abnormal parathyroid glands",
+"4D indicates that imaging is performed in multiple phases of contrast with time being the 4th dimension in addition to the multi planar format of CT",
+"Typical protocol consists of scanning in 3 phases",
+"Delayed phase approximately 120 seconds after start of contrast injection"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-87",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about PACS?",
+"options": [
+"Typical PACS consists of input from digital or digitized devices",
+"Major limitation is the quality of images and capital cost",
+"Difference between PACS and DICOM that PACS is a medical image storage and archive hub while DICOM represents International communication Standard",
+"None of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-89",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about digital Breast tomosynthesis?",
+"options": [
+"Imaging technique that allows a volumetric reconstruction of whole breast",
+"In DBT, x ray tube make a longitudinal movement during which series of images are acquired",
+"V-DBT offers highest 3D resolution at maximum speed",
+"Narrow angle with little exposure allows a fast but low resolution 3D images"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-91",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about gamma camera?",
+"options": [
+"Also called scintillation /Anger cameras",
+"Permit the acquisition only in planar images",
+"Scintillator material used is thallium activated sodium iodide",
+"None of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-92",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about SPECT?",
+"options": [
+"Offer better details, contrast and spatial information than planar nuclear imaging",
+"SPECT machine combine an array of gamma cameras (ranging from 1-4) which rotate around patient on gantry",
+"SPECT images are reconstructed 3D images from projection data in axial, coronal and sagital planes",
+"Use of multiple gamma cameras increases detector efficiency and spatial resolution"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-94",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about MRI",
+"options": [
+"Permanent magnets have low field strengths about 0.15-0.4 Tesla",
+"Resistive MRI magnets uses copper in the shape of solenoid or Helmholtz pair coil",
+"Superconducting magnets are made up of alloys such as Niobium/titanium or Niobium/Tin surrounded by copper",
+"Superconducting magnets uses constant power supply to achieve magnetic field"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-95",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about MRA:",
+"options": [
+"Black blood imaging uses spin echo bases sequences",
+"Non contrast enhanced MRA can be performed with TOF and Phase Contrast methods",
+"MOTSA is a TOF technique",
+"TOF is usually used for MR venography"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-96",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about MR Contrast?",
+"options": [
+"Gd-DTPA was the first IV contrast agent approved for the human use",
+"Gadolinium has the large magnetic moment related to its 7 unpaired orbital electrons",
+"Gadolinium is excreted rapidly by glomerular filtration",
+"Gadolinium at any concentration primarily affects T1 relaxation"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1889-2022-97",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not correct about HRCT techniques?",
+"options": [
+"Thin sections in MDCT ranges from 0.625 to 1.25 mm",
+"Primarily uses large FOV",
+"Uses 100-200 mAs",
+"Uses high spatial frequency or sharpening algorithm (Bone algorithm) for reconstruction"
+],
+"answer": 1,
+"explanation": ""
+}
+]

@@ -1,0 +1,1127 @@
+[
+{
+"id": "psc-15-2025-6",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Identify the correct statement/s about soldering:\n(i) Soldering always involves the use of pressure during the process.\n(ii) The melting point of lead-free solder is typically lower than that of lead-based solder.\n(iii) Flux is used to clean the surfaces and prevent oxidation during soldering.\n(iv) In soldering, components are bonded using a molten filler metal.",
+"options": [
+"Only (i) and (ii)",
+"Only (iii) and (iv)",
+"Only (i), (iii) and (iv)",
+"(i), (ii), (iii) and (iv)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-7",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Identify the correct statement/s about Kirchhoff’s Voltage Law (KVL):\n(i) KVL states that the sum of currents entering a junction is zero.\n(ii) KVL applies to only DC circuits and not AC circuits.\n(iii) KVL states that the sum of all voltage drops around a closed loop equals zero.\n(iv) KVL is valid only for circuits containing resistors.",
+"options": [
+"Only (iii)",
+"Only (iii) and (iv)",
+"Only (ii), (iii) and (iv)",
+"(i), (ii), (iii) and (iv)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-8",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Identify the correct statement about the law of resistance:",
+"options": [
+"Resistance is directly proportional to the square of the current.",
+"Resistance of a conductor increases as its length decreases.",
+"Resistance depends on the material, length, and cross-sectional area of the conductor.",
+"Resistance does not change with temperature."
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-9",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Identify the correct statement/s about the Wheatstone Bridge:\n(i) The bridge is balanced when no current flows through the galvanometer.\n(ii) The bridge is balanced when the ratio of resistances in one arm equals the ratio in the other arm.\n(iii) The Wheatstone Bridge is used to measure unknown resistances with high precision.\n(iv) The Wheatstone Bridge works based on Kirchhoff’s Voltage and Current Laws.",
+"options": [
+"Only (i), (ii) and (iii)",
+"Only (ii) and (iii)",
+"Only (ii), (iii) and (iv)",
+"(i), (ii), (iii) and (iv)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-10",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Select the correct statement/s about the relationship between voltage, current, and resistance:\n(i) When resistance increases, the current increases if the voltage remains constant.\n(ii) Voltage is equal to the product of current and resistance.\n(iii) Current is inversely proportional to voltage at constant resistance.\n(iv) Ohm’s Law shows that current increases with resistance at constant voltage",
+"options": [
+"Only (ii)",
+"Only (i) and (ii)",
+"Only (ii), (iii) and (iv)",
+"(i), (ii), (iii) and (iv)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-11",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Select the term, represents the technique used to control the corrosion of a metal surface by making it as the cathode of an electro chemical cell?",
+"options": [
+"Electroplating",
+"Cathode Protection(CP)",
+"Electro Chemical Equivalent (ECE)",
+"Ionization"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-12",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "According to Faraday’s First law of electrolysis, The mass of ions liberated at any electrode during Electrolysis is ––––––––––",
+"options": [
+"Proportional to Electro Chemical Equivalent",
+"Proportional to the volume of electrolyte",
+"Proportional to quantity of electricity passed through the electrolyte",
+"Proportional to the density of electrolyte"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-13",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the approximate value of the Electro Chemical Equivalent (ECE) of silver at mg/c (milligram per coulomb)?",
+"options": [
+"0.3043",
+"3.07",
+"2.07",
+"None of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-14",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Choose the rechargeable cell from the following:",
+"options": [
+"Carbon - Zinc cell",
+"Nickel - Cadmium cell",
+"Mercury cell",
+"Lithium primary cell"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-15",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which type of positive plate inside the Lead acid battery is made by pure Lead at the beginning and change to Lead peroxide by the process of repeated charging and discharging?",
+"options": [
+"Faure plate",
+"Plante plate",
+"Foam plate",
+"Sponge plate"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-16",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "When the cell is fully charged, it freely gives off hydrogen at cathode and oxygen at the anode, the process being known as:",
+"options": [
+"Airing",
+"Foaming",
+"Cranking",
+"Gassing"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-17",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following inspection is not done before charging battery?",
+"options": [
+"Weight of the electrolyte",
+"Specific gravity of the electrolyte",
+"Voltage of the each cell of the battery",
+"Ampere-hour capacity of each cell"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-18",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What type of charging method is used if the available supply is high voltage DC 220V, 110V etc?",
+"options": [
+"Constant potential method",
+"Rectifier method",
+"Constant current method",
+"Trickle charging method"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-19",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which one of the following is not a defect of Lead Acid Battery?",
+"options": [
+"Hard sulphation",
+"Buckling of plates",
+"Partial short",
+"Polarization"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-20",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the main difference between Nickel - Iron cell and Nickel – Cadmium cell?",
+"options": [
+"Type of negative plates",
+"Type of positive plates",
+"Construction",
+"Type of separators"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-21",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which winding of a DC machine (Generator/Motor) carries alternating current only?",
+"options": [
+"Interpole winding",
+"Series Field winding",
+"Shunt Field winding",
+"Armature winding"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-22",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Among the following, which one is not a part of DC Generator?",
+"options": [
+"Interpole",
+"Pole shoe",
+"End ring",
+"Armature"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-23",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Why is the armature of the DC Generator made up of laminated high grade steel?",
+"options": [
+"To reduce hysteresis loss and eddy current loss",
+"To reduce hysteresis loss and fractional loss",
+"To eddy current loss and fractional loss",
+"Frictional loss and windage loss"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-24",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The periphery of the armature divided by the number of poles of the DC Generator is called ––––––––––, ie the distance between two adjacent poles",
+"options": [
+"Back pitch",
+"Pole pitch",
+"Front pitch",
+"Coil span"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-25",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Among the following, which condition is not required for the build up of voltage in a DC Generator (self Excitated)?",
+"options": [
+"If excited at load, armature resistance should be high",
+"Given the direction of rotation, shunt field coils should be correctly connected to the armature",
+"Excited in open circuit its shunt field resistance should be less than the critical value",
+"There must be some residual magnetism"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-26",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which type of DC generator shows rising voltage characteristics with an increase in load?",
+"options": [
+"DC shunt Generator",
+"DC Over compound Generator",
+"DC series Generator",
+"DC under compound Generator"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-27",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "How can you increase the speed of a DC shunt motor?",
+"options": [
+"by increase flux",
+"by reduce flux",
+"by increase armature current",
+"by increase load"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-28",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which type of DC motor is used for driving constant speed line shafting?",
+"options": [
+"DC series Motor",
+"DC Cummulative compound Motor",
+"DC differential compound Motor",
+"DC shunt Motor"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-29",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which type of DC Motor starter has a protective resistor?",
+"options": [
+"2 – Point starter",
+"3 – Point starter",
+"4 – Point starter",
+"Rotor Resistance starter"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-30",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Fleming’s Left hand rule is used :",
+"options": [
+"To determine the direction of rotation of a three-phase squirrel cage induction Motor",
+"To determine direction of rotation of DC Motor",
+"To determine direction of rotation of synchronous Motor",
+"To determine the direction of rotation of a three-phase slip-ring induction Motor"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-31",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the purpose of the flexible cords in domestic wiring?",
+"options": [
+"Concealed wiring",
+"Permanent connection",
+"Run cable through holes in ceiling",
+"Connection transportable appliances"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-32",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "How many two way switches are required in godown wiring circuit to control four lamps?",
+"options": [
+"2",
+"3",
+"4",
+"5"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-33",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Where the Iron Clad Double Pole (ICDP) main switch is used?",
+"options": [
+"Large industrial installations",
+"Control main or branch circuits",
+"Single phase domestic installations",
+"Three phase power circuit installations"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-34",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the maximum permissible load for a power sub circuit as per I.E rules?",
+"options": [
+"800 Watt",
+"1500 Watt",
+"2000 Watt",
+"3000 Watt"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-35",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the reason for supplying AC to the electrodes for measuring earth resistance?",
+"options": [
+"Provide electrostatic shield",
+"Protect the coils in the meter",
+"Reduce the value of current in the meter",
+"Avoid the effect of electrolytic emf interference"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-36",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which electrical accessory belongs to general classification of accessories?",
+"options": [
+"Fuse",
+"Ceiling roses",
+"Intermediate switch",
+"Pendent lamp holder"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-37",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the expansion of ECC?",
+"options": [
+"Earth Conductor Continuity",
+"Earth Continuity Conductor",
+"Earth Carrying Conductor",
+"Earth Continuity Cable"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-38",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which material is coated in tungsten electrode of a fluorescent tube lamp?",
+"options": [
+"Silver oxide",
+"Phosphor powder",
+"Fluorescent powder",
+"Barium and strontium oxide"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-39",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the function of leak transformer in high pressure sodium vapour lamp circuit?",
+"options": [
+"Reduce the starting current",
+"Reduce the working voltage",
+"Increase the working voltage",
+"Ignite the high voltage initially"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-40",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which is the cold cathode lamp?",
+"options": [
+"Neon sign lamp",
+"Halogen lamp",
+"Fluorescent lamp",
+"Mercury vapour lamp"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-42",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Magnetic lines of force coming from a magnet :",
+"options": [
+"intersect at infinity",
+"intersect within the magnet",
+"cannot intersect at all",
+"cancel at pole faces"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-43",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The magnetic material used in permanent magnet is :",
+"options": [
+"Iron",
+"Soft steel",
+"Nickel",
+"Hardened steel"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-46",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of these cannot store energy?",
+"options": [
+"Capacitor",
+"Resistor",
+"Inductor",
+"LC Circuit"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-47",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The permeability of a material is 0.997. It is a –––––––––– material",
+"options": [
+"Diamagnetic",
+"Paramagnetic",
+"Ferromagnetic",
+"Anti Ferromagnetic"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-48",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Five equal capacitors are connected in series, the resultant capacitance is 4 micro farad. When these capacitors are connected in parallel and charged to 400 volt d.c. the total energy stored is :",
+"options": [
+"16 J",
+"32 J",
+"4 J",
+"8 J"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-49",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Two parallel wires separated by a distance d are carrying a current I in the same direction. The magnetic field along a line running parallel to these wires and midway between them :",
+"options": [
+"Depends on I",
+"Is zero",
+"Depends on d",
+"Depends upon the permeability of the medium between the wires"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-50",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The area of hysteresis loop is a measure of :",
+"options": [
+"Permeance",
+"Magnetic flux",
+"Permittivity",
+"Energy loss per cycle"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-51",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The average value of a sinusoidal alternating current in a circuit is found to be 10 Ampere, The maximum value of current is :",
+"options": [
+"7.85 A",
+"15.7 A",
+"31.4 A",
+"62.8 A"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-54",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The north pole of a magnet is moved away from a metallic ring. Th induced current in the ring flows:",
+"options": [
+"Counterclockwise",
+"Clockwise",
+"First clockwise then counterclockwise",
+"First counterclockwise then clockwise"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-55",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following incandescent lamp will have maximum resistance?",
+"options": [
+"100 watt bulb",
+"50 watt bulb",
+"25 watt bulb",
+"200 watt bulb"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-56",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The principle of dynamically induced emf is utilized in a:",
+"options": [
+"Choke",
+"Transformer",
+"Generator",
+"Thermocouple"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-57",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A lamp of 100 W at rated voltage of 200 V, is supplied by a source of 100 V. It will be equivalent to a lamp of :",
+"options": [
+"100 W",
+"25 W",
+"200 W",
+"50 W"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-61",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "When temperature increases, the energy gap in a semiconductor",
+"options": [
+"increases",
+"decreases",
+"does not change",
+"all of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-62",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The released light energy in a LED is depends on :",
+"options": [
+"the reverse biased junction",
+"the intensity of incident light",
+"usually it is made from Silicon material",
+"the recombination of holes and electrons"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-64",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "When does the zener diode begins to conduct in the reverse biased condition?",
+"options": [
+"After the barrier voltage cancelled",
+"Voltage across it reached zero voltage",
+"Voltage across it reached zener voltage",
+"Voltage across it reached knee voltage"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-65",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the effect of pinch-off voltage in JFET?",
+"options": [
+"Reverse bias voltage becomes zero",
+"Drain current becomes zero",
+"Width of channel has maximum value",
+"No depletion region exists"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-66",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which is the three terminal, negative voltage regulator IC?",
+"options": [
+"IC 7905",
+"LM 317",
+"IC 7812",
+"LM 340"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-68",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the effect, if SCR is latched into conduction and gate pulse is removed?",
+"options": [
+"Current through SCR falls to zero",
+"Output voltage will be rise up",
+"Gate losses control over conduction",
+"Immediately rise the output current"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-69",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a full-wave bridge rectifier, the load current in each of the diode flows for :",
+"options": [
+"Complete cycle of the input AC signal",
+"Half-cycle of input AC signal",
+"More than half cycle of input AC signal",
+"Less than half cycle of input AC signal"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-70",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the criteria to decide a material as conductor, semi conductor and insulator?",
+"options": [
+"Bonding structure of atom",
+"Atomic weight of an atom",
+"Atomic number of atom",
+"Valance electrons exists in an atom"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-71",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct regarding energy conversion in rotating electrical machines?\n(i) During energy conversion, out of total input energy some energy is converted into required form, some energy is stored and rest is dissipated.\n(ii) During energy conversion, out of total input energy some energy is converted into required form, and rest is dissipated.\n(iii) Reaction of coupling field on the electrical or mechanical system is essential for energy conversion process.",
+"options": [
+"Only (i)",
+"Only (i) and (iii)",
+"Only (ii) and (iii)",
+"All of the above (i) (ii) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-72",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are true about the armature winding of an alternator?\n(i) For a full pitched winding, coil span is 360° electrical.\n(ii) Distributed winding diminishes armature reaction and armature reactance.\n(iii) Star or delta connection suppress tripplen harmonics across the lines.",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (iii)",
+"Only (ii)",
+"All of the above (i) (ii) and (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-74",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "If the excitation of an alternator changes during parallel operation, then it will affect :",
+"options": [
+"power factor and kW output",
+"power factor and kVAr output",
+"power factor, kVAr output and kW output",
+"kW output only"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-75",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Find the odd one out :",
+"options": [
+"AC series motor",
+"Universal motor",
+"Repulsion motor",
+"Shaded pole motor"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-76",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The speed of the rotor field with respect to the stator field of a 4 pole induction motor working on 50 Hz supply having 4 % slip is :",
+"options": [
+"1500 rpm",
+"1440 rpm",
+"0 rpm",
+"60 rpm"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-77",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements is/are true about torque of an Induction motor?\n(i) Maximum torque is directly proportional to square of stator voltage.\n(ii) Maximum torque is independent of rotor circuit resistance.\n(iii) The slip at which maximum torque occurs is independent of rotor circuit resistance.",
+"options": [
+"Only (i)",
+"Only (i) and (iii)",
+"Only (i) and (ii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-79",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which among the following starting methods is not used for a cage type induction motor?",
+"options": [
+"Star Delta starting",
+"Auto transformer starting",
+"Stator resistance starting",
+"Rotor resistance starting"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-80",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Identify the odd one from the following methods of speed control of a three phase induction motor :",
+"options": [
+"Variation of supply frequency",
+"By injecting an emf in the rotor circuit",
+"Variation of applied voltage",
+"By changing the number of stator poles"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-81",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the following statements :\n(i) The efficiency of a transformer is same at the same load at 0.8 pf lag and 0.8 pf lead.\n(ii) Power transformers are designed to have maximum efficiency at or near full load.\n(iii) Distribution transformers are designed for lower iron losses. Identify the correct statements from the following options :",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (iii)",
+"Only (i) and (ii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-86",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The ON Load tap changing circuit of a transformer is provided with an impedance :",
+"options": [
+"to minimise the harmonics",
+"for impedance matching",
+"to limit the short circuit current during tap changing",
+"to maintain same x/r ratio"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-87",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements is/are true about instrument transformers?\n(i) The burden of an instrument transformer refers to the load connected across the secondary winding.\n(ii) The Current Transformer (CT) operates on short circuit condition as the load impedance on the secondary winding is very small.\n(iii) The Potential Transformer (PT) behaves as an ordinary step down two winding transformer operating on short circuit condition.",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-89",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following method/s are used to reduce leakage flux in a transformer?",
+"options": [
+"By increasing height of window",
+"By adopting shell type construction",
+"By sandwiching primary and secondary windings",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-90",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "If a 220 V dc supply is given to a 220/440 V. 50 Hz transformer, then the transformer will :",
+"options": [
+"induces 440 V dc in secondary",
+"induces less than 440 V dc in secondary",
+"induces more than 440 V dc in secondary",
+"burn its windings"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-91",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In MI instruments, the necessary magnetic field is produced by ampere- turns of current carrying coil. This statement is applicable in :\n(i) Attraction and Induction type instruments\n(ii) Repulsion and Vibrating type Instruments\n(iii) Attraction and repulsion type instruments\n(iv) Dynamometer type instruments",
+"options": [
+"Only (i)",
+"Only (ii)",
+"Only (i) and (iv)",
+"Only (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-92",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Substation is the assembly of apparatus used to change some Electrical characteristics such as :\n(i) Voltage\n(ii) AC to DC\n(iii) Frequency\n(iv) Active power",
+"options": [
+"Only (i), (ii) and (iv)",
+"Only (ii) and (iv)",
+"Only (i), (ii) and (iii)",
+"Only (iii) and (iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-95",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In underground cable system, the properties of Insulating material include :\n(i) High Dielectric strength\n(ii) High mechanical strength\n(iii) Low specific resistance\n(iv) Non-inflammable",
+"options": [
+"Only (i), (ii) and (iv)",
+"Only (ii)",
+"Only (ii) and (iii)",
+"Only (iii) and (iv)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-96",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In single phase watt-hour meter, the ring placed over the center limp of shunt magnet is used for compensating phase errors because :\n(i) The flux due to shunt magnet does not lag behind the voltage by 90 degrees exactly.\n(ii) The flux due to series magnet does not lag behind the current by 90 degrees exactly.\n(iii) The flux due to shunt and series magnet does not lag behind the voltage by 90 degrees exactly.\n(iv) The flux due to shunt magnet does not lead behind the voltage by 90 degrees exactly.",
+"options": [
+"only (i)",
+"only (ii)",
+"only (iii)",
+"only (iv)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-97",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In short Transmission lines, the effect of line capacitance is neglecting in calculations because :\n(i) Such lines have smaller lengths.\n(ii) Such lines transmitting the power at relatively low voltages.\n(iii) Such lines have smaller lengths and transmitting the power at relatively low voltages.\n(iv) Such lines have less reactive power.",
+"options": [
+"only (i)",
+"only (i) and (ii)",
+"only (iii)",
+"only (iii) and (iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-98",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The load curve on the power station is defined as :\n(i) Variation of curve with respect to max. demand\n(ii) Variation of curve with respect to time\n(iii) Variation of curve with respect to average load\n(iv) Variation of curve with respect to connected load",
+"options": [
+"only (i)",
+"only (ii)",
+"only (iii)",
+"only (iv)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-15-2025-99",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In the designing of electrical transmission line meets :\n(i) Economic choice of Transmission voltage\n(ii) Economic choice of Transmission power\n(iii) Economic choice of supporting structures\n(iv) Economic choice of conductor size",
+"options": [
+"Only (i), (ii) and (iii)",
+"Only (i) and (iv)",
+"Only (ii) and (iii)",
+"Only (ii) and (iv)"
+],
+"answer": 1,
+"explanation": ""
+}
+]

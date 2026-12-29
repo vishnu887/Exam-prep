@@ -1,0 +1,1352 @@
+[
+{
+"id": "psc-13-2025-6",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the least count of a Vernier caliper having 25 vernier scale divisions coincide with 24 divisions of the main scale?",
+"options": [
+"0.01 mm",
+"0.02 mm",
+"0.03 mm",
+"0.04 mm"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-7",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the pitch of micrometer screw spindle thread?",
+"options": [
+"0.5 mm",
+"0.05 mm",
+"0.1 mm",
+"0.01 mm"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-8",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which one of the following tool is used for locating the center of round bars?",
+"options": [
+"Jenny Caliper",
+"Divider",
+"Scriber",
+"Outside Caliper"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-9",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about Hand file?\n(i) Its edges are parallel throughout its length.\n(ii) Its one edge is uncut.\n(iii) Its faces are double cut.",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (i) and (iii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-10",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which one of the following file is used for filing 55 degree corner?",
+"options": [
+"Triangular file",
+"Knife edge file",
+"Rasp cut file",
+"Hand file"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-11",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which one of the following file is called ‘Fish back file’?",
+"options": [
+"Barrette file",
+"Mill saw files",
+"Crossing file",
+"Riffler file"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-12",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about Mass production?\n(i) It reduce cost of product.\n(ii) High initial expenditure.\n(iii) Spare parts are easily available.",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (i) and (iii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-13",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In limit system, what is the difference between actual size corresponding to its basic size?",
+"options": [
+"Actual deviation",
+"Fundamental deviation",
+"Upper deviation",
+"Lower deviation"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-14",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about Twist drill flutes?\n(i) It forms the cutting edges.\n(ii) It allows coolant flow to the cutting edge.\n(iii) It increase the strength of drill bit.",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (i) and (iii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-15",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In drilling machine, which one of the following drill holding device is used when the size of drill taper shank is bigger than the drilling machine spindle taper?",
+"options": [
+"Sleeve",
+"Socket",
+"Chuck",
+"Drift"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-17",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In machining operation, what is the unit of cutting speed?",
+"options": [
+"Meter/minute",
+"Revolution per minute",
+"Millimeter/Revolution",
+"Meter/Revolution"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-18",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which one of the following super finishing operation is used in engine bores?",
+"options": [
+"Lapping",
+"Horning",
+"Buffing",
+"Grinding"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-19",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In screw thread, which one of the following term is used for representing the surface joining crest and Root?",
+"options": [
+"Pitch",
+"Lead",
+"Face",
+"Flank"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-20",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the distance advanced by a screw thread in one complete revolution?",
+"options": [
+"Pitch",
+"Hand",
+"Depth",
+"Lead"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-21",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Select the correct statement/s regarding the applicability of Ohm’s Law :\n(i) Ohm’s Law applies to non-metallic conductors and semiconductors only.\n(ii) Ohm’s Law is valid only for linear resistors.\n(iii) Ohm’s Law is valid for all types of electrical circuits, including those with capacitors and inductors.\n(iv) Ohm’s Law applies to all materials, including those with non-linear properties.",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (ii)",
+"All of the above (i), (ii), (iii) and (iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-22",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Choose the correct statement/s about factors affecting resistance :\n(i) Resistance decreases as the temperature of the conductor increases for metals.\n(ii) Resistance is the same for all materials under identical conditions.\n(iii) Resistance depends only on the length of the conductor.\n(iv) Resistance increases with an increase in the resistivity of the material.",
+"options": [
+"Only (ii) and (iv)",
+"Only (iv)",
+"Only (i), (ii) and (iii)",
+"All of the above (i), (ii), (iii) and (iv)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-23",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Identify the correct statement/s about lead-acid batteries :\n(i) The chemical reaction in a lead-acid battery involves the conversion of lead dioxide and sponge lead into lead sulfate during discharge.\n(ii) During charging, lead sulfate is converted back into lead dioxide and sponge lead.\n(iii) Lead-acid batteries typically have a shorter lifespan compared to lithium-ion batteries, especially in deep cycle usage.\n(iv) The electrolyte in a lead-acid battery is sulfuric acid diluted with water.",
+"options": [
+"Only (i), (ii) and (iv)",
+"Only (ii), (iii) and (iv)",
+"Only (i), (ii) and (iii)",
+"All of the above (i), (ii), (iii) and (iv)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-24",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Select the correct statement/s about the working principle of transformers :\n(i) A transformer can increase or decrease the current and voltage based on the ratio of turns in the primary and secondary coils.\n(ii) A transformer works by using the principle of electromagnetic induction to transfer electrical energy between two circuits.\n(iii) In a step-up transformer, the secondary voltage is higher than the primary voltage, but the secondary current is lower.\n(iv) A transformer works only with a pure sinusoidal input current.",
+"options": [
+"Only (i), (ii) and (iv)",
+"Only (ii), (iii) and (iv)",
+"Only (i), (ii) and (iii)",
+"All of the above (i), (ii), (iii) and (iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-25",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Identify the correct statement/s about grounding in electrical systems :\n(i) Grounding provides a path for electric current to flow safely into the Earth in case of a fault.\n(ii) A ground connection helps to maintain the electrical potential at zero volts for the system.\n(iii) A ground connection is used to prevent electrical surges in a circuit.\n(iv) Grounding is used to prevent Electromagnetic Interference (EMI) in AC circuits.",
+"options": [
+"Only (i) and (ii)",
+"Only (ii), (iii) and (iv)",
+"Only (i), (ii) and (iii)",
+"All of the above (i), (ii), (iii) and (iv)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-26",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Identify the correct statement/s about an ohmmeter :\n(i) An ohmmeter should always be connected to a live circuit to measure resistance.\n(ii) The polarity of the connections does not matter when using an ohmmeter to measure resistance.\n(iii) An ohmmeter should be connected across the component or resistor when measuring its resistance.",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"Only (ii) and (iii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-27",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Identify the correct statement/s about a Digital Voltmeter (DVM) :\n(i) A digital voltmeter is unable to measure low voltage levels accurately.\n(ii) Digital voltmeters have fixed accuracy and cannot be calibrated.\n(iii) Digital voltmeters are typically more accurate and provide more precise voltage readings compared to analog voltmeters.\n(iv) A digital voltmeter is connected in parallel across the component or circuit to measure voltage.",
+"options": [
+"Only (i) and (ii)",
+"Only (iii) and (iv)",
+"Only (i), (ii) and (iii)",
+"Only (i), (iii) and (iv)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-28",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Choose the correct statement/s about capacitors in electrical circuits :\n(i) Capacitors are used to smooth out voltage fluctuations.\n(ii) Capacitors block DC current but allow AC current to pass through.\n(iii) Capacitors store energy in the form of electrical fields.\n(iv) Capacitors only function in AC circuits and cannot be used in DC circuits.",
+"options": [
+"Only (i) and (iii)",
+"All of the above (i), (ii), (iii) and (iv)",
+"Only (i), (ii) and (iii)",
+"Only (i), (iii) and (iv)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-29",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A 1.5 KW electric motor runs for 2 hours at full load. If the efficiency of the motor is 75%, what is the total energy input (in kWh)?",
+"options": [
+"2.4 kWh",
+"3 kWh",
+"4 kWh",
+"5 kWh"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-30",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The range of a one milliampere meter movement is to be extended to 10 milliamperes and the moving coil has a resistance of 45 ohms. Calculate the required shunt resistance for extension of the range of an ammeter :",
+"options": [
+"0.5 ohms",
+"50 ohms",
+"0.05 ohms",
+"5 ohms"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-31",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Ratio of active power used to the total power drawn from the system is known as :",
+"options": [
+"Power ratio",
+"Power factor",
+"Power rate",
+"Power transmission"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-32",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In AWS codification EB5426HJX what does the third digit indicates?",
+"options": [
+"Type of covering",
+"Type of strength",
+"Type of welding position",
+"Type of current"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-33",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Short arc length produce –––––––––– sound.",
+"options": [
+"Humming",
+"Popping",
+"Cracking",
+"Hizing"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-34",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which type of wire brush is used to clean ferrous metals?",
+"options": [
+"Carbon steel",
+"Stainless steel",
+"High carbon steel",
+"Medium carbon steel"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-35",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Purpose of normalising the steel is",
+"options": [
+"Prevent cracking",
+"To control hardness",
+"To make softness",
+"To produce fine grains of uniform structure"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-36",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which action to be taken for controlling back fire?",
+"options": [
+"First close oxygen cylinder valve",
+"First close acetylene cylinder valve",
+"Close acetylene control valve",
+"Close oxygen control valve"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-38",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which defect can detect by liquid penetrant test:",
+"options": [
+"Crater",
+"Cracks",
+"Undercut",
+"Spatters"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-40",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which heat treatment of steel increases hardness but decrease strength and ductility?",
+"options": [
+"Annealing",
+"Hardening",
+"Normalising",
+"Case hardening"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-41",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In air compressor generally a FRL unit is fitted in main supply line of compressed air system. What is the advantage of using FRL system in air compressor?\n(i) Can deliver air at a fixed pressure\n(ii) Can deliver cleaned and lubricated air\n(iii) Can deliver air after filtering with particles below 20 microns\n(iv) Can deliver more moisturised air",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"Only (i) and (iv)",
+"Only (ii) and (iv)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-42",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In diesel cycle the fuel is sprayed at high pressure and ignited by hot compressed air. In this process the heat addition is takes place at :",
+"options": [
+"Varying pressure and volume",
+"Constant pressure and volume",
+"Constant volume",
+"Constant pressure"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-43",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Diesel engines are working with high compression pressure. Generally what will be the compression pressure of diesel engines?",
+"options": [
+"400 to 550 PSI",
+"100 to 180 PSI",
+"200 to 300 PSI",
+"600 to 700 PSI"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-44",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "When compared to direct engines indirect engines are difficult to start form cold. Which of the following cold starting device uses ether in inlet manifold to start the engine?",
+"options": [
+"Decompression devices",
+"Heater plugs",
+"Chemical sprays",
+"Inlet manifold heater"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-45",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The combustion in a diesel engine occurs in different stages. These stages are going simultaneously in different parts of combustion chamber during injection of fuel. Select any two correct stages from the below options :\n(i) Delay period\n(ii) Flash period\n(iii) After burning\n(iv) Fire period",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"Only (i) and (iv)",
+"Only (iii) and (iv)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-46",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which law state that the pressure intensity of a static liquid is equal in all directions?",
+"options": [
+"Boyle’s law",
+"Charles law",
+"Pascals law",
+"Hook’s law"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-48",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In which of the following method the horse power of the engine is measured with all the accessories like generator, air cleaner, cooling fan etc. fitted on the engine?",
+"options": [
+"S A E rating",
+"R A C rating",
+"A P I rating",
+"D I N rating"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-49",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a two stroke six cylinder engine the power impulse occurs after ‘ x ’ degrees of crankshaft rotation. What will be value of ‘ x ’?",
+"options": [
+"90",
+"60",
+"120",
+"180"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-50",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Oil pressure gauge is equipped with pressure lubricating system to warm the engine operator. These oil pressure gauge may be of pressure expansion or electric type. Which of the following involves in electric type oil pressure gauge?\n(i) Balancing type\n(ii) Bimetal thermal type\n(iii) Plunger type\n(iv) Static type",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"Only (i) and (iv)",
+"Only (iii) and (iv)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-51",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In dry sump lubricating system a tube is connected between delivery pump and oil tank to collect the oil from sump to oil tank. What is the name of that connected tube?",
+"options": [
+"Oil pan tube",
+"Pick up tube",
+"Pressure relief tube",
+"Crank vent tube"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-52",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Where is the location of oil filter is in bypass oil filter lubrication system?",
+"options": [
+"Between pressure gauge and oil pump",
+"Between pump and strainer",
+"Between regulating valve and return line",
+"Between main gallery and return line"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-53",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Any mineral oil by itself does not possess all the properties. The oil companies add a number of additives into the oil during manufacturing process. Which are the following main additives?\n(i) Prussian blue\n(ii) Fibre resigns\n(iii) Pour point deppresents\n(iv) Oxidation inhibitors",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"Only (i) and (iv)",
+"Only (iii) and (iv)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-54",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following reasons is/are leading engine does not start by electrical causes?\n(i) Burn valve guide\n(ii) High octane fuel\n(iii) Loose battery terminals\n(iv) Open field in starter motor",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"Only (i) and (iv)",
+"Only (iii) and (iv)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-55",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following remedies is/are to be taken when the engine is not starting by mechanical causes?\n(i) Broken valve timing chain\n(ii) Poor valve seating\n(iii) Broken fan belt\n(iv) Vehicle overload",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"Only (i) and (iv)",
+"Only (ii) and (iv)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-56",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following reasons is/are leading engine over heating in an automobile?\n(i) Wrong injection timing\n(ii) Valve seat pitted\n(iii) Chocked fuel hose\n(iv) Blocked silencer",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"Only (i) and (iv)",
+"Only (ii) and (iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-57",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following remedies is/are to be taken to avoid low power generation in engines?\n(i) Replace oil filter\n(ii) Replace starting relay\n(iii) Clean clogged exhaust port\n(iv) Adjust tappet clearance",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"Only (i) and (iv)",
+"Only (iii) and (iv)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-58",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following reasons is/are causing low oil pressure in engine lubrication system?\n(i) High oil level\n(ii) Low oil viscosity\n(iii) Low oil level in sump\n(iv) Leakage in combustion gas",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (i) and (iv)",
+"Only (ii) and (iv)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-59",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following reasons is/are causing excessive oil consumption in diesel engines?\n(i) Oil reaches in combustion chamber\n(ii) Damaged valve seal\n(iii) Clogged air filter\n(iv) Excessive carbon deposit",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"Only (i) and (iv)",
+"Only (ii) and (iv)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-60",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following reasons is/are leading engine noise in automobile?\n(i) Wornout gudgeon pins\n(ii) Weak compression\n(iii) Low oil viscosity\n(iv) Big end bearing wornout",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"Only (i) and (iv)",
+"Only (ii) and (iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-61",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about belt drives?\n(i) Used for transmission of power from one shaft to another which are at a considerable distance apart.\n(ii) Used when considerable power is to be transmitted over long distances.",
+"options": [
+"Only (i)",
+"Only (ii)",
+"All of the above (i) and (ii)",
+"Both (i) and (ii) are not correct"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-62",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about velocity ratio of belt drive?\n(i) If there is no slip between the belt and driver pulley, then belt velocity will be equal to the peripheral velocity of driver pulley.\n(ii) If there is no slip between the belt and driven pulley, then peripheral velocity of the driven pulley will be equal to belt velocity.",
+"options": [
+"Only (i)",
+"Only (ii)",
+"Both (i) and (ii)",
+"Both (i) and (ii) are not correct"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-63",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which one of the following belt drive is used with shafts arranged at right angles and rotating in one definite direction?",
+"options": [
+"Crossed belt drive",
+"Quarter turn belt drive",
+"Open belt drive",
+"Cone pulley drive"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-64",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "When the belt passes from the slack side to the tight side, a certain portion of the belt extends and it contracts again when the belt passes from tight side to slack side. Due to these changes of length, there is a relative motion between the belt and pulley surfaces. These relative motion is termed as:",
+"options": [
+"Velocity ratio of belt",
+"Peripheral speed of belt",
+"Slip of belt",
+"Creep of belt"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-65",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about Power transmitted by a belt?\n(i) Tension on the tight side will be greater than the slack side.\n(ii) The effective driving force at the circumference of the follower is the difference between the two tensions.\n(iii) Power transmitted by the belt drive is equal to the product of difference between the two tensions and length of belt.",
+"options": [
+"Only (i) and (ii)",
+"All of the above (i), (ii) and (iii)",
+"Only (i) and (iii)",
+"Only (ii) and (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-66",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about Ratio of driving tensions for flat belt drive?\n(i) Ratio of driving tension gives the relation between tight side and slack side tensions in terms of coefficient of friction and angle of contact\n(ii) Maximum tension in the belt is the product of maximum stress and cross sectional area of belt\n(iii) The effect of centrifugal force increase the tension on both tight as well as slack sides",
+"options": [
+"Only (i) and (iii)",
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-67",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about Bushed bearings?\n(i) It is an improved solid bearing\n(ii) The outside of the bush is a driving fit in the hole of the casting\n(iii) For shafts transmitting high power the frictional force itself hold the bush in position",
+"options": [
+"Only (i) and (iii)",
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-68",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the material of the bush used in bush bearing?",
+"options": [
+"Gun metal",
+"Steel",
+"Bronze",
+"Lead"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-69",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which one of the following is used to hold the bush in position for shafts transmitting high power?",
+"options": [
+"Feather key",
+"Frictional force",
+"Grub screws",
+"Woodruff key"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-70",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is a flexible coupling?",
+"options": [
+"Oldham coupling",
+"Muff coupling",
+"Flange coupling",
+"Clamp coupling"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-71",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is NOT a good location for centrifugal pump?",
+"options": [
+"Location with sufficient vertical space should be available",
+"Wet place",
+"Location with easy access for inspection and operation",
+"Close to the source of water"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-72",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a submersible pump:",
+"options": [
+"Both motor and pump is submerged in water",
+"The motor is fixed in ground and pump in water",
+"Both motor and pump is placed in the ground",
+"The motor is fixed in water and pump in ground"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-73",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which part of a centrifugal pump is a wheel or a disc mounted on the drive shaft and provided with a number of curved vanes or blades?",
+"options": [
+"Casting",
+"Suction pipe",
+"Impeller",
+"Bearing"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-74",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Water hammer pipe is due to:",
+"options": [
+"Improper operation",
+"Sudden change in velocity",
+"Improper design",
+"Sudden change in area"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-75",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What are all the components of submersible pump that are suspended in the water?",
+"options": [
+"Electrical wire only",
+"Pump Only",
+"Motor only",
+"Both pump and motor"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-76",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Impeller is the components of:",
+"options": [
+"Reciprocating pump",
+"Centrifugal pump",
+"Propeller pump",
+"Jet pump"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-77",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The slip of reciprocating pump is expressed as:",
+"options": [
+"The sum of actual discharge and theoretical discharge",
+"The ratio of actual to the theoretical discharge",
+"The difference between actual discharge and theoretical discharge",
+"The product of actual discharge and theoretical discharge"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-78",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Centrifugal pumps transfer energy from:",
+"options": [
+"Rotor to fluid",
+"Rotor to draft",
+"Draft to rotor",
+"Fluid to rotor"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-79",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In reciprocating pump air vessels are used to:",
+"options": [
+"Increase delivery head",
+"Reduce suction head",
+"Reduce acceleration head",
+"Smoothen the flow"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-80",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What will be the theoretical discharge of a double acting reciprocating pump? (stroke length = 250 mm, bore = 150 mm and crank speed = 60 rpm).",
+"options": [
+"8 liters/s",
+"2.2 liters/s",
+"4.4 liters/s",
+"8.8 liters/s"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-81",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the primary function of a check valve in a submersible pump system?",
+"options": [
+"To regulate the water pressure",
+"To prevent water backflow into the well",
+"To filter out debris and sediment",
+"To control the pump’s motor speed"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-82",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is NOT a key component of a submersible pump?",
+"options": [
+"Impeller",
+"Volute Casing",
+"Discharge Pipe",
+"Foot Valve"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-83",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is cavitation in a centrifugal pump?",
+"options": [
+"The formation and collapse of vapour bubbles in the pump",
+"The build-up of sediment and debris in the impeller",
+"The excessive wear and tear of the pump’s bearings",
+"The overheating of the pump’s motor due to continuous operation"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-84",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which material is commonly used for manufacturing centrifugal pumps due to its high tensile strength and abrasion resistance?",
+"options": [
+"Bronze",
+"Cast Iron",
+"Alloy Steel",
+"Composite Materials"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-85",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "During the reconditioning of a centrifugal pump, which component is typically inspected for wear and tear and may require replacement?",
+"options": [
+"Delivery Valve",
+"Pump Casing",
+"Mechanical Seal",
+"Suction Pipe"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-86",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What type of valve is specifically designed to allow flow in one direction only?",
+"options": [
+"Gate Valve",
+"Ball Valve",
+"Globe Valve",
+"Check Valve"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-87",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is an advantage of using PTFE (polytetrafluoroethylene) as a gasket material for pumps handling corrosive fluids?",
+"options": [
+"High impact resistance",
+"Excellent electrical conductivity",
+"High temperature and corrosion resistance",
+"Low cost and easy availability"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-88",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What type of pump is particularly well-suited for handling viscous fluids and slurries with suspended solids?",
+"options": [
+"Centrifugal Pump",
+"Progressive Cavity Pump",
+"Submersible Pump",
+"Turbine Pump"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-89",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is a crucial step in the installation of a submersible pump?",
+"options": [
+"Priming the pump before submerging it",
+"Ensuring the pump is submerged below the water level",
+"Installing the pump above ground level for easy access",
+"Connecting the pump directly to the power source without a control box"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-90",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which type of gland is commonly used to prevent leakage in pumps handling corrosive fluids?",
+"options": [
+"Packing Gland",
+"Mechanical Seal",
+"O-ring Seal",
+"Lip Seal"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-91",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following types of ropes has highest strength to weight ratio?",
+"options": [
+"Manila rope",
+"Polypropylene rope",
+"Nylon rope",
+"HMPE rope"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-92",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The bowline knot is known as the “king of knots” because:",
+"options": [
+"It is the strongest knot",
+"It is easy to tie and untie after being loaded",
+"It can be used to join two ropes",
+"It is resistant to wear and tear"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-93",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a pulley block system, the mechanical advantage is determined by:",
+"options": [
+"The diameter of the pulleys",
+"The number of pulleys supporting the load",
+"The length of the rope used",
+"The type of material of the rope"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-94",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In which of the following conditions is a Woodruff key least suitable?",
+"options": [
+"Applications involving high-torque loads",
+"Situations requiring precise alignment",
+"Shafts with tapered ends",
+"Light-duty applications with low torque"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-95",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following motors is preferred for variable-speed applications?",
+"options": [
+"Single-phase induction motor",
+"Synchronous motor",
+"Universal motor",
+"Three-phase induction motor with VFD"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-96",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "—————— are keys which are made integral with the shaft and fitted in the keyways broached in the hub.",
+"options": [
+"Gib head key",
+"Woodruff key",
+"Splines",
+"Kennedy key"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-97",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The number of poles in a three-phase induction motor operating at a synchronous speed of 1200 RPM and a supply frequency of 60 Hz is:",
+"options": [
+"2",
+"4",
+"6",
+"8"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-98",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Power factor is defined as the ratio of:",
+"options": [
+"Active power to apparent power",
+"Apparent power to reactive power",
+"Active power to reactive power",
+"Apparent power to active power"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-13-2025-99",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a no-load test of an induction motor, the measured input power mainly accounts for:",
+"options": [
+"Core loss, windage and frictional losses",
+"Output power",
+"Rotor copper losses",
+"Stator copper losses"
+],
+"answer": 0,
+"explanation": ""
+}
+]

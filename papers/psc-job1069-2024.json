@@ -1,0 +1,1037 @@
+[
+{
+"id": "psc-job1069-2024-8",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The Static and Kinematic Indeterminacy respectively of a fixed beam in general will be :",
+"options": [
+"0 and 3",
+"3 and 0",
+"3 and 3",
+"0 and 0"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-9",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The absolute stiffness at the near end of a member when the far end is fixed is :",
+"options": [
+"0",
+"2 EI/L",
+"3 EI/L",
+"4 EI/L"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-10",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The ratio of shear stress to shear strain is defined as :",
+"options": [
+"Modulus of elasticity",
+"Modulus of rigidity",
+"Poisson’s ratio",
+"Bulk modulus"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-11",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The angle made by the line joining the points of minimum specific energies of rectangular channel with the x-axis is approximately :",
+"options": [
+"33.69°",
+"45°",
+"56.31°",
+"133.31°"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-15",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A canal was designed to supply the irrigation needs of 1000 ha of land growing rice of 140 days base period and having a delta of 140 cm. If the canal water is used to irrigate wheat of base period 120 days and having delta of 50 cm, determine the area that can be irrigated by the canal supplies :",
+"options": [
+"930 ha",
+"1000 ha",
+"2400 ha",
+"3470 ha"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-17",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The ratio of curved length of the river to its direct axial length is called :",
+"options": [
+"Meander ratio",
+"Tortuosity",
+"Sinuosity",
+"Crossing"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-19",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The possible form of water surface profile over a free overfall is :",
+"options": [
+"M1",
+"M3",
+"S3",
+"S2"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-20",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A vertical triangular plane area submerged in water with base in the free surface, vertex downward and altitude h . The position of centre of pressure below the free surface is :",
+"options": [
+"h / 2",
+"h / 3",
+"2 h / 3",
+"5 h / 6"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-24",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Consider the following statements :\n1. The correction due to refraction is 1/8th of that due to curvature but opposite in nature.\n2. The permissible closing error in ordinary level is 12 seconds.\n3. MSL at a place is the average datum of the hourly tidal height observed over a period of 19 years\n4. In a dumpy level, the sensitivity of the level tube is generally 20\" per mm. Which of the following statements are correct?",
+"options": [
+"1, 2 and 3",
+"1, 3 and 4",
+"3 and 4",
+"1 and 2"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-25",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The statistical measure, which deals with the attributes and locations of spatial features, which is used to measure the spatial ordering in a spatial distribution is :",
+"options": [
+"Spatial Correlation",
+"Spatial Autocorrelation",
+"Spatial Variance",
+"Spatial Covariance"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-26",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "It is estimated that the life of a building is 50 years and it will have a scrap value of 10% of the cost of construction. If the depreciation is calculated using the straight-line method, find the present value of a building constructed 40 years before at a cost of Rs. 1,00,000 :",
+"options": [
+"Rs. 25,000",
+"Rs. 30,000",
+"Rs. 45,000",
+"Rs. 28,000"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-27",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In the absence of detailed drawings, the percentage of steel reinforcement is usually calculated approximately on the percentage basis of :",
+"options": [
+"Height of building",
+"Brickwork",
+"Size of bending",
+"Concrete"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-29",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The carpet area of a residential building is generally ––––––––– of its plinth area.",
+"options": [
+"80% - 95%",
+"50% - 65%",
+"65% - 80%",
+"35% - 50%"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-30",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "“Courtyard” not considered in which of the following estimates?",
+"options": [
+"Cube rate estimate",
+"Unit rate estimate",
+"Lump sum estimate",
+"Plinth area estimate"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-31",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the method to enhance the fire resistance of timber?",
+"options": [
+"Seasoning",
+"Coating with tar paint",
+"Soaking in ammonium sulphate",
+"Pumping creosote oil under high pressure"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-32",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The fineness modulus of course and fine aggregate are 8 and 2.5 respectively. If the economic value of the fineness modulus of combined aggregate is 6, then what is the proportion of fine aggregate?",
+"options": [
+"17.5%",
+"33.33%",
+"57.14%",
+"42.86%"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-34",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Choose the correct statement/statements from the following :\n1. Addition of lime increases the workability of cement mortar.\n2. Gauging is the process of adding cement to lime mortar in order to improve its quality.\n3. Cement mortar of ratio 1 : 2 should be used for damp-proof courses and cement concrete roads.\n4. Addition of sawdust in cement mortar improves its workability.",
+"options": [
+"1, 2 and 3 only",
+"1, 2, 3 and 4",
+"1 and 3 only",
+"1, 3 and 4 only"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-35",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The yield point of low-carbon steel may be increased by the addition of :",
+"options": [
+"Sulphur",
+"Carbon",
+"Phosphorous",
+"Vanadium"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-36",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Match the following list of admixtures with their correct Chemicals :\nAdmixtures | Chemicals\n(a) Accelerators | (i) Calcium Sulphate\n(b) Retarders | (ii) Calcium Chloride\n(c) Superplasticizers | (iii) Sulphonated melanin formaldehyde\n(d) Air entraining agents | (iv) Aluminium powder",
+"options": [
+"(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+"(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+"(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+"(a)-(i), (b)-(iv), (c)-(ii), (d)-(iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-38",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Choose the correct statement from the following :\nI. Bleeding indicates the deficiency of coarse material in the mix.\nII. Segregation indicates poor aggregate grading.\nIII. As the slump increases, the compaction factor increases.\nIV. The slump value of concrete used for trench filling should be 100 to 150 mm.",
+"options": [
+"I, II and III only",
+"II, IV only",
+"II, III and IV only",
+"I, II and IV only"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-39",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Choose the statement/statements which is not correct from the following :\n1. Venetian arch is an example of four centered arch.\n2. Spandril is the triangular portion between any two adjacent arches and the tangent to their crowns.\n3. Lintel is a horizontal structural member which is used to support masonry above in an opening.\n4. Intrados is the inner surface of the arch.",
+"options": [
+"1, 3 and 4 only",
+"1 and 2 only",
+"4 only",
+"1 only"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-40",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In a single joist timber floor, the timber planking is fixed over :",
+"options": [
+"Furring piece",
+"Strutting",
+"Bridging joist",
+"Binders"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-41",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which is the IS code used for building design and erection using prefabricated concrete?",
+"options": [
+"IS 15913 – 2011",
+"IS 15914 – 2011",
+"IS 15915 – 2011",
+"IS 15916 – 2011"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-42",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Choose the statement which is not true from the following :",
+"options": [
+"Slip-form construction is used for tall structures as well as for horizontal structures, such as roadways.",
+"Slip-form construction does not require a crane",
+"Installation time for slip form technique is less",
+"Cantilever Jump Form Method of slip form minimises the use of cranes as it is attached to the large area of formwork with respect to story height"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-43",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "If one or more rivet holes are not in the correct line in a tension member, then its failure depends upon :",
+"options": [
+"Pitch",
+"Gauge",
+"Diameter of the rivet holes",
+"All the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-44",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is true?",
+"options": [
+"The principles of management are in a continuous process of evolution",
+"Material Management refers to the process of planning, executing, directing, coordinating, monitoring and controlling of all the processes that are associated with the materials required in the industries",
+"Skilful and hard-poised negotiation is one of the basic principles of material management",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-45",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The member subjected to traverse load spanning on the roof frame connecting common rafter and principal rafter is :",
+"options": [
+"Tie beam",
+"Purlins",
+"Valley rafters",
+"Battens"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-46",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the correct sequence of process for the construction of bored pile?\n1. A vertical hole is drilled into the soil using the bore piling machine.\n2. The hole is filled with concrete.\n3. A temporary steel cylinder or sleeve is inserted into the drilled hole.\n4. A rebar cage for the pile is inserted into the hole and, subsequently.\n5. The top of the pile is capped either with a footing or a pile cap near the ground level.",
+"options": [
+"1, 3, 2, 4, 5",
+"1, 3, 4, 2, 5",
+"1, 2, 3, 4, 5",
+"1, 4, 3, 2, 5"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-47",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The process in which a neutral third party gives a decision on a dispute is known as :",
+"options": [
+"Expert determination",
+"Litigation",
+"Mediation",
+"Adjudication"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-48",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the purpose of seasoning of timber for use in construction?",
+"options": [
+"To remove knots from timber logs",
+"To increase its strength and durability",
+"To smoothen the timber surface",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-50",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The construction of a temporary structure built to support an unsafe structure vertically is called :",
+"options": [
+"Underpinning",
+"Scaffolding",
+"Shoring",
+"Jacking"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-51",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "If the average water consumption of a city is 250 lpcd and its population is 3,00,000, the maximum hourly draft of the maximum day and maximum daily draft will be :",
+"options": [
+"120.5 MLD and 216 MLD",
+"1216.5 MLD and 324 MLD",
+"202.5 MLD and 135 MLD",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-52",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In network of pipes :",
+"options": [
+"The algebraic sum of discharges around each circuit is zero",
+"The algebraic sum of head losses around each circuit is zero",
+"The elevation of hydraulic grade line is assumed for each junction point",
+"Elementary circuits are replaced by equivalent pipes"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-54",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Assuming that the supernatant is clear of suspended solids one litre of activated sludge containing 1000 mg/L MLSS occupies a volume of 200 mL after settling for 30 minutes in a measuring cylinder, the value of SVI will be :",
+"options": [
+"50",
+"100",
+"200",
+"400"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-55",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The device which can be used to control gaseous as well as particulate pollutants in industrial emissions is known as :",
+"options": [
+"Spray Towers",
+"Cyclonic Separators",
+"Fabric Filters",
+"Electrostatic Precipitators"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-56",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A waste water sample of 3 mL is made upto 300 mL in BOD bottle with distilled water. Initial DO of the sample is 7 mg/L and after 5 days it is 3 mg/L. What is its BOD?",
+"options": [
+"894 mg/L",
+"400 mg/L",
+"300 mg/L",
+"1200 mg/L"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-57",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The phenolic compounds in public water supply should not be more than :",
+"options": [
+"0.1 ppm",
+"0.01 ppm",
+"0.001 ppm",
+"0.0001 ppm"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-59",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the predominating coagulation mechanism for raw water having high turbidity and high alkalinity?",
+"options": [
+"Ionic layer compression",
+"Adsorption and charge neutralisation",
+"Sweep coagulation",
+"Inter particle bridging"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-60",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Chlorine usage in the treatment of 15,000 cu m of water per day is 8 kg. The residual after 10 min. contact is 0.15 mg/l. The chlorine dosage and demand of water in mg/l are respectively :",
+"options": [
+"2.5 and 0.38",
+"2.5 and 2.35",
+"0.53 and 0.25",
+"0.53 and 0.38"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-61",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Choose the correct statement :",
+"options": [
+"Failure of a balanced section will be initiated by yielding of steel",
+"Failure of a balanced section will be initiated by crushing of concrete",
+"Both the statements are correct",
+"None of the statements are correct"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-62",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A two-way slab is present at an intermediate floor of an RC framed structure. In that slab panel, :",
+"options": [
+"lifting of corners occur due to torsional moments in the slab",
+"lifting of corners occur due to unbalanced moments in the slab",
+"no lifting occurs",
+"lifting will occur initially, which subsides later"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-63",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "As per IS 456 : 2000, the maximum strain in the tension reinforcement in the section at failure shall not be less than :",
+"options": [
+"fy/1.15Es",
+"0.002 + fy/1.15Es",
+"0.002 + fy/1.5Es",
+"0.002 + fy/Es"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-64",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "An isolated concrete footing is to be built to support a column. The footing has 500 mm overall depth and 75 mm effective cover. Where is the location of critical section for greatest bending moment?",
+"options": [
+"At a distance 500 mm from the face of the column",
+"At a distance 425 from the face of the column",
+"At the face of the column",
+"At a distance 850 mm from the face of the column"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-65",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In a beam member, cracks are noticed parallel to the main reinforcement. What is the reason for the cracks?",
+"options": [
+"Excess bending",
+"Shear failure",
+"Corrosion",
+"Torsional failure"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-66",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Design bond stress of high strength deformed bars in tension used in M30 grade concrete as per IS 456 : 2000 is :",
+"options": [
+"1.2 MPa",
+"1.92 MPa",
+"1.5 MPa",
+"2.4 MPa"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-67",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "For a continuous deep beam, the ratio of effective span to overall depth ratio should be less than :",
+"options": [
+"2",
+"2.5",
+"3",
+"5"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-68",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A prestressed concrete bridge is proposed to be built in a site which belongs to mild exposure condition. What is the minimum grade of concrete to be used in that project?",
+"options": [
+"M20",
+"M25",
+"M30",
+"M35"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-69",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In the case of pre stressing, at the time of initial tensioning, the maximum tensile stress immediately behind the anchorages shall not exceed ___________ of the ultimate tensile strength of the wire or bar or strand.",
+"options": [
+"75%",
+"76%",
+"80%",
+"50%"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-72",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Choose the correct statement(s) :\nStatement 1 : Concentric tendons in a prestressed concrete beam section induces uniform compressive stress\nStatement 2 : Eccentric tendons in a prestressed concrete beam section induces both direct and bending stresses",
+"options": [
+"Statement 1 is correct; Statement 2 is incorrect",
+"Statement 2 is correct; Statement 1 is incorrect",
+"Both statements are correct",
+"Both statements are incorrect"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-74",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Following statements are written based on the clauses on limit state of collapse : compression in IS 456 : 2000 : Choose the correct statement(s).\nStatement 1 : The maximum compressive strain in concrete in axial compression is taken as 0.002.\nStatement 2 : The maximum compressive strain at the highly compressed extreme fibre in concrete subjected to axial compression and bending and when there is no tension on the section shall be 0.0035 minus 0.85 times the strain at the least compressed extreme fibre.",
+"options": [
+"Statement 1 is correct",
+"Statement 2 is correct",
+"Both statements 1 and 2 are correct",
+"Both statements 1 and 2 are incorrect"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-77",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The torsion induced by an eccentric loading with respect to the shear centre at any cross section of a reinforced concrete member is known as :",
+"options": [
+"Primary torsion",
+"Secondary torsion",
+"Tertiary torsion",
+"Compatibility torsion"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-78",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Choose the correct statement(s) :\nStatement 1 : In Limit state method of design, the aim of design is to achieve acceptable probabilities that the structure will not become unfit for the use for which it is intended.\nStatement 2 : In Limit state method of design, the aim of design is to achieve acceptable probabilities that the structure will not reach a limit state.",
+"options": [
+"Statement 1 alone",
+"Statement 2 alone",
+"Both Statements 1 and 2 are correct",
+"None of the statements are correct"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-79",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The design capacity of a weld is reduced when :",
+"options": [
+"Length of the welded joint is equal to the throat diameter",
+"Length of the welded joint is greater than 10 times the throat diameter",
+"Length of the welded joint is greater than 100 times the throat diameter",
+"Length of the welded joint is greater than 150 times the throat diameter"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-80",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "As per IS 800 : 2007, earth quake loads are classified as",
+"options": [
+"Permanent actions",
+"Variable actions",
+"Accidental actions",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-81",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "For a soil sample if the volume of water in the voids is same as volume of soil solids and volume of air voids is half the volume of water in the voids, the degree of saturation will be:",
+"options": [
+"50%",
+"40%",
+"66.66%",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-83",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A cylindrical soil sample having cohesion 80 kPa and angle of internal friction 20° is subjected to a cell pressure of 1 kPa. The sample failed when the deviator stress reached 3.32 kPa. The angle made by the failure plane with the axis of sample will be :",
+"options": [
+"55°",
+"45°",
+"35°",
+"10°"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-84",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A clay stratum 2 m thick will reach its 60% consolidation settlement in 10 years. What will be the time required for the same clay to attain same degree of consolidation if it is 6 m thick under similar drainage conditions :",
+"options": [
+"30 years",
+"44 years",
+"66 years",
+"90 years"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-86",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The influence of each area unit in calculating the stresses below a loaded area of any shape using Newmark’s chart with 10 circles and 20 radial lines :",
+"options": [
+"0.05",
+"0.002",
+"0.02",
+"0.005"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-89",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In SPT test conducted in a stratum of fine sand and silt below water table, dilatancy correction is applied for values of N greater than :",
+"options": [
+"12",
+"15",
+"20",
+"50"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-90",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Terzaghi’s bearing capacity factor for a strip footing in purely cohesive soil is :",
+"options": [
+"5.14",
+"1.3",
+"5.7",
+"5.17"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-91",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "IRC recommended maximum value of super elevation on hill roads is :",
+"options": [
+"8%",
+"7%",
+"10%",
+"12%"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-92",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "For Indian Railways, vertical curves are provided at junctions of grades when algebraic difference between the grades is equal to more than :",
+"options": [
+"0.5%",
+"0.4%",
+"1%",
+"0.1%"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-93",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The component of airport used for servicing and repair of aircrafts is :",
+"options": [
+"Hanger",
+"Apron",
+"Holding apron",
+"Terminal building"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-94",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Calm period is the percentage of time during which wind intensity in an airport is less than :",
+"options": [
+"4.8 kmph",
+"4.6 kmph",
+"7.4 kmph",
+"6.4 kmph"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-95",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "According to IRC, the maximum permissible stripping value of aggregates to be used in bituminous construction is :",
+"options": [
+"5%",
+"12%",
+"25%",
+"45%"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-96",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The total number of potential conflict points at a right angled two-lane road intersection with two way traffic is :",
+"options": [
+"6",
+"9",
+"16",
+"24"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-97",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The mean free flow speed along a single lane highway is 80 kmph. Under stopped condition, the average space headway between vehicles is observed as 5 m. The capacity of the highway is equal to :",
+"options": [
+"2000 veh/hour",
+"4000 veh/hour",
+"1000 veh/hour",
+"2500 veh/hour"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-98",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "To prepare rapid curing cutback, the solvent to be used is :",
+"options": [
+"Gasoline",
+"Kerosene oil",
+"Light diesel oil",
+"Heavy diesel oil"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1069-2024-99",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The average normal flow on cross roads A and B during design period are 1000 and 250 pcu/hour. The saturation flow values on these roads are estimated as 2000 and 1000 pcu/hour respectively. The all-red time required for passengers is 10 seconds. The optimum cycle time for a two phase signal is equal to :",
+"options": [
+"100 sec",
+"120 sec",
+"110 sec",
+"104 sec"
+],
+"answer": 3,
+"explanation": ""
+}
+]

@@ -1,0 +1,917 @@
+[
+{
+"id": "psc-50-2023-3",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is true for Burger’s vector in edge dislocation ?",
+"options": [
+"Perpendicular to the dislocation line",
+"Parallel to the dislocation line",
+"Inclined to the dislocation line",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-5",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following are true for austenite ?\ni. It is a solid solution of iron, carbon and chromium\nii. It has FCC crystal structure\niii. It is stable at room temperature\niv. Pure austenite is stable in the temperature range of 912 – 1394°C",
+"options": [
+"i and ii",
+"ii and iii",
+"i and iv",
+"ii and iv"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-8",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The case hardening technique suitable for steels with very low carbon content",
+"options": [
+"Cyaniding",
+"Induction hardening",
+"Electron beam hardening",
+"Flame hardening"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-11",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "due to its biocompatibility and properties very close to human bone, which of these alloys are extensively used as bone implants ?",
+"options": [
+"Copper alloys",
+"Aluminium alloys",
+"micro alloy steels",
+"Titanium alloys"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-12",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Jominy end quench test is used to determine the",
+"options": [
+"Hardness of a material",
+"ductility of a material",
+"Hardenability of a material",
+"Brittleness of a material"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-13",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statements are true for mohr’s circle in a plane stress condition ?\ni. maximum shear is at the top and bottom of the circle\nii. The maximum shear stress is equal to the radius of the circle\niii. The principal stresses are located at the horizontal axis where shear is zero\niv. The maximum shear stress is equal to twice the radius of the circle",
+"options": [
+"i and iv",
+"i, ii and iii",
+"iii and iv",
+"All the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-18",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following relationships hold good among modulus of elasticity E, modulus of rigidity G and bulk modulus K ?",
+"options": [
+"K = 9EG/(3E + G)",
+"E = 9KG/(3K + G)",
+"E = 6KG/(3K + G)",
+"G = 9KE/(2K + G)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-20",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A square bar of 40 mm size is subjected to a sudden tensile load of 80 kN. The instantaneous stress in mPa induced in the bar will be",
+"options": [
+"50",
+"100",
+"200",
+"150"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-25",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Change in enthalpy in a closed system is equal to heat transferred, if the reversible process takes place at constant",
+"options": [
+"temperature",
+"internal energy",
+"entropy",
+"pressure"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-28",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The thermodynamic property which is evaluated with the help of maxwells equations from the data of other measurable properties of a system is",
+"options": [
+"entropy",
+"enthalpy",
+"specific heat",
+"latent heat"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-29",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following gases will have the maximum value of characteristic gas constant ?",
+"options": [
+"oxygen",
+"nitrogen",
+"carbon dioxide",
+"sulfur dioxide"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-30",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For a heat engine operating on Carnot cycle, the work output is 25% of the heat rejected to the sink. The thermal efficiency for the engine would be",
+"options": [
+"10%",
+"50%",
+"30%",
+"20%"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-33",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For the same compression ratio and heat supplied, the air standard efficiency of an Otto cycle compared to that of a diesel cycle is",
+"options": [
+"less",
+"equal",
+"more",
+"unpredictable"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-35",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "As differentials, heat and work would be described mathematically as",
+"options": [
+"exact",
+"discontinuity",
+"inexact",
+"point function"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For a given set of operating pressure limits of a Rankine cycle, the highest efficiency occurs for",
+"options": [
+"superheated cycle",
+"saturated cycle",
+"reheat cycle",
+"regenerative cycle"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-38",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The steam engine part which guides motion of the piston rod and prevents it from bending is called",
+"options": [
+"crankshaft",
+"cross head",
+"valve rod 9",
+"eccentric"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-39",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In an impulse reaction turbine, the heat drops in the fixed and moving blades are 20 kJ/kg and 40 kJ/kg respectively. The degree of reaction for this stage will be",
+"options": [
+"1/2",
+"2/3 9",
+"1/3",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-41",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The volumetric efficiency of a well-designed SI engine lies in the range",
+"options": [
+"40 – 50%",
+"51 – 60%",
+"61 – 70%",
+"71 – 90%"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-42",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In two-stage reciprocating air compressor, the suction and delivery pressures are 1 and 4 bar respectively. For maximum efficiency, the intercooler pressure is",
+"options": [
+"3 bar",
+"2.5 bar",
+"2 bar",
+"1.5 bar"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-43",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If an axial flow compressor is designed for a constant velocity through all stages, then the area of annulus of the succeeding stage will",
+"options": [
+"remain the same",
+"progressively decrease",
+"progressively increase",
+"depend upon number of stage"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Increasing the number of reheating stages in a gas turbine to infinity makes the expansion tending",
+"options": [
+"isothermal",
+"isobaric",
+"adiabatic",
+"reversible adiabatic"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A refrigerator working on a reversed Carnot cycle has a COP of 4.5. If it works as a heat pump and consumes 1 kW, the heating effect will be",
+"options": [
+"1 kW",
+"4.5 kW",
+"5 kW",
+"5.5 kW"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-46",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In aqua ammonia and li-Br water absorption refrigeration systems, the refrigerants are",
+"options": [
+"water and water",
+"water and li-Br",
+"ammonia and li-Br",
+"ammonia and water"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "During chemical dehumidification process of air",
+"options": [
+"dry bulb temperature and specific humidity decrease",
+"dry bulb temperature decreases and specific humidity increases",
+"dry bulb temperature increases and specific humidity decreases",
+"dry bulb temperature and specific humidity increase"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-48",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An increase in fin effectiveness is caused by high values of\n1. convective coefficient\n2. thermal conductivity\n3. cross sectional area\n4. circumference Identify the correct statement.",
+"options": [
+"1 and 3",
+"2 and 3",
+"3 and 4",
+"2 and 4"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The ratio of hydrodynamic to thermal boundary layer thickness varies as",
+"options": [
+"root of Prandtl number",
+"one-third of Prandtl number",
+"two-third power of Stanton number",
+"four-fifth power of Nusselt number"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-50",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a counter flow heat exchanger, cold fluid enters at 30°C and leaves at 50°C, whereas the hot fluid enters at 150°C and leaves at 130°C. The mean temperature difference for this case is",
+"options": [
+"20°C",
+"80°C",
+"100°C",
+"indeterminate"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-51",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For a completely submerged body with center of gravity ‘G’ and center of buoyancy ‘B’, the condition of stability will be pressure",
+"options": [
+"G is located above B",
+"G is located below B",
+"G and B are coincident",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-52",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Consider the turbulent flow of a fluid through a circular pipe of diameter, D. Identify the correct pair of statements.\n1. Fluid is well mixed\n2. Fluid is un mixed\n3. Reynolds number less than 2300\n4. Reynolds number greater than 2300.",
+"options": [
+"1, 4",
+"1, 3",
+"2, 3",
+"2, 4"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-53",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A flow field which has only convective acceleration is",
+"options": [
+"A steady uniform flow",
+"An unsteady uniform flow",
+"A steady non uniform flow",
+"All of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-54",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "As per common design practices, the three types of hydraulic turbines in descending order of flow rates are",
+"options": [
+"Pelton, Francis, Kaplan",
+"Francis, Kaplan, Pelton",
+"Pelton, Kaplan, Francis",
+"Kaplan, Francis, Pelton"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-55",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A draft tube is not required for a",
+"options": [
+"Francis turbine",
+"Kaplan turbine",
+"Pelton wheel turbine",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-57",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Surface tension is due to",
+"options": [
+"Adhesion",
+"Gravity and adhesion",
+"Stagnation pressure",
+"Cohesion"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-61",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "moody’s chart is used to determine the",
+"options": [
+"Reynolds number",
+"Nusselt number",
+"Friction factor",
+"Surface tension"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-64",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statements are true ?\ni. Interference occurs in involute gears.\nii. Involute profile gears are easy to manufacture.\niii. With involute tooth form, the centre distance errors do not affect the velocity ratio.",
+"options": [
+"i and ii only",
+"ii and iii only",
+"i and iii only",
+"i, ii and iii"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "match the following.\nP | Q\ni. Worm Gear drive | i. Shafts are intersecting at an angle\nii. Oldham’s coupling | ii. Approximate straight-line mechanism\niii. Paucellier mechanism iii. large speed reduction\niv. Co-axial shafts with a small misalignment\nv. Exact straight-line mechanism",
+"options": [
+"Pi – Qiii, Pii – Qiv, Piii – Qii",
+"Pi – Qiii, Pii – Qiv, Piii – Qv",
+"Pi – Qiii, Pii – Qi, Piii – Qii",
+"Pi – Qiii, Pii – Qi, Piii – Qv"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A single plate clutch having single side friction has outer and inner diameters of 100 mm and 40 mm respectively. Assuming a uniform pressure of 2 MPa and coefficient of friction of the liner material is 0.4, the torque carrying capacity of the clutch is",
+"options": [
+"150 Nm",
+"372 Nm",
+"196 Nm",
+"490 Nm"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The life of a ball bearing at a load of 10 kN is 8000 hrs. Its life in hours if the load is increased to 20 kN, keeping all other conditions the same, is",
+"options": [
+"1000",
+"2000",
+"500",
+"4000"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-69",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The outside diameter of a hollow shaft is double the inside diameter. The ratio of the torque carrying capacity to that of a solid shaft of the same material and of the same outside diameter is",
+"options": [
+"1/16",
+"1/2",
+"15/16",
+"3/4"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-70",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The tearing efficiency of a riveted joint is 80 percent, then the ratio of the rivet hole diameter to the pitch is equal to",
+"options": [
+"0.25",
+"0.2",
+"0.3",
+"0.4"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The swaying couple is maximum or minimum when the angle of inclination in degrees of the line of stroke is equal to",
+"options": [
+"180 and 315",
+"225 and 135",
+"225 and 45",
+"180 and 225"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-77",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In sand casting process, when the mold consists of more than two pieces, the additional parts are called",
+"options": [
+"Foundations",
+"Cheeks",
+"Necks",
+"Copes"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-78",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Cores are employed in castings to",
+"options": [
+"make desired recess in castings",
+"Save moulding sand",
+"Strengthen the casting",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-79",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following is the strongest among the following brazing joints ?",
+"options": [
+"Inclined",
+"lap",
+"Butt",
+"V-butt"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-80",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Seam welding is a",
+"options": [
+"Single spot welding process",
+"Arc welding process",
+"A type of stud welding",
+"Continuous spot welding process"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-81",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Hot forging is used for producing",
+"options": [
+"Piston",
+"Crankshaft",
+"Carburettor",
+"All the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-82",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In ultrasonic machining process, the metal removal rate will be higher for materials with",
+"options": [
+"Higher toughness",
+"Higher ductility",
+"lower toughness",
+"Higher fracture strain"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-83",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Among the conventional machining processes, maximum specific energy is consumed in",
+"options": [
+"Turning",
+"drilling",
+"Planing",
+"Grinding"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-85",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The NC system which is applicable to a milling machine is called the",
+"options": [
+"Point to point system",
+"Continuous path system",
+"Zig-zag machining system",
+"Contour system"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-86",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A main advantage of ECm over Edm is that",
+"options": [
+"it can cut harder material",
+"it is more accurate and precise",
+"it consumes less power",
+"its tool wear is negligible"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-87",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following is the most accurate instrument ?",
+"options": [
+"Optical projector",
+"Slip gauge",
+"Screw gauge",
+"Vernier caliper"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-88",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For a CNC machining process, which of the following is not applicable ?",
+"options": [
+"Close tolerances required",
+"Part geometry is complex",
+"design changes are frequent",
+"No inspection is required"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-89",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The type of layout suitable for simpler production scheduling, high volume of output and high labour efficiency is",
+"options": [
+"Fixed position layout",
+"Product layout",
+"Process layout",
+"Combination layout"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-90",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A SImO chart is used for studying the relationship of",
+"options": [
+"Operator and machines",
+"Operator and materials",
+"different limbs of an operator",
+"Time and motion of operators"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-91",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Break-even point gives the production level at which annual ?",
+"options": [
+"Contribution is equal to fixed cost",
+"Fixed cost is equal to variable cost",
+"Sales revenue is equal to variable cost",
+"Sales revenue is equal to fixed cost"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-93",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The selective inventory technique ABC gives importance to",
+"options": [
+"Items which are rare",
+"Items which are critical",
+"Value of the items",
+"demand for the items"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-94",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In operations research, Hungarian method is used to solve",
+"options": [
+"Queuing problems",
+"Assignment problems",
+"Transportation problems",
+"Game theory"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-95",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In the context of industrial psychology, the groups where the individuals are in face-to-face relationships with each other are called",
+"options": [
+"Primary groups",
+"Secondary groups",
+"Working groups",
+"Quality circle"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-96",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a bath tub curve, the zone which represents the failures due to limitations inherent in the design and accidents caused by usage is",
+"options": [
+"Random failure zone",
+"Secondary failure zone",
+"Wear out failure zone",
+"Infant mortality zone"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-98",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A type of company which is being managed by the Board of directors is",
+"options": [
+"Joint Stock Company",
+"Private limited Company",
+"Public limited Company",
+"Cooperative Organisation"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-50-2023-99",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The type of conveyor most suitable for moving granular materials",
+"options": [
+"Roller conveyor",
+"Chain conveyor",
+"Bucket conveyor",
+"Fork truck"
+],
+"answer": 2,
+"explanation": ""
+}
+]

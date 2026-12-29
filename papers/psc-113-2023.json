@@ -1,0 +1,1037 @@
+[
+{
+"id": "psc-113-2023-1",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "match the items in list – 1 to list – 2 :\nList – 1 | List – 2\n1. Current | I. Volt\n2. Potential difference | II. Ohm\n3. Resistance | III. Ampere\nIV. Coulomb",
+"options": [
+"1 – I, 2 – IV, 3 – III",
+"1 – II, 2 – I, 3 – III",
+"1 – III, 2 – I, 3 – II",
+"1 – IV, 2 – I, 3 – II"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-3",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A conductor carries 7 coulomb charge for a duration of 10 seconds then the current through the conductor is equal to",
+"options": [
+"0.7 A",
+"1.4 A",
+"70 A",
+"17 A"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-5",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "From the given options select the list of insulators.",
+"options": [
+"Gold, Silver, Copper",
+"Glass, Paper, Aluminium",
+"Silicon, Glass, Iron",
+"mica, Wood, Paper"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-6",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If a material having forbidden energy of 6 electron volt. Identify the type of material.",
+"options": [
+"Conductor",
+"Insulator",
+"Semiconductor",
+"Resistor"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-7",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Identify the requirements of a good insulating material in a cable.\nI. High dielectric strength.\nII. low mechanical strength.\nIII. Able to withstand temperature from –30 degree celcius to over 100 degree celcius.\nIV. High insulation resistance.",
+"options": [
+"I and II only",
+"I, II and IV only",
+"I, III and IV only",
+"I, II, III and IV"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-8",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Read the statements and choose the correct option.\n1. Wire wound resistors are used for high current applications.\n2. Carbon composition resistors are used for small power applications.",
+"options": [
+"1 and 2 are correct",
+"1 correct and 2 is wrong",
+"1 wrong and 2 is correct",
+"1 and 2 are wrong"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-11",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "From the given statements which are related to para magnetic materials ?\nI. The substance are weakly magnetized when placed in an external magnetic field.\nII. The substances move from weak field region to strong field region in a non-uniform magnetic field.\nIII. magnetic susceptibility is negative.\nIV. Relative permeability is less than one.",
+"options": [
+"I and II only",
+"I only",
+"I, II and III only",
+"I, II, III and IV"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-12",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "From the following properties identify the type of magnetic material.\nI. A magnetic material with susceptibility is low and negative.\nII. They tend to move from high field region to low field region under the influence of non-uniform magnetic field.",
+"options": [
+"Para magnetic material",
+"Ferro magnetic material",
+"Ferri magnetic material",
+"diamagnetic material"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-13",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "When a conductor is moved to south direction in a magnetic field which is directed upwards. Then the direction of current in the conductor will be",
+"options": [
+"Towards east",
+"Towards west",
+"Towards downward",
+"Towards north"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-16",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If an electromagnet contains 100 turns and carries a current of 5 A. Find the reluctance if the flux produced by the electromagnet is 0.2 webber.",
+"options": [
+"2500 AT/web",
+"100 AT/web",
+"0.004 AT/web",
+"500 AT/web"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-17",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Tesla is the unit of",
+"options": [
+"Magneto motive force",
+"Magnetic field strength",
+"Magnetic flux density",
+"Magnetic flux"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-18",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Find the number of turns in the coil if an emf of 40 volt developed across it with a flux change in the rate of 0.8 web/second.",
+"options": [
+"50",
+"100",
+"32",
+"2"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-19",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If the capacitance of a parallel plate capacitor is ‘C’. The area of conductor is doubled and distance of separation between conductors is halved then the change in capacitance equal to",
+"options": [
+"C",
+"C/2",
+"2C",
+"4C"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-20",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If two capacitors C1 and C2 are connected in series. Then the value of effective capacitance should be",
+"options": [
+"Greater than C1 and C2",
+"less than C1 and C2",
+"Greater than C1 but less than C2",
+"In between C1 and C2"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-21",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "From the given statements choose the correct one which are related to law of resistance ?\nI. Resistance is directly proportional to length of material.\nII. Resistance is inversely proportional to area of cross section.\nIII. Resistance depends on the nature of material.",
+"options": [
+"I only",
+"I and II only",
+"I, II and III",
+"II only"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-22",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If the length and area of a material is doubled then change in resistance of material is",
+"options": [
+"Resistance is doubled",
+"Resistance halved",
+"Resistance remains the same",
+"Resistance become 4 times of initial value"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-23",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Choose the material with positive temperature coefficient of resistance.",
+"options": [
+"Silicon",
+"Carbon",
+"Copper",
+"Germanium"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-24",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Two lamps each of rating 100 Watt and 200 Volt which are connected in series. Find effective resistance of the circuit.",
+"options": [
+"50 ohm",
+"100 ohm",
+"400 ohm",
+"800 ohm"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-25",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If 20 ohm and 30 ohm resistor are connected in series across 200 volt supply. Find voltage drop across 30 ohm resistor.",
+"options": [
+"200 volt",
+"120 volt",
+"80 volt",
+"100 volt"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-26",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "From the following find out the reason for buckling effect in cells.\nI. Over charging.\nII. Continuous operation of battery in discharge.\nIII. Non-uniform distribution of current in plates.",
+"options": [
+"I and II",
+"I only",
+"II only",
+"I, II and III"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-27",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Electroplating is based on",
+"options": [
+"Heating effect of electricity",
+"Chemical effect of electricity",
+"Physical effect of electricity",
+"magnetic effect of electricity"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-28",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "From the given cells identify the cell that can be recharged.",
+"options": [
+"leclanche cell",
+"Galvanic cell",
+"lead acid cell",
+"Zinc chlorine cell"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-30",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "From the following identify the nature of fully charged cell.\nI. Gassing at the both plates of cell.\nII. Voltage raise of the cell.\nIII. Specific gravity of the electrolyte decreases.",
+"options": [
+"I and II only",
+"I, II and III",
+"I and III only",
+"III only"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-31",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How the low power factor (P.F.) can be improved in AC circuits ?",
+"options": [
+"By connecting resistors in series",
+"By connecting capacitors in series",
+"By connecting inductors in series",
+"By connecting capacitors in parallel"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-32",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How much will be the insulation resistance of an installation ?",
+"options": [
+"Not less than 1 mega ohm",
+"Not less than 2 mega ohm",
+"Not less than 2.5 mega ohm",
+"Not less than 3.0 mega ohm"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-34",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the maximum permissible load for a power sub circuit as per I.E. rules ?",
+"options": [
+"800 Watt",
+"1500 Watt",
+"2000 Watt",
+"3000 Watt"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-35",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the megger reading in a dead short wiring installation ?",
+"options": [
+"0 m ohm",
+"1 m ohm",
+"500 m ohm",
+"Infinity"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-36",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What will happen to the value of earth resistance if length of the earth pipe is increased ?",
+"options": [
+"Remain same",
+"Increases",
+"Decreases",
+"Infinity"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which method of cable laying is suitable for congested areas ?",
+"options": [
+"Racks in air",
+"duct pipes",
+"Along buildings",
+"direct in ground"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-38",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Where system earthing is done ?",
+"options": [
+"Generating station",
+"Electroplating installation",
+"Small industrial installation",
+"domestic wiring installation"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-39",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the term for the time taken by a fuse to interrupt the circuit in fault ?",
+"options": [
+"Time factor",
+"Fusing factor",
+"Cut-off factor",
+"Fusing current"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-40",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which electrical equipment is provided with l series mCB ?",
+"options": [
+"General lighting",
+"motors",
+"Air conditioner",
+"Halogen lamp"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-41",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which rule is used to find the direction of induced emf in D.C. generator ?",
+"options": [
+"Cork screw rule",
+"Right hand palm rule",
+"Fleming’s left-hand rule",
+"Fleming’s right hand rule"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-43",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the name of generator, if its field is connected in parallel with armature ?",
+"options": [
+"Shunt generator",
+"Series generator",
+"Compound generator",
+"Self excited generator"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the property of wave winding in d.C. generator ?",
+"options": [
+"low current low voltage",
+"High current low voltage",
+"low current high voltage",
+"High current high voltage"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the effect if the shunt field resistance is above critical resistance value in a d.C. generator ?",
+"options": [
+"Output voltage is pulsating",
+"Output voltage is above normal",
+"Generator fails to build up voltage",
+"Generator builds up voltage normally"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Why the direction of rotation is changed only by changing the armature current direction in a d.C. compound motor ?",
+"options": [
+"maintain rated speed",
+"maintain motor characteristics",
+"Avoid armature reaction effect",
+"Prevent motor from over loading"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-48",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which speed control methods offers below normal speed in dC shunt motor ?",
+"options": [
+"Field control method",
+"Voltage control method",
+"Armature control method",
+"Ward leonard system of speed control"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Why the D.C. series motor field winding is wound with thick wire ?",
+"options": [
+"To regulate field voltage",
+"To carry the load current",
+"To keep maximum inductance",
+"To reduce the armature reaction"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-50",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which type of instrument is used to test the armature winding ?",
+"options": [
+"megger",
+"Growler",
+"multimeter",
+"Ohmmeter"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-52",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which material is used for transformer bushings ?",
+"options": [
+"Porcelain",
+"Plastic",
+"Bakelite",
+"PVC"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-53",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The starting torque of a three phase induction motor is ______ supply voltage.",
+"options": [
+"Inversely proportional to",
+"directly proportional to",
+"directly proportional to square of",
+"Independent of"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-54",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In all induction instruments, deflection torque is produced due to the reaction between",
+"options": [
+"Voltage and current",
+"Flux and eddy currents",
+"Two eddy currents",
+"Two alternating fluxes"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-55",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a shaded pole motor the revolving field is produced by",
+"options": [
+"winding",
+"capacitor",
+"regulator",
+"shading ring"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-56",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How the voltage is reduced in auto transformer starter at the time of starting ?",
+"options": [
+"by adding resistance with rotor",
+"by reducing supply current",
+"by using step down transformer",
+"by adjusting the tappings by handle"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-58",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one is the application of Current Transformer (CT) ?",
+"options": [
+"Tong tester",
+"Earth leakage circuit breaker",
+"Auto transformer",
+"Variac"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-59",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Synchronous motor when used for power factor improvement should be",
+"options": [
+"loaded",
+"under excited",
+"over excited",
+"running at no load"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-60",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The following _____ type is not a wattmeter.",
+"options": [
+"electrostatic",
+"induction",
+"electro mechanical",
+"dynamometer"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-61",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Phase sequence of supply given to AC motor means the order of phase attaining",
+"options": [
+"R. m. S value",
+"maximum value",
+"Average value",
+"Average inverse value"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-62",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If the ceiling fan when switched on runs at slow speed in the reverse direction, it can be concluded that",
+"options": [
+"Winding has burnt out",
+"Bearing has worn out",
+"Capacitors is not effective",
+"Shorted winding"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-63",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a wound three phase induction motor, brushes should be connected to",
+"options": [
+"Equalizing coils",
+"External dC excitation",
+"External connected resistors",
+"Stator power supply"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-64",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "__________ of transformers are used for high power.",
+"options": [
+"Shell type",
+"Berry type",
+"CT type",
+"Core type"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "moving coil instrument works on the effect of",
+"options": [
+"Electromagnetic effect",
+"Heating effect",
+"Chemical effect",
+"Electrostatic effect"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-66",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In an induction motor, if the flux density of rotor is reduced to half of its normal value, the torque will",
+"options": [
+"Reduce to half",
+"Reduce to one fourth",
+"Increase three folds",
+"Remain unchanged"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a transformer minimum voltage regulation occurs when the power factor of the load is",
+"options": [
+"lagging",
+"leading",
+"0.8",
+"unity"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A dynamometer type wattmeter has",
+"options": [
+"Non-linear scale",
+"logarithmic scale",
+"Square law scale",
+"Uniform scale"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-69",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Vaccum cleaners generally use ______ motor.",
+"options": [
+"universal",
+"shaded pole",
+"hysteresis",
+"reluctance"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following lamps operates at the best power factor ?",
+"options": [
+"Fluorescent lamp",
+"Sodium vapour lamp",
+"lEd lamp",
+"Incandescent lamp"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-75",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one among the following lighting schemes produces minimum glare ?",
+"options": [
+"direct lighting",
+"Semi direct lighting",
+"Indirect lighting",
+"Semi indirect lighting"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-76",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The voltage drop across an ideal diode when forward biased is",
+"options": [
+"0.7 V",
+"0.3 V",
+"1.1 V",
+"None of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-78",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What happens when a zener diode is forward biased ?",
+"options": [
+"Avalanche breakdown occurs",
+"Zener breakdown occurs",
+"It blocks the flow of current",
+"None of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-81",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The type of generators used in hydroelectric power plants is usually",
+"options": [
+"Salient pole type alternator",
+"Cylindrical rotor type alternator",
+"Pelton wheel",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-82",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which among the following pairs are not matched ?",
+"options": [
+"Hydro electric Power Plant – Alternator",
+"Wind Power Plant – Induction motor",
+"Solar Power Plant – PV Cell",
+"Thermal Power Plant – Alternator"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-87",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Pick the odd one out.",
+"options": [
+"Surge tank",
+"Economiser",
+"Penstock",
+"dam"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-90",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "mention the main component of Biogas.",
+"options": [
+"Ethane",
+"methane",
+"Butane",
+"Carbon dioxide"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-94",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one among the following phenomena does not take place in high voltage AC transmission ?",
+"options": [
+"Ferranti effect",
+"Skin effect",
+"Corona",
+"None of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-97",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Pick the odd one out.",
+"options": [
+"lighting arrester",
+"Ground wires",
+"Earthing screen",
+"Guard wires"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-98",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one among the following factors does not determine the selection of size of conductor for overhead transmission ?",
+"options": [
+"KVA rating of transformer used",
+"length of transmission line",
+"Power factor",
+"Power to be carried by the line"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-113-2023-99",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In India, the frequency of the secondary distribution voltage can vary from",
+"options": [
+"49.5 Hz to 50.5 Hz",
+"49 Hz to 51 Hz",
+"48.5 Hz to 51.5 Hz",
+"49.5 Hz to 51.5 Hz"
+],
+"answer": 2,
+"explanation": ""
+}
+]

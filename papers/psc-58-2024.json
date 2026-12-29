@@ -1,0 +1,1217 @@
+[
+{
+"id": "psc-58-2024-7",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is not a use of a full wave rectifier?",
+"options": [
+"Suitable for signal modulation in electric welding",
+"Suitable to use when a small voltage is required to be rectified",
+"Suitable for using along with transformers",
+"Suitable for detecting the amplitude of modulated radio signals"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-9",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Electronic circuit that operates on one or more input signals to produce a standard output is known as :",
+"options": [
+"Series circuit",
+"Parallel circuit",
+"Logic signals",
+"Logic gates"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-10",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "How many AND and OR gates are required to realize Y=AB+AC+BC+BD?",
+"options": [
+"4, 4",
+"4, 1",
+"4, 3",
+"3, 4"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-12",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which method is used to represent negative integer numbers?",
+"options": [
+"1’s compliment",
+"2’s compliment",
+"Sign and Magnitude",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-13",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "How many characters are contained in the ASCII code?",
+"options": [
+"64",
+"25",
+"128",
+"256"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-15",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "How many gates does a Very Large-Scale Integration (VLSI) circuit have?",
+"options": [
+"100 to 1000 gates",
+"1000 to 10000 gates",
+"10000 to 100000 gates",
+"10000 gates"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-17",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "An invertor gate can be developed using :",
+"options": [
+"Two diodes",
+"A resistor and capacitor",
+"A transistor",
+"An inductor and capacitor"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-19",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which device among the following acts as a rectifier?",
+"options": [
+"Resistor",
+"Capacitor",
+"Inductor",
+"Diodes"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-20",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "CMOS refers to :",
+"options": [
+"Continuous Metal Oxide Semi-conductor",
+"Complementary Metal Oxide Semi-conductor",
+"Centred Metal Oxide Semi-conductor",
+"Concrete Metal Oxide Semi-conductor"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-21",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A full adder logic circuit will have :",
+"options": [
+"2 inputs and 1 output",
+"3 inputs and 3 outputs",
+"3 inputs and 2 outputs",
+"2 inputs and 2 outputs"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-22",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "2’s compliment representation of the signed binary number is given as 101100 which indicates :",
+"options": [
+"Positive number",
+"Negative number",
+"Number not suitable for subtraction",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-23",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which among the following is not a digital test instrument?",
+"options": [
+"Current tracer",
+"Logic pulser",
+"Logic clip",
+"Flipflops"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-25",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "When is the output of two input AND gates high?",
+"options": [
+"Only if both the inputs are high",
+"Only if both the inputs are low",
+"If at least one input is high",
+"At least one of the inputs is low"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-26",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following connectors are previously used to connect Keyboard and Mouse to a PC compatible computer?",
+"options": [
+"RS 232 connectors",
+"RJ 11 connector",
+"PS/2 connectors",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-27",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "How much is one terabyte equal to?",
+"options": [
+"1024 Megabytes",
+"1024 Bytes",
+"1024 Kilobytes",
+"1024 Gigabytes"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-28",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The main directory of a disk is called :",
+"options": [
+"Folder",
+"Root",
+"Network",
+"Sub"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-29",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In linux the shortcut key to launch Terminal is :",
+"options": [
+"Alt + T",
+"Alt + R",
+"Ctrl + Alt + T",
+"Ctrl + Alt + C"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-30",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The term SSD in Computer storage stands for :",
+"options": [
+"Secondary Storage Drive",
+"Solid State Drive",
+"Solution State Drive",
+"Secondary State Drive"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-31",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements are true about input devices in a computer?\n(i) Accept the data and instructions from outside world.\n(ii) Convert the inputed data to a form that the computer can understand.\n(iii) Receive the informations from the processing unit and display the results.",
+"options": [
+"(i) only",
+"(ii) only",
+"Only (i) and (ii)",
+"Only (i) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-33",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The data connections to the CPU, RAM or PCIe are made through the ___________ component of motherboard.",
+"options": [
+"Southbridge",
+"Northbridge",
+"IDE controller",
+"Front panel connectors"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-34",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "RJ-45 port is used to connect ___________ to a motherboard.",
+"options": [
+"Keyboard and Mouse",
+"Headphones and Speakers",
+"Network Cables",
+"Printer"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-35",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is the fastest cache compared to others?",
+"options": [
+"L1 Cache",
+"L2 Cache",
+"L3 Cache",
+"Flash Cache"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-36",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is not a motherboard form factor?",
+"options": [
+"Micro ATX",
+"NLX",
+"LPX",
+"VNX"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-37",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the maximum number of partitions allowed in a MBR (Master Boot Record) based disk partition table?",
+"options": [
+"3",
+"4",
+"5",
+"6"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-39",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The symbol that represents root directory in linux is ___________.",
+"options": [
+"\\",
+"/",
+"~",
+"!"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-40",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following command is used to add a new user to the linux system?",
+"options": [
+"linuxconf",
+"useradd",
+"adduser",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-41",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the core of linux operating system?",
+"options": [
+"Terminal",
+"Root",
+"Kernel",
+"Shell"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-42",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is the register that contains the address of the next instruction to be executed?",
+"options": [
+"Instruction Register",
+"Program Counter",
+"Memory Address Register",
+"Memory Buffer Register"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-43",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following device is used to read The cheque number written at the bottom of bank cheque?",
+"options": [
+"OCR",
+"Barcode reader",
+"OMR",
+"MICR"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-44",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is the printer used in ATM counters to print the receipts?",
+"options": [
+"Line Printer",
+"Dot matrix printer",
+"Thermal printer",
+"Laser printer"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-45",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Consider the following statements comparing static RAM with dynamic RAM :\n(1) In static RAM typical cell requires more number of transistors than the dynamic RAM.\n(2) Power consumption per bit of static RAM is less than that of dynamic RAM.\n(3) Dynamic RAM is less expensive than the static RAM. Which of the above statements are correct?",
+"options": [
+"(1), (2) and (3)",
+"(1) and (2) only",
+"(1) and (3) only",
+"(2) and (3) only"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-46",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Name a device operating in network layer?",
+"options": [
+"Router",
+"Bridge",
+"Repeater",
+"Switch"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-48",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Telnet stands for",
+"options": [
+"Transmission Network",
+"Terminal Network",
+"Time Network",
+"Transfer Network"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-49",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Communication using Walkie-talkie is an example of",
+"options": [
+"Simplex",
+"Full duplex",
+"Half duplex",
+"Duplex"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-50",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which topology has a dedicated point to point link only to a central hub?",
+"options": [
+"Star",
+"Ring",
+"Bus",
+"Mesh"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-51",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the full form of WiFi?",
+"options": [
+"Wired Fidelity",
+"Wireless For Internet",
+"Wired Federation",
+"Wireless Fidelity"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-52",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Name the protocol for Email Facility :",
+"options": [
+"DHCP",
+"SNMP",
+"SMTP",
+"FTP"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-53",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In classful addressing ___________ address is reserved for future use.",
+"options": [
+"Class C",
+"Class A",
+"Class E",
+"Class B"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-54",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which protocol is used for remote login?",
+"options": [
+"Telnet",
+"TCP",
+"HTTP",
+"FTP"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-55",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "UTP stands for",
+"options": [
+"Unshielded Transmission Pair",
+"Unshielded Twisted Pair",
+"Unshielded Transport Pair",
+"United Twisted Pair"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-56",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which command used to check connectivity between two nodes?",
+"options": [
+"Ping",
+"Ipconfig",
+"Whois",
+"arp"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-57",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "255.0.0.0 is the default mask for which class of networks?",
+"options": [
+"Class C",
+"Class A",
+"Class D",
+"Class B"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-58",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "HTTP stand for :",
+"options": [
+"Hyper Text Transfer Protocol",
+"Hyper Test Transfer Protocol",
+"Hyper Text Transit Protocol",
+"Hyper Text Transmission Protocol"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-59",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Default mask for class B Network :",
+"options": [
+"255.0.0.0",
+"255.255.255.0",
+"255.255.255.255",
+"255.255.0.0"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-60",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following cable is used to connect similar devices?",
+"options": [
+"Cross Over",
+"Straight Through",
+"Roll Over",
+"loopback"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-61",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which one of the following is class A address?",
+"options": [
+"16.22.120.34",
+"255.0.20.1",
+"165.100.189.10",
+"180.255.0.0"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-62",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In RJ-45 RJ stands for :",
+"options": [
+"Registered Jack",
+"Radio Jack",
+"Receiver Jack",
+"Receiver Junction"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-63",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "IPv4 addresses uniquely identifies devices connected to the internet. Ipv4 is ___________ bit address.",
+"options": [
+"128",
+"32",
+"64",
+"16"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-64",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In Dotted Decimal notation IPv4 each byte or octet value ranges from :",
+"options": [
+"0-255",
+"0-1021",
+"0-511",
+"0-2047"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-65",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Name the command used to display domain name for given IP address and vice-versa :",
+"options": [
+"ifconfig",
+"host",
+"ping",
+"arp"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-66",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which tag is used to follow the exact format of text which is written in HTML source document?",
+"options": [
+"<p>",
+"<text>",
+"<b>",
+"<pre>"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-67",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is the correct syntax of <iframe> tag?",
+"options": [
+"<iframe href=“https://www.keralapsc.gov.in\"title=\"KPSC\"></iframe>",
+"<iframe link=“https://www.keralapsc.gov.in\"title=\"KPSC\"></iframe>",
+"<iframe src=“https://www.keralapsc.gov.in\"title=\"KPSC\"></iframe>",
+"<iframe path=“https://www.keralapsc.gov.in\"title=\"KPSC\"></iframe>"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-68",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is used to create a web page which contains e-mail linking?",
+"options": [
+"<a href=“info@keralatourism.org”>",
+"<a href=mailto:“info@keralatourism.org”>",
+"<mail href=“info@keralatourism.org”>",
+"<email href=“info@keralatourism.org”>"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-69",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is used to indicate to the browser about the direction in which the text in HTML should flow from right to left?",
+"options": [
+"direction=“rtl”",
+"dir=“rtol”",
+"dir=“rtl”",
+"direction=“rtol”"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-71",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In HTML, if we set the background colour as #FFFFFF, what will be the colour?",
+"options": [
+"White",
+"Black",
+"Red",
+"Green"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-73",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which tag is used to group related controls within a form?",
+"options": [
+"<GROUP>",
+"<LEGEND>",
+"<CONTROL>",
+"<FIELDSET>"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-74",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which attribute is used with <A> tag to display the linked page in a specified frame?",
+"options": [
+"target",
+"destination",
+"frame",
+"link"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-75",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following defines a file-select field and a “Browse” button for file uploading?",
+"options": [
+"<file src=“browse”>",
+"<input type=“browse”>",
+"<input type=“file”>",
+"<input type=“select”>"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-76",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is a correct way to assign a value to an array element in VB Script?",
+"options": [
+"arr(0) = “Hello”",
+"arr[0] = “Hello”",
+"arr.set(0, “Hello”)",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-77",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which function in VB Script is used to replace a specified part of a string with a specific string a specified number of times?",
+"options": [
+"StrComp()",
+"InStr()",
+"str_replace()",
+"Replace()"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-78",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What will be the value of ‘p’ in the following VBScript code? Const p=100; p=p+50;",
+"options": [
+"150",
+"Execution Error",
+"100",
+"50"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-79",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which is the use of & operator in VBScript?\n(i) Concatenate two strings\n(ii) Concatenate two numbers\n(iii) Logical AND operation\n(iv) Logical OR operation",
+"options": [
+"Only (i)",
+"Both (i) & (ii)",
+"Only (iii)",
+"Only (iv)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-80",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What will be the output of following Javascript code? <script> function calc(x,y) { if (x ==0) return y; return calc(x – 1, x + y);\n} window.alert(calc(5,4)); </script>",
+"options": [
+"16",
+"18",
+"19",
+"14"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-81",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What will be the output of following Javascript code? <script> function fun(n){ if (n ==0) return; document.write(n%2); fun(parseInt(n/2));\n} fun(4); </script>",
+"options": [
+"001",
+"100",
+"101",
+"000"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-82",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which is correct order of precedence of operators (*,==, &&, %, =, +) in Javascript?",
+"options": [
+"&&, *, %, +, ==, =",
+"*, %, +, ==, &&, =",
+"*, +, ==, %, &&, =",
+"&&, *, +, ==, %, ="
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-83",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In Javascript, what will be the value returned by expression ‘Computer’ < ‘book’?",
+"options": [
+"0",
+"True",
+"False",
+"Invalid expression"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-84",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following returns Live NodeList containing all elements with the specific name attribute?",
+"options": [
+"getElementByName()",
+"getElementsByName()",
+"getElementsById()",
+"getElementByID()"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-85",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following returns a collection of all <img> elements in a document?",
+"options": [
+"document.img",
+"document.src",
+"document.images",
+"document.getImages"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-86",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which method is used to manipulate the HTML DOM and add a new element?",
+"options": [
+"document.addNewElement()",
+"document.addElement()",
+"document.newElement()",
+"document.createElement()"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-87",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In PHP, which function is used to convert a string to uppercase?",
+"options": [
+"strtoupper()",
+"struppercase()",
+"toUpperCase()",
+"Ucase()"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-88",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What are the predefined variables used to retrieve information from form to PHP?",
+"options": [
+"$__GET & $__POST",
+"$GET & $POST",
+"$_GET & $_POST",
+"GET & POST"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-89",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What will be the output of the following PHP code? <?php for ($i = 1; $i <= 5; $i+=2) { if ($i ==3) { continue; } echo $i*2. ” “; } ?>",
+"options": [
+"2 4 6 8 10",
+"2 10",
+"2 6 10",
+"1 10"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-90",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Choose the correct Statement about PHP :\n(i) PHP is an acronym for “Hypertext Prepocessor”\n(ii) PHP is a widely-used, open source scripting language\n(iii) PHP scripts are executed on the server\n(iv) PHP is free to download and use",
+"options": [
+"(i), (ii) & (iii)",
+"(i), (ii) & (iv)",
+"(i), (iii) & (iv)",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-91",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which component in the laser printer is responsible for drawing the document onto the drum?",
+"options": [
+"Electric charges",
+"Toner particles",
+"Nozzles",
+"Magnets"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-92",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In laser printers what is the purpose of combining heat and pressure during the printing process?",
+"options": [
+"To make paper steady",
+"To prevent the ink from smudging on the paper",
+"To ensure proper adhesion of the ink onto the paper",
+"To create a glossy finish on the printed document"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-93",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the composition of toner stored in the toner cartridge?",
+"options": [
+"Black carbon substance mixed with charcoal and aluminium oxide",
+"Black carbon substance mixed with polyester resins and iron oxide particles",
+"Black carbon substance mixed with color pigments and silica particles",
+"Black carbon substance mixed with aluminium oxide and silica particles"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-94",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which part of the laser printer is responsible for controlling the movement of paper through the printing process?",
+"options": [
+"Paper tray",
+"Paper roller",
+"Paper transport assembly",
+"Paper carrier"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-95",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements is TRUE about laser printing?",
+"options": [
+"It uses high-voltage electricity to heat up the toner powder.",
+"It uses high-voltage electricity to create an electrostatic image on a drum.",
+"High voltage electricity is only needed for powering the laser beam unit.",
+"Laser printers do not require any high voltage electricity."
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-97",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the primary advantage of using a multifunction printer in a home or small office environment?",
+"options": [
+"Lower cost compared to individual devices",
+"Higher printing speed",
+"Better print quality",
+"Larger paper handling capacity"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-98",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Compared to separate single-function devices, multifunction printers generally offer :",
+"options": [
+"Highly printing speeds",
+"Lower overall cost per print",
+"Saving space",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2024-99",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is not a typical feature of a multifunction printer?",
+"options": [
+"Automatic document feeder for scanning multiple pages at once",
+"Flux printing",
+"Wireless connectivity for printing from mobile devices",
+"Convenient for networked environment"
+],
+"answer": 1,
+"explanation": ""
+}
+]

@@ -1,0 +1,1352 @@
+[
+{
+"id": "psc-41-2026-2",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "The following statements are related to provisions in partnership Act and Companies Act as to formation and functioning of Partnership Business. Which of the following are incorrect in respect of partnership business?\nI. Rule 10 of companies (incorporation) Rules 2014 specifies that maximum number of persons that can be admitted to partnership as member is limited to 50.\nII. Minor can be admitted to partnership, but loss of minor to be borne by other major partners in Profit Sharing Ratio.\nIII. Section 4 of Indian partnership Act 1932 insist upon sharing of losses.\nIV. A formal or written agreement is needed to create a partnership.",
+"options": [
+"Only I & III",
+"Only III & IV",
+"Only I, III & IV",
+"II & IV only"
+],
+"answer": 1,
+"explanation": "III is wrong: Section 4 speaks of sharing profits and does not insist on sharing losses. IV is wrong: a partnership agreement can also be oral."
+},
+{
+"id": "psc-41-2026-3",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "On admission of new partner, after revaluation of assets and liabilities, the balance in Profit or Loss in the Revaluation Account (Profit & loss adjustment account) is transferred to capital account of partners. Which among the following describe best the accounting treatment as to transfer of balance in Revaluation Account?",
+"options": [
+"Capital Accounts of all partners in New Profit Sharing Ratio",
+"Capital Accounts of Old Partners in Sacrificing Ratio",
+"Capital Accounts of Old Partners in Old Profit-Sharing Ratio",
+"Capital Accounts of Old partners in New Profit Sharing Ratio"
+],
+"answer": 2,
+"explanation": "The gain or loss arose before the new partner joined, so it belongs only to the old partners in their old ratio."
+},
+{
+"id": "psc-41-2026-4",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "From the following information books of Accounts of XYZ Bros, calculate gross profit to be trasnferred to profit and loss account?\nStock (1.1.2024) | Rs. 1,00,000\nNet sales | Rs. 4,70,000\nPurchases | Rs. 2,70,000\nReturns Outwards | Rs. 10,000\nReturns Inwards | Rs. 15,000\nTrade Expenses | Rs. 5,000\nFree samples (goods) | Rs. 2,000\nStock (31.12.2024) | Rs. 1,20,000",
+"options": [
+"Gross Profit Rs. 2,32,000",
+"Gross Profit Rs. 2,35,000",
+"Gross Profit Rs. 2,37,000",
+"Gross Profit Rs. 2,27,000"
+],
+"answer": 0,
+"explanation": "Net sales are already after returns. Cost of goods sold = 1,00,000 + (2,70,000 − 10,000 − 2,000) − 1,20,000 = 2,38,000. Gross profit = 4,70,000 − 2,38,000 = 2,32,000."
+},
+{
+"id": "psc-41-2026-7",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Quantitative Aptitude",
+"question": "X, Y and Z are partners in a business, sharing profits and losses in the ratio of 2:2:1. Mr. Z retires by selling his share to the business for a sum of Rs. 600 which is paid by X and Y, Rs. 480 and 120 respectively. Find out new Profit-sharing ratio of X and Y.",
+"options": [
+"2:3",
+"4:1",
+"14:11",
+"None of the above"
+],
+"answer": 2,
+"explanation": "Z's 1/5 is bought in the ratio 480 : 120 = 4 : 1. X = 2/5 + 4/25 = 14/25 and Y = 2/5 + 1/25 = 11/25, so 14 : 11."
+},
+{
+"id": "psc-41-2026-8",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "You are given with facts related to Maximum Possible Loss method of distribution of cash during the dissolution of partnership. Which of the following is (are) incorrect?\nI. This method assumes that at every stage of realisation of assets, remaining unrealized assets are worthless\nII. At every stage, loss can be ascertained, and the loss is distributed among the partners in profit sharing ratio\nIII. Maximum possible loss is ascertained after payment to creditors (External liabilities) and partner loans (if any) comparing total capital owned to the partners and cash available after settling liabilities and loans\nIV. If a partner’s share of loss exceeds their capital balance, they are considered insolvent and their deficiency is allocated to all the partners.",
+"options": [
+"I only",
+"II Only",
+"III Only",
+"IV Only"
+],
+"answer": 3,
+"explanation": "IV is wrong: the insolvent partner's deficiency is shared only by the other, solvent partners, not by all the partners."
+},
+{
+"id": "psc-41-2026-9",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "While preparing financial statements of Joint stock companies, it shall disclose notes to accounts. Out of the following combination of classification of Assets or Liabilities, which one combination include an item being not part of Note to Accounts of financial\nstatements of joint stock company? Classification of assets/liabilities as notes to accounts",
+"options": [
+"Short Term Borrowings – Long Term Loans and Advances – Inventories – Trade Receivables",
+"Current Investments – Short Term Provisions – Other Long-term Liabilities – Short Term Borrowings",
+"Capital Reserves – Long Term Borrowings – Tangible Assets – Other Non-Current assets",
+"Short Term Loans and Advance – Contingent Liabilities and Commitments – Current Investments"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-41-2026-10",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "You are required to calculate the cost price of unsold stock in the consignment accounts. Goods consigned 100 Units @ 30 per unit Expenses incurred by consignor Rs. 100 Expenses Incurred by consignee Unloading charges Rs. 100 Carriage inwards Rs. 50 Selling expenses Rs. 35 Office expenses Rs. 25 Goods sold by consignee 80 units. The unsold stock can be sold at Rs.35 per unit.",
+"options": [
+"Rs. 660",
+"Rs. 650",
+"Rs. 620",
+"Rs. 610"
+],
+"answer": 1,
+"explanation": "Cost of 100 units = 3000 + 100 + 100 + 50 = 3250. For 20 unsold units = 650. Selling and office expenses are not included. The sale value 700 is higher, so cost is used."
+},
+{
+"id": "psc-41-2026-11",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Quantitative Aptitude",
+"question": "X Ltd. has issued 10,000 irredeemable debentures of Rs.100 each carrying an interest rate of 14%, at a discount of 5%. The cost of issue is 2%, and the applicable tax rate is 50%. What is the cost of’ debt before tax?",
+"options": [
+"15.05%",
+"12.25%",
+"10%",
+"7.52%"
+],
+"answer": 0,
+"explanation": "Net amount received per debenture = 100 − 5 − 2 = 93. Cost before tax = 14 ÷ 93 × 100 = 15.05%."
+},
+{
+"id": "psc-41-2026-12",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Quantitative Aptitude",
+"question": "XY Ltd. has issued 20,000 fully paid equity shares with a face value of Rs. 100 each. The current market price of each share is Rs. 160, and the company has declared a dividend of Rs. 8 per share. What is the cost of equity capital?",
+"options": [
+"8%",
+"7%",
+"10%",
+"5%"
+],
+"answer": 3,
+"explanation": "With no growth given, cost of equity = Dividend ÷ Market price = 8 ÷ 160 × 100 = 5%. (8% would be on face value.)"
+},
+{
+"id": "psc-41-2026-13",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Quantitative Aptitude",
+"question": "ABC Company reports sales of Rs. 25,00,000, with variable costs of Rs. 15,00,000 and fixed costs of Rs. 5,00,000. The company also has debt amounting to Rs. 12,50,000, carrying an interest rate of 8%. What is the value of the combined leverage?",
+"options": [
+"1.5",
+"2.5",
+"3",
+"4.5"
+],
+"answer": 1,
+"explanation": "Contribution = 10,00,000. EBIT = 5,00,000. Interest = 1,00,000, so EBT = 4,00,000. Combined leverage = 10,00,000 ÷ 4,00,000 = 2.5."
+},
+{
+"id": "psc-41-2026-14",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Quantitative Aptitude",
+"question": "A Ltd. earns Rs. 10 per share. The company has a capitalization rate of 20% and earns a return on investment of 25%. Using Walter’s Model, calculate the price per share.",
+"options": [
+"Rs. 62.50",
+"Rs. 34.25",
+"Rs. 27.00",
+"Rs. 85.00"
+],
+"answer": 0,
+"explanation": "P = [D + (r/k)(E − D)] ÷ k. No dividend is given, so D = 0: (0.25/0.20 × 10) ÷ 0.20 = 12.5 ÷ 0.20 = Rs. 62.50."
+},
+{
+"id": "psc-41-2026-15",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which of the following is not an assumption underlying the Modigliani-Miller (MM) capital structure theory?",
+"options": [
+"The entire earnings are paid out as dividends and there are no corporate taxes",
+"All firms are classified into homogeneous risk categories",
+"Investors share homogeneous expectations",
+"Capital markets are imperfect"
+],
+"answer": 3,
+"explanation": "MM theory assumes perfect capital markets: no transaction costs, free information and free buying and selling of securities."
+},
+{
+"id": "psc-41-2026-16",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Quantitative Aptitude",
+"question": "Determine the Economic Order Quantity (EOQ) using the following data: • Annual consumption of raw materials : 10,000 kg • Cost of placing one order : Rs. 25 • Cost per kg of raw material : Rs. 2 • Storage cost: 4% of the average inventory value",
+"options": [
+"4,000 kg",
+"2,000 kg",
+"2,500 kg",
+"7,500 kg"
+],
+"answer": 2,
+"explanation": "Storage cost per kg = 4% of 2 = 0.08. EOQ = √(2 × 10,000 × 25 ÷ 0.08) = √62,50,000 = 2,500 kg."
+},
+{
+"id": "psc-41-2026-17",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which inventory management technique categorizes items based on their annual consumption value?",
+"options": [
+"LIFO",
+"FIFO",
+"ABC analysis",
+"JIT"
+],
+"answer": 2,
+"explanation": "ABC analysis puts the few high-value items in group A for close control and the many low-value items in group C. LIFO and FIFO are methods of valuing stock."
+},
+{
+"id": "psc-41-2026-18",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which of the following is considered a dividend irrelevance theory?",
+"options": [
+"Walter Model",
+"Gordon Model",
+"M.M. Hypothesis",
+"Lintner’s Model"
+],
+"answer": 2,
+"explanation": "Modigliani and Miller argued that in a perfect market a firm's value depends on its earnings and investments, not on dividends. Walter and Gordon models say dividends do affect value."
+},
+{
+"id": "psc-41-2026-19",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "In the Miller-Orr Model of cash management :",
+"options": [
+"The lower limit, upper limit and return point of cash balances are established",
+"Only the upper limit and return point are set",
+"Only the lower limit and return point are set",
+"None of these parameters are determined"
+],
+"answer": 0,
+"explanation": "The Miller-Orr model lets cash move freely between an upper and a lower limit. When a limit is touched, the balance is brought back to the return point, so all three must be set."
+},
+{
+"id": "psc-41-2026-20",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Financial leverage refers to :",
+"options": [
+"Utilization of fixed operating costs in production",
+"Use of debt to finance the firm’s capital structure",
+"Reliance on retained earnings for funding",
+"Dependence on short-term borrowings for operations"
+],
+"answer": 1,
+"explanation": "Financial leverage comes from fixed-interest funds such as debt, which magnify the return to shareholders. Using fixed operating costs is operating leverage."
+},
+{
+"id": "psc-41-2026-21",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which of the following best describes the main purpose of cost accounting?",
+"options": [
+"To report financial performance to shareholders",
+"To determine selling prices based on market conditions",
+"To calculate income tax liability",
+"To ascertain the cost of production and assist in cost control"
+],
+"answer": 3,
+"explanation": "Cost accounting records and analyses costs to find the cost per unit and control it. Reporting performance to shareholders is the job of financial accounting."
+},
+{
+"id": "psc-41-2026-22",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "From the following, identify the one that is not a method of pricing material issues.",
+"options": [
+"EOQ",
+"LIFO",
+"FIFO",
+"Weighted Average Cost"
+],
+"answer": 0,
+"explanation": "EOQ (Economic Order Quantity) tells how much to order so that ordering and carrying costs are lowest. LIFO, FIFO and weighted average are methods of pricing issues."
+},
+{
+"id": "psc-41-2026-23",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Match the following wage systems with their features :\nWage systems | Features\n(i) Time Rate System | (a) Bonus increases as time saved increases\n(ii) Piece Rate System | (b) Fixed rate per hour worked\n(iii) Halsey Plan | (c) Bonus based on proportion of time saved\n(iv) Rowan Plan | (d) Payment based on units produced",
+"options": [
+"(i) – b, (ii) – d, (iii) – a, (iv) – c",
+"(i) – a, (ii) – c, (iii) – d, (iv) – b",
+"(i) – b, (ii) – c, (iii) – d, (iv) – a",
+"(i) – d, (ii) – b, (iii) – a, (iv) – c"
+],
+"answer": 0,
+"explanation": "Time rate: fixed rate per hour; piece rate: pay per unit; Halsey: bonus is a fixed share (usually 50%) of time saved, so it rises with time saved; Rowan: bonus based on the proportion of time saved to time allowed."
+},
+{
+"id": "psc-41-2026-24",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Consider the following statements regarding overhead absorption and choose the correct\nstatement.",
+"options": [
+"Under-absorption of overheads occurs when absorbed overheads are more than the actual overheads.",
+"Over-absorption of overheads occurs when actual overheads are less than absorbed overheads.",
+"Labour Hour Rate is suitable when production is capital-intensive.",
+"Machine Hour Rate is suitable when production is labour-intensive."
+],
+"answer": 1,
+"explanation": "Over-absorption means the overhead charged to production is more than the actual overhead. Option A describes the reverse, and C and D are interchanged: labour hour rate suits labour-intensive work, machine hour rate suits machine-intensive work."
+},
+{
+"id": "psc-41-2026-25",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "From the following statements, identify the correct statement/s about Marginal Costing :\nI. Fixed costs are treated as product costs.\nII. Total cost is considered for decision making.\nIII. Contribution is considered for decision making.",
+"options": [
+"Only I and II",
+"Only II and III",
+"Only III",
+"All of the Above"
+],
+"answer": 2,
+"explanation": "Marginal costing treats fixed cost as a period cost, not a product cost, and decisions are based on contribution (sales − variable cost). So I and II are wrong."
+},
+{
+"id": "psc-41-2026-26",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "A company has a fixed cost of Rs. 1,00,000, variable cost per unit Rs. 20 and selling price per unit Rs. 40. What is the breakeven point in units?",
+"options": [
+"4,000",
+"2,500",
+"6,000",
+"5,000"
+],
+"answer": 3,
+"explanation": "Contribution per unit = 40 − 20 = Rs. 20. Break-even point = fixed cost ÷ contribution = 1,00,000 ÷ 20 = 5,000 units."
+},
+{
+"id": "psc-41-2026-27",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which of the following are causes of material usage variance?\n(i) Poor quality of materials\n(ii) Inefficient use of materials\n(iii) Incorrect standard set\n(iv) Delayed payment to suppliers",
+"options": [
+"Only (i), (ii) and (iii)",
+"Only (i), (iii) and (iv)",
+"Only (i) and (iv)",
+"All of the above"
+],
+"answer": 0,
+"explanation": "Usage variance arises when the quantity used differs from the standard quantity, due to poor material, waste or a wrong standard. Late payment to suppliers does not change the quantity used."
+},
+{
+"id": "psc-41-2026-28",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which of the following is not true as regards a Bin Card?",
+"options": [
+"It is a record of stores kept in the storehouse",
+"Contains only the quantity of materials",
+"Prepared by the Cost Accounting Department",
+"Prepared for each item of material separately"
+],
+"answer": 2,
+"explanation": "A bin card is kept by the storekeeper in the stores and shows quantity only. The Cost Accounting Department keeps the stores ledger, which shows both quantity and value."
+},
+{
+"id": "psc-41-2026-29",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Consider the following statements :\n(i) Normal loss is debited to the costing profit and loss account.\n(ii) Idle time is always controllable\n(iii) Fixed costs remain unchanged in total within the relevant range\n(iv) Marginal cost includes both variable and fixed costs Which of the statement/s are correct?",
+"options": [
+"Only (i) and (ii)",
+"Only (iii)",
+"Only (ii) and (iv)",
+"Only (iii) and (iv)"
+],
+"answer": 1,
+"explanation": "Total fixed cost stays the same within the relevant range. Normal loss is absorbed by good units, idle time may be uncontrollable (e.g. power failure), and marginal cost covers only variable costs."
+},
+{
+"id": "psc-41-2026-30",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Quantitative Aptitude",
+"question": "You are given the following data :\nSales | Rs. 1,00,000\nP/V Ratio | 25%\nFixed Expenses | Rs. 15,000 How much will be the profit?",
+"options": [
+"Rs. 6,000",
+"Rs. 15,000",
+"Rs. 10,000",
+"Rs. 5,000"
+],
+"answer": 2,
+"explanation": "Contribution = 25% of 1,00,000 = Rs. 25,000. Profit = contribution − fixed expenses = 25,000 − 15,000 = Rs. 10,000."
+},
+{
+"id": "psc-41-2026-31",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "In which style of leadership, the leaders does not believe in the use of power unless it is absolutely essential?",
+"options": [
+"Democratic style",
+"Autocratic style",
+"Laissez faire style",
+"Authoritarian style"
+],
+"answer": 2,
+"explanation": "A laissez-faire (free-rein) leader leaves decisions to the group and hardly uses authority. An autocratic leader keeps all power with himself."
+},
+{
+"id": "psc-41-2026-32",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "A company is in need of a detailed plan for its new project ‘construction of a shopping Mall’ what type of plan is it?",
+"options": [
+"policy",
+"programme",
+"schedule",
+"none of these"
+],
+"answer": 1,
+"explanation": "A programme is a detailed plan for a particular project, covering its steps, resources and time. A policy is only a general guide for decisions, and a schedule only fixes timings."
+},
+{
+"id": "psc-41-2026-33",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "The type of organizational structure which promotes flexibility and initiative:",
+"options": [
+"Divisional structure",
+"Functional structure",
+"Administrative structure",
+"All of the above"
+],
+"answer": 0,
+"explanation": "In a divisional structure each product or region division works as a semi-independent unit, so its manager can take decisions quickly. A functional structure tends to be more rigid."
+},
+{
+"id": "psc-41-2026-34",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "The test which is conducted to measure existing skills of an individual:",
+"options": [
+"Aptitude test",
+"Pre-test",
+"Skill-test",
+"Trade test"
+],
+"answer": 3,
+"explanation": "A trade test checks the skill and knowledge a candidate already has in a trade, such as typing. An aptitude test measures the capacity to learn new skills."
+},
+{
+"id": "psc-41-2026-35",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "One among the following is not a feature of directing :",
+"options": [
+"It initiates action",
+"It is a one time activity",
+"It takes place at every level of management",
+"It is a continuous process"
+],
+"answer": 1,
+"explanation": "Directing is a continuous process: managers guide, motivate and supervise as long as the organisation works. So calling it a one-time activity is wrong."
+},
+{
+"id": "psc-41-2026-36",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "The need for coordination arises due to :",
+"options": [
+"Division of work",
+"Unity of command",
+"Centralisation",
+"Less number of employees"
+],
+"answer": 0,
+"explanation": "When work is divided among many people and departments, their efforts must be brought together towards one goal. This is why coordination is needed."
+},
+{
+"id": "psc-41-2026-37",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "An example of non verbal communication :",
+"options": [
+"Email",
+"Facial expression",
+"Phone call",
+"Video conferencing"
+],
+"answer": 1,
+"explanation": "Non-verbal communication passes a message without words, through facial expression, gestures or posture. Email uses written words, while phone calls use spoken words."
+},
+{
+"id": "psc-41-2026-38",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "The classical school of management thought emphasises :",
+"options": [
+"Human relations and motivation",
+"Informal organisation",
+"Behavioural psychology",
+"Scientific analysis of work"
+],
+"answer": 3,
+"explanation": "The classical school includes Taylor's scientific management, which studied work scientifically to raise efficiency. Human relations and informal groups were stressed later, after Elton Mayo's Hawthorne studies."
+},
+{
+"id": "psc-41-2026-39",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "According to Herzberg, which of the following is a hygiene factor?",
+"options": [
+"Achievement",
+"Recognition",
+"Working conditions",
+"Personal growth"
+],
+"answer": 2,
+"explanation": "In Herzberg's two-factor theory, hygiene factors such as working conditions, salary and company policy only prevent dissatisfaction. Achievement, recognition and growth are motivators."
+},
+{
+"id": "psc-41-2026-40",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which among the following best describes the essence of management?",
+"options": [
+"Planning for profits",
+"Organising capital",
+"Achieving coordination among resources",
+"Recruiting employees"
+],
+"answer": 2,
+"explanation": "Coordination runs through all management functions, bringing people, money and materials together for a common goal. So it is called the essence of management."
+},
+{
+"id": "psc-41-2026-41",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "The percentage change in the quantity demanded of tea to the percentage change in the price of coffee is termed as :",
+"options": [
+"Price elasticity of demand",
+"Income elasticity of demand",
+"Cross elasticity of demand",
+"Advertisement elasticity of demand"
+],
+"answer": 2,
+"explanation": "Cross elasticity measures how demand for one good responds to the price of another related good. Tea and coffee are substitutes, so the value is positive."
+},
+{
+"id": "psc-41-2026-42",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "The demand for Giffen goods will increase with :",
+"options": [
+"Decrease in price",
+"Increase in price",
+"Increase in the price of substitute goods",
+"None of the above"
+],
+"answer": 1,
+"explanation": "Giffen goods are inferior goods that are an exception to the law of demand: when their price rises, poor consumers buy more of them, as they can no longer afford costlier foods."
+},
+{
+"id": "psc-41-2026-43",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Short-run production function is explained by:",
+"options": [
+"Law of demand",
+"Law of returns to scale",
+"Elasticity of demand",
+"Law of variable proportion"
+],
+"answer": 3,
+"explanation": "In the short run at least one input is fixed, so output changes by varying one input, as the law of variable proportions explains. Returns to scale belongs to the long run."
+},
+{
+"id": "psc-41-2026-44",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "The term ‘Isoquant’ in production theory refers to :",
+"options": [
+"A curve that shows the minimum cost of producing a given level of output",
+"A curve that shows the maximum output that can be produced with a given level of input",
+"A curve that shows the relationship between input prices and output",
+"A curve which represents the different combinations of inputs producing a particular quantity of output"
+],
+"answer": 3,
+"explanation": "'Iso' means equal and 'quant' means quantity. Every point on an isoquant gives the same output with a different combination of inputs, such as labour and capital."
+},
+{
+"id": "psc-41-2026-46",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "If demand increases without any corresponding increase in supply, then:",
+"options": [
+"There will be increase in equilibrium price",
+"There will be decrease in equilibrium price",
+"No change in equilibrium price",
+"None of the above"
+],
+"answer": 0,
+"explanation": "When demand rises and supply stays the same, there is a shortage at the old price. Buyers compete and push the equilibrium price up."
+},
+{
+"id": "psc-41-2026-47",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Variables that change after real output changes are called :",
+"options": [
+"Leading indicators",
+"Lagging indicators",
+"Co-incident indicators",
+"None of the above"
+],
+"answer": 1,
+"explanation": "Lagging indicators, such as the unemployment rate, change only after the economy has changed. Leading indicators change before it, and coincident indicators change along with it."
+},
+{
+"id": "psc-41-2026-48",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which of the following policies might a government implement to counteract a recession?",
+"options": [
+"Increase taxes",
+"Decrease taxes",
+"Increase interest rates",
+"Decrease interest rates"
+],
+"answer": 1,
+"explanation": "Cutting taxes leaves people with more money to spend, which raises demand; this is the government's fiscal policy. Lowering interest rates also helps, but that is the central bank's monetary policy."
+},
+{
+"id": "psc-41-2026-49",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Returns to scale refers to the relationship between:",
+"options": [
+"Input prices and output prices",
+"The scale of input usage and the resulting level of output",
+"The scale of output and the cost of production",
+"Variable inputs and fixed inputs"
+],
+"answer": 1,
+"explanation": "Returns to scale shows how output changes when all inputs are increased in the same proportion. It is a long-run idea, as no input is fixed."
+},
+{
+"id": "psc-41-2026-50",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "‘Monetary Policy’ is :",
+"options": [
+"Government measures to influence the economy through spending and taxation",
+"The central bank’s actions to control the money supply and interest rates",
+"The strategies used by firms to increase market share",
+"None of the above"
+],
+"answer": 1,
+"explanation": "Monetary policy is run by the central bank (RBI in India) using tools like the repo rate and CRR. Government taxation and spending is fiscal policy."
+},
+{
+"id": "psc-41-2026-51",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "‘A company can sue and be sued’ means :",
+"options": [
+"The company and its owners are considered the same for all legal purpose",
+"The company’s liabilities are always the personal responsibility of its owners",
+"A Company has Perpetual succession",
+"A Company has separate legal entity"
+],
+"answer": 3,
+"explanation": "A company is a legal person separate from its members, so it can file cases and be sued in its own name. Perpetual succession means it continues even if members die or leave."
+},
+{
+"id": "psc-41-2026-52",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Who is the primary monitoring authority of Companies Act in India?",
+"options": [
+"Institute of Chartered Accounts of India",
+"Ministry of Corporate Affairs",
+"Reserve Bank of India",
+"Institute of Company Secretaries of India"
+],
+"answer": 1,
+"explanation": "The Ministry of Corporate Affairs administers the Companies Act, 2013, through offices such as the Registrar of Companies. ICAI and ICSI are professional bodies."
+},
+{
+"id": "psc-41-2026-53",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which of the following is not a feature of One Person Company (OPC)?",
+"options": [
+"The owner’s liability is unlimited",
+"It can be formed either as a company limited by shares or a company limited by guarantee; or an unlimited liability company.",
+"A nominee must be appointed to succeed the Owner",
+"It should have minimum one director"
+],
+"answer": 0,
+"explanation": "An OPC normally gives its single member limited liability, which is its main advantage over a sole proprietorship. It needs a nominee and at least one director."
+},
+{
+"id": "psc-41-2026-54",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "DIN in Company Law stands for :",
+"options": [
+"Designated Identification Number",
+"Director Investor Number",
+"Designated Investor Number",
+"Director Identification Number"
+],
+"answer": 3,
+"explanation": "DIN is the unique Director Identification Number that a person must have to be appointed as a company director in India."
+},
+{
+"id": "psc-41-2026-55",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "In a general meeting of ABC Ltd, a matter has to be passed by special resolution. Out of 50 members present, 10 hesitate to vote, 10 vote against resolution and 30 in favour of the resolution. As the Chairman of the meeting what you to do?",
+"options": [
+"Can pass the special resolution",
+"Can’t pass the special resolution",
+"Postpone the matter to the next meeting",
+"None of the above"
+],
+"answer": 0,
+"explanation": "For a special resolution, votes in favour must be at least three times the votes against; those who abstain are not counted. Here 30 = 3 × 10, so it is passed."
+},
+{
+"id": "psc-41-2026-56",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which of the following statements relating to the disclosure of the financial statements of listed Companies is correct?",
+"options": [
+"Financial statements will be available to the shareholders on request.",
+"Financial statements should be kept confidential.",
+"Financial statements are only required to be submitted at the time of liquidation.",
+"Financial statements must be filed with the Registrar of Companies and made available on the company’s website."
+],
+"answer": 3,
+"explanation": "Companies must file financial statements with the Registrar, and listed companies must also place them on their website. This keeps shareholders and the public informed."
+},
+{
+"id": "psc-41-2026-57",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which of the following statements are correct in case of winding up of Company by National Company Law Tribunal?\n(i) Company became insolvent and not able to pay off its debts.\n(ii) The company has acted against the interests of sovereignty and integrity of India.\n(iii) An application has been made by the ROC or any other person authorised by the central government by a notification under the 2013 Act.\n(iv) The affairs of the company have been conducted in a fraudulent manner.",
+"options": [
+"(i),(ii) & (iii)",
+"(ii),(iii) & (iv)",
+"(i),(ii),(iii) & (iv)",
+"(i),(iii) & (iv)"
+],
+"answer": 1,
+"explanation": "Section 271 of the Companies Act, 2013 covers acts against sovereignty and fraudulent conduct on an application by the Registrar or an authorised person. Inability to pay debts was moved to the Insolvency and Bankruptcy Code, 2016."
+},
+{
+"id": "psc-41-2026-59",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "According to the Companies Act, 2013, what is the minimum number of directors required to form an Audit Committee in a listed company?",
+"options": [
+"2 Directors",
+"3 Directors",
+"4 Directors",
+"5 Directors"
+],
+"answer": 1,
+"explanation": "Section 177 of the Companies Act, 2013 requires an Audit Committee of at least three directors, with independent directors forming a majority."
+},
+{
+"id": "psc-41-2026-60",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Under Companies Act 2013, dormant Company means :",
+"options": [
+"A company that is currently active but has a pending litigation.",
+"A company registered under the Act, for a future project and has no significant accounting transaction.",
+"A Company registered under the Act which has no active members.",
+"None of the above."
+],
+"answer": 1,
+"explanation": "Section 455 of the Companies Act, 2013 lets a company formed for a future project or to hold an asset, with no significant accounting transaction, apply for dormant status."
+},
+{
+"id": "psc-41-2026-61",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Identify the major Function of Primary Market :",
+"options": [
+"Provide market for existing share holders",
+"Ensure liquidity for investors",
+"None of these",
+"Helps the companies to raise capital"
+],
+"answer": 3,
+"explanation": "In the primary market companies sell new securities directly to investors and receive the money as capital. Trading of existing shares and liquidity are functions of the secondary market."
+},
+{
+"id": "psc-41-2026-62",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Type of investors NOT permitted to invest in Indian Capital Market :",
+"options": [
+"Foreign Portfolio Investors (FPI’s)",
+"Minors through Guardian",
+"Person of Indian Origin (PIO)",
+"None of these"
+],
+"answer": 3,
+"explanation": "Foreign portfolio investors, minors acting through a guardian and Persons of Indian Origin can all invest, subject to the rules. So none of the listed groups is barred."
+},
+{
+"id": "psc-41-2026-63",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which of the following is NOT a method of floatation of Capital?",
+"options": [
+"Public Issue through Prospectus",
+"Private Placements",
+"Acquisition of shares of other companies",
+"Follow on public offer"
+],
+"answer": 2,
+"explanation": "Floatation means raising new capital by issuing securities. Buying shares of another company spends money and is an investment or takeover, not a way to raise capital."
+},
+{
+"id": "psc-41-2026-64",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "The regulatory authority while listing of Securities in Indian Stock Market :",
+"options": [
+"Stock Exchanges",
+"SEBI",
+"RBI",
+"Ministry of Corporate Affairs"
+],
+"answer": 1,
+"explanation": "SEBI regulates the securities market and frames the listing rules that companies and stock exchanges must follow. The exchange only admits the security for trading under these rules."
+},
+{
+"id": "psc-41-2026-65",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "What is Price Band in book building process?",
+"options": [
+"Minimum and maximum price of the issue",
+"The price range within which investor can bid",
+"The price range within which shares will be listed in the Stock Exchanges",
+"The average price of the issue"
+],
+"answer": 1,
+"explanation": "In book building the company gives a floor price and a cap price, and investors bid within this range. The final issue price is fixed from the bids received."
+},
+{
+"id": "psc-41-2026-67",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which of the following is NOT a Capital Market Instrument?",
+"options": [
+"Equity Shares",
+"ETF",
+"Repurchase Agreement",
+"Derivatives"
+],
+"answer": 2,
+"explanation": "A repurchase agreement (repo) is a very short-term borrowing against securities, so it belongs to the money market. Shares, ETFs and derivatives belong to the capital market."
+},
+{
+"id": "psc-41-2026-68",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which of the following statement rightly explain FPO?",
+"options": [
+"Issue of shares to the public for the first time",
+"An existing company issuing shares to the public",
+"A listed company issuing shares to the public for the first time",
+"A listed company issuing shares to the existing or new investors after IPO."
+],
+"answer": 3,
+"explanation": "FPO means Follow-on Public Offer: a company already listed after its IPO issues more shares to the public. The first public issue is the IPO."
+},
+{
+"id": "psc-41-2026-69",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which of the following is NOT true in relation to IPO?",
+"options": [
+"A private company after issuing IPO becomes a Public Company",
+"A Government company cannot go for IPO",
+"It dilutes the existing shareholder’s rights",
+"After IPO company will be listed in atleast one Stock Exchange"
+],
+"answer": 1,
+"explanation": "Government companies can go for an IPO; LIC (2022) and Coal India (2010) did so. The other statements are normal results of an IPO."
+},
+{
+"id": "psc-41-2026-71",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which of the following statements is/are correct Income Tax in India?\n(i) The amount of income tax is calculated on total income.\n(ii) The amount of income tax is calculated on gross total income\n(iii) Income tax is progressive in nature\n(iv) Income tax is regressive in nature",
+"options": [
+"All are correct",
+"Only (i) & (iii)",
+"Only (ii) & (iv)",
+"Only (i) & (ii)"
+],
+"answer": 1,
+"explanation": "Tax is charged on total income, which is gross total income minus deductions. It is progressive because the rate rises as income rises."
+},
+{
+"id": "psc-41-2026-72",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Identify the previous year in the following case. An assessee was appointed on 1st July 2024 as lecturer in a college on probation. He was confirmed on 30th June 2025 :",
+"options": [
+"The previous year shall be from 1st April 2024 to 31st March 2025.",
+"The previous year shall be from 1st April 2025 to 30th June 2025",
+"The previous year shall be from 1st July 2024 to 31st March 2025",
+"No previous year applicable to the case."
+],
+"answer": 2,
+"explanation": "For a new source of income, the previous year starts on the day the income begins and ends on the next 31 March. So it runs from 1 July 2024 to 31 March 2025; confirmation does not matter."
+},
+{
+"id": "psc-41-2026-73",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which of the following income is/are assessed to tax in the same year in which the income is earned?\n(i) Income of a person leaving India\n(ii) Transfer of property to avoid tax\n(iii) Income from agriculture business\n(iv) Income of a non- resident from shipping business",
+"options": [
+"All are correct",
+"All except (ii) are correct",
+"Only (i) & (iii) are correct",
+"All except (iii) are correct"
+],
+"answer": 3,
+"explanation": "Income is normally taxed in the next (assessment) year, but persons leaving India, transfers to avoid tax and non-residents' shipping income are taxed in the same year. Agricultural income is not one of these exceptions."
+},
+{
+"id": "psc-41-2026-74",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which of the following is/are basic conditions for an individual is said to be a resident in any previous year?\n(i) He has been in India in the previous year for a period of 60 days.\n(ii) He has been in India in the previous year for a period of 90 days\n(iii) He has been in India in the previous year for a period of 182 days or more\n(iv) He has been in India for atleast 365 days during the four years preceding the previous year and is in India for atleast 60 days during the previous year",
+"options": [
+"Only (iii) & (iv)",
+"Only (i) & (iii)",
+"Only (iii)",
+"Only (i) & (ii)"
+],
+"answer": 0,
+"explanation": "An individual is resident if he stays 182 days or more in the previous year, or 60 days in that year plus 365 days in the four preceding years. Satisfying either one is enough."
+},
+{
+"id": "psc-41-2026-75",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Compute residential status in the following case. Mr. Mohan. an Indian citizen, serving in a company in New York comes to India every year for five months.",
+"options": [
+"Ordinarily resident",
+"Not ordinarily resident",
+"Non- resident",
+"Cannot be determined"
+],
+"answer": 2,
+"explanation": "Five months is about 150 days, less than 182. For an Indian citizen working abroad who comes on a visit, the 60-day condition is replaced by 182 days, so he is a non-resident."
+},
+{
+"id": "psc-41-2026-76",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which of the following income is/are totally exempted from computation of Income Tax?\n(i) Share of income of a partner in the firm computed by dividing taxable profit of the firm in the profit - sharing ratio\n(ii) Any sum received by an individual as a member of – HUF out of the income of the family.\n(iii) Income received by a non - resident by way of royalty on lease of an aircraft.\n(iv) Amount received under a life insurance policy which is issued on or before 31st March 2003",
+"options": [
+"All are exempted",
+"Only (i), (ii) & (iv)",
+"Only (i), (iii) & (iv)",
+"None are exempted"
+],
+"answer": 1,
+"explanation": "A partner's share of firm profit, a member's receipt from HUF income and such life insurance proceeds are exempt under Section 10. Royalty earned by a non-resident is generally taxable."
+},
+{
+"id": "psc-41-2026-77",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which of the following statements is/are correct to the computation of taxable income under the salaries of an individual?\n(i) Section 13 of the Income Tax Act 1961 specifies income which are taxable under this head\n(ii) Salary received by a partner from the partnership firm is chargeable under this head\n(iii) Dearness allowance and over time allowances are fully taxable under this head\n(iv) Value of the residential accommodation provided at site shall not be included in the salary income of the employee",
+"options": [
+"Only (i) & (iii)",
+"Only (ii), (iii) & (iv)",
+"Only (iii) & (iv)",
+"Only (i), (ii) & (iv)"
+],
+"answer": 2,
+"explanation": "Salary is covered by Sections 15 to 17, not 13. A partner's salary from the firm is taxed as business income because there is no employer-employee relation, so (i) and (ii) are wrong."
+},
+{
+"id": "psc-41-2026-78",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Quantitative Aptitude",
+"question": "What will be the annual value of house property in the following case? Expected rent Rs. 90,000 House let out @ Rs. 10,000 per month House tax paid by the owner Rs. 9,000(10% of municipal value) House remain vacant for 4 months",
+"options": [
+"Rs. 81,000",
+"Rs. 71,000",
+"Rs. 80,000",
+"Rs. 99,000"
+],
+"answer": 1,
+"explanation": "Rent for the 8 let-out months = 8 × 10,000 = Rs. 80,000; it is below expected rent only because of vacancy, so it is taken. 80,000 − 9,000 municipal tax = Rs. 71,000."
+},
+{
+"id": "psc-41-2026-79",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which of the following statements is / are correct to the Goods and Services Tax?\n(i) The Centre and the States simultaneously levying tax on a common base\n(ii) Alcoholic liquor for human consumption is outside the realm of GST\n(iii) GST came in to force on 1st July 2017\n(iv) The exchange of currency from one form to another form is not considered as service under GST system",
+"options": [
+"Only (ii), (iii) & (iv)",
+"Only (i), (ii) & (iv)",
+"Only (iii) & (iv)",
+"Only (i), (ii) & (iii)"
+],
+"answer": 3,
+"explanation": "Statement (iv) is wrong: money itself is outside GST, but converting currency for a separate charge is treated as a service. The other three statements are correct."
+},
+{
+"id": "psc-41-2026-81",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which are the elements of consumer’s black box for response to marketing stimuli are concerned?\n(i) Buyer’s characteristics influence.\n(ii) Buyer’s decision-making process.\n(iii) Buyer’s environmental influence.\n(iv) None of the above",
+"options": [
+"(i) only",
+"(i) & (ii) only",
+"(ii) & (iii) only",
+"(iv) only"
+],
+"answer": 1,
+"explanation": "In the black box model, marketing stimuli enter the buyer's mind and responses come out. Inside the box are the buyer's characteristics and the buyer's decision process; the environment is an outside stimulus."
+},
+{
+"id": "psc-41-2026-82",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Integrating ethnic themes and cross-cultural perspectives within a brand’s main stream marketing, appealing to consumer similarities across sub cultural segments rather than differences is known as :\n(i) Brand Positioning\n(ii) Total Market strategy\n(iii) Target marketing.\n(iv) Market segmentation",
+"options": [
+"(ii) only",
+"(i) only",
+"(iv) only",
+"(iii) only"
+],
+"answer": 0,
+"explanation": "Total market strategy puts cross-cultural themes into the main marketing itself and appeals to what groups have in common. Segmentation does the opposite, dividing buyers by their differences."
+},
+{
+"id": "psc-41-2026-83",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which of the following statement is/are correct for Complex buying behaviour?\n(i) Consumer buying behaviour in situations characterised by high consumer involvement in a purchase and significant perceived differences among brands.\n(ii) Consumer buying behaviour in situations characterised by high consumer involvement but few perceived differences among brands.\n(iii) Consumer buying behaviour in situations characterised by low consumer involvement but few significant perceived brand differences.\n(iv) Consumer buying behaviour in situations characterised by low consumer involvement but no perceived brand differences.",
+"options": [
+"(ii) only",
+"(i) only",
+"(iv) only",
+"(iii) only"
+],
+"answer": 1,
+"explanation": "Complex buying behaviour needs high involvement and big brand differences, as in buying a car. High involvement with few differences is dissonance-reducing behaviour."
+},
+{
+"id": "psc-41-2026-84",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "The stage of consumer buying decision making process in which consumer takes further action after purchase, based on their satisfaction or dissatisfaction is known as :\n(i) Alternative Evaluation\n(ii) Information search.\n(iii) Post Purchase behaviour.\n(iv) Purchase decision.",
+"options": [
+"(i) & (ii) only",
+"(iii) only",
+"(iii) & (iv) only",
+"(iv) only"
+],
+"answer": 1,
+"explanation": "After buying, the consumer compares the product with expectations. Satisfaction leads to repeat purchase, and dissatisfaction to complaints or returns; this last stage is post-purchase behaviour."
+},
+{
+"id": "psc-41-2026-85",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Among the following what are the Key aspects of Product of Positioning?\n(i) Differentiation\n(ii) Target Audience\n(iii) Value proposition\n(iv) Consistent Messaging.",
+"options": [
+"(i) & (ii) only",
+"(ii) & (iii) only",
+"(iii) & (iv) only",
+"all the above"
+],
+"answer": 3,
+"explanation": "Positioning fixes a clear place for the product in the customer's mind. It needs a chosen audience, a point of difference, a clear value and the same message everywhere."
+},
+{
+"id": "psc-41-2026-87",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "A consumer product that the consumer in the process of selecting and purchasing usually compares on such attributes as suitability, quality, price and style is known as:\n(i) Convenience Product\n(ii) Shopping Products\n(iii) Speciality Products\n(iv) Unsought Product",
+"options": [
+"(iii) only",
+"(ii) & (iii) only",
+"(ii) only",
+"(iv) only"
+],
+"answer": 2,
+"explanation": "Shopping products, like furniture and clothing, are bought after comparing quality, price and style. Convenience products are bought often with little effort, and speciality products are sought for a particular brand."
+},
+{
+"id": "psc-41-2026-88",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which of the following statements is/are correct for Product portfolio?\n(i) Group of Products that are closely related and sold to the same customer group.\n(ii) The set of all Product lines and items that a particular seller offers for sale.\n(iii) The total count of individual items within those product lines.\n(iv) All of the above.",
+"options": [
+"(iii) only",
+"(ii) only",
+"(iv) only",
+"(i) & (ii) only"
+],
+"answer": 1,
+"explanation": "Product portfolio (product mix) is the full set of product lines and items a seller offers. A group of closely related products is a product line, and the number of items is the length."
+},
+{
+"id": "psc-41-2026-89",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "A review of the sales, cost and profit projections for a new product to find out whether these factors satisfy the company’s objectives is known as :\n(i) Concept Testing.\n(ii) Marketing Strategy development.\n(iii) Business analysis.\n(iv) Idea screening.",
+"options": [
+"(i) & (ii) only",
+"(ii) & (iii) only",
+"(iii) only",
+"(iv) only"
+],
+"answer": 2,
+"explanation": "Business analysis studies expected sales, costs and profit of a new product. Concept testing checks customer reaction to the idea, and screening drops poor ideas early."
+},
+{
+"id": "psc-41-2026-90",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "A temporary period of unusually high sales driven by consumer enthusiasm and immediate product or brand popularity is known as :\n(i) Fashion\n(ii) Fad\n(iii) Style\n(iv) Growth",
+"options": [
+"(ii) only",
+"(i) only",
+"(iii) only",
+"(iv) only"
+],
+"answer": 0,
+"explanation": "A fad rises quickly because of excitement and also dies quickly. A fashion is a currently accepted style that grows and declines more slowly."
+},
+{
+"id": "psc-41-2026-91",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which of the following statements are correct about internal check?\n(i) It is a form of division of labour among employees of the firm.\n(ii) Ensuring that the accounting system produces reliable information is one of its objectives.\n(iii) It is a critical appraisal of how to function various operations of an organisation.\n(iv) It should adhere the idea of giving each employee a fair amount of work so that they can act independently.",
+"options": [
+"(i), (ii) and (iii)",
+"(i), (ii) and (iv)",
+"(i) (iii) and (iv)",
+"All the above"
+],
+"answer": 1,
+"explanation": "Internal check divides work so that one employee's work is automatically checked by another. A critical appraisal of the organisation's operations, statement (iii), is internal audit."
+},
+{
+"id": "psc-41-2026-92",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which of the following statements is/are not correct about internal audit?\n(i) It is carried out continuously by the paid employees of an organisation.\n(ii) It is an analysis of daily transactions in which one person’s work is evaluated independently by another.\n(iii) One of its objects is to improve the performance of the organisation.\n(iv) It covers the verification of accounting matters only.",
+"options": [
+"Only (i) and (iv)",
+"Only (ii) and (iii)",
+"Only (iv)",
+"Only (ii) and (iv)"
+],
+"answer": 3,
+"explanation": "Statement (ii) describes internal check, not internal audit. Statement (iv) is wrong because internal audit also reviews operations and controls, not only accounting matters."
+},
+{
+"id": "psc-41-2026-93",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which of the following statements are true about audit programme?\n(i) It outlines the procedure that must be followed for the verification of each item in the financial statements.\n(ii) It acts as a manual for arranging and distributing the work and checking against the possibility of omissions.\n(iii) It outlines the approximate amount of time needed to finish each audit task.\n(iv) It helps the auditor to know about the status of work done by his/her assistants.",
+"options": [
+"Only (i) and (ii)",
+"(i), (ii) and (iii)",
+"(i), (iii) and (iv)",
+"All the statements"
+],
+"answer": 3,
+"explanation": "An audit programme is a written plan listing the audit procedures, who does them and the time needed. As it is ticked off, it also shows progress and prevents omissions."
+},
+{
+"id": "psc-41-2026-94",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which of the following statements are true regarding audit control?\n(i) It makes the final review easier prior to the signing of the audit report.\n(ii) It is carried out to ensure that the audit plan is followed throughout the actual audit.\n(iii) It simplifies the allocation of audit work among varied audit clerks with varied grades.\n(iv) It aims to update the audit programme based on fresh insights provided by audit assistants.",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"Only (ii) and (iv)",
+"Only (ii) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-41-2026-95",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which among the following statements are correct regarding audit note book?\n(i) It is a written record of the queries asked and answers provided.\n(ii) The Chief auditor is incharge of maintaining audit note book.\n(iii) It records the mistakes and errors found in the books of accounts maintained by the client.\n(iv) It displays the dates of commencement and completion of the audit.",
+"options": [
+"(i), (ii) and (iii)",
+"(i), (ii) and (iv)",
+"(i), (iii) and (iv)",
+"All the statements"
+],
+"answer": 2,
+"explanation": "Statement (ii) is wrong: the audit note book is maintained by the audit clerks or staff during their work, not by the chief auditor. It records queries, errors found and dates."
+},
+{
+"id": "psc-41-2026-96",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which among the following statements are correct regarding vouching?\n(i) It refers to the comparison of entries in the books of accounts with supporting documentation.\n(ii) It is the process that allows transactions to be verified for accuracy and authenticity.\n(iii) It indicates the inspection of documentary evidences by an auditor to substantiate a transaction.\n(iv) It helps to ensure that no entries have been omitted in the books of accounts.",
+"options": [
+"All the statements",
+"(i), (ii) and (iii)",
+"(i), (ii) and (iv)",
+"Only (i) and (ii)"
+],
+"answer": 0,
+"explanation": "Vouching means checking book entries against documents such as bills and receipts to confirm they are genuine, accurate and complete. All four statements describe this work."
+},
+{
+"id": "psc-41-2026-97",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which among the following statements is/are wrong regarding the objects of internal check?\n(i) To quickly identify a mistake or fraud.\n(ii) To avoid misappropriation of goods or cash.\n(iii) To help in finalising audit report without much delay.\n(iv) To exercise moral pressure over the staff members.",
+"options": [
+"(ii) and (iii)",
+"(ii), (iii) and (iv)",
+"Only (iii)",
+"Only (iv)"
+],
+"answer": 2,
+"explanation": "Internal check aims to prevent and quickly detect errors and fraud and to keep moral pressure on staff. Finalising the audit report is the auditor's task, not an object of internal check."
+},
+{
+"id": "psc-41-2026-98",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which among the following statements is/are wrong?\n(i) While an audit encompasses not only an assessment of a company’s financial\nstatements but also an enquiry into other pertinent issued related to the purpose for which it is conducted, an investigation merely entails a review of company’s financial statements.\n(ii) An investigation last for several years, but an audit is related to six months or a year.\n(iii) In case of joint stock companies, audit is mandatory as per law while investigation is not a statutory obligation.",
+"options": [
+"(i)",
+"(ii)",
+"(iii)",
+"All the statements"
+],
+"answer": 0,
+"explanation": "Statement (i) has reversed the two. An audit mainly examines the financial statements, while an investigation goes beyond them into matters related to its special purpose."
+},
+{
+"id": "psc-41-2026-99",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which among the following statements is/are true regarding the purpose/s served by audit working papers?\n(i) To help the auditor in identifying the operational weaknesses of the internal check system.\n(ii) To assist the auditor in forming an opinion regarding the audit clerks efficiency.\n(iii) Audit clerks receive training on how to summarise their own work through the preparation of audit working papers\n(iv) Audit working papers serve as a guide to the auditor for audits of the same client in the subsequent years.",
+"options": [
+"(i), (ii) and (iv)",
+"(ii), (iii) and (iv)",
+"(iii) only",
+"All the statements"
+],
+"answer": 3,
+"explanation": "Working papers record the audit work done and the evidence collected. They reveal weak controls, show the quality of the clerks' work, train them and guide the next year's audit."
+}
+]

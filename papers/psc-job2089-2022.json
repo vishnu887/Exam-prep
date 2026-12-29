@@ -1,0 +1,1277 @@
+[
+{
+"id": "psc-job2089-2022-7",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A left hand helix is to be cut if an operator standing in front of the machine facing the spindle of machine :",
+"options": [
+"The table swiveled in a clockwise direction and spindle must be revolved in opposite direction to that of the gear on the lead screw",
+"The table swiveled in anti-clockwise direction and spindle must be revolved in opposite direction to that of gear on lead screw",
+"Table must be swiveled in clock wise direction and spindle and lead screw in same direction to that of gear on lead screw",
+"Table swiveled in anti-clockwise direction and spindle and lead screw in same direction to that of gear on lead screw"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-9",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Grade of grinding wheel of Hard bond refers range from :",
+"options": [
+"A to H",
+"I to P",
+"Q to Z",
+"H to Q"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-11",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Templates are used for :",
+"options": [
+"Checking and marking profiles",
+"Checking only",
+"Measuring and checking",
+"Measuring only"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-12",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In surface grinding machine, the crossfeed movement is obtained by moving of :",
+"options": [
+"Crosswise movement of spindle head",
+"Crosswise movement of saddle",
+"Crosswise movement of wheel head",
+"Longitudinal movement of table or wheel head"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-13",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "For cutting involute rack teeth the cutter number used for required module is :",
+"options": [
+"Cutter No: 8",
+"Cutter No: 5",
+"Cutter No: 2",
+"Cutter No: 1"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-14",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Screw thread micrometer is used to measure :",
+"options": [
+"Major or Outside Diameter",
+"Minor Diameter",
+"Effective Diameter",
+"Core Diameter"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-15",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In which type of slotting machine is provided horizontal movement in addition to vertical movement :",
+"options": [
+"Precision tool slotter",
+"Die slotting machine",
+"Locomotive frame slotter",
+"Travelling head type"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-16",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Gears are used to connect shafts which are at an angle but not intersecting:",
+"options": [
+"Hypoid gear",
+"Mitre Gear",
+"Bevel gear",
+"Helical gear"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-19",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Principle behind the step up transformer is :",
+"options": [
+"Self induction",
+"Dynamic induction",
+"Mutual Induction",
+"Eddy current"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-20",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The code used to cancel cutter radius compensation :",
+"options": [
+"G39",
+"G40",
+"G41",
+"G42"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-21",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The mechanism provided on rotary movement of table of slotting machine is :",
+"options": [
+"Hypoid gear",
+"Rack and pinion",
+"Mitre gear drive",
+"Worm and worm wheel"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-22",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Control system in which no feedback is available :",
+"options": [
+"Open loop",
+"Closed loop",
+"Short loop",
+"Auto loop"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-23",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Mechanical switching device which breaks the current under abnormal condition like short circuit :",
+"options": [
+"Relay",
+"MCB",
+"LVDT",
+"Fuse"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-24",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "For machining thin work piece which milling method is preferable :",
+"options": [
+"Up milling",
+"Conventional milling",
+"Straddle milling",
+"Down milling"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-25",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The projecting part of cam which impart reciprocating motion to follower :",
+"options": [
+"Lobe",
+"Lead",
+"Prime circle",
+"Base circle"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-26",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In angular indexing one rotation of index crank rotates the spindle :",
+"options": [
+"360 minute",
+"360°",
+"40 minute",
+"540 minute"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-27",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which type of drill jig is used for drilling thin or soft job :",
+"options": [
+"Post jig",
+"Sandwich jig",
+"Box jig",
+"Channel jig"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-28",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Expanded form of MDI :",
+"options": [
+"Manual Data Input",
+"Machine data input",
+"Main Data Input",
+"Milling data input"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-29",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Material used for sintered carbide cutters :",
+"options": [
+"Tungsten carbide",
+"Cobalt",
+"Titanium carbide",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-30",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Letter which denotes Resinoid bond :",
+"options": [
+"R",
+"E",
+"B",
+"S"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-31",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which device is used for feedback in CNC control system?",
+"options": [
+"Control unit",
+"Drive motor",
+"Decoder",
+"Encoder"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-33",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Working depth of two mating gear, if ha = addendum height and hf = dedendum height:",
+"options": [
+"2ha",
+"2hf",
+"ha + hf",
+"2.125 hf"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-34",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Ability of metal to withstand shock or impact :",
+"options": [
+"Tensile",
+"Toughness",
+"Rupture",
+"Malleability"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-35",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In Universal milling machine the table can be swiveled in :",
+"options": [
+"15° both direction",
+"30° both direction",
+"45° both direction",
+"60° both direction"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-36",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Lower Critical Temperature (LCT) and Upper Critical Temperature (UCT) of eutectoid steel is :",
+"options": [
+"LCT 723°C UCT 723°C",
+"LCT 723°C UCT 800°C",
+"LCT 700°C UCT 900°C",
+"LCT 950°C UCT 980°C"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-37",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "M code for program stop :",
+"options": [
+"M02",
+"M01",
+"M00",
+"M30"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-39",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which code is used for absolute programming?",
+"options": [
+"G90",
+"G91",
+"G92",
+"G40"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-40",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In electrical installation the fuse are always connected to :",
+"options": [
+"Neutral wire",
+"Earth wire",
+"Live wire",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-41",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Wheel speed or surface speed of grinding wheel is expressed as :",
+"options": [
+"m/sec",
+"mm/sec",
+"G92",
+"G40"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-43",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The slotting tool does not have :",
+"options": [
+"Side rake",
+"Top rake",
+"Front clearance",
+"Relief angle"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-44",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Effect of loading of grinding wheel :",
+"options": [
+"Burning of ground surface",
+"Wheel breakage",
+"More heat generation",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-45",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Block number in a part program is represented by :",
+"options": [
+"B word",
+"N word",
+"L word",
+"G word"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-47",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The letter which indicates the inductance :",
+"options": [
+"L",
+"I",
+"K",
+"R"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-48",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Longitudinal movement of slotting machine means :",
+"options": [
+"Table is fed parallel to column",
+"Table is fed perpendicular to column",
+"Saddle is fed parallel to column",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-49",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Meaning of grit in grinding wheel :",
+"options": [
+"Grade",
+"Structure",
+"Bond",
+"Grain size"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-50",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Driving mechanism used for transmission of motion at constant velocity ratio without creep and slippage :",
+"options": [
+"Belt drive",
+"Chain drive",
+"Rope drive",
+"Pulley and belt drive"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-51",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "G70P_Q_F_; here P denotes",
+"options": [
+"Program number",
+"Pause block number",
+"Part number",
+"Starting block number"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-52",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Meaning of G00 in CNC part program :",
+"options": [
+"Linear interpolation",
+"Rapid traverse",
+"Dwell",
+"Circular interpolation"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-53",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Maximum permissible overall variation of form or position of feature :",
+"options": [
+"Dimensional tolerance",
+"Geometrical tolerance",
+"Bilateral Tolerance",
+"Fundamental deviation"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-54",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Preparatory codes are also called :",
+"options": [
+"M code",
+"N code",
+"P code",
+"G code"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-55",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Code for program reset and rewind :",
+"options": [
+"M00",
+"M02",
+"M05",
+"M30"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-56",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the expanded form of ABC in first aid?",
+"options": [
+"Airway, Blood and circulation",
+"Aspiration, Blood and Circulation",
+"Airway, Breathing and circulation",
+"Aspiration, Breathing and Circulation"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-57",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the standard colour used for identifying the Bin for the metal waste material?",
+"options": [
+"Red",
+"Blue",
+"Green",
+"Violet"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-58",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The ‘5S’ Concept of methodology for work place organization arises from which country:",
+"options": [
+"France",
+"America",
+"Germany",
+"Japan"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-59",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which safety practice refers, wear safety shoes or boots?",
+"options": [
+"Road safety",
+"General safety",
+"Machine safety",
+"Personnel safety"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-60",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which personnel protective equipment is used to maintain a good respiration?",
+"options": [
+"Safety glass",
+"Mask",
+"Gown",
+"Gloves"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-61",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the point angle of drill for drilling cast iron?",
+"options": [
+"120°",
+"140°",
+"150°",
+"118°"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-62",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Files are made from which material :",
+"options": [
+"High speed steel",
+"High carbon steel",
+"Cast iron",
+"Low alloy steel"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-63",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the included angle of punch used for 8 making light punch mark needed to position dividers and name the punch?",
+"options": [
+"60° Prick punch",
+"60° Dot punch",
+"30° Prick punch",
+"90° Centre punch"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-64",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is called the horizontal distance from a point on one thread form to the corresponding point on the adjacent thread measured parallel to the axis?",
+"options": [
+"Pitch of thread",
+"Crest of thread",
+"Root of thread",
+"Flank of thread"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-65",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the body material of Bench Vice?",
+"options": [
+"Mild steel",
+"Cast iron",
+"Wrought iron",
+"Hardened steel"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-66",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What type of work is done by Pedestal type Grinders?",
+"options": [
+"Light duty type",
+"Medium duty type",
+"Heavy duty type",
+"Extra heavy duty type"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-67",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The extreme permissible sizes between which the actual size is contained and between which the component is made is named as :",
+"options": [
+"Basic size",
+"Size",
+"Limit of size",
+"Actual size"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-68",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The difference between the maximum limit of size and minimum limit of size is named as :",
+"options": [
+"Allowance",
+"Interference",
+"Tolerance",
+"Clearance"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-69",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which material is used in the manufacture of anvil of the outside micrometer?",
+"options": [
+"High carbon steel",
+"Alloy steel",
+"Cast iron",
+"Low carbon steel"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-70",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the least count of Vernier caliper in which 9 main scale divisions are divided into 10 equal parts in vernier scale?",
+"options": [
+"0.2 mm",
+"0.1 mm",
+"0.02 mm",
+"0.01 mm"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-71",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The cutting speed recommended for drilling brass material in meters/minutes :",
+"options": [
+"70 to 100",
+"20 to 35",
+"35 to 50",
+"35 to 40"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-72",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What types of tap wrench is used in restricted places?",
+"options": [
+"Bar type tap wrench",
+"T-Handled tap wrench",
+"Solid type tap wrench",
+"Double ended tap wrench"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-73",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which portion of Hammer head is not hardened or left soft?",
+"options": [
+"Face",
+"Pein",
+"Cheek",
+"Head"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-74",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which drilling machine is capable of drilling holes upto 12.5 mm?",
+"options": [
+"Pillar drilling machine",
+"Sensitive drilling machine",
+"Column drilling machine",
+"Radial drilling machine"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-75",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The operation of beveling the end of drilled hole is called :",
+"options": [
+"Counter boring",
+"Spot facing",
+"Countersinking",
+"Step boring"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-76",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which mechanism in lathe machine is also called as reversing gear unit?",
+"options": [
+"Change gear unit",
+"Quick change gear box",
+"Tumbler gear unit",
+"Apron mechanism"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-77",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What type of taper is provided on the shank of lathe centre?",
+"options": [
+"Jarno Taper",
+"Morse taper",
+"Metric taper",
+"Brown and sharp taper"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-78",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the name of centre accommodated in main spindle sleeve?",
+"options": [
+"Dead centre",
+"Half centre",
+"Revolving centre",
+"Live Centre"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-79",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which part is assembled in compound rest other than compound slide?",
+"options": [
+"Swivel base",
+"Cross slide",
+"Saddle",
+"Apron"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-80",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which property of cutting tool is the amount of hardness possessed by a cutting tool at normal temperature?",
+"options": [
+"Ductility",
+"Red hardness",
+"Toughness",
+"Cold hardness"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-81",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which part of the lathe is locked while cutting taper by form tool method?",
+"options": [
+"Compound rest",
+"Carriage",
+"Tail stock",
+"Head stock"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-82",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which angle of cutting tool control the geometry of chip formation?",
+"options": [
+"Cutting edge angle",
+"Clearance angle",
+"Relief angle",
+"Rake angle"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-83",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which type of centre is used at the end of the job if no countersunk hole is permitted?",
+"options": [
+"Insert type centre",
+"Revolving centre",
+"Female centre",
+"Ball centre"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-84",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the name of chuck that hardened steel sleeve having slit cut partially?",
+"options": [
+"Combination chuck",
+"Collet chuck",
+"Magnetic chuck",
+"Hydraulic chuck"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-85",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which mandrel is used for machining similar parts where internal diameter varies slightly?",
+"options": [
+"Gang mandrel",
+"Stepped mandrel",
+"Taper shank mandrel",
+"Expansion stud mandrel"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-86",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What do you mean by ATC preparation of part programming axis convention of CNC Machine?",
+"options": [
+"Alternate tool centre",
+"Automatic tool changer",
+"Automatic tool checking",
+"Auxiliary tool checking"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-87",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the meaning of open loop and closed loop in CNC Machine?",
+"options": [
+"These both are programmable data",
+"These both are two type of control system",
+"These both are data collecting systems",
+"These both are data storage systems"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-88",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The representation of complex 3-D geometrics of the outer shell of the product is called :",
+"options": [
+"2-D Modeling",
+"Solid modeling",
+"3-D Modeling",
+"Surface modeling"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-89",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the purpose of turret head on CNC Lathe machine?",
+"options": [
+"It holds the work pieces",
+"It hold the cutting tools",
+"It support the lengthy work pieces",
+"It guide the work pieces while thread cutting"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-90",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which one of the following code is suitable for grooving operation?",
+"options": [
+"G17",
+"G18",
+"G21",
+"G75"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-91",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is “T” in ISO standard for specifying tool insert TNMG 12048?",
+"options": [
+"Diamond shaped",
+"Triangular shaped",
+"Square shaped",
+"Rectangular shaped"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-92",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the clearance angle for boring bar tool used in CNC Machine?",
+"options": [
+"5°",
+"7°",
+"8°",
+"9°"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-93",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which is the G-code suitable for thread cutting?",
+"options": [
+"G–30",
+"G–32",
+"G–34",
+"G–01"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-94",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The Control loop unit of M.C.U is always :",
+"options": [
+"A hardware unit",
+"A software unit",
+"A control unit",
+"A drive unit"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-95",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Point-to-point system used in CNC used for :",
+"options": [
+"Reaming",
+"Parting",
+"Grooving",
+"Facing"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-96",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which chart is used to record the skill of the operator in practice?",
+"options": [
+"Testing chart",
+"Leveling chart",
+"Geometric chart",
+"Performance chart"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-97",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which belong to total productive maintenance?",
+"options": [
+"Supply defective goods to customers",
+"Unscheduled maintenance",
+"Producing goods without increasing product quality",
+"Reduces maintenance cost"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-98",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which maintenance records mention the date of commissioning of machine?",
+"options": [
+"Inspection check list",
+"Equipment record",
+"Product manual",
+"Servicing manual"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2089-2022-99",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the use of dowel in assembly technique?",
+"options": [
+"Accurate positioning of two or more parts",
+"Securing components together",
+"Eliminate the need for drilling",
+"Increase the efficiency of fit"
+],
+"answer": 0,
+"explanation": ""
+}
+]

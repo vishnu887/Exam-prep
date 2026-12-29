@@ -1,0 +1,1067 @@
+[
+{
+"id": "psc-77-2026-1",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the unit of conductance ?",
+"options": [
+"mho",
+"Ohm",
+"Ohm-m",
+"Ohm/m"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-2",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which is the application of series circuit ?",
+"options": [
+"Shunt resistor in ammeter",
+"Voltmeter connection",
+"Electrical lamp in homes",
+"Fuse in a circuit"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-3",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What electrical quantities are related in Ohm’s law ?",
+"options": [
+"Current, resistance and power",
+"Current, voltage and resistivity",
+"Current, voltage and resistance",
+"Voltage, resistance and energy"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-6",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which is the diamagnetic substance ?",
+"options": [
+"Air",
+"Steel",
+"Water",
+"Platinum"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-8",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the S.I. unit of flux density ?",
+"options": [
+"Tesla",
+"Weber",
+"Weber/metre",
+"Ampere-turns"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-9",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the value of resistance in an open circuit ?",
+"options": [
+"Zero",
+"Low",
+"High",
+"Infinity"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-10",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which type of meter is used to test the polarity of battery ?",
+"options": [
+"moving iron ammeter",
+"moving coil voltmeter",
+"moving iron voltmeter",
+"dynamo meter type wattmeter"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-11",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the change in value of resistance of the conductor, if its cross section area is doubled ?",
+"options": [
+"No change",
+"decreases 2 times",
+"Increases 2 times",
+"decreases 4 times"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-12",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which electrical quantity is directly proportional to the eddy current ?",
+"options": [
+"Voltage",
+"Current",
+"Frequency",
+"Resistance"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-13",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which factor is determining the value of capacitance in capacitor ?",
+"options": [
+"Area of the plates",
+"Shape of the plates",
+"material of the plates",
+"Thickness of the plates"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-14",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the name of defect that bending of plates in secondary cells ?",
+"options": [
+"Buckling",
+"local action",
+"Partial short",
+"Hard sulphation"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-15",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the effect if one cell is connected with reverse polarity in a parallel combination circuit ?",
+"options": [
+"Voltage become zero",
+"Become open circuit",
+"Will get short circuited",
+"No effect will function normally"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-16",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which material is used to make core of power transformer ?",
+"options": [
+"Soft iron",
+"Rolled steel",
+"Copper alloy",
+"Cold rolled grain oriented"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-17",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which type of emf is induced in an ideal two winding transformer ?",
+"options": [
+"Self induced emf",
+"mutually induced emf",
+"Statically induced emf",
+"dynamically induced emf"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-18",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which method of magnetization is used to make commercial purpose permanent magnets ?",
+"options": [
+"Induction method",
+"Single touch method",
+"double touch method",
+"divided touch method"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-19",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What indicates the shape of a BH curve (Hysteresis loop) of material ?",
+"options": [
+"Reluctance of the material",
+"Field intensity of the substance",
+"magnetic properties of the material",
+"Pulling power of the magnetic material"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-20",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which defines the flux density is always lagging behind the magnetising force ?",
+"options": [
+"Hysteresis",
+"magnetic intensity",
+"magnetic induction",
+"Residual magnetism"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-22",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "How can you stop bleeding in the wound of an accidental person ?",
+"options": [
+"Heat up the wound",
+"Apply ointment to the wound",
+"Apply water to the wound",
+"Apply pressure to the wound"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-23",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which one of the guidelines is true for the installation of batteries ?",
+"options": [
+"Each battery is kept inside a sealed metal container",
+"Vent plug should be open",
+"discharge the battery before installation",
+"Location of battery installed should be free from heat sources and flame"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-25",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Why are cells connected in series ?",
+"options": [
+"To increase current rating",
+"To avoid short circuiting",
+"To increase voltage rating",
+"To decrease voltage rating"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-27",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The value of an alternating quantity at any particular instant is called",
+"options": [
+"Peak value",
+"Instantaneous value",
+"Instant value",
+"RmS value"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-28",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Find out the Time period (T) of a 60 Hz sinusoidal AC supply.",
+"options": [
+"0.017 Seconds (S)",
+"0.17 Seconds (S)",
+"0.021 Seconds (S)",
+"0.2 Seconds (S)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-31",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is a part of the digital voltmeter ?",
+"options": [
+"moving coil",
+"moving iron",
+"Current sensor",
+"ANd gate"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-34",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Select the expansion of the term ‘TOd’ related to TOd meters.",
+"options": [
+"Tariff on digital",
+"Time of day",
+"Time on digital",
+"Tariff of day"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-36",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the name of the maximum value of potential difference between points on the ground and a point touched by the person ?",
+"options": [
+"leakage potential",
+"Step potential",
+"Touch potential",
+"Earth potential"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-39",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which one is not a method of reducing the resistance of an earth electrode to an acceptable value ?",
+"options": [
+"Pouring water in the earth pit at repeated intervals",
+"Connecting a number of earth electrodes in parallel",
+"Reduce the depth of the pit below 0.5 m",
+"After installing the rod or pipe or plate, the earth pit should be filled with layers of coke, sand and salt"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-40",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A _________ switch can be used for controlling machinery as part of a control system, as a safety interlock or as a counter enumerating objects passing a point.",
+"options": [
+"Toggle switch",
+"limit switch",
+"Rocker switch",
+"Rotary switch"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-41",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Rotor or induction motor runs always",
+"options": [
+"Synchronous speed",
+"more than synchronous speed",
+"Less than synchronous speed",
+"Opposite direction to the field"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-42",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In dC generator, current to external circuit from armature is given through",
+"options": [
+"Slip rings",
+"Commutator",
+"Solid connection",
+"Segments"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-43",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A short gap in an induction motor is necessary to",
+"options": [
+"Reduce the noise",
+"Reduce the pulsation loss",
+"Increase overload capacity",
+"For good power factor"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-44",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "On no load magnetic neutral axis and geometric neutral axis are",
+"options": [
+"Same",
+"different",
+"Opposite",
+"Over"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-45",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Choose the correct answer from the following options for the question states below. The direction of rotation of a dC motor can be changed by\n1. Changing the supply terminal\n2. Changing the supply voltage\n3. Changing the armature terminal\n4. Changing field terminal",
+"options": [
+"Option 1 is correct",
+"Option 1 and 2 are correct",
+"Option 1 and 3 are correct",
+"Option 3 and 4 are correct"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-47",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In a repulsion motor, maximum torque is developed when",
+"options": [
+"Short circuited capacitor",
+"Brush axis coincides with the field axis",
+"Brush axis is at 90 degree electrical to field axis",
+"Brush axis is at 45 degree electrical to field axis"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-49",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "If the input to the prime mover of an alternator is kept constant but the excitation is increased",
+"options": [
+"KVA will be leading",
+"KVA will be lagging",
+"KVA will be changed",
+"KVA will be constant"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-50",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The armature current drawn by a dC motor gives proportional to",
+"options": [
+"The speed of the motor",
+"The voltage applied to the motor",
+"The flux required in the motor",
+"The torque required"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-51",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Binary equivalent of an octal number 35 is",
+"options": [
+"101 110",
+"011 101",
+"111 101",
+"111 111"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-52",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The output of two input NANd gate is low when its",
+"options": [
+"Both inputs are low",
+"One of the input is high",
+"Both inputs are high",
+"One of the input is low"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-53",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In RS flip-flop when R = 0, S = 1 the output will be",
+"options": [
+"1",
+"0",
+"Reset",
+"No change"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-55",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "An array of flip-flops designed to store and shift data is",
+"options": [
+"Gate",
+"Flip-flops",
+"Encoder",
+"Shift registers"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-56",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What will be the output ripple frequency of a full wave bridge rectifier for 230 V, 60 Hz input supply voltage ?",
+"options": [
+"60 Hz",
+"100 Hz",
+"120 Hz",
+"200 Hz"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-57",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Ripple factor of Half wave and Full wave rectifiers are respectively",
+"options": [
+"1.21 and 0.48",
+"4.8 and 8.4",
+"4.8 and 1.21",
+"0.48 and 1.21"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-58",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is the most popular application of UJT ?",
+"options": [
+"doubler circuit",
+"Snubber circuit",
+"Relaxation oscillator",
+"Adder circuit"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-59",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The terminals of N-channel FET is",
+"options": [
+"Emitter, Base, Collector",
+"Source, drain, Gate",
+"Emitter, Base 1, Base 2",
+"Source, drain, Collector"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-60",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The three terminal semiconductor device which controls AC in either direction is",
+"options": [
+"Transistor",
+"UJT",
+"TRIAC",
+"Silicon controlled rectifier"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-61",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the name of the process where vapour bubbles form and collapse in a Centrifugal pump ?",
+"options": [
+"Priming",
+"Cavitation",
+"Surging",
+"Overflowing"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-62",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which part of a centrifugal pump connected to the Sump ?",
+"options": [
+"Blade of the impeller",
+"Outside of the casing",
+"Eye of the impeller",
+"End of the shaft"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-63",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the main advantage of using submersible pump ?",
+"options": [
+"Cavitation",
+"Self priming",
+"Over heating",
+"leaking"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-64",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the pump is used for pumping viscous fluids ?",
+"options": [
+"Centrifugal pump",
+"Turbine pump",
+"Gear pump",
+"Reciprocating pump"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-65",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the respective ratio of tin and lead composition in coarse solder ?",
+"options": [
+"50 : 50",
+"60 : 40",
+"40 : 60",
+"70 : 30"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-66",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "________ fluxes are acidic and chemically active.",
+"options": [
+"Non corrosive",
+"Inorganic",
+"Organic",
+"Tallow"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-67",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The tank of blow lamp is made with",
+"options": [
+"Brass",
+"Tin",
+"lead",
+"Zinc"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-68",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which solution is used to separate aluminium from bauxite ?",
+"options": [
+"Fused cryolite",
+"Boric acid solution",
+"Oxides",
+"Silicate"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-69",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which type of motions are the cotter joints used ?",
+"options": [
+"Rotary",
+"Reciprocating",
+"Angular",
+"Circular"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-70",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Headless screw used to hold two parts in position are known as",
+"options": [
+"machine screw",
+"Grub screw",
+"Set screw",
+"Stud"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-71",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the temperature in the cylinder at the time of compressed air pressure during compression stroke of a diesel engine ?",
+"options": [
+"Upto 1200 ° C",
+"Upto 2000 ° C",
+"Upto 800 ° C",
+"Upto 100 ° C"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-72",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Find out the following statement is suitable for the engine. “The upward motion of the piston creates a partial vacuum inside the crank-case below the piston and the air/fuel mixture is drawn into the crank-case through the inlet port”",
+"options": [
+"Four stroke petrol engine",
+"Two stroke petrol engine",
+"Four stroke diesel engine",
+"Wankel engine"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-74",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which engine operates under constant volume cycle (otto cycle) ?",
+"options": [
+"CI engine",
+"SI engine",
+"EC engine",
+"CE engine"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-75",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which type of starting system is commonly used to start the heavy duty earth moving engines ?",
+"options": [
+"Gasoline engine starting",
+"Compressed air cranking",
+"Hand cranking",
+"Hydraulic cranking motors"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-76",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is meant by the ratio between the air drawn in the cylinder during the suction stroke and the volume of the cylinder ?",
+"options": [
+"Horsepower (HP)",
+"Swept volume (VS)",
+"Mechanical efficiency",
+"Volumetric efficiency"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-77",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Why Baffles are provided in the fuel tank ?",
+"options": [
+"To minimize the density",
+"To minimize vaporization",
+"To minimize condensation",
+"To minimize the slushing of fuel"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-78",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the name of system the lubricating oil is delivered from a separate tank to the components by an oil pump ?",
+"options": [
+"Splash lubrication",
+"Combined lubrication",
+"dry sump lubricating system",
+"Wet sump lubricating system"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-79",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the name of part located in the engine to drive the oil pump ?",
+"options": [
+"Cam shaft",
+"Crank shaft",
+"Push rod",
+"Connecting rod"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-80",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the material is used to make oil cooler ?",
+"options": [
+"Brass",
+"Cast iron",
+"mild steel",
+"Copper"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-81",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following provides positive power transmission without slip ?",
+"options": [
+"Flat belt",
+"V-belt",
+"Chain drive",
+"Rope drive"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-83",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Single phasing in a three-phase induction motor may result in",
+"options": [
+"Increased efficiency",
+"Overheating of the motor",
+"Reduced current",
+"Higher speed"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-84",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which valve permits fluid flow in only one direction ?",
+"options": [
+"Needle valve",
+"directional valve",
+"Check valve",
+"Sequence valve"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-85",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which type of pump is commonly used for handling highly corrosive chemicals ?",
+"options": [
+"Gear pump",
+"diaphragm pump",
+"Reciprocating pump",
+"Plunger pump"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-87",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "An isolator is operated only when the circuit is",
+"options": [
+"Under full load",
+"during short circuit",
+"No-load (de-energized)",
+"Overloaded"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-95",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Check valve is also known as",
+"options": [
+"direction control valve",
+"Flow control valve",
+"Non return valve",
+"Throttle valve"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-97",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "FRL unit (filter, regulator and lubricator) is used in",
+"options": [
+"Hydraulic systems",
+"Heat engines",
+"Pneumatic systems",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2026-98",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which among the following pipe fitting is used for closing a pipeline which has an internal thread ?",
+"options": [
+"Caps",
+"Pipe nipples",
+"Plug",
+"Reducer"
+],
+"answer": 2,
+"explanation": ""
+}
+]

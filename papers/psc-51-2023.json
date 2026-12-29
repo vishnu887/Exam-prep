@@ -1,0 +1,467 @@
+[
+{
+"id": "psc-51-2023-6",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If capacitor is energized by symmetrical square wave current source, then the steady-state voltage across the capacitor will be a",
+"options": [
+"Square wave",
+"Step function",
+"Triangular wave",
+"Impulse function"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-51-2023-10",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "drift current in semiconductors depends upon",
+"options": [
+"Only the electric field",
+"Only the carrier concentration gradient",
+"Both the electric field and carrier concentration",
+"Both the electric field and carrier concentration gradient"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-51-2023-11",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Consider the following statements regarding mOS circuit design process.\n1. mOS circuits are formed on four basic layers n-diffusion, p-diffusion, polysilicon and metal; which are isolated from one another by thick or thin silicon dioxide insulating layers.\n2. Thin oxide (Thinox) mask region includes n-diffusion and p-diffusion and transistor channel.\n3. Polysilicon and thinox regions interact so that a transistor is formed where they cross one another.\nWhich of the above statements are correct ?",
+"options": [
+"1 and 2 only",
+"1 and 3 only",
+"2 and 3 only",
+"1, 2 and 3"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-51-2023-18",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Consider a process with a subthreshold slope of 100 mV/decade and a dIBl coefficient of 0.15. How far must the power supply droop to cut subthreshold leakage by a factor of 2 ?",
+"options": [
+"100 mV",
+"150 mV",
+"175 mV",
+"200 mV"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-51-2023-23",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A 10-bit A/d converter is used to digitize an analog signal in the 0V to 5V range. The maximum peak to peak ripple voltage that can be allowed in the d.c supply voltage is",
+"options": [
+"Nearly 100 mV",
+"Nearly 50 mV",
+"Nearly 25 mV",
+"Nearly 5 mV"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-51-2023-28",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The Boolean expression y(A, B, C) = A + BC is to be realized using 2-input gates of only one type. What is the minimum number of gates required for realization ?",
+"options": [
+"1",
+"3",
+"2",
+"4 or more"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-51-2023-31",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The number of distinct Boolean expressions of 3 variables",
+"options": [
+"8",
+"256",
+"128",
+"64"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-51-2023-33",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Among the digital IC-families, which of the following statements are false ?\ni. ECl is a non-saturated logic family.\nii. HTl has the biggest noise margin.\niii. CmOS has the Highest fanout.",
+"options": [
+"Only ii",
+"i and ii",
+"ii and iii",
+"None"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-51-2023-41",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "memory space from 80H to F8H in 8051 processor are reserved for",
+"options": [
+"ROm",
+"RAm",
+"SFR",
+"ISR"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-51-2023-48",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "____________ pulse plays a key role in digital communication.",
+"options": [
+"Saw tooth",
+"Triangle",
+"Rectangle",
+"Square"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-51-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The approach used in the design of analog and digital filters",
+"options": [
+"direct digital",
+"Analog",
+"Analog to digital",
+"All the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-51-2023-51",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "1. Unfiltered speech signal is harsh.\n2. Filtered speech signal is soft.",
+"options": [
+"2 is contrast to 1",
+"2 is correlation with 1",
+"2 is same as 1",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-51-2023-54",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "___________ is defined as the total flux out of a closed surface is equal to the net charge within the surface.",
+"options": [
+"Coulomb’s law",
+"Gauss’s law",
+"Newton law",
+"Ohms law"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-51-2023-55",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The Electric field E is ____________ to the electric equipotential lines.",
+"options": [
+"Parallel",
+"Normal",
+"At an angle of 20 degree",
+"Not related"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-51-2023-56",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The insertion of displacement current in Ampere’s law is basically done to",
+"options": [
+"Satisfy equation of continuity",
+"Satisfy Gauss’s law",
+"Satisfy Faraday’s law",
+"Satisfy Coulomb’s law"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-51-2023-57",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "lenz’s law is applicable for",
+"options": [
+"Closed loop",
+"Open loop",
+"Both closed and open loop",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-51-2023-59",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The propagation of electromagnetic wave is in (–Z) direction, if electric field component is along ____________ and magnetic field component is along __________ direction.",
+"options": [
+"y & X",
+"X & y",
+"y & y",
+"X & X"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-51-2023-60",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An inductance of 0.1 nH at 10 GHz represents a reactance of",
+"options": [
+"6.28 ohms",
+"6.00 ohms",
+"0.6 ohms",
+"0.66 ohms"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-51-2023-61",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A capacitance of 0.1 pF at 10 GHz has a reactance of",
+"options": [
+"129 ohms",
+"139 ohms",
+"149 ohms",
+"159 ohms"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-51-2023-63",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Bethe-hole coupler consists of __________ rectangular waveguides.",
+"options": [
+"4",
+"8",
+"2",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-51-2023-64",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the coherence bandwidth when a radio channel is characterized by 4 millisecond multipath spread ?",
+"options": [
+"200 Hz",
+"500 Hz",
+"250 Hz",
+"250 KHz"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-51-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For the given coherence time of 100 sec, the doppler Spread is equal to",
+"options": [
+"0.01 Hz",
+"0.001 Hz",
+"0.1 Hz",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-51-2023-66",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "IEEE 802.11 wireless technology employ __________ multiple access scheme to avoid collision.",
+"options": [
+"RTS/CTS",
+"Polling",
+"CSmA/Cd",
+"CSmA/CA"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-51-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In WlAN, the channel bandwidth is divided into ______ sub channels with subcarrier frequency spacing of 312.5 KHz.",
+"options": [
+"48",
+"52",
+"46",
+"54"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-51-2023-69",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The differential entropy of a random variable X when uniformly distributed in [0, a] is",
+"options": [
+"1",
+"log 0",
+"log a",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-51-2023-70",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The difference between the true value and the measured value of the quantity",
+"options": [
+"Static error",
+"Static value",
+"Static correction",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-51-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Time required by a measurement system to begin to respond to a change in the measurand is",
+"options": [
+"dwell time",
+"Holding time",
+"Serving time",
+"dead time"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-51-2023-76",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Assume a voltmeter (0 to 150 V) has a guaranteed accuracy of 1 percent of full scale reading. The voltage measured by this instrument is 100 V. Calculate the limiting error in percent.",
+"options": [
+"1.5",
+"66.67",
+"2",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-51-2023-90",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In the ISO OSI seven layer model, the raw bits are converted to frames by",
+"options": [
+"Physical layer",
+"data link layer",
+"Network layer",
+"Transport layer"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-51-2023-91",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An IPv4 datagram has type of service (TOS) bits ‘1000’. The datagram service type is",
+"options": [
+"Normal",
+"minimize delay",
+"maximize reliability",
+"maximize throughput"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-51-2023-92",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A discrete source emits five symbols independently with frequencies as given below. a : 1/8 b : 1/8 c : 1/4 d : 1/4 e : 1/4 Find the average length of the symbols when encoded with an optimal, uniquely decodable source coding method.",
+"options": [
+"11/5",
+"12/5",
+"13/5",
+"14/5"
+],
+"answer": 1,
+"explanation": ""
+}
+]

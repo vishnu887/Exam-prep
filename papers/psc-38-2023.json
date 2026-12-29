@@ -1,0 +1,962 @@
+[
+{
+"id": "psc-38-2023-1",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which statement about the alluvial soil is not correct?\n(i) They are depositional soils transported by rivers.\n(ii) These soils cover about 40 percent of the total land area.\n(iii) They are generally rich in Potash and Lime.",
+"options": [
+"i and ii",
+"ii and iii",
+"i and iii",
+"None of the above"
+],
+"answer": 3,
+"explanation": "All three statements are true, so none is incorrect. Alluvial soil is brought by rivers, covers about 40% of India's land, and is rich in potash but poor in phosphorus."
+},
+{
+"id": "psc-38-2023-2",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "The largest sandstone cave in the world 'Krem Puri' is in",
+"options": [
+"Assam",
+"Himachal Pradesh",
+"Meghalaya",
+"Maharashtra"
+],
+"answer": 2,
+"explanation": "Krem Puri is in the Mawsynram area of Meghalaya. \"Krem\" means cave in the Khasi language."
+},
+{
+"id": "psc-38-2023-3",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "The principal copper deposits in India lie in which among the following places?",
+"options": [
+"Bilaspur in Chattisgarh",
+"Khethri in Rajasthan",
+"Lucknow in UP",
+"Amaravathi in Andhra Pradesh"
+],
+"answer": 1,
+"explanation": "Khetri in Rajasthan is known for its copper mines, run by Hindustan Copper Limited."
+},
+{
+"id": "psc-38-2023-4",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "The Viceroy who made the declaration known as August offer",
+"options": [
+"Lord Linlithgow",
+"Lord Irwin",
+"Lord Wavell",
+"Lord Mountbatten"
+],
+"answer": 0,
+"explanation": "Lord Linlithgow made the August Offer on 8 August 1940 to get Indian support in the Second World War. Congress rejected it."
+},
+{
+"id": "psc-38-2023-5",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which among the following statements are not related with the Lahore Congress of 1929?\n(i) Abolition of a new executive council at the centre.\n(ii) Declared Poorna Swaraj as the ultimate goal of Congress.\n(iii) Declared to start a civil disobedience movement.\n(iv) Organise the workers and peasants of India.\n(v) To observe 26th Jan of every year as the Independence Day.",
+"options": [
+"ii and iii",
+"iii and v",
+"i and iv",
+"ii and v"
+],
+"answer": 2,
+"explanation": "The Lahore session (1929) declared Poorna Swaraj, decided on civil disobedience and fixed 26 January as Independence Day. Points i and iv were not among its decisions."
+},
+{
+"id": "psc-38-2023-6",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Who drafted the resolution of Quit India Movement?",
+"options": [
+"Jawaharlal Nehru",
+"Gandhiji",
+"Aruna Asaf Ali",
+"Sardar Vallabhai Patel"
+],
+"answer": 0,
+"explanation": "Nehru moved the Quit India resolution at the Congress committee meeting in Bombay on 8 August 1942. Gandhiji gave the call \"Do or Die\" there."
+},
+{
+"id": "psc-38-2023-7",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which is the first book in Malayalam criticizing the caste system and untouchability?",
+"options": [
+"Prarodanam",
+"Jathikummi",
+"Chandalabhikshuki",
+"Jathi Nirnayam"
+],
+"answer": 1,
+"explanation": "ജാതിക്കുമ്മി was written by Pandit K. P. Karuppan. ചണ്ഡാലഭിക്ഷുകി by Kumaran Asan came later, in 1922."
+},
+{
+"id": "psc-38-2023-8",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "The first mass struggle against untouchability in Kerala",
+"options": [
+"Nivarthana Agitation",
+"Guruvayoor Sathyagraha",
+"Vaikom Sathyagraha",
+"Paliyam Sathyagraha"
+],
+"answer": 2,
+"explanation": "Vaikom Satyagraha (1924–25) was for the right to use the roads around the Vaikom temple. Guruvayoor Satyagraha came later, in 1931–32."
+},
+{
+"id": "psc-38-2023-9",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Find out the correct statement related to Jawahar Rozgar Yojana.",
+"options": [
+"To provide financial and technical assistance for self employment",
+"For insurance of agricultural crops",
+"to provide assistance to rural prosperity",
+"For providing employment to rural unemployed"
+],
+"answer": 3,
+"explanation": "Jawahar Rozgar Yojana began in 1989 by joining two earlier rural job programmes, NREP and RLEGP. It gave wage employment to the rural poor."
+},
+{
+"id": "psc-38-2023-10",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Who drafted the opening chapters of First Five Year Plan?",
+"options": [
+"K. N. Raj",
+"C. Radhakrishnan",
+"John Mathai",
+"Varghese Kurian"
+],
+"answer": 0,
+"explanation": "K. N. Raj, a young economist from Kerala, worked on the First Plan and wrote its introductory part. Verghese Kurien is linked with the White Revolution."
+},
+{
+"id": "psc-38-2023-11",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "VDU is used as",
+"options": [
+"Input Unit",
+"Storage Unit",
+"Memory Unit",
+"Output Unit"
+],
+"answer": 3,
+"explanation": "VDU = Visual Display Unit, that is, the monitor. It shows results to the user, so it is an output unit."
+},
+{
+"id": "psc-38-2023-12",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "By default, the page orientation in Word 2007 is",
+"options": [
+"Portrait",
+"Landscape",
+"A4",
+"Letter"
+],
+"answer": 0,
+"explanation": "A new Word page is taller than it is wide, which is portrait. A4 and Letter are paper sizes, not orientations."
+},
+{
+"id": "psc-38-2023-13",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Example of a file compression program",
+"options": [
+"Unix",
+"Lotus123",
+"WinZip",
+"Tally"
+],
+"answer": 2,
+"explanation": "WinZip reduces file size by making ZIP files. Unix is an operating system, Lotus 1-2-3 a spreadsheet and Tally an accounting program."
+},
+{
+"id": "psc-38-2023-14",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Which of the following is not a function of an operating system?",
+"options": [
+"File Management",
+"Process Management",
+"Memory Management",
+"Database Management"
+],
+"answer": 3,
+"explanation": "Databases are managed by a DBMS such as Oracle or MySQL. The OS looks after files, processes and memory."
+},
+{
+"id": "psc-38-2023-16",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "A name that uniquely identifies a website is",
+"options": [
+"Domain Name",
+"DSL",
+"URL",
+"ADSL"
+],
+"answer": 0,
+"explanation": "A domain name, such as example.com, identifies one website. A URL is the full address of a page, and DSL and ADSL are types of internet connection."
+},
+{
+"id": "psc-38-2023-17",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "The default column width in Excel 2007 is",
+"options": [
+"8.33 points",
+"8.43 points",
+"8.12 points",
+"8.24 points"
+],
+"answer": 1,
+"explanation": "The default column width is 8.43. Strictly, this unit is the number of characters, not points, that fit in the cell in the default font."
+},
+{
+"id": "psc-38-2023-18",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "The process of providing information from the client computer to the server computer is",
+"options": [
+"Downloading",
+"Uploading",
+"Printing",
+"Managing"
+],
+"answer": 1,
+"explanation": "Uploading sends data from your computer (client) to a server. Downloading brings data from the server to your computer."
+},
+{
+"id": "psc-38-2023-20",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "In Word 2007, which tool is used to find the number of words in a document?",
+"options": [
+"Count",
+"Word Count",
+"Total",
+"None of these"
+],
+"answer": 1,
+"explanation": "Word Count is in the Proofing group of the Review tab. It also shows the number of pages, characters, paragraphs and lines."
+},
+{
+"id": "psc-38-2023-21",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "In Word 2007, Ctrl + H is used to",
+"options": [
+"Select a text",
+"Find a text",
+"Replace a text",
+"Paste the selected text"
+],
+"answer": 2,
+"explanation": "Ctrl + H opens the Replace tab of the Find and Replace box. Ctrl + F is for Find, and Ctrl + V for Paste."
+},
+{
+"id": "psc-38-2023-22",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "In which of the following tabs, is Replace option available in Word 2007?",
+"options": [
+"Home",
+"Review",
+"Mailings",
+"Insert"
+],
+"answer": 0,
+"explanation": "Find, Replace and Select are in the Editing group at the right end of the Home tab."
+},
+{
+"id": "psc-38-2023-23",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Word 2007 supports exporting your file as",
+"options": [
+"PDF and XPS",
+"PDF and PNG",
+"DOC and PPT",
+"None of these"
+],
+"answer": 0,
+"explanation": "Word 2007 can save a file as PDF or XPS (through a Microsoft add-in). Both formats keep the page layout fixed."
+},
+{
+"id": "psc-38-2023-24",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "In Word 2007, the _____ consists of several tabs in groups with buttons to give commands",
+"options": [
+"Toolbar",
+"Menu",
+"Group Tool",
+"Ribbon"
+],
+"answer": 3,
+"explanation": "The Ribbon replaced the old menus and toolbars in Office 2007. It is arranged as tabs, groups and command buttons."
+},
+{
+"id": "psc-38-2023-25",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "To print a document, which of the following shortcut key is used?",
+"options": [
+"Ctrl + P",
+"Alt + P",
+"Shift + P",
+"Ctrl + Alt + P"
+],
+"answer": 0,
+"explanation": "Ctrl + P opens the Print box in almost all Windows programs."
+},
+{
+"id": "psc-38-2023-26",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "In mail merge, the main document is linked to which of the data source?",
+"options": [
+"Field Name",
+"Data Name",
+"Header Name",
+"Data File"
+],
+"answer": 3,
+"explanation": "The main document has the common text, and the data file has the names and addresses. Merging puts each record into its own copy."
+},
+{
+"id": "psc-38-2023-27",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "In which of the following tabs is Equation tool available in Word 2007?",
+"options": [
+"Symbol",
+"Equations",
+"Insert",
+"References"
+],
+"answer": 2,
+"explanation": "Equation is in the Symbols group of the Insert tab."
+},
+{
+"id": "psc-38-2023-28",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "The default document name while opening a blank document in Word 2007 is",
+"options": [
+"Doc1",
+"docx1",
+"document1",
+"untitled"
+],
+"answer": 2,
+"explanation": "New blank documents are named Document1, Document2 and so on until you save them with your own name."
+},
+{
+"id": "psc-38-2023-29",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which of the following tab is used for proofing, tracking and comparing?",
+"options": [
+"Review",
+"References",
+"Page Layout",
+"Insert"
+],
+"answer": 0,
+"explanation": "The Review tab has the Proofing, Tracking and Compare groups. References is for footnotes and table of contents."
+},
+{
+"id": "psc-38-2023-31",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "The default key used to shortcut for spelling check is",
+"options": [
+"F1",
+"F5",
+"F2",
+"F7"
+],
+"answer": 3,
+"explanation": "F7 starts the spelling check. F1 opens Help, and F5 opens Go To in Word."
+},
+{
+"id": "psc-38-2023-33",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which of the following is not a search engine?",
+"options": [
+"Google",
+"Bing",
+"Yahoo",
+"Rediff"
+],
+"answer": 3,
+"explanation": "Rediff is mainly a news and e-mail portal. Google, Bing and Yahoo are known as search engines."
+},
+{
+"id": "psc-38-2023-34",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "The shortcut key used to change all text to capital letters is",
+"options": [
+"Ctrl + Shift + A",
+"Ctrl + Shift + K",
+"Ctrl + Shift + D",
+"Ctrl + Shift + S"
+],
+"answer": 0,
+"explanation": "Ctrl + Shift + A applies All Caps. Ctrl + Shift + K gives small caps, and Ctrl + Shift + D gives double underline."
+},
+{
+"id": "psc-38-2023-35",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Disk Defragmenter is",
+"options": [
+"Database Program",
+"Presentation Program",
+"Operatory System",
+"Utility Software"
+],
+"answer": 3,
+"explanation": "Disk Defragmenter rearranges scattered pieces of files on a hard disk so that they open faster. Such maintenance tools are utility software."
+},
+{
+"id": "psc-38-2023-36",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "The name of the last column in Excel 2007 is",
+"options": [
+"XV",
+"AV",
+"XVD",
+"XFD"
+],
+"answer": 3,
+"explanation": "Excel 2007 has 16,384 columns, from A to XFD. In Excel 2003 the last column was IV (256 columns)."
+},
+{
+"id": "psc-38-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "In Excel 2007, the formatting tools are available in which tab?",
+"options": [
+"Home",
+"Insert",
+"Review",
+"Data"
+],
+"answer": 0,
+"explanation": "The Home tab has the Font, Alignment, Number and Styles groups used for formatting cells."
+},
+{
+"id": "psc-38-2023-38",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "In Excel 2007, the currency symbol can be changed using which utility of control panel?",
+"options": [
+"Device Manager",
+"Recovery",
+"Region and Language",
+"System"
+],
+"answer": 2,
+"explanation": "Excel takes its default currency symbol from the regional settings of Windows, found under Region and Language in the Control Panel."
+},
+{
+"id": "psc-38-2023-40",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "In a worksheet, the active cell is highlighted by",
+"options": [
+"Dashed line",
+"Dotted line",
+"Dark Black border",
+"None of these"
+],
+"answer": 2,
+"explanation": "The active cell has a thick dark border, and its address is shown in the Name Box. A moving dashed line appears around cells that are copied."
+},
+{
+"id": "psc-38-2023-41",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "In Excel 2007, which function allows you to repeat the column and row headings at the beginning of each new page?",
+"options": [
+"Print Header",
+"Print Titles",
+"Chart Titles",
+"None of these"
+],
+"answer": 1,
+"explanation": "Print Titles (Page Layout tab) lets you choose rows and columns to repeat on every printed page."
+},
+{
+"id": "psc-38-2023-42",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "To add all the numbers in the range B1 to B10, which of the following functions is used?",
+"options": [
+"= ADD (B1:B10)",
+"= SUM(B1:B10)",
+"= SUMTOT(B1:B10)",
+"= TOT(B1:B10)"
+],
+"answer": 1,
+"explanation": "SUM adds a range of cells. ADD, SUMTOT and TOT are not Excel functions."
+},
+{
+"id": "psc-38-2023-43",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "How many layouts are present in PowerPoint 2007?",
+"options": [
+"24",
+"9",
+"12",
+"14"
+],
+"answer": 1,
+"explanation": "The default theme in PowerPoint 2007 has 9 slide layouts, such as Title Slide, Title and Content, Two Content and Blank."
+},
+{
+"id": "psc-38-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "In PowerPoint 2007, the saved presentation takes the extension",
+"options": [
+".ppt7",
+".ppt",
+".pptx",
+".ppts"
+],
+"answer": 2,
+"explanation": "PowerPoint 2007 uses .pptx. The older .ppt was the format up to PowerPoint 2003."
+},
+{
+"id": "psc-38-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "High quality printing can be achieved by using",
+"options": [
+"Dot matrix printer",
+"Inkjet printer",
+"Laser Printer",
+"Line printer"
+],
+"answer": 2,
+"explanation": "A laser printer uses a laser beam and toner powder to give sharp print at high speed. Dot matrix and line printers print by striking a ribbon."
+},
+{
+"id": "psc-38-2023-46",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which function is used to start a slide show?",
+"options": [
+"F5",
+"F7",
+"F1",
+"F2"
+],
+"answer": 0,
+"explanation": "F5 starts the show from the first slide. F7 is for spell check and F1 for Help."
+},
+{
+"id": "psc-38-2023-48",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "In Word 2007, which shortcut key is used to open an existing document?",
+"options": [
+"Ctrl + O",
+"Ctrl + S",
+"Ctrl + N",
+"F12"
+],
+"answer": 0,
+"explanation": "Ctrl + O opens an existing file. Ctrl + N makes a new one, Ctrl + S saves, and F12 opens Save As."
+},
+{
+"id": "psc-38-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which key will not be used to advance the slide during the slide show?",
+"options": [
+"Enter",
+"Esc",
+"Page down",
+"Down arrow"
+],
+"answer": 1,
+"explanation": "Esc ends the slide show. Enter, Page Down and Down arrow all go to the next slide."
+},
+{
+"id": "psc-38-2023-50",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "The saved file in Excel 2007, takes the extension",
+"options": [
+".xlsx",
+".exls",
+".ecls",
+".xclx"
+],
+"answer": 0,
+"explanation": "Excel 2007 saves workbooks as .xlsx. The older format, up to Excel 2003, was .xls."
+},
+{
+"id": "psc-38-2023-51",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "The most important tension of a Typewriter\n(i) Main spring tension\n(ii) Key tension\n(iii) Rack tension\n(iv) Universal tension",
+"options": [
+"i only",
+"ii & iii only",
+"ii and iv only",
+"iv only."
+],
+"answer": 0,
+"explanation": "The mainspring pulls the carriage forward after every stroke. If its tension is wrong, letters overlap or the carriage jerks, so all typing is affected."
+},
+{
+"id": "psc-38-2023-52",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which parts do not cleaning and oiling with oil?\n(i) Way rod\n(ii) Escapement wheel\n(iii) Cylinder ratchet wheel\n(iv) Rubber parts",
+"options": [
+"i & ii",
+"i & iii",
+"ii only",
+"iv only"
+],
+"answer": 3,
+"explanation": "Oil softens and damages rubber, so rubber parts such as the cylinder and feed rolls must not be oiled."
+},
+{
+"id": "psc-38-2023-53",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "The line space lever is otherwise called\n(i) Carriage return lever\n(ii) Universal bar\n(iii) Feed rolls release lever",
+"options": [
+"i only",
+"ii only",
+"iii only",
+"None of these"
+],
+"answer": 0,
+"explanation": "The same lever turns the cylinder to the next line and is used to push the carriage back to the start of the line. So it is also called the carriage return lever."
+},
+{
+"id": "psc-38-2023-54",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which key is the Master Key of English typewriter?\n(i) M\n(ii) C\n(iii) N\n(iv) F",
+"options": [
+"i only",
+"ii only",
+"iii only",
+"iv only"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-38-2023-55",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "What is the full form of F C S?\n(i) Fare copy Superintendent\n(ii) Fair copy Superintendent\n(iii) Fare copy Superintendant\n(iv) Fair copy Superintendant",
+"options": [
+"i only",
+"ii only",
+"iii only",
+"iv only"
+],
+"answer": 1,
+"explanation": "The correct words are \"Fair copy\" (a clean final copy) and \"Superintendent\", spelt with -ent. \"Fare\" means the money paid for travel."
+},
+{
+"id": "psc-38-2023-56",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Carriage rack is running over the _______\n(i) Pinion wheel\n(ii) Escapement wheel\n(iii) Loose dog",
+"options": [
+"i only",
+"ii only",
+"ii & iii",
+"None of these"
+],
+"answer": 0,
+"explanation": "The teeth of the carriage rack fit into the pinion wheel, so the wheel turns as the carriage moves. The dogs act on the escapement wheel."
+},
+{
+"id": "psc-38-2023-57",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "To control the movement _______ silencer is provided\n(i) Rigid dog\n(ii) Loose dog\n(iii) Pinion wheel\n(iv) Escapement wheel",
+"options": [
+"i & iii only",
+"ii only",
+"iii & iv only",
+"iv only"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-38-2023-58",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Ribbon carrier is behind the _______\n(i) Type basket\n(ii) Carriage\n(iii) Type guide\n(iv) Feed roll",
+"options": [
+"i & ii only",
+"ii only",
+"iii only",
+"i & iv only"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-38-2023-59",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "In which year typewriter was invented?\n(i) 1814\n(ii) 1741\n(iii) 1714\n(iv) 1841",
+"options": [
+"i only",
+"ii only",
+"iii only",
+"iv only"
+],
+"answer": 2,
+"explanation": "In 1714 Henry Mill of England got a patent for a writing machine. The first practical typewriter came much later, from Sholes (patent in 1868)."
+},
+{
+"id": "psc-38-2023-60",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Less carriage tension and want of proper cleaning and oiling and loose dog spring not being lively is called\n(i) Piling of letters\n(ii) Sluggish movement\n(iii) Bleeding of letters\n(iv) Overlapping",
+"options": [
+"i only",
+"i & ii only",
+"ii & iii only",
+"iv only"
+],
+"answer": 3,
+"explanation": "If the carriage does not move fully to the next space in time, the next letter falls partly on the earlier one. This is overlapping."
+},
+{
+"id": "psc-38-2023-62",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "The bouquet of roses _____ given to the guest at the last party.",
+"options": [
+"is",
+"was",
+"have",
+"are"
+],
+"answer": 1,
+"explanation": "The subject is \"bouquet\", which is singular, and \"last party\" shows past time, so \"was\". \"Of roses\" does not affect the verb."
+},
+{
+"id": "psc-38-2023-64",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "We need 200$ ______ this to pay for everything.",
+"options": [
+"As well",
+"Also",
+"Beside",
+"Besides"
+],
+"answer": 3,
+"explanation": "\"Besides\" means in addition to. \"Beside\" means next to."
+},
+{
+"id": "psc-38-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "To make a clean breast of means ______",
+"options": [
+"To gain prominence",
+"To praise oneself",
+"To confess without of reserve",
+"None of these"
+],
+"answer": 2,
+"explanation": "\"To make a clean breast of\" something means to confess it fully, hiding nothing."
+},
+{
+"id": "psc-38-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "When strawberries are red and plump, they are said to be _______",
+"options": [
+"Sweet",
+"Ready",
+"Ripe",
+"Good"
+],
+"answer": 2,
+"explanation": "\"Ripe\" means fully grown and ready to eat. It is the usual word for fruits."
+},
+{
+"id": "psc-38-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "Let us play ______ chess.",
+"options": [
+"No article",
+"A",
+"An",
+"The"
+],
+"answer": 0,
+"explanation": "Names of games take no article: play chess, play cricket. Musical instruments usually take \"the\": play the violin."
+},
+{
+"id": "psc-38-2023-75",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "Choose the word with correct spelling",
+"options": [
+"Adulation",
+"Adlation",
+"Aduletion",
+"Addulation"
+],
+"answer": 0,
+"explanation": "\"Adulation\" means too much praise or flattery."
+},
+{
+"id": "psc-38-2023-76",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "Can I count ______ your help?",
+"options": [
+"With",
+"In",
+"On",
+"For"
+],
+"answer": 2,
+"explanation": "\"Count on\" means to depend on someone or something, like \"rely on\"."
+},
+{
+"id": "psc-38-2023-77",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "Change the sentence to passive \"He is writing the book\".",
+"options": [
+"The book has been written by him",
+"The book is being written by him",
+"The book is written by him",
+"None of these"
+],
+"answer": 1,
+"explanation": "\"Is writing\" is present continuous, so the passive is \"is being written\". \"Has been written\" is for the present perfect."
+},
+{
+"id": "psc-38-2023-79",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Storm / clouds / the / seen / were / dark / before",
+"options": [
+"Storm were seen before the dark clouds",
+"Dark clouds were seen before the storm",
+"Dark clouds were seen the before storm",
+"The storm before the dark clouds were seen"
+],
+"answer": 1,
+"explanation": "Subject (dark clouds) + verb (were seen) + time (before the storm). \"Storm were\" is wrong because \"storm\" is singular."
+},
+{
+"id": "psc-38-2023-80",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "The person who always has something negative to say.",
+"options": [
+"Buoyant",
+"Panglossian",
+"Sanguine",
+"Debbie downer"
+],
+"answer": 3,
+"explanation": "A Debbie Downer always speaks of the bad side of things. Buoyant, Panglossian and sanguine all describe cheerful or over-hopeful people."
+}
+]

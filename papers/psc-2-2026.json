@@ -1,0 +1,1442 @@
+[
+{
+"id": "psc-2-2026-1",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is/are the functions of an operating system?\n(i) Process Management\n(ii) Memory Management\n(iii) POST\n(iv) File Management",
+"options": [
+"All of the above (i), (ii), (iii) and (iv)",
+"Only (i), (ii) and (iv)",
+"Only (i) and (ii)",
+"Only (ii) and (iv)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-2",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about First Generation of computer?\n(i) Made up of Vacuum tubes\n(ii) Low power consumption\n(iii) Required Air-Conditioned Rooms\n(iv) Machine languages are used for programming",
+"options": [
+"Only (i), (iii) and (iv)",
+"Only (i) (ii) and (iii)",
+"All of the above (i) (ii), (iii) and (iv)",
+"Only (ii) and (iv)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-3",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is a Hybrid Computer?",
+"options": [
+"PDA",
+"Notebook",
+"Vital Signs Monitors (VSM)",
+"Speedometer"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-4",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is a special software that enables a hardware device to perform an operation according to the command given by the end user?",
+"options": [
+"Compiler",
+"Utility software",
+"Device driver",
+"Firmware"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-5",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is a software that is distributed with its source code, allowing users to use, modify and redistribute it with its original rights?",
+"options": [
+"Shareware",
+"Open-source software",
+"Freeware",
+"Proprietary software"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-6",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which option in Linux ‘rm’ command that the user is prompted for confirmation before removing each file and directory?",
+"options": [
+"– r",
+"– c",
+"– i",
+"– rf"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-7",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about Compilers?\n(i) Translates high-level program into a machine language program\n(ii) Translates and executes the source code line by line during runtime\n(iii) Compilation happens in multiple phases\n(iv) Reports an error as soon as it finds one line and stops execution",
+"options": [
+"Only (i) and (iii)",
+"Only (i), (ii) and (iv)",
+"Only (i)",
+"All of the above (i), (ii), (iii) and (iv)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-8",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are the functions of Control Unit?\n(i) Fetching Instructions from main memory\n(ii) Sending Control signals\n(iii) Decoding Instructions\n(iv) Performing Logical Operations",
+"options": [
+"Only (i) and (iii)",
+"Only (i), (ii) and (iii)",
+"Only (i) and (iv)",
+"All of the above (i), (ii), (iii) and (iv)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-9",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following command is used to change the access permissions of files and directories?",
+"options": [
+"pwd",
+"cat",
+"chmod",
+"ssh"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-10",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Who developed the stored program concept?",
+"options": [
+"Herman Hollerith",
+"Blaise Pascal",
+"Charles Babbage",
+"John von Neumann"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-11",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following processor uses RISC architecture?",
+"options": [
+"Intel Core i7",
+"Apple M2",
+"AMD Athlon",
+"Intel Pentium Dual core"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-12",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is a Proprietary operating system owned by Apple?",
+"options": [
+"Fedora Linux",
+"Ubuntu",
+"macOS",
+"FreeBSD"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-13",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The expansion of BIOS is :",
+"options": [
+"Basic Input Output Server",
+"Basic Input Output Service",
+"Basic Input Output System",
+"Basic Input Output Software"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-14",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A process of loading the OS from Hard Disk to RAM is :",
+"options": [
+"Booting",
+"Starting",
+"Initiating",
+"Beginning"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-15",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is active first during the normal PC boot process?",
+"options": [
+"RAM BIOS",
+"CMOS",
+"ROM BIOS",
+"Hard disk information"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-16",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which storage size is the smallest?",
+"options": [
+"Kilobyte",
+"Gigabyte",
+"Terabyte",
+"Megabyte"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-17",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What type of memory is non-volatile and used to store firmware?",
+"options": [
+"RAM",
+"Register",
+"Cache",
+"ROM"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-18",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which type of memory is primarily used for temporary storage while a program is running?",
+"options": [
+"ROM",
+"RAM",
+"Hard Drive",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-19",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which memory type is integrated directly into the CPU to speed up processes?",
+"options": [
+"RAM",
+"ROM",
+"SSD",
+"Cache"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-20",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What does DRAM stand for?",
+"options": [
+"Dynamic Random Access Memory",
+"Double Read Access Memory",
+"Direct Random Access Memory",
+"Disk Random Access Memory"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-21",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which is an example of secondary storage?",
+"options": [
+"RAM",
+"Cache",
+"CPU Registers",
+"SSD"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-22",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the full form of EEPROM?",
+"options": [
+"Electrically Erasable Programmable Read-Only Memory",
+"Electrically Enhanced Programmable Read-Only Memory",
+"Electrically Emitted Programmable",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-23",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In 8086 microprocessor, the address bus is __________ bit wide.",
+"options": [
+"12 bit",
+"10 bit",
+"16 bit",
+"20 bit"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-24",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In 8086 microprocessor the register AX is formed by grouping :",
+"options": [
+"AH and AL",
+"BH and BL",
+"CH and CL",
+"DH and DL"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-25",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In 8086, Example for Non maskable interrupts is :",
+"options": [
+"TRAP",
+"RST6.5",
+"INTR",
+"RST6.6"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-26",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "–––––––––– is the index of the first element in a C array.",
+"options": [
+"–1",
+"0",
+"1",
+"Depends on compiler"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-27",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the output of following code snippet in C? int a[ ] = {2,4,8,16}; printf(“%d”, 2[a]);",
+"options": [
+"Compile error",
+"2",
+"4",
+"8"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-28",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What happens if NULL is passed to a pointer in call by reference?",
+"options": [
+"Value becomes zero",
+"Compilation error",
+"Runtime error",
+"Program works normally"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-29",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statement(s) is/are correct about memory representation of two-dimensional arrays?\n(i) Stored in column-major order\n(ii) Stored in row-major order\n(iii) Elements of each row are stored contiguously\n(iv) Each row occupies equal memory",
+"options": [
+"(i) and (iii)",
+"(i), (iii) and (iv)",
+"(ii), (iii) and (iv)",
+"(ii) and (iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-30",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the scope of a parameter variable inside a function?",
+"options": [
+"Program-wide scope",
+"Local scope",
+"Static scope",
+"Global"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-31",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Consider the code : int x =1; void fun( ) { int x = 2; { int x = 3; printf(\"%d\",x); } } What will be the Output?",
+"options": [
+"Compile error",
+"1",
+"2",
+"3"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-32",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In call by value, –––––––––– memory is used to store the copied values.",
+"options": [
+"Register",
+"Heap",
+"Stack",
+"Static Memory"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-33",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What will be the output of x = (9>8)? 10:20; ?",
+"options": [
+"5",
+"10",
+"20",
+"3"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-34",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the correct syntax to access a structure member? Given: struct Employee em;",
+"options": [
+"em->name",
+"em:name",
+"em.name",
+"Employee.name"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-35",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statement(s) is/are correct about structure in C?\n(i) Structure is a user-defined data type\n(ii) Structure can store variables of different data types\n(iii) Structure members are stored in contiguous memory locations\n(iv) All of the above",
+"options": [
+"(i)",
+"(i) and (ii)",
+"(i) and (iii)",
+"(iv)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-36",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In call by value, changes made inside the function :",
+"options": [
+"Affect the actual arguments",
+"Do not affect the actual arguments",
+"Affect only global variables",
+"Always cause compilation errors"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-37",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the output of the following code? struct data { int x; float y;\n}; struct data d = {9}; printf(“%d %.1f”, d.x, d.y);",
+"options": [
+"9 garbage",
+"9 0.0",
+"0 0.0",
+"Run time error"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-38",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is TRUE about function declarations and function definitions?",
+"options": [
+"Every function declaration must match exactly with its definition",
+"A function declaration can differ from definition in parameter types",
+"A function definition must appear before any function declaration",
+"A function declaration must contain the function body"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-39",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "SQL views are also known as :",
+"options": [
+"Simple Tables",
+"Virtual Tables",
+"Complex Tables",
+"Actual Tables"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-40",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "How many Primary keys can have in a Table?",
+"options": [
+"Only 1",
+"Only 2",
+"Depends on number of Columns",
+"Depends on DBA"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-41",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is not Constraint in SQL?",
+"options": [
+"Primary Key",
+"Not Null",
+"Check",
+"Union"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-42",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A command that lets you change one or more field in a table is :",
+"options": [
+"INSERT",
+"MODIFY",
+"LOOK-UP",
+"JAVAT"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-43",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which command is used to change the definition of table in SQL?",
+"options": [
+"CREATE",
+"UPDATE",
+"ALTER",
+"SELECT"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-44",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the full form of SQL?",
+"options": [
+"Structured Query List",
+"Structured Query Language",
+"Simple Query Language",
+"System Query Language"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-45",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is not a DDL Command?",
+"options": [
+"TRUNCATE",
+"ALTER",
+"CREATE",
+"UPDATE"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-46",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which DML command is used to delete records from a database table?",
+"options": [
+"DELETE",
+"ALTER",
+"DROP",
+"RENAME"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-47",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In SQL which function is used to calculates the sum of a set of values?",
+"options": [
+"AVG",
+"MAX",
+"SUM",
+"MIN"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-48",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "LIKE operator is used in which of the following clause in SQL :",
+"options": [
+"HAVING",
+"SELECT",
+"GROUPBY",
+"WHERE"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-49",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the most common type of Join?",
+"options": [
+"Inner Join",
+"Joined Table",
+"Inside Join",
+"Joined"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-50",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Who is the father of RDBMS?",
+"options": [
+"Charles Babbage",
+"Edgar F. Codd",
+"Donald",
+"Dennis M Ritchie"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-51",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "To add comments to the data dictionary in SQL which command used?",
+"options": [
+"LOCK",
+"CALL",
+"COMMENT",
+"REVOKE"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-52",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which OOP principle groups data and the functions that work on it into one unit?",
+"options": [
+"Inheritance",
+"Polymorphism",
+"Encapsulation",
+"Abstraction"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-53",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following makes a class “effectively” final even without using the final keyword?",
+"options": [
+"All methods are static",
+"Constructor is private",
+"Class has no abstract methods",
+"No subclass is created in the program"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-54",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the main use of a Destructor?",
+"options": [
+"To allocate memory",
+"To release resources held by the object",
+"To copy objects",
+"To overload operators"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-55",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is NOT a type of inheritance in JAVA?",
+"options": [
+"Single inheritance",
+"Multilevel inheritance",
+"Hierarchical inheritance",
+"Distributed inheritance"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-56",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The default access specifier for class members in C++ is :",
+"options": [
+"Public",
+"Private",
+"Protected",
+"Friend"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-57",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Polymorphism allows to handle multiple data types using :",
+"options": [
+"Arrays",
+"Generic classes",
+"One method name with different behaviors",
+"Primitive conversion"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-58",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which option best describes the purpose of applying inheritance?",
+"options": [
+"Encapsulation",
+"Code reusability",
+"Data abstraction",
+"Function overloading"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-59",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Function Overloading is an example of :",
+"options": [
+"Run-time Polymorphism",
+"Compile-time Polymorphism",
+"Dynamic Binding",
+"Data Abstraction"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-60",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is true about final classes in Java?",
+"options": [
+"They cannot have constructors",
+"They cannot be inherited",
+"They can have abstract methods",
+"Their objects cannot be instantiated"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-61",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "How do objects in Object Oriented Programming communicate with each other?",
+"options": [
+"Through global functions",
+"By calling methods on each other",
+"Using special OOP communication operators",
+"By accessing each other’s memory directly"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-62",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Abstraction in Object-Oriented Programming is primarily used to achieve which of the following?",
+"options": [
+"To speed up the execution of programs",
+"To reduce code complexity and increase reusability",
+"Hiding internal implementation details and showing only the essential features",
+"To ensure secure data manipulation without external interference"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-63",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In object-oriented programming, what is the primary function of a constructor?",
+"options": [
+"To restrict access to the class methods",
+"To initialize a newly created object",
+"To create a copy of an existing class",
+"To destroy objects and free up memory"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-64",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The main objective of Garbage Collection in a programming environment is :",
+"options": [
+"To clean up syntax errors in code",
+"To reclaim memory occupied by objects that are no longer reachable",
+"To delete files from the hard drive",
+"To remove unused methods from the code"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-65",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following device forwards packets between networks by processing the routing information included in the packet?",
+"options": [
+"Firewall",
+"Bridge",
+"Hub",
+"Router"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-66",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "DNS is an internet service that translates domain names to or from :",
+"options": [
+"MAC Address",
+"IP Address",
+"Both of these",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-67",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Token passing is used in which topology :",
+"options": [
+"Star",
+"Mesh",
+"Ring",
+"Bus"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-68",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following connectors is used with coaxial cable?",
+"options": [
+"RJ45",
+"RJ11",
+"BNC",
+"SC"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-69",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which remote login protocol sends data in plain text without encryption?",
+"options": [
+"SSH",
+"Telnet",
+"HTTPS",
+"SSL"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-70",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which layer is responsible for logical addressing (IP addressing)?",
+"options": [
+"Data Link",
+"Network",
+"Transport",
+"Session"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-71",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which IEEE standard is used for Wi-Fi?",
+"options": [
+"802.3",
+"802.5",
+"802.15",
+"802.11"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-72",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A proxy firewall operates mainly at which OSI layer?",
+"options": [
+"Network layer",
+"Data link layer",
+"Application layer",
+"Physical layer"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-73",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which class is used for multicast communication?",
+"options": [
+"Class D",
+"Class C",
+"Class A",
+"Class E"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-74",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which protocol is used for sending emails?",
+"options": [
+"HTTP",
+"SMTP",
+"FTP",
+"DNS"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-75",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The default port number used by DHCP server is :",
+"options": [
+"80",
+"67",
+"53",
+"21"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-76",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which protocol is used to access web pages?",
+"options": [
+"FTP",
+"HTTP",
+"SMTP",
+"DNS"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-77",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which protocol is used to Load web pages in a browser?",
+"options": [
+"FTP",
+"SMTP",
+"HTTP",
+"SNMP"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-78",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following uniquely identifies a device on the internet?",
+"options": [
+"Port Number",
+"IP Address",
+"URL",
+"Web Server"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-79",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "An advantage of open web server software is :",
+"options": [
+"Users cannot modify the source code",
+"It is proprietary",
+"It allows community-driven updates",
+"It restricts customization"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-80",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which technology allows storing files online?",
+"options": [
+"Hard Disk",
+"Cloud Storage",
+"ROM",
+"Cache Memory"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-81",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Cloud storage can be more vulnerable to online attacks because :",
+"options": [
+"It has no file system",
+"It cannot encrypt data",
+"It relies on public networks",
+"It is offline"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-82",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The purpose of MIME type is to :",
+"options": [
+"Identify server IP",
+"Identify content type of a file",
+"Identify browser type",
+"Translate domain names"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-83",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is NOT a type of malicious software?",
+"options": [
+"Worm",
+"Trojan",
+"Firewall",
+"Spyware"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-84",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A Top-Level Domain (TLD) example is :",
+"options": [
+"homepage.html",
+"ftp://",
+".org",
+"search.php"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-85",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Search engines primarily work by :",
+"options": [
+"Uploading websites",
+"Acting as servers",
+"Indexing and retrieving webpages",
+"Storing user data"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-86",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statements are correct about Domain Names?\n(i) Domain names are used instead of IP addresses to make web navigation easier\n(ii) A domain name must always end with a top-Level domain.\n(iii) Domain names are case-sensitive.",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (i) and (iii)",
+"All the above (i), (ii) and (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-87",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statements are correct about HTTP and HTTPS?\n(i) HTTP does not encrypt data transmitted between browser and server.\n(ii) HTTPS uses SSL/TLS to provide secure communication\n(iii) HTTPS is slower than HTTP because of encryption.",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"All the above (i), (ii) and (iii)",
+"Only (i) and (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-88",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statements are correct about IP Address?\n(i) An IP Address uniquely identifies a device in a network.\n(ii) IPv4 addresses use 32 bits.\n(iii) IP Address and MAC Address are the same.",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"All the above (i), (ii) and (iii)",
+"Only (i) and (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-90",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following tags defines an item in a definition list?",
+"options": [
+"<dt>",
+"<dd>",
+"<di>",
+"<dl>"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-91",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "<p style=“background-color :#FFFFFF”> tag sets which of the following colour?",
+"options": [
+"Green",
+"Blue",
+"Black",
+"None of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-92",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What happens if the author omits <tbody> inside a table?",
+"options": [
+"Browser throws an error",
+"The table won’t render",
+"Only Chrome inserts <tbody>",
+"Browser automatically inserts a <tbody> element in the DOM"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-93",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What does method=“post” in a form guarantee?",
+"options": [
+"Data is placed in the request body, not URL",
+"Data is encrypted",
+"Data cannot be intercepted",
+"Data is completely hidden from all debugging tools"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-95",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which has higher specificity in CSS -Advanced Layout and Responsive Design?",
+"options": [
+"Class selectors",
+"Inline styles",
+"ID selectors",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-97",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Behavior of = = = in Javascript :",
+"options": [
+"Always false for objects",
+"Compares values only",
+"Compares value and type",
+"Performs type coercion"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-98",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The pattern attribute uses what type of syntax :",
+"options": [
+"SQL-like syntax",
+"Xpath",
+"JSON",
+"Regular Expressions"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-2-2026-99",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which PHP Operator is explicitly described as ternary in the manual?",
+"options": [
+"? :",
+": ?",
+": !",
+"! :"
+],
+"answer": 0,
+"explanation": ""
+}
+]

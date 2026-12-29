@@ -1,0 +1,1112 @@
+[
+{
+"id": "psc-62-2024-10",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The ratio between change in dimension to the original dimension is called :",
+"options": [
+"Stress",
+"Young’s modulus",
+"Poisson’s ratio",
+"Strain"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-11",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The ratio between lateral strain and linear strain is :",
+"options": [
+"Poisson’s ratio",
+"Volumetric stress",
+"Bulk modulus",
+"Modulus of rigidity"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-12",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The minimum load at which a material develops failure is called :",
+"options": [
+"Compressive load",
+"Tensile load",
+"Breaking load",
+"Ultimate load"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-13",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The ratio between the change in length to original length is :",
+"options": [
+"Volumetric strain",
+"Tensile stress",
+"Linear strain",
+"Lateral strain"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-14",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which elastic constant is denoted by the letter “K”?",
+"options": [
+"Shear stress",
+"Bulk modulus",
+"Modulus of rigidity",
+"Young’s modulus"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-15",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The ratio between change in volume of material to its original volume is :",
+"options": [
+"Volumetric strain",
+"Bulk modulus",
+"Modulus of rigidity",
+"Modulus of elasticity"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-16",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The elastic constants are\n(i) Modulus of rigidity\n(ii) Factor of safety\n(iii) Bulk modulus\n(iv) Young’s modulus",
+"options": [
+"Only (i)",
+"Only (i) and (ii)",
+"Only (i), (ii) and (iii)",
+"Only (i), (iii) and (iv)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-20",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following has the same unit of modulus of rigidity?",
+"options": [
+"Poisson’s ratio",
+"Young’s modulus",
+"Strain",
+"Factor of safety"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-21",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about strain energy?\n(i) It is the potential energy stored by an elastic body when deformed.\n(ii) A compressed spring possesses strain energy.",
+"options": [
+"Only (i)",
+"Only (ii)",
+"All of the above (i) and (ii)",
+"Both (i) and (ii) are not correct"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-22",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about Strain energy?\n(i) Strain energy stored is due to gradually applied load\n(ii) Strain energy stored is due to suddenly applied load\n(iii) Strain energy stored is due to load with an impact",
+"options": [
+"Only (i)",
+"Only (ii)",
+"All of the above (i), (ii) and (iii)",
+"Only (i) and (ii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-23",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The total strain energy stored in a body is known as :",
+"options": [
+"Stress",
+"Resilience",
+"Proof resilience",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-24",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The maximum strain energy stored in a body is known as :",
+"options": [
+"Stress",
+"Resilience",
+"Proof resilience",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-25",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about Proof resilience?\n(i) It is the capacity of a strained body for doing work on the removal of the straining force.\n(ii) It is the quantity of strain energy stored in a body when strained upto elastic limit.\n(iii) It is the Resilience of a material per unit volume.",
+"options": [
+"Only (i)",
+"All of the above (i), (ii) and (iii)",
+"Only (i) and (ii)",
+"Only (ii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-26",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about Modulus of resilience?\n(i) It is the capacity of a strained body for doing work on the removal of the straining force.\n(ii) It is the quantity of strain energy stored in a body when strained upto elastic limit.\n(iii) It is the proof Resilience of a material per unit volume.",
+"options": [
+"Only (i)",
+"Only (ii)",
+"Only (iii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-27",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In which types of loading the load is constant throughout the process of the deformation of the body?",
+"options": [
+"Gradually applied load",
+"Suddenly applied load",
+"Load with impact",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-28",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The capacity of a strained body for doing work on the removal of the straining force is known as :",
+"options": [
+"Stress",
+"Resilience",
+"Proof resilience",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-29",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about types of loading?\n(i) The maximum stress induced in a body due to suddenly applied load is twice the stress induced when the same load is applied gradually.\n(ii) The extension produced in a rod due to impact load is very small in comparison with the height through which the load falls.\n(iii) In gradually applied loading the load is constant throughout the process of the deformation of the body.",
+"options": [
+"Only (i) and (iii)",
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-31",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about centre of gravity of a rectangle?\n(i) It is at the point where its diagonals meet each other.\n(ii) It is a middle point of the length as well as the breadth of the rectangle.",
+"options": [
+"Only (i)",
+"Only (ii)",
+"Both (i) and (ii)",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-32",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the centre of gravity of a triangle?",
+"options": [
+"It is the point where the three medians of triangle meet",
+"1/3 of its height",
+"1/2 of its height",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-34",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about centre of gravity?\n(i) The centre of gravity of a circle is its centre.\n(ii) The centre of gravity of a right circular cone is at a 1/3 distance of from its base.\n(iii) The centre of gravity of a right circular cone is at a 1/4 distance of from its base.",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (i) and (iii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-38",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The theorem of perpendicular axis is used for obtaining the moment of inertia of :",
+"options": [
+"Square lamina",
+"Rectangular lamina",
+"Triangular lamina",
+"Circular lamina"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-39",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about the Parallel axis theorem?\n(i) Used for obtaining the moment of inertia of circular lamina.\n(ii) Used for obtaining the moment of inertia of semi circular lamina.\n(iii) Used for obtaining the moment of inertia of square lamina.",
+"options": [
+"Only (i)",
+"Only (ii)",
+"Only (iii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-41",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What object is used to design to support the roof covering or ceiling over long spans thereby avoiding the intermediate column?",
+"options": [
+"Fink truss",
+"Fan truss",
+"Pratt truss",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-42",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which member carries mainly tensile force?",
+"options": [
+"Beams",
+"Plates",
+"Torsion member",
+"Tension member"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-43",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "When vertical supports of circular cross section and of approximately cylindrical form, it is known as :",
+"options": [
+"Column",
+"Beam",
+"Span",
+"Wire rope"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-44",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the name of the structure in which components such as beam, column and footing are monolithic in design and construction?",
+"options": [
+"Rigid frame",
+"Non-portal frame",
+"Portal frame",
+"Gabled frame"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-45",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What are the components of plate griders given below?\n(i) Web plate\n(ii) Flange plate\n(iii) Flange spice\n(iv) Lintel",
+"options": [
+"(iii) and (iv)",
+"(ii) and (iv)",
+"(i), (ii) and (iii)",
+"(i) and (iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-46",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the advantage of cold former steel members over reinforced concrete?",
+"options": [
+"Economical",
+"Termite – proof and rot proof",
+"Shrinking and creeping at temperature",
+"Less accurate detailing"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-47",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A structural member which primarily transmits a compressive force is called :",
+"options": [
+"Beam",
+"Column",
+"Rivet",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-48",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the main advantage of Structural Steel?",
+"options": [
+"Maintenance cost",
+"Slowly erection",
+"Fire proofing cost",
+"High strength"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-49",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the minimum distance between centres of any two adjacent rivet hole to the nominal diameter of the rivet?",
+"options": [
+"1.00 times",
+"1.50 times",
+"2.00 times",
+"2.50 times"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-50",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which span the plate griders are used?",
+"options": [
+"More than 5 m",
+"More than 20 m",
+"More than 15 m",
+"More than 10 m"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-51",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The structural member which is acted upon by a system of external loads at right angles to the axis is :",
+"options": [
+"Beam",
+"Point load",
+"Distributed load",
+"Column"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-52",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In a simply supported beam, bending moment at supports is always :",
+"options": [
+"Negative",
+"Zero",
+"Positive",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-56",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "At the point of contraflexure :",
+"options": [
+"B.M is minimum",
+"B.M is Maximum",
+"B.M is either zero or changes sign",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-57",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Name the type of beam whose one end is fixed and the other end free:",
+"options": [
+"Cantilever beam",
+"Simply supported beam",
+"Over hanging beam",
+"Fixed beam"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-58",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A bending moment causing concavity upwards will be taken as:",
+"options": [
+"Positive",
+"Negative",
+"Zero",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-60",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which type of beam freely supported at two points has one or both ends extending beyond these supports?",
+"options": [
+"Cantilever beam",
+"Fixed beam",
+"Overhanging beam",
+"Simply supported beam"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-61",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which type of column is likely to fail due to buckling rather than material yielding?",
+"options": [
+"Intermediate column",
+"Long column",
+"Short column",
+"Thick column"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-62",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A column with a length-to-radius of gyration ration (L/r) less than a certain critical value is considered :",
+"options": [
+"Intermediate",
+"Long",
+"Short",
+"Slender"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-63",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which type of column failure occurs due to excessive axial compression?",
+"options": [
+"Buckling",
+"Yielding",
+"Torsion",
+"Shear"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-64",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "According to Euler’s formula, the critical buckling load of a column is inversely proportional to the :",
+"options": [
+"Cross-sectional area of the column",
+"Density of the column material",
+"Length of the column",
+"Modulus of elasticity of the column material"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-65",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which property of the column is used to calculate the radius of gyration in Euler’s formula?",
+"options": [
+"Moment of inertia",
+"Poisson’s ratio",
+"Yield strength",
+"Young’s modulus"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-66",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What does an effective length factor of 0.5 signify for a column?",
+"options": [
+"Both ends are fixed",
+"Both ends are free",
+"One end is fixed, and the other end is free",
+"One end is fixed, and the other end is pinned"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-67",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which type of column will typically have the smallest effective length factor?",
+"options": [
+"Fixed-fixed",
+"Hinged-fixed",
+"Fixed-ended",
+"Hinged-hinged"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-68",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which factor does not affect the slenderness ratio of a column?",
+"options": [
+"Length",
+"Cross-sectional area",
+"Material strength",
+"Load applied"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-69",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Rankine’s formula is commonly applied in the field of :",
+"options": [
+"Aerospace engineering",
+"Chemical engineering",
+"Structural engineering",
+"Electrical engineering"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-70",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Johnson’s formula is based on the assumption that materials :",
+"options": [
+"Deform plastically under load",
+"Exhibit linear elasticity",
+"Have isotropic properties",
+"Remain within the elastic limit"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-71",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What unit is typically used to measure beam deflection?",
+"options": [
+"Newton (N)",
+"Meter (m)",
+"Pascal (Pa)",
+"Millimeter (mm)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-72",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In cantilever beams, the deflection is zero at",
+"options": [
+"At supports",
+"Fixed end",
+"Free end",
+"Through out"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-73",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is a common method for connecting the different materials in a composite beam?",
+"options": [
+"Welding",
+"Bolting",
+"Adhesive bonding",
+"Riveting"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-74",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which theory is commonly used to analyze the behaviour of composite beams subjected to bending?",
+"options": [
+"Hooke’s law",
+"Mohr's circle",
+"Euler-Bernoulli beam theory",
+"Timoshenko beam theory"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-75",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In a fixed beam, the rotation at the support is :",
+"options": [
+"Indeterminate",
+"Permitted",
+"Restricted",
+"Zero"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-76",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The deflection of a fixed beam is maximum at :",
+"options": [
+"Center",
+"Support",
+"Quarter-span",
+"Midspan"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-77",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Continuous beams are characterized by having :",
+"options": [
+"Fixed supports at both ends",
+"Multiple supports along their length",
+"Single support at each end",
+"Uniform load distribution"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-78",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The curvature of a continuous beam is",
+"options": [
+"Constant",
+"Linearly varying",
+"Maximum at midspan",
+"Zero"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-79",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which material property primarily affects the deflection of a beam?",
+"options": [
+"Yield strength",
+"Thermal conductivity",
+"Elastic modulus",
+"Density"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-80",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "For a cantilever beam subjected to a uniformly distributed load, where is the maximum deflection usually located?",
+"options": [
+"At the point of maximum load",
+"At the midspan",
+"At the free end",
+"At the fixed end"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-81",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The hollow shaft will transmit greater ___________ than the solid shaft of the same weight.",
+"options": [
+"Sectional modulus",
+"Torque",
+"Bending moment",
+"Shear stress"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-82",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The moment of inertia of a plane area with respect to an axis ___________ to the plane is called polar moment of inertia.",
+"options": [
+"Perpendicular",
+"Parallel",
+"Equal",
+"Opposite"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-84",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "_____________ is a measure of the strength of shaft on rotation.",
+"options": [
+"Torsional rigidity",
+"Torsional modulus",
+"Sectional modulus",
+"Polar modulus"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-86",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The ratio of polar moment of inertia to the radius of the shaft is known as :",
+"options": [
+"Flexural rigidity",
+"Shaft stiffness",
+"Torsional section modulus",
+"Torsional rigidity"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-87",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A spring of stiffness constraint K is cut into two equal parts. The stiffness constant of new spring will be :",
+"options": [
+"K/2",
+"2K",
+"3K",
+"K/3"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-88",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following function can be the spring perform?",
+"options": [
+"Store energy",
+"Measure force",
+"Absorb shock",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-89",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "When two dissimilar shafts are connected together, then the shaft is :",
+"options": [
+"Composite shafts",
+"Differential shafts",
+"Combined shafts",
+"Integrated shafts"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-90",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "When a shaft subjected to pure twisting, then the type of stress developed is :",
+"options": [
+"Normal",
+"Axial",
+"Shear",
+"Bending"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-91",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Bending test are conducted to ensure that the material has enough :",
+"options": [
+"impact",
+"ductility",
+"force",
+"hardness"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-92",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which ferrous metal doesn’t show fatigue limit?",
+"options": [
+"Austenitic stainless steel",
+"Cast iron",
+"Wrought iron",
+"Low carbon steel"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-94",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Compression test is done on which of the following materials?",
+"options": [
+"Aluminium",
+"Gold",
+"Silver",
+"Cast iron"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-95",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Brinell number of a material or an alloy is a measure of its :",
+"options": [
+"hardness",
+"tensile strength",
+"toughness",
+"malleability"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-96",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The direct shear test can also be called as :",
+"options": [
+"strain controlled shear box test",
+"simple shear test",
+"stress test",
+"All of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-97",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Pick the odd one out",
+"options": [
+"Resilience",
+"Endurance limit",
+"Elastic strength",
+"Stiffness"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-98",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Fatigue curves are popularly known as :",
+"options": [
+"R",
+"S",
+"S-N",
+"N"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-62-2024-99",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Percentage elongation during tensile test is indicative of :",
+"options": [
+"Malleability",
+"Elasticity of the metal",
+"Creep",
+"Ductility"
+],
+"answer": 3,
+"explanation": ""
+}
+]

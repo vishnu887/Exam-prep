@@ -1,0 +1,1097 @@
+[
+{
+"id": "psc-108-2025-1",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following semiconductor material is used in the manufacture of white light emitting LEDs?",
+"options": [
+"Silicon",
+"Germanium",
+"Gallium Arsanide",
+"Indium Gallium Nitride"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-2",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following devices is an active device?",
+"options": [
+"Field effect transistor",
+"Carbon composition resistor",
+"Electrolytic capacitor",
+"Ceramic capacitor"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-3",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Rectification efficiency of a centre tap rectifier is:",
+"options": [
+"50%",
+"40.6%",
+"81.2%",
+"25%"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-4",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Band gap energy of Silicon at 300 K temperature is :",
+"options": [
+"0.7 V",
+"1.12 V",
+"1.12 eV",
+"0.7 eV"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-5",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "An inverter :",
+"options": [
+"Converts AC to high voltage AC",
+"Converts DC to AC",
+"Converts AC to DC",
+"Increases voltage of DC"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-6",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following semiconductor material is most widely used in the manufacture of VLSI circuits?",
+"options": [
+"Germanium",
+"Ga As",
+"Silicon",
+"Si C"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-8",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A charged lead acid cell functions as a :",
+"options": [
+"Dependent voltage source",
+"Independent voltage source",
+"Dependent current source",
+"Independent current source"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-9",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "8051 microcontroller has a _____________ wide address bus.",
+"options": [
+"16 bit",
+"8 bit",
+"4 bit",
+"32 bit"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-10",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "8051 microcontroller has _____________ of read only memory.",
+"options": [
+"4 MB",
+"64 KB",
+"4 GB",
+"4 KB"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-11",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "GSM mobile technology uses :",
+"options": [
+"FDMA only",
+"TDMA only",
+"Both TDMA and FDMA",
+"CDMA and FDMA"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-12",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following frequency band is used for commercial mobile cellular communication?",
+"options": [
+"HF band",
+"UHF band",
+"Ka band",
+"VLF band"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-14",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Why is a cascode amplifier (BJT-FET combination) preferred over a two-BJT amplifier in high-frequency applications?",
+"options": [
+"Lower input capacitance",
+"Higher output resistance",
+"Reduced Miller effect",
+"Increased harmonic distortion"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-15",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a multistage amplifier, what is the main advantage of using staggered tuning over identical tuning?",
+"options": [
+"Higher gain",
+"Wider bandwidth",
+"Lower noise",
+"Improved input impedance"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-16",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a transistor amplifier, which configuration provides the highest input impedance?",
+"options": [
+"Common Emitter",
+"Common Base",
+"Common Collector",
+"Darlington Pair"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-17",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the primary advantage of a Class AB power amplifier over a Class B amplifier?",
+"options": [
+"Higher output power",
+"Reduced crossover distortion",
+"Improved input impedance",
+"Greater thermal stability"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-18",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Why is a crystal oscillator preferred in precision applications compared to LC oscillators?",
+"options": [
+"Higher gain",
+"Better frequency stability",
+"Lower power consumption",
+"Simpler design"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-21",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A multistage amplifier consists of three identical stages, each with a gain of 10. What is the total gain in dB?",
+"options": [
+"30 dB",
+"60 dB",
+"1000 dB",
+"20 dB"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-24",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A Colpitts oscillator uses two capacitors of 2000 pF each and an inductor of 2 mH. What is the oscillation frequency?",
+"options": [
+"120 MHz",
+"120 Hz",
+"120 kHz",
+"150 kHz"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-27",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the primary advantage of using a tunnel diode in high-frequency circuits compared to a standard PN junction diode?",
+"options": [
+"Higher reverse breakdown voltage",
+"Negative resistance region",
+"Lower forward voltage drop",
+"Improved thermal stability"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-28",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Why is a Class D amplifier preferred in modern portable devices over a Class A amplifier?",
+"options": [
+"Higher linearity",
+"Greater efficiency",
+"Lower input impedance",
+"Reduced harmonic distortion"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-29",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the main advantage of a Wien bridge oscillator over an RC phase shift oscillator?",
+"options": [
+"Higher frequency stability",
+"Simpler feedback network",
+"Lower power requirement",
+"Greater amplitude control"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-30",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which characteristic of a bistable multivibrator makes it suitable for memory applications?",
+"options": [
+"Continuous oscillation",
+"Single stable state",
+"Two stable states",
+"Automatic triggering"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-31",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A three-stage BJT amplifier must handle signals from 0Hz to 100 kHz. Which of the following coupling method is suitable for this amplifier?",
+"options": [
+"RC coupling",
+"Transformer coupling",
+"Direct coupling",
+"Tuned coupling"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-32",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Why is a MOSFET preferred over a JFET in digital switching applications?",
+"options": [
+"Higher transconductance",
+"No gate current requirement",
+"Lower input capacitance",
+"Greater thermal stability"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-33",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is not an ideal characteristics of an opamp?",
+"options": [
+"Infinite CMRR",
+"Infinite input resistance",
+"Zero output resistance",
+"Zero slew rate"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-34",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Virtual ground concept occurs in :",
+"options": [
+"Inverting amplifier",
+"Non-inverting amplifier",
+"Differential amplifier",
+"All of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-35",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Type of negative feedback used in an inverting amplifier is :",
+"options": [
+"Voltage series",
+"Voltage shunt",
+"Current series",
+"Current shunt"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-36",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "741 opamp has a slew rate of 0.5 V/us. What is the maximum frequency an input sinusoid of peak value 5V at which distortion sets in due to slew rate limitation?",
+"options": [
+"7.96 KHz",
+"31.84 KHz",
+"15.92 KHz",
+"47.76 KHz"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-37",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Unity Gain-bandwidth of 741 opamp is 1MHz. A non-inverting amplifier which uses 741 opamp having a voltage gain of 40 dB will exhibit a –3dB bandwidth of :",
+"options": [
+"1 MHz",
+"100 kHz",
+"10 kHz",
+"1 kHz"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-40",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A comparator with zero reference voltage is called as :",
+"options": [
+"Zero crossing detector",
+"Schmitt trigger",
+"Non-inverting amplifier",
+"Inverting amplifier"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-41",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The output amplitude of an opamp astable multivibrator can be limited by the use of :",
+"options": [
+"capacitors",
+"resistors",
+"zener diodes",
+"LEDs"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-43",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is a requirement for an instrumentation amplifier?",
+"options": [
+"Low input impedance and low slew rate",
+"High power consumption and low gain stability",
+"High output impedance and low slew rate",
+"High gain stability and high CMRR"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-44",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The pass band gain of a second order butterworth filter is :",
+"options": [
+"1.414",
+"1.73",
+"0.766",
+"1.586"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-46",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The centre frequency of a PLL is determined by the free-running frequency of :",
+"options": [
+"Phase detector",
+"VCO",
+"Low pass filter",
+"Amplifier"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-48",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A 555 timer in monostable application mode can be used as a :",
+"options": [
+"Square wave oscillator",
+"Free-running ramp generator",
+"Frequency divider",
+"Schmitt trigger"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-49",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Low frequency gain in an opamp integrator is limited by adding a :",
+"options": [
+"a capacitor connected in series with the input",
+"a resistor connected in series with the input",
+"a capacitor connected across the output",
+"a resistor connected across the feedback capacitor"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-50",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A non-inverting amplifier with gain unity is known as a :",
+"options": [
+"difference amplifier",
+"voltage follower",
+"summing amplifier",
+"inverter"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-51",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the feedback element of a logarithmic amplifier?",
+"options": [
+"a capacitor",
+"a resistor",
+"a diode",
+"an inductor"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-52",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Wienbridge oscillator employs opamp as a :",
+"options": [
+"non-inverting amplifier",
+"inverting amplifier",
+"differential amplifier",
+"none of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-53",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which code turns into its 9’s complement if you switch all the 0’s to 1’s and 1’s to 0’s?",
+"options": [
+"8421 code",
+"BCD code",
+"ASCII",
+"Excess 3 code"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-55",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A seven-bit hamming code is received as 1111101. What is the correct code?",
+"options": [
+"1101111",
+"1011111",
+"1111011",
+"1111111"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-56",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "An industrial plant has 3 sensors for monitoring machines P, Q and R. The alarm system should activate only when at least 2 machines are running simultaneously. The Boolean expression for the alarm control logic is :",
+"options": [
+"P + Q + R",
+"PQR + PR",
+"PQ + PR",
+"PQ + PR + QR"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-58",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which digital circuit component can function as a parallel-to-serial converter?",
+"options": [
+"Decoder with counter",
+"Digital Counter",
+"Multiplexer with counter",
+"Demultiplexer with counter"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-59",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which one of the following statements is not correct?",
+"options": [
+"In a ripple carry counter, the addition time remains constant regardless of the number of bits",
+"A full adder circuit can be implemented using two half adders and one OR gate",
+"An 8-bit parallel adder can be built by cascading two 4-bit parallel adders",
+"Carry look ahead is used to enhance the speed of parallel addition"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-60",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A 4-bit Johnson Counter is initialised to 0000 and operates with a synchronous clock. What is the number of binary states that do not appear in its standard cycling sequence?",
+"options": [
+"2",
+"8",
+"12",
+"16"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-61",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A flip-flop is a :",
+"options": [
+"Combinational logic circuit and edge sensitive",
+"Combinational logic circuit and level sensitive",
+"Sequential Logic circuit and level sensitive",
+"Sequential Logic circuit and edge sensitive"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-62",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A ROM will be utilized to create a “squarer” that produces the square of a 4-bit number. What should the size of the ROM be?",
+"options": [
+"16 address lines and 16 data lines",
+"8 address lines and 8 data lines",
+"4 address lines and 8 data lines",
+"4 address lines and 16 data lines"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-63",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which logic families can function with a supply voltage ranging from 3V to 15V?",
+"options": [
+"PMOS",
+"CMOS",
+"ECL",
+"TTL"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-64",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The output voltage of a 5-bit digital-to-analog converter (D/A) binary ladder with a digital input of 11010 (where logic 0 equals 0 V and logic 1 equals + 10 V) is :",
+"options": [
+"3.437 V",
+"6.125 V",
+"8.125 V",
+"9.875 V"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-66",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In the 8086 architecture, which of the following registers does not qualify as a segment register?",
+"options": [
+"CS",
+"SS",
+"IP",
+"DS"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-67",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following 8086 instructions is utilized for unconditional branching?",
+"options": [
+"JNZ",
+"CALL",
+"REP",
+"LOOP"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-68",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A serial communication system employs an 8251 USART (Universal Synchronous/Asynchronous Receiver/Transmitter) operating in asynchronous mode, featuring 8 data bits, 1 stop bit, and no parity. What is the least number of control words required to be written to the 8251 to set it up for this operation?",
+"options": [
+"1 (Mode Word only)",
+"2 (Mode word and Command Word)",
+"3 (Mode word, command word and Status Read)",
+"4 (Mode word, Command word, Status Read and Data Write)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-69",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following operational modes for the 80286 processor ensures backward compatibility with the 8086/8088 and utilizes real memory addresses?",
+"options": [
+"Real Address Mode",
+"Protected Mode",
+"Virtual 8086 Mode",
+"System Management Mode"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-70",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the typical number of external hardware interrupt sources found in the basic 8051 microcontroller?",
+"options": [
+"1",
+"2",
+"4",
+"6"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-71",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which instruction of the 8051 is utilized to execute a bit-wise OR operation between the Accumulator and a direct address (either SFR or internal RAM)?",
+"options": [
+"CPL A",
+"ANL A, direct",
+"XRL A, direct",
+"ORL A, direct"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-72",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "If the Program Status Word (PSW) register of the 8051 holds the value D0H, what\nconclusions can be drawn regarding the chosen Register Bank as well as the status of the Auxiliary Carry Flag (AC) and Carry Flag (CY)?",
+"options": [
+"Register Bank 1 selected, CY = 0, AC = 0",
+"Register Bank 3 selected, CY = 0, AC = 0",
+"Register Bank 0 selected, CY = 1, AC = 1",
+"Register Bank 2 selected, CY = 1, AC = 1"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-73",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is a property that the LTI systems follow?",
+"options": [
+"Commutative Property",
+"Distributive Property",
+"Associative Property",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-75",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The standard baud rate used in modern serial communications for high-speed data transfer is _____________",
+"options": [
+"9600 Baud",
+"19200 Baud",
+"38400 Baud",
+"115200 Baud"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-77",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The earth’s stratosphere range is approximately between _____________ and _____________ Kms.",
+"options": [
+"0 and 15 Kms",
+"15 and 50 Kms",
+"50 and 90 Kms",
+"Above 90 Kms"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-79",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In an AM superheterodyne receiver, the intermediate frequency IF is _____________",
+"options": [
+"455 KHz",
+"10.7 MHz",
+"625 KHz",
+"525 KHz"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-80",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In the _____________ modulation technique the minimum channel bandwidth is used.",
+"options": [
+"VSB",
+"SSB-SC",
+"DSB-SC",
+"AM"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-81",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A pre-emphasis circuit is essentially a _____________ and a de-emphasis circuit in FM system a _____________",
+"options": [
+"low-pass filter, high pass filter",
+"low-pass filter, low pass filter",
+"high pass filter, high pass filter",
+"high pass filter, low-pass filter"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-82",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is not a property of the Discrete Fourier Transform?",
+"options": [
+"Linearity property",
+"Asymmetry property",
+"Convolution property",
+"Multiplication property"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-83",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Among the following, satellite TV Dish uses _____________ antenna.",
+"options": [
+"Yagi-Uda",
+"Loop",
+"Log periodic",
+"Parabolic reflector"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-84",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In interlaced scanning technique, the scanning takes place on ______________________",
+"options": [
+"all lines of an image simultaneously",
+"odd and even lines of an image in separate passes",
+"lines in a random order",
+"lines from top to bottom and then bottom to top"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-85",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The PAL (Phase Alternating Line) color encoding system in analog television broadcasting is characterized by _____________",
+"options": [
+"525 lines per frame, 60 Hz field refresh rate",
+"312.5 lines per frame, 60Hz field refresh rate",
+"625 lines per frame, 50 Hz field refresh rate",
+"525 lines per frame, 25 Hz field refresh rate"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-86",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "For long-distance optical communication, _____________ band is used because the attenuation of light is minimal in this range.",
+"options": [
+"L",
+"S",
+"Ka",
+"C"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-87",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In digital modulation techniques, the QPSK stand for",
+"options": [
+"Quadrature Phase Shift Keying",
+"Quantity Phase Shift Keying",
+"Quality Phase Shift Keying",
+"Quantized Phase Shift Keying"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-88",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The cellular CDMA uses the frequency band of _____________",
+"options": [
+"824 MHz to 894 MHz",
+"455 MHz to 525 MHz",
+"625 MHz to 695 MHz",
+"812 MHz to 882 MHz"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-89",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "TRAPATT diode stands for ______________",
+"options": [
+"Transistor P type Avalanche Transferred Transit Time diode",
+"Trapped Plasma Avalanche Triggered Transit Time diode",
+"Trapped Plasma Automatic Transferred Transit Time diode",
+"Transistor P type Powered Automatic Transmitting Transfer Time diode"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-90",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In the RADAR range equation, the range is _____________.",
+"options": [
+"directly proportional to transmitted power",
+"inversely proportional to transmitted power",
+"directly proportional to the fourth root of the transmitted power",
+"inversely proportional to the fourth root of the transmitted power"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-94",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements about the DIAC are correct?\n1. A DIAC is a bidirectional device that conducts current only after its breakover voltage is reached.\n2. DIAC can be called as a gateless triac\n3. DIAC has symmetrical breakdown characteristics",
+"options": [
+"Statements 2 and 3 are correct",
+"Statements 1 and 3 are correct",
+"Statements 1 and 2 are correct",
+"All the above Statements are correct"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2025-99",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is correct for LCD (Liquid Crystal Display) technology compared to other flat-panel display technologies?",
+"options": [
+"Excessive average heat generation during operation than plasma displays",
+"Inability to emit light; requires external illumination",
+"LCDs with LED backlighting consume less power typically than plasma displays in all scenarios, including dark scenes",
+"Fast response time causing motion blur"
+],
+"answer": 1,
+"explanation": ""
+}
+]

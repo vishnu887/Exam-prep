@@ -1,0 +1,767 @@
+[
+{
+"id": "psc-job1290-2023-2",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Identify the dimensionless quantity from the following.",
+"options": [
+"Force",
+"Relative density",
+"Stress",
+"Work"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-4",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which among the following is a scalar quantity ?",
+"options": [
+"displacement",
+"Acceleration",
+"Pressure",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-5",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which law is also known as law of inertia ?",
+"options": [
+"Newton’s I law",
+"Newton’s II law",
+"Kepler’s I law",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-6",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A moving body has kinetic energy 50 J. The work done to stop the body is given by",
+"options": [
+"25 J",
+"20 J",
+"50 J",
+"100 J"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-9",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Sea breeze is based on",
+"options": [
+"Radiation",
+"Convection",
+"Conduction",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-12",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Unit of electric potential is",
+"options": [
+"Joule/Coulomb",
+"Newton/Coulomb",
+"Volt /metre",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-13",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which among the following materials that obey Ohm’s law ?",
+"options": [
+"diodes",
+"Conductors",
+"Vacuum tubes",
+"Thermistors"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-14",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A ferromagnetic substance above curie temperature",
+"options": [
+"Becomes diamagnetic",
+"Becomes paramagnetic",
+"Remains ferromagnetic",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-15",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The principle behind transformer is",
+"options": [
+"Self induction",
+"mutual induction",
+"Electromagnetic induction",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-16",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Tuning of radio is based on",
+"options": [
+"Electromagnetic induction",
+"Self induction",
+"Resonance",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-17",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Optical fibres works on the principle of",
+"options": [
+"Reflection",
+"Diffraction",
+"Scattering",
+"Total internal reflection"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-18",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In photoelectric effect, the number of photo electrons emitted per second depend on",
+"options": [
+"Intensity of incident light",
+"Frequency of incident light",
+"Wavelength of incident light",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-19",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The source of energy of the sun is",
+"options": [
+"Compton effect",
+"Nuclear fission",
+"Nuclear fusion",
+"Photoelectric effect"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-20",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The process of conversion of alternating current into direct current is known as",
+"options": [
+"Oscillation",
+"Amplification",
+"Rectification",
+"Modulation"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-23",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Enthalpies of all elements in their standard states are",
+"options": [
+"Unity",
+"Zero",
+"< 0",
+"different for each element"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-28",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Number of moles of the solute per kilogram of the solvent is",
+"options": [
+"mole fraction",
+"molality",
+"molarity",
+"mass %"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-29",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is an example for an ideal solution ?",
+"options": [
+"Ethanol + acetone",
+"Phenol + aniline",
+"Acetone + chloroform",
+"Benzene + toluene"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-30",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The conversion of molecules-A to B follows second order kinetics. If the concentration of A is increased to two times how will it affect the rate of formation of B ?",
+"options": [
+"Rate will increase two times",
+"Rate will increase four times",
+"Rate remains constant",
+"Rate will increase six times"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-32",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The Carbon-Oxygen bond length in phenol is",
+"options": [
+"142 pm",
+"141 pm",
+"136 pm",
+"130 pm"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-36",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Carboxylic acid can be prepared from Grignard reagent by the reaction with",
+"options": [
+"Ammonia",
+"Water",
+"Chromic acid",
+"Carbon dioxide"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-38",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In fibrous protein polypeptide chains are held together by",
+"options": [
+"Van der Waal’s force",
+"Electrostatic force of attraction",
+"Hydrogen and disulphide bonds",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-39",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Enzyme which can catalyze hydrolysis of maltose to glucose is",
+"options": [
+"Zymase",
+"maltase",
+"Invertase",
+"diastase"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-42",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "From the list of fruits below select true fruit.",
+"options": [
+"Apple",
+"Cashew",
+"mango",
+"Strawberry"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-43",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Choose the selectable marker gene of cloning vector pBR 322.",
+"options": [
+"Bam lfl",
+"ampR",
+"Clal",
+"Pvul"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Rosie is a transgenic animal. It belongs to",
+"options": [
+"monkey",
+"Pig",
+"Cow",
+"Rat"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The population interaction between Barnacles and Whale is",
+"options": [
+"Commensalism",
+"Amensalism",
+"mutualism",
+"Parasitism"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-46",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "From the following list of pteridophytes choose a heterosporous pteridophyte.",
+"options": [
+"Psilotum",
+"Selaginella",
+"Equisetum",
+"Pteris"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Parietal placentation is found in",
+"options": [
+"dianthus",
+"Primrose",
+"Argemone",
+"marigold"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-48",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Name the stage at which synapsis of homologous chromosomes appears during prophase I of meiosis.",
+"options": [
+"Zygotene",
+"leptotene",
+"diplotene",
+"diakinesis"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-53",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following are sensory organs in Phylum Arthropoda ?\n1. Simple or compound eye.\n2. Statocyst or balancing organ.\n3. malpighian tubules.\n4. Antennae.",
+"options": [
+"All except 4",
+"All except 1",
+"All except 2",
+"All except 3"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-61",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "let A and B are two sets such that n(A) = 3, n(B) = 4, then n(A×B) equals",
+"options": [
+"7",
+"12",
+"27",
+"16"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How many chords can be drawn through 8 points on a circle ?",
+"options": [
+"20",
+"28",
+"56",
+"16"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-66",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "3! – 2! equals",
+"options": [
+"1",
+"2",
+"3",
+"4"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Find the number of permutations using all the letters of the word AllAHABAd.",
+"options": [
+"7650",
+"7560",
+"6570",
+"6750"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-71",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following relations on A = {1, 2, 3} is an equivalence relation ?",
+"options": [
+"{(1, 1), (2, 2), (3, 3)}",
+"{(1, 1), (2, 2), (3, 3), (1, 2)}",
+"{(1, 1), (3, 3), (1, 3), (3, 1)}",
+"{(2, 2), (1, 2), (2, 1)}"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-81",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is correct regarding zebu cattle ?\n1. They are well adapted to tropical climate.\n2. They have low nutritional requirements.\n3. They have low disease resistance.\n4. They have high potential for milk production.",
+"options": [
+"1 only",
+"1 and 2 only",
+"1, 2 and 3 only",
+"1, 2, 3 and 4"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-82",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The first phase of operation flood was financed by the sale of skim milk powder and butter oil gifted by",
+"options": [
+"United Nations",
+"World Bank",
+"European Economic Community",
+"USA"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-83",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct regarding Operation Flood (OF) program ?\n1. OF phase 1 started in 1962.\n2. OF phase 2 started in 1979.\n3. OF phase 2 concluded in 1981.",
+"options": [
+"1 only",
+"2 only",
+"1 and 2 only",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-84",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following are the objectives of “National Project for Cattle and Buffalo Breeding” (NPCBB) ?\n1. Arrange delivery of vastly improved artificial insemination service at the farmers door-step.\n2. Bring all breedable females among cattle and buffalo under organized breeding through artificial insemination or natural service.\n3. Undertake breed improvement programme for indigenous cattle and buffaloes.",
+"options": [
+"1 only",
+"2 only",
+"1 and 2 only",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-85",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "It is recommended to withdraw milk feeding of calves at ________ of age.",
+"options": [
+"1.5 – 2 months",
+"2.5 – 3 months",
+"3.5 – 4 months",
+"4.5 – 5 months"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-86",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is/are not true about dairy cattle housing ?\n1. The floor may be given a slope of 1 in 85 depending upon the type of flooring.\n2. The length and width of standing space is kept variable from 1.5 to 1.7 m and 1 to 1.2 m per animal respectively.\n3. All edges in rectangular fixtures have to be rounded and finished smooth as far as possible.",
+"options": [
+"1 only",
+"2 only",
+"1 and 2 only",
+"All of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-87",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "__________ grass is formed by a cross between elephant grass and bajra.",
+"options": [
+"Guinea",
+"Signal",
+"Hybrid Napier",
+"multicut bajra"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-88",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is not a sanitizing agent used in dairying ?",
+"options": [
+"Boiling water",
+"Chlorine",
+"Quaternary ammonium compounds",
+"detergents"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-89",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "lTlT pasteurization is done at",
+"options": [
+"72°C for 15 sec",
+"63°C for 15 sec",
+"72°C for 30 min",
+"63°C for 30 min"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-90",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The pricing of milk in dairy cooperatives in India is based on",
+"options": [
+"Quantity/weight of milk only",
+"Fat content only",
+"Fat and SNF content",
+"Fat, SNF and microbial count"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-91",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The minimum fat and SNF content of toned milk as per FSSA standard is",
+"options": [
+"3 and 8.5",
+"1.5 and 9",
+"3 and 9",
+"3.2 and 8.5"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-92",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following platform test help in finding the heat stability of milk ?",
+"options": [
+"mBRT test",
+"lactometer reading",
+"Clot on boiling test",
+"Standard plate count"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-93",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "minimum per cent milk fat in ice cream as per FSSA standard is",
+"options": [
+"15 per cent",
+"10 per cent",
+"12 per cent",
+"8 per cent"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-94",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following microorganisms is not responsible for the fermentation of milk into curd/dahi ?",
+"options": [
+"lactobacillus casei",
+"lactobacillus bulgaricus",
+"Streptococcus thermophilus",
+"Escherichia coli"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-95",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which dairy product results from the coagulation of milk proteins by acidification/ enzyme action ?",
+"options": [
+"Cheese",
+"Butter",
+"Whey protein",
+"milk powder"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1290-2023-99",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following milk products does not contain sucrose ?",
+"options": [
+"Sweetened condensed milk",
+"dairy whitener",
+"Skim milk powder",
+"Srikhand"
+],
+"answer": 2,
+"explanation": ""
+}
+]

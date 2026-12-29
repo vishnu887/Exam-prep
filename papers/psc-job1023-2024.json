@@ -1,0 +1,1097 @@
+[
+{
+"id": "psc-job1023-2024-7",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Number of four digit numbers which are divisible by 9 that can be formed using the digits 0, 2, 3, 6, 7, 9, if no digit is repeated :",
+"options": [
+"30",
+"24",
+"42",
+"15"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-13",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is always true?",
+"options": [
+"Every ring has a multiplicative identity",
+"Every field has a multiplicative identity",
+"Every commutative ring has a multiplicative identity",
+"In a field, every element has a multiplicative inverse"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-17",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The conversion character used as argument type for hexadecimal input data in C programming is :",
+"options": [
+"e",
+"g",
+"x",
+"h"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-19",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the output of the following code? # include <stdio.h> void main () { int j=3, K ; K=! 4 && j ; printf(\"\\nK=%d\", K) ;\n}",
+"options": [
+"K=0",
+"K=1",
+"Error",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-20",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is not true?",
+"options": [
+"A static member function can be called using the class name",
+"A static function can have access to other static members",
+"A static member function can be virtual",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-21",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The feature that is not an Object Oriented Programming concept :",
+"options": [
+"Dynamic binding",
+"Message passing",
+"Platform independent",
+"Data hiding"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-22",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The ability to provide the operators with a special meaning is an example of :",
+"options": [
+"Inheritance",
+"Interface",
+"Packages",
+"Polymorphism"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-23",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The macro substitution in a program are done :",
+"options": [
+"After the compilation of the program",
+"Before the compilation of the program",
+"After the execution of the program",
+"During the execution of the program"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-24",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The ftell() function in C :",
+"options": [
+"returns the current pointer position",
+"returns the position of the beginning of the file",
+"returns the position of the end of the file",
+"none of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-25",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is a valid identifier?",
+"options": [
+"3 VAR",
+"VAR_3@",
+"3_VAR",
+"VAR_3"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-26",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The data structure used to manage Recursion is :",
+"options": [
+"Array",
+"Tree",
+"Queue",
+"Stack"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-28",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which among the following is not a constraint in SQL?",
+"options": [
+"UNIQUE",
+"UNION",
+"CHECK",
+"PRIMARY KEY"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-29",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The number of entities to which another entity can be associated via a relationship set is :",
+"options": [
+"Participation ratio",
+"Attribute ratio",
+"Cardinality ratio",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-30",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The Entity Relationship modelling technique is :",
+"options": [
+"Bottom Up Approach",
+"Top Down Approach",
+"Left Right Approach",
+"Right Left Approach"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-31",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The functional dependency is a relationship that exists between or among :",
+"options": [
+"Attributes",
+"Records",
+"Tables",
+"Databases"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-32",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The phase in which a transaction may release locks but may not obtain any new lock is :",
+"options": [
+"Growing phase",
+"Shrinking phase",
+"Expanding phase",
+"Granting phase"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-34",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A computer has 128K of memory. How many bytes does this represent?",
+"options": [
+"131072",
+"1024",
+"128000",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-35",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The combinational circuit that compares two numbers and determines their relative magnitudes :",
+"options": [
+"Binary Multiplier",
+"Magnitude Multiplier",
+"Magnitude Comparator",
+"Binary Decoder"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-37",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The maximum number of unique output lines from a 4-input line decoder is:",
+"options": [
+"16",
+"8",
+"4",
+"2"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-39",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about addressing modes?\n(i) Direct addressing is a scheme in which the address specifies which memory word or register contains the operand.\n(ii) Indirect addressing is a scheme in which the address specifies which memory word or register contains the address of the operand.\n(iii) In register addressing, the address field contains the register number in which the operand is stored.",
+"options": [
+"Only (i & ii)",
+"Only (ii & iii)",
+"Only (i & iii)",
+"All of the above (i, ii, & iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-40",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The decimal equivalent of BCD code 010110000110 is :",
+"options": [
+"856",
+"586",
+"658",
+"568"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-41",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The DMA transfer mode in which an entire block of data is transferred in one contiguous sequence is :",
+"options": [
+"Burst Mode",
+"Cycle stealing mode",
+"Transparent mode",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-42",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The result of (83–16) in binary is :",
+"options": [
+"1010011",
+"1001010",
+"1000011",
+"1000010"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-43",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The mechanism that uses hard disk as a part of the computers memory is :",
+"options": [
+"Cache memory",
+"Virtual memory",
+"Primary memory",
+"Register"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-44",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The method used for prioritizing multiple interrupts is called :",
+"options": [
+"Polling",
+"Locality of reference",
+"Daisy chaining",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-45",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The expansion of EAROM is :",
+"options": [
+"Electrically Alterable ROM",
+"Electrically Addressable ROM",
+"Electrically Accessable ROM",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-46",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The instructions used to move data between the register pair HL and memory is :",
+"options": [
+"RHLD, MHLD",
+"LHLD, SHLD",
+"BHLD, PHLD",
+"AHLD, FHLD"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-48",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the number of address lines used in IBM PC bus?",
+"options": [
+"10 Address lines",
+"16 Address lines",
+"20 Address lines",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-49",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The number of page faults produced by Least Recently Used (LRU) algorithm for the following reference string for a memory with three frames. 2, 0, 3, 7, 0, 1, 0, 4, 2, 3, 3, 0, 2, 1, 2, 0, 7, 1, 0, 1",
+"options": [
+"10",
+"11",
+"12",
+"13"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-50",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The degree of multiprogramming is decided by :",
+"options": [
+"Long term scheduler",
+"Short term scheduler",
+"Medium term scheduler",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-51",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Belody’s Anomaly points out that :",
+"options": [
+"The page fault may increase as the number of allocated frames increases",
+"The page fault may decrease as the number of allocated frames increases",
+"The page fault may decrease as the number of allocated frames decreases",
+"The page fault may increase as the number of allocated frames decreases"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-52",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is true in the case of ‘Context Switch’?\n(i) Highly dependent on hardware support\n(ii) The system does no useful work while context switching\n(iii) Is saving the state of the current process and loading the saved state for the new process for switching the CPU to the new process",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"All the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-53",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A scheduling algorithm which can be implemented as both Pre-emptive and Non Pre-emptive :\n(i) First Come First Served\n(ii) Round Robin\n(iii) Shortest Job First\n(iv) Priority Scheduling",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (iii) and (iv)",
+"Only (i) and (iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-54",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Semaphore :\n(i) Is an integer that, apart from initialization can be accessed only through two standard atomic operation: wait and signal\n(ii) When one process modifies the semaphore value, the other process can simultaneously modify the same semaphore value",
+"options": [
+"Only (i) is true",
+"Only (ii) is true",
+"Both (i) and (ii) are true",
+"Neither (i) nor (ii) is true"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-55",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A deadlock situation can arise if the following four conditions hold simultaneously in a system :",
+"options": [
+"Circular wait, Pre-emption, Hold and wait, Mutual Exclusion",
+"Hold and Wait, Circular wait, No pre-emption, Mutual Exclusion",
+"Critical Section, Mutual Exclusion, Pre-emption, Circular wait",
+"Mutual Exclusion, Critical Section, No pre-emption, Hold and wait"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-56",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Consider a logical address space of 8 pages of 2048 words each, mapped into a physical memory of 32 frames, the number of bits in the logical address and physical address are –————— and –—————.",
+"options": [
+"23, 25",
+"20, 20",
+"3, 5",
+"13, 15"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-57",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Suppose the numbers 18, 25, 34, 12, 67, 23, 33, 69, 71, 48 are inserted in this order into a binary search tree. What is the pre-order traversal sequence of the resultant tree?",
+"options": [
+"12, 18, 23, 25, 33, 34, 48, 67, 69, 71",
+"18, 12, 25, 23, 34, 33, 67, 48, 69, 71",
+"12, 23, 33, 48, 71, 69, 67, 34, 25, 18",
+"18, 25, 34, 12, 67, 23, 33, 69, 71, 48"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-58",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following sequences, when stored in an array at locations A [0]..... A [9] forms a max-heap?",
+"options": [
+"32, 23, 17, 18, 21, 14, 6, 8, 9, 20",
+"32, 17, 23, 18, 21, 6, 8, 14, 9, 20",
+"32, 23, 14, 17, 21, 18, 6, 8, 9, 20",
+"32, 23, 17, 14, 21, 18, 6, 8, 9, 20"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-59",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A circular queue is implemented using an array of size n and the pointers, front and rear points to the first and last element of the queue respectively. This circular queue is full when :",
+"options": [
+"front = rear + 1",
+"rear = front + 1",
+"rear = (front +1) mod n",
+"front = (rear + 1) mod n"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-60",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is false?",
+"options": [
+"The intersection of two regular languages is regular",
+"The intersection of two context free languages is context free",
+"The intersection of two recursive languages is recursive",
+"The intersection of two recursively enumerable languages is recursively enumerable"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-61",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "When devices communicate using Bluetooth terminology, they use :",
+"options": [
+"Radio Waves",
+"Infrared Waves",
+"Micro Waves",
+"Light Waves"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-62",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Search Engines finds information from web using a program, called :",
+"options": [
+"Cookies",
+"Spider",
+"Browser",
+"Ant Colony"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-63",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "When a router connects devices to the internet, it assigns an identifier to each device, known as :",
+"options": [
+"MAC address",
+"URL address",
+"IP address",
+"TCP address"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-64",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A network on the internet has a subnet mask of 255.255.248.0. What is the maximum number of hosts it can handle?",
+"options": [
+"1022",
+"2046",
+"4094",
+"8190"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-65",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The hamming code word for the data word 1111001 if both the sender and receiver agrees with even parity is :",
+"options": [
+"11101001111",
+"11101101111",
+"11111001110",
+"11111001100"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-67",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A repeater operates at –––––––––– layer.",
+"options": [
+"Physical Layer",
+"Data Link Layer",
+"Network Layer",
+"Application Layer"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-68",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is false with regard to ISO/OSI reference layer?",
+"options": [
+"Presentation Layer deals with data encryption",
+"Physical Layer is handles transmission of raw bits over the communication channel",
+"Transport Layer provides token management service",
+"The task of flow control is done by data link layer"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-69",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which among the following is a private IP address?",
+"options": [
+"192.168.1.10",
+"172.15.12.28",
+"192.160.1.10",
+"172.12.15.28"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-71",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Yacc stands for :",
+"options": [
+"Yet another compiler converter",
+"Yet any compiler compiler",
+"Yet another compiler compiler",
+"Yet any compiler converter"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-72",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is look aside LR parser?",
+"options": [
+"LLR",
+"LR",
+"SLR",
+"SSR"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-74",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A lexical analyser produces the following output :",
+"options": [
+"An intermediate code",
+"A symbol table",
+"A stream of tokens",
+"A parse tree"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-75",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following problems is solved by backtracking?",
+"options": [
+"Travelling sales man’s problem",
+"0/1 Knapsack problem",
+"Fractional Knapsack problem",
+"Matrix chain multiplication problem"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-76",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "When recursive binary search method is implemented to find the key of 18 from an input array A = {18, 28, 38, 48, 58, 68, 78}, what is the level of recursion?",
+"options": [
+"1",
+"2",
+"3",
+"4"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-77",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A machine in which, there may be several possible next states for each input value and state is called :",
+"options": [
+"Finite automata",
+"Deterministic",
+"Non deterministic",
+"Determinative"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-78",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following cannot be accepted by DPDA?",
+"options": [
+"The language of palindromes over the alphabet {0,1}",
+"The languages that are not regular",
+"Deterministic context free languages",
+"All of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-80",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Context Free grammar is :",
+"options": [
+"Type 0 grammar",
+"Type 1 grammar",
+"Type 2 grammar",
+"Type 3 grammar"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-82",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is port 80 used for?",
+"options": [
+"Telnet",
+"HTTP",
+"FTP",
+"DNS"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-83",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which one is not a valid datatype in XML?",
+"options": [
+"Boolean",
+"String",
+"Float",
+"Varchar"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-84",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is not the property of the CSS box model?",
+"options": [
+"Length",
+"Padding",
+"Margin",
+"Border"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-85",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the keyword to declare a constant in JavaScript?",
+"options": [
+"Constant",
+"Const",
+"Cons",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-86",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In JSON syntax data is separated by :",
+"options": [
+"Semicolon",
+"Space",
+"Braces",
+"None of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-87",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is HTTP response code 200?",
+"options": [
+"Timeout",
+"Bad request",
+"Success",
+"Redirection"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-88",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A socket address is a combination of :",
+"options": [
+"IP address and Port number",
+"Ethernet address and Slot number",
+"IP address and Domain name",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-89",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the key length of 3DES?",
+"options": [
+"56 bits",
+"62 bits",
+"128 bits",
+"168 bits"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-90",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which one is not an active attack?",
+"options": [
+"Traffic analysis",
+"Masquerade",
+"Replay",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-91",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "This prevents either the sender or receiver from denying a transmitted message:",
+"options": [
+"Nonrepudiation",
+"DoS",
+"Integrity",
+"All of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-93",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The acronym “RSA” comes from :",
+"options": [
+"Rivest-Shimer-Anderson",
+"Rivest-Shamir-Adleman",
+"Ritter-Shimer-Adleman",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-94",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which is a network authentication protocol designed by MIT?",
+"options": [
+"RADIUS",
+"NPAP",
+"NAPM",
+"KERBEROS"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-95",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A digital signature certificate issued by certifying authority of India comes under :",
+"options": [
+"IT Act 2002",
+"IT Act 2001",
+"IT Act 2000",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-96",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which one is an example of object-oriented middleware?",
+"options": [
+"CORBA",
+"JAVA-RMI",
+"DCOM",
+"All of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-97",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Name a protocol that helps the computers clock times to be synchronized in a distributed system :",
+"options": [
+"NTP",
+"TSP",
+"CTP",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-98",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Endpoint for communication between two processes :",
+"options": [
+"Port",
+"Socket",
+"Slot",
+"All of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1023-2024-99",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which is not an example of IaaS?",
+"options": [
+"EC2",
+"Linode",
+"GoGrid",
+"Salesforce"
+],
+"answer": 3,
+"explanation": ""
+}
+]

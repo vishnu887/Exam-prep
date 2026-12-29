@@ -1,0 +1,1217 @@
+[
+{
+"id": "psc-job1010-2024-9",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of these Gravure cylinder imaging method is called Halftone Gravure?",
+"options": [
+"Chemical etching",
+"Mechanical engraving",
+"Direct laser engraving",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-10",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The term ‘Kiss printing’ is introduced in —————— printing process.",
+"options": [
+"Offset printing",
+"Flexographic printing",
+"Gravure printing",
+"Screen printing"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-11",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which conventional Printing process can print grey levels without using the Halftone principle?",
+"options": [
+"Offset printing",
+"Flexographic printing",
+"Gravure printing",
+"Screen printing"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-13",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which type of Squeegee blade is good for working with Glass?",
+"options": [
+"Square edge with Round corner",
+"Double bevel",
+"Single bevel",
+"Round edge"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-14",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Organdy is an example for :",
+"options": [
+"Screen fabric",
+"Emulsion",
+"Stencil",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-16",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which NIP Technology is also known as Electron beam printing?",
+"options": [
+"Electrophotography",
+"Magnetography",
+"Ionography",
+"Thermography"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-18",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Electrostatic Inkjet is a variant of —————— process.",
+"options": [
+"Drop on demand",
+"Multi deflection",
+"Piezo Inkjet",
+"Thermal Inkjet"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-20",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "According to OSHA guidelines, what is the maximum Permissible Exposure Limit (PEL) for Isopropyl Alcohol (IPA) in parts per million (ppm) over an eight-hour period?",
+"options": [
+"2000 ppm",
+"1000 ppm",
+"4000 ppm",
+"5000 ppm"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-21",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the defect called when the surface of the blanket does not transfer ink satisfactorily on the substrate and the surface looks hard, glazed and shiny?",
+"options": [
+"Ink smearing",
+"Blanket blinding",
+"Glazed blanket",
+"Ink ghosting"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-22",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "What is the term for a printing problem where some subjects on a press sheet register correctly while others do not, or if the misregister varies from sheet to sheet?",
+"options": [
+"Consistent Misregister",
+"Random Misregister",
+"Color Misalignment",
+"Image Skewing"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-23",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What type of dampening solution is required for fluorescent ink in printing?",
+"options": [
+"Neutral dampening solution",
+"Acidic dampening solution",
+"Alkaline dampening solution",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-24",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the proper term for the phenomenon where ink pigment particles bleed into the dampening solution in hot weather, increasing as the temperature rises?",
+"options": [
+"Scumming",
+"Ghosting",
+"Tinting",
+"Mottling"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-25",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the term for the permanent reduction in thickness of any blanket’s component parts in printing?",
+"options": [
+"Compression Set",
+"Stretching",
+"Shrinkage",
+"Delamination"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-26",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In the context of printing and material handling, what is a “lug air shaft”?",
+"options": [
+"A type of air vent used to control temperature in printing presses",
+"A shaft with expandable lugs used to grip the core of a roll of material",
+"A device used to remove moisture from paper during printing",
+"A component used to align printing plates"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-27",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In the context of web offset printing, what is a “butt switch” used for?",
+"options": [
+"To adjust the tension of the web material",
+"To detect the end of a roll and trigger a splice",
+"To control the ink flow to the printing plates",
+"To align the web material with the printing plates"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-28",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What feature allows an inertially compensated dancer roller to operate at a constant effective weight during acceleration and deceleration?",
+"options": [
+"A hydraulic system",
+"A flywheel at each end",
+"Adjustable tension springs",
+"Electronic sensors"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-29",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which statement best describes the purpose of the silicone application unit in commercial web offset presses?",
+"options": [
+"It is used to mix inks for better color accuracy",
+"It is installed to clean the printing plates automatically",
+"It is placed in front of longitudinal slitting devices and turner bars to avoid ink set-off and possible smudging on the deviation elements",
+"It increases the speed of the printing process without changing the content"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-30",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What improvement is seen in more recent variants of buzzle wheels?",
+"options": [
+"They mix inks for better color accuracy",
+"They clean the printing plates automatically",
+"They are driven at a lower speed to eliminate harmful effects such as ink set-off and smearing",
+"They increase the speed of the printing process without changing the content"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-31",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is a distinguishing feature of the drum folder, also known as a “rotating folder”?",
+"options": [
+"It operates using a standard cam-controlled mechanism",
+"It lacks a cutting knife cylinder",
+"It operates on the same principle as other types of folders",
+"It uses a folding cylinder and a folding/tucker blade, with the operation managed by a special planetary gear due to the long travel distance of the tucker blade"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-32",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "For printing heavy solid jobs, which range of shore hardness should the blankets have?",
+"options": [
+"40° to 50°",
+"50° to 60°",
+"60° to 70°",
+"70° to 80°"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-33",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What modification does the Super blue system by Printing Research Inc. use to reduce or eliminate the tendency to mark printed sheets?",
+"options": [
+"Replacing the solid delivery cylinder with skeleton wheels",
+"Using a solid delivery cylinder coated with an ink-absorbent material",
+"Replacing the skeleton wheels with a solid delivery cylinder coated with a frictionless, ink repellent material and covered with loose fitting ink repellent cloth netting",
+"Adding an additional drying mechanism to the printing process"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-34",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which statement best describes the Davis Process Roller?",
+"options": [
+"A roller used in digital printing to enhance color accuracy",
+"A specific type of roller used in offset printing to improve ink distribution and maintain a consistent ink film thickness on the printing plate",
+"A roller used in screen printing to apply a thick layer of ink",
+"A roller designed for flexographic printing to transfer images onto flexible substrates"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-35",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which statement best describes the composition of a synthetic rubber roller in printing?",
+"options": [
+"Neopron is used to harden the roller and nitrile rubber is used to make the upper layer soft",
+"Neopron is mixed in synthetic rubber to bring softness, and nitrile rubber is used to make the upper layer hard",
+"Both Neopron and nitrile rubber are used to bring softness to the roller",
+"Neopron is mixed in synthetic rubber to make the upper layer hard and nitrile rubber is used for the core"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-36",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A spur gear used as a plate cylinder gear nearly always has a backlash gear. What is the primary function of this backlash gear?",
+"options": [
+"To increase the speed of the gear system",
+"To reduce play between gears",
+"To change the direction of gear rotation",
+"To add extra weight for stability"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-37",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What role do fountain cheeks play in a printing system?",
+"options": [
+"They regulate the flow of ink to the printing plate",
+"They adjust the speed of the fountain roller",
+"They contact the fountain roller edges and the fountain blade edges to form an ink-tight trough",
+"They clean the fountain roller and blade edges"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-38",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "ITS stands for :",
+"options": [
+"International Typographical Society",
+"International Typographic Style",
+"International Technical Scheme",
+"International Typographic System"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-39",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which one of the following is the building block of design?\n(i) Point\n(ii) Line\n(iii) Plane\n(iv) All of the above",
+"options": [
+"(i) only",
+"Both (ii) and (iii)",
+"(iv)",
+"(iii) and (i)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-40",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "From the following font types find out which one is an example Garalde font :",
+"options": [
+"Janson",
+"Centaur",
+"Verona",
+"Lynton"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-41",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "————— refers to the contrast between intense colors and tertiary or muted colors.",
+"options": [
+"Contrast of hue",
+"Simultaneous contrast",
+"Contrast of Saturation",
+"Light-dark contrast"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-42",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which is a design technique that uses the mind’s tendency to complete incomplete shapes?",
+"options": [
+"Movement",
+"Closure",
+"Continuation",
+"Similarity"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-43",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Applying an order of importance to a set of elements in a design is called :",
+"options": [
+"Rhythm",
+"Proximity",
+"Hierarchy",
+"Movement"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-44",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The temperature usually expressed in Kelvins of a blackbody radiator that most closely resembles the color of a stimulus of equal brightness is called :",
+"options": [
+"Color temperature",
+"Blackbody temperature",
+"Color rendering",
+"Correlated color temperature"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-45",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Changes in the visual system that approximately compensate for changes in the level of illumination is called :",
+"options": [
+"Color adaptation",
+"Chromatic adaptation",
+"Light adaptation",
+"Color constancy"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-46",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Who proposed natural color system?",
+"options": [
+"Johansson",
+"Hesselgren",
+"Thomas",
+"Munsell"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-47",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which one of the following statement are right?\n(i) Munsell color system is an example for systems based on color perception\n(ii) Natural color system is an example for systems based on color perception\n(iii) The CIE system is an example for systems based on color matching\n(iv) HSL system is an example for systems based on color mixing",
+"options": [
+"(i), (ii) and (iii)",
+"(i) and (iii) only",
+"(ii), (iii) and (iv)",
+"(i), (ii), (iii), (iv)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-48",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which one of the following is an example for achromatic property of color?",
+"options": [
+"Blackness",
+"Whiteness",
+"Lightness",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-49",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Match the following :\nA | B\n(i) Colorimeter | (1) Measuring tristimulus values for a stimulus\n(ii) Spectrometer | (2) Measuring spectral radiance\n(iii) Spectroradiometer | (3) Measure spectral reflectance\n(iv) Spectrophotometer | (4) Measure specified optical property as function of wavelength",
+"options": [
+"(i)-(1), (ii)-(3), (iii)-(2), (iv)-(4)",
+"(i)-(1), (ii)-(4), (iii)-(2), (iv)-(3)",
+"(i)-(4), (ii)-(3), (iii)-(2), (iv)-(1)",
+"(i)-(4), (ii)-(3), (iii)-(1), (iv)-(2)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-50",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Example for pre press automation software :",
+"options": [
+"Enfocus switch",
+"Enfocus Pitstop pro",
+"Acrobat Suite",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-51",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "————— is a digital file format used to create and distribute eBooks, also supports embedding videos, audios and multimedia element.",
+"options": [
+"SVG",
+"e PUB",
+"e PUB3",
+"3 PUB2"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-52",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "MIS stands for :",
+"options": [
+"Machine Information System",
+"Machine Integrated System",
+"Management Information System",
+"Management Information Software"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-53",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Physical proofs printed on the actual press substrate for final color and layout verification are called :",
+"options": [
+"Soft proof",
+"Ok Sheet",
+"Press proofs",
+"Contract proof"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-54",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Point system was developed by :",
+"options": [
+"Benjamin point",
+"Francois Ambroise Didot",
+"Thomas Frederick",
+"Alfred Cicero"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-56",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The statistical distribution of grain clusters in an evenly exposed area of the developed film is called :",
+"options": [
+"Resolution",
+"Density patches",
+"Graininess",
+"None"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-57",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The term Auto type was coined by :",
+"options": [
+"Meisenbach",
+"Gilbert Magen",
+"Kleing Faseinbender",
+"George droig"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-58",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Type of films processed without the need for a wet chemical developing stage and are therefore also described as “dry films” is :",
+"options": [
+"Chloride films",
+"Diozide films",
+"Halide films",
+"Ablation film"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-59",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "CIP4 stands for :",
+"options": [
+"Clean-In-Place",
+"International Cooperation for Integration of prepress, press and post press",
+"International Cooperation for process integration of paper, plate and processes",
+"International Cooperation for process integration of prepress, press and post press"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-60",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The first electronic computer was :",
+"options": [
+"UNIVAC-1",
+"EDSAC",
+"ENIAC",
+"PARAM-10,000"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-61",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Pick the odd one out :",
+"options": [
+"Micro computer",
+"Laptop",
+"Mini computer",
+"Super computer"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-62",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Shortcut key Ctrl+V used for :",
+"options": [
+"Paste the selected document",
+"Underline highlighted text",
+"Cut selected item",
+"Go to the beginning of the document"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-63",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Windows data compression tool used for file transfer, faster e-mail transmission and well organised data storage is known as :",
+"options": [
+"ZIP",
+"PDF",
+"JPEG",
+"Win RAR"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-64",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What type of device is a digital camera?",
+"options": [
+"Input",
+"Output",
+"Storage",
+"Backup"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-65",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Coloured dots are phased at different angles to avoid screen clash or moires is called :",
+"options": [
+"FM screening",
+"AM screening",
+"Encoding",
+"Carrier frequency"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-69",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "System date is stored using which memory?",
+"options": [
+"RAM",
+"Secondary memory",
+"CMOS memory",
+"ROM"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-70",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is CMOS?",
+"options": [
+"Complementary Metal Oxide Semi Conductors",
+"Ciyan Magenta Optical Screening",
+"Changed Mono Oxide Sensor",
+"Computer Machine Operating System"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-72",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Select non repro lines from the following?",
+"options": [
+"Paper line",
+"Centre line",
+"Fold line",
+"Trim line"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-73",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "————— is a method used to create a small area of overlap between colours to compensate for potential gap.",
+"options": [
+"Pre flighting",
+"Trapping",
+"Colour gamut",
+"Output to film"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-74",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The adjustment of space between characters is called :",
+"options": [
+"Leading",
+"Formating",
+"Tracking",
+"Kerning"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-75",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The most common base metal for CTP plates is :",
+"options": [
+"Photo polymer",
+"Nickel",
+"Chromium",
+"Aluminium"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-76",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "————— is a facility to correct misspelled words and misplaced symbols automatically.",
+"options": [
+"Thesaurus",
+"Auto correct",
+"Mail merge",
+"Proofing"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-77",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Logs are cut to uniform length debarked and sent to a grinder is called :",
+"options": [
+"Pulping",
+"Treating",
+"Chipping",
+"Rolling"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-78",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Paper with fibers that are aligned parallel to the sheets shorter dimension is called :",
+"options": [
+"Short grain",
+"Grain direction",
+"Fiber strength",
+"Dimensional stability"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-80",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following does not belong the group?",
+"options": [
+"Tsai Lun",
+"Ulmann Stromer",
+"Fourdrinier",
+"Sultan Zainul Abedin"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-81",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "500 sheets of paper of same size and weight is termed as :",
+"options": [
+"Basis weight",
+"Ream",
+"International paper sizes",
+"GSM"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-82",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which cutting device is best suited for intricate shapes and designs in paper cutting within the offset printing industry?",
+"options": [
+"Electric trimmer",
+"Guillotine cutter",
+"Rotary cutter",
+"Die cutter"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-83",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the purpose of the “gathering” machine in the binding process?",
+"options": [
+"To cut sheets into signatures",
+"To print text on pages",
+"To align and stack signatures",
+"To apply adhesive to the spine"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-84",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "By volume, which is the largest component of ink?",
+"options": [
+"Vehicle",
+"Pigment",
+"Reducer",
+"Dryer"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-85",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What type of adhesive is commonly used in the perfect binding process?",
+"options": [
+"Solvent-based adhesive",
+"Water-based adhesive",
+"Epoxy adhesive",
+"Hot-melt adhesive"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-86",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What problem can worn or improperly positioned sheet deflectors cause?",
+"options": [
+"Sheet separation",
+"Perforations",
+"Proper alignment",
+"Dog-ears"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-87",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "How does the Pantone system differ from the CMYK color model?",
+"options": [
+"Pantone colors are pre-mixed inks, while CMYK colors are mixed during the printing process",
+"Pantone uses a four-color process, while CMYK uses spot colors",
+"Pantone uses RGB values for color matching",
+"Pantone is only used for digital displays, while CMYK is for printing"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-88",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In the context of sheeter operations, what does precision sheeting aim to eliminate?",
+"options": [
+"The need for adjusting the speed of the rotating knife",
+"The need for multiple roll sheeting",
+"The need for a layboy",
+"The need for additional trimming of sheeted paper"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-89",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which finishing operation is most commonly used to enhance the durability and appearance of printed material?",
+"options": [
+"Laminating",
+"Diecutting",
+"Thread sewing",
+"Embossing"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-90",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the visual effect achieved by using spot varnish on a matte book cover?",
+"options": [
+"A glossy effect only on specific areas, contrasting with the matte texture",
+"A consistent glossy finish over the entire cover",
+"A reduction in the overall shine of the cover",
+"A blurred appearance on the printed text"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-91",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What can be the maximum content percentage of tack reducer in offset printing ink modifiers depending on the process?",
+"options": [
+"4%",
+"Up to 5%",
+"Between 2% and 3%",
+"Up to 1%"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-92",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What temperature range should be maintained for the dampening solution to ensure stable printing conditions?",
+"options": [
+"5 to 9 degrees Celsius",
+"10 to 14 degrees Celsius",
+"20 to 24 degrees Celsius",
+"15 to 19 degrees Celsius"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-93",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What does “folded-to-print” mean in the context of book signatures?",
+"options": [
+"Olds are made for sheets printed on only one side",
+"Folds are made to ensure the alignment of page elements and backup printing",
+"Folds are made without attention to alignment",
+"Folds are made in the same direction as previous folds"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-94",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is a common issue with in-line finishing systems?",
+"options": [
+"Higher production speed",
+"Increased downtime due to equipment failure",
+"Increased material waste",
+"Reduced setup time"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-95",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the primary difference between a single rotary cutter and a double rotary cutter in a sheeter?",
+"options": [
+"A single rotary cutter has one rotating knife and one stationary knife, while a double rotary cutter has two rotating knives",
+"A single rotary cutter has two rotating knives, while a double rotary cutter has one stationary and one rotating knife",
+"A single rotary cutter adjusts the speed of the paper web, while a double rotary cutter does not",
+"A single rotary cutter is used for precision sheeting, while a double rotary cutter is used for trimming"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-96",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Some of easily biodegradable oil extracts from Soybean, Rice bran, Cottonseed, Castor, Linseed are used in ink as what?",
+"options": [
+"Pigments",
+"Vehicles",
+"Emulsifiers",
+"Modifiers"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-97",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which type of folder is primarily used for right-angle folds?",
+"options": [
+"Parallel folder",
+"Buckle folder",
+"Knife folder",
+"Combination folder"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-98",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What happens to the surface tension and viscosity of the dampening solution when less alcohol is used?",
+"options": [
+"Higher surface tension and higher viscosity",
+"Lower surface tension and higher viscosity",
+"Higher surface tension and lower viscosity",
+"Lower surface tension and lower viscosity"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1010-2024-99",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the primary purpose of a fold plate in a buckle folder?",
+"options": [
+"To cut the paper",
+"To create a buckle in the sheet",
+"To hold the paper steady",
+"To apply adhesive"
+],
+"answer": 1,
+"explanation": ""
+}
+]

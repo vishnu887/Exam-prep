@@ -1,0 +1,1202 @@
+[
+{
+"id": "psc-14-2025-9",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The steel square bars are designated by :",
+"options": [
+"Length (mm)",
+"Width across corner",
+"Length (mm) and Width across corner",
+"Symbol and Side Width (mm)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-10",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The hexagon and octagon steel rods are designated by :",
+"options": [
+"Side Width (mm)",
+"Symbol and Width across flat",
+"Width across corner",
+"Symbol and Width across corner"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-11",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The colour of Hot rolled black iron sheet is :",
+"options": [
+"Bright Yellow",
+"Bluish White",
+"Bluish Black",
+"Reddish Brown"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-12",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The colour of Cold rolled black iron sheet is :",
+"options": [
+"Plain Silver Whitish",
+"Reddish Brown",
+"Bluish Grey",
+"Yellowish Brown"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-13",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Reading accuracy of the steel rule is :",
+"options": [
+"0.1 mm",
+"0.5 mm",
+"0.05 mm",
+"0.01 mm"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-14",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Tinman’s “L” square is used to :",
+"options": [
+"Check perpendicularity",
+"Scribe large circles",
+"Planishing the work piece",
+"Deburring the edges"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-15",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Odd leg caliper is used for :",
+"options": [
+"Marking lines parallel to the inside and outside edges",
+"Measuring inside diameters",
+"Measuring outside diameters",
+"All of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-16",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "From the following which one is used for measuring thickness of sheet metal and wire diameter :",
+"options": [
+"Radius gauge",
+"Feeler gauge",
+"Standard wire gauge",
+"Screw pitch gauge"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-17",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Vernier caliper is used to measure upto an accuracy of :",
+"options": [
+"0.2 mm",
+"0.002 mm",
+"0.01 mm",
+"0.02 mm"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-18",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "For drawing clear lines on sheet metals, working point of scriber is ground at an angle of :",
+"options": [
+"10° to 20°",
+"20° to 30°",
+"30° to 40°",
+"20° to 50°"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-20",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Least count of vernier bevel protractor is :",
+"options": [
+"5°",
+"'5",
+"10°",
+"10'"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-21",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "___________ is used to check squareness and flatness of a workpiece.",
+"options": [
+"Try square",
+"Straight edge",
+"Steel rule",
+"Vernier height gauge"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-22",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "From the following which one is used for scribing arcs and circles and stepping off distances?",
+"options": [
+"Caliper",
+"Divider",
+"Scriber",
+"Punch"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-23",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Use of centre punch is :",
+"options": [
+"Good seating for starting the drill",
+"Light punch marks for dividers and trammels",
+"Punching small holes",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-24",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In metric micrometer, pitch of the spindle thread is ___________ mm.",
+"options": [
+"0.05 mm",
+"0.001 mm",
+"0.01 mm",
+"0.5 mm"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-26",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which shears is used for cutting eyeholes in sheet metal?",
+"options": [
+"Pipe shears",
+"Scotch shears",
+"Block shears",
+"Rohdes shears"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-27",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which materials is used to make Hacksaw blade?",
+"options": [
+"Stainless steel",
+"Low carbon steel",
+"Medium carbon steel",
+"High speed steel"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-28",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is an operation of removing excess metal layer by layer with the help of chisel and hammer?",
+"options": [
+"Filing",
+"Hacksawing",
+"Chipping",
+"Shearing"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-30",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which punch is used for punching holes upto 12 mm dia in edges of thin sheet metal?",
+"options": [
+"Centre punch",
+"Tinner’s hand punch",
+"Prick punch",
+"Iron hand punch"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-31",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which part of the drill measured for its diameter?",
+"options": [
+"Lip",
+"Tang",
+"Flute",
+"Margin"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-32",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "English",
+"question": "Which is used to align and drive the hand tap correctly into the hole to be threaded?",
+"options": [
+"Plier",
+"Tongs",
+"Tap wrench",
+"Pipe wrench"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-33",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The weight of an engineer’s hammer, normally used for marking purpose is :",
+"options": [
+"125 g",
+"250 g",
+"450 g",
+"750 g"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-34",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the name of hammer that is like a creasing hammer, but its peen ends are blended?",
+"options": [
+"Setting hammer",
+"Bullet hammer",
+"Planishing hammer",
+"Stretching hammer"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-35",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which stakes has two arms and its both ends, one is usually cranked downwards and square holes?",
+"options": [
+"Hatchet stake",
+"Beak iron stake",
+"Tinman’s horse",
+"Funnel stake"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-36",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which type of vice consists of handle and small collect chuck at one end?",
+"options": [
+"Hand vice",
+"Pin vice",
+"Pipe vice",
+"Toolmaker’s vice"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-37",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The width of Groover is 6 mm and sheet thickness is 0.5 mm. What is the width of fold in locked grooved seam?",
+"options": [
+"5.5 mm",
+"5 mm",
+"4.5 mm",
+"4 mm"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-38",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the width of the capping strip of double grooved seam?",
+"options": [
+"width of folded edge + thickness of sheet",
+"2 times width of folded edge + 2 times sheet thickness",
+"2 times width of folded edge + 3 times sheet thickness",
+"2 times width of folded edge + 4 times sheet thickness"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-39",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which seam is use when joining a collar to a flange without using solder, screws or rivets?",
+"options": [
+"Plain dovetailed seam",
+"Patt’s burgh lock seam",
+"Snap lock seam",
+"Paned down seam"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-40",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is one of the folded joint and is used in light articles such as toys?",
+"options": [
+"Butt joint",
+"Lap joint",
+"Sunk lap joint",
+"Stake joint"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-41",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Other name of Pitt’s burgh seam is",
+"options": [
+"Locked grooved seam",
+"Paned down seam",
+"Hammer lock seam",
+"Knocked up seam"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-42",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "How many types of wiring process followed in sheet metal work?",
+"options": [
+"2",
+"3",
+"4",
+"5"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-44",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Curling is a :",
+"options": [
+"Joining process",
+"Finishing process",
+"Body stiffening process",
+"Edge stiffening process"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-46",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In Triangulation development method, the true lengths are related to :",
+"options": [
+"Slant length",
+"Vertical height",
+"Base length",
+"Base width"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-47",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In spinning operation, which is used to form the neck of a vessal after initial drawing :",
+"options": [
+"Segmental die",
+"Core die",
+"Inside drawing die",
+"Outside drawing die"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-48",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The average overall length of the hand forming tool in spinning is :",
+"options": [
+"750 - 850 mm",
+"700 - 800 mm",
+"800 - 850 mm",
+"800 - 900 mm"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-49",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In blanking operation, the blank is governed by the size of :",
+"options": [
+"Punch",
+"Pressure pad",
+"Die",
+"Punch and Die"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-50",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In press forming operation, the octagonal shaped hold is produced by :",
+"options": [
+"Embossing",
+"Piercing",
+"Punching",
+"Notching"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-51",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In which operation does the spring back effect occur?",
+"options": [
+"Disc forming operation",
+"Angle forming operation",
+"Lancing operation",
+"Slitting operation"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-52",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The pressure pad avoids the formation of wrinkle formed while :",
+"options": [
+"Drawing",
+"Curling",
+"Bending",
+"Lancing"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-53",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which hammer is used to remove the dents from deep hollow portions?",
+"options": [
+"Bullet hammer",
+"Stretching hammer",
+"Hollowing hammer",
+"Peening hammer"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-54",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which process is used to make 50 numbers circular holes in a metal sheet at 20 mm spacing length wise and cross wise?",
+"options": [
+"Plunging",
+"Perforating",
+"Cupping",
+"Punching"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-55",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which development method is used for making segmental quarter bend?",
+"options": [
+"Parallel line method",
+"Triangulation method",
+"Geometrical construction method",
+"Radial line method"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-58",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Straight line cutting along the length is called :",
+"options": [
+"Slitting",
+"Shearing",
+"Straight Notching",
+"Longitudinal cutting"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-59",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The main advantage of nibbling over shearing is that there is :",
+"options": [
+"Increase the accuracy of work",
+"Maintain good appearance",
+"Less distortion of work",
+"Increase the speed of work"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-61",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The face is square in shape and peen is round and polished. This type of hammer is known as :",
+"options": [
+"Ball peen hammer",
+"Peening hammer",
+"Planishing hammer",
+"Setting hammer"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-62",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which is used for cutting along straight line and convex cutting of sheet metals?",
+"options": [
+"Double cutting shear",
+"Gilbow shear",
+"Hand lever shear",
+"Rohdes shear"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-63",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which development method is used for making transformer type connectors?",
+"options": [
+"Parallel line method",
+"Radial line method",
+"Triangulation method",
+"Approximate method"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-64",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which development method is used for making concentric reducer connectors?",
+"options": [
+"Approximate method",
+"Radial line method",
+"Geometrical construction",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-65",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the cutting speed of high speed steel drill, for drilling high tensile steel?",
+"options": [
+"35 - 50 m/min.",
+"5 - 8 m/min.",
+"20 - 30 m/min.",
+"25 - 40 m/min."
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-66",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the cutting radius of light power shear type nibbler?",
+"options": [
+"25 mm",
+"30 mm",
+"50 mm",
+"10 mm"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-67",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In punch type nibbler the maximum linear cutting speed is approximately :",
+"options": [
+"1.8 m/min.",
+"12.4 m/min.",
+"3.2 m/min.",
+"6.4 m/min."
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-68",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which one is not a part of bar folder?",
+"options": [
+"Folding blade",
+"Excentric shaft",
+"Clamping beam",
+"Beam operating cam"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-69",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Bar folder is specified by :\n(i) Maximum length of bed\n(ii) Thickness of the work piece that can be bend\n(iii) Smallest width of bend\n(iv) Minimum inside corner radius",
+"options": [
+"Only (i) and (ii)",
+"(i), (ii) and (iii)",
+"(i), (ii), (iii) and (iv)",
+"(i), (ii) and (iv)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-70",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Channel die used in press brake are only successful upto :",
+"options": [
+"12.6 mm",
+"3.2 mm",
+"2.64 mm",
+"6.35 mm"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-71",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which one of the statements is/are correct about pyramid type roll forming machine?\n(i) Heavy gauge sheet and plate are formed\n(ii) The rollers are placed like a pyramid\n(iii) Lower roller adjusted to up and down to make bent radius\n(iv) The machines are generally driven by hand",
+"options": [
+"Only (i) and (iii)",
+"Only (ii) and (iv)",
+"Only (i) and (ii)",
+"Only (ii) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-72",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "If the seam is to be made from inside of the object, what is the arrangement of horn and type of roller used in seam closing machine?",
+"options": [
+"Grooved surface of horn on top and flat roller is used",
+"Grooved surface of horn on top and grooved roller is used",
+"Flat surface of horn on top and flat roller is used",
+"Flat surface of horn on top and grooved roller is used"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-73",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the centre to back dimension of a deep back fly press?",
+"options": [
+"Maximum about 110 mm",
+"Maximum about 160 mm",
+"Maximum about 250 mm",
+"Maximum about 310 mm"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-74",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the statement is/are correct about blanking?\n(i) Size of blank is governed by size of punch\n(ii) Metal cut out is the required component\n(iii) Clearance is left on the die",
+"options": [
+"Only (i) and (ii)",
+"Only (ii)",
+"Only (iii)",
+"Only (ii) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-75",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following buffing material is used to furnish or producing a high colour or luster?",
+"options": [
+"Pumice",
+"Tripoli",
+"Whiting",
+"Rouge"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-76",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the cause of spray painting defect, having heavy coat with ripples?",
+"options": [
+"Too much air pressure",
+"Not enough overlap",
+"Gun is held too far from the panel",
+"Gun is held too close to the panel"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-77",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which is the incorrect statement about riveting of two plates together?",
+"options": [
+"Caulking is done on the edges of the plates as well as that of the rivet heads",
+"Caulking is done on the edges of the plates",
+"Fullering is done on the edges of the plates as well as that of the rivet heads",
+"Fullering is done on the edges of the plates"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-78",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "During arc welding when the thickness of the metal to be welded increases :",
+"options": [
+"voltage remaining the same, current should increase",
+"voltage should decrease, current should increase",
+"current should decrease, voltage should increase",
+"voltage should increase, current remaining the same"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-79",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What are the features of A.C. welding over D.C. welding?\n(i) The cost of equipment is higher\n(ii) It is less safe as the no-load voltage is high\n(iii) The efficiency is higher due to the absence of rotating parts",
+"options": [
+"(i) and (iii)",
+"(i), (ii) and (iii)",
+"(iii) only",
+"(ii) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-81",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Aluminium and Copper can be joined by brazing process when ——————— alloy is used.",
+"options": [
+"Copper-zinc",
+"Aluminium-silicon",
+"Copper-tellurium",
+"Aluminium-zinc"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-82",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "——————— solders are used for glass-to-glass and glass-to-metal soldering.",
+"options": [
+"Cadmium-zinc",
+"Lead-silver",
+"Tin-zinc",
+"Indium-tin"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-83",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following method is not used for applying pressure in spot welding process?",
+"options": [
+"Hand lever",
+"Hydraulic cylinder",
+"Foot lever",
+"Air pressure"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-84",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In submerged arc welding, the arc is struck between",
+"options": [
+"Tungsten electrodes and work piece",
+"Non-consumable electrode and work piece",
+"Consumable bare electrode and work piece",
+"Consumable coated electrode and work piece"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-85",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Two plates, each of 6 mm thickness, are to be butt-welded. Consider the following processes and select the correct sequence in decreasing order of size the heat affected zone.\n(i) Arc welding\n(ii) MIG welding\n(iii) Laser beam welding\n(iv) Submerged arc welding",
+"options": [
+"(ii)-(i)-(iii)-(iv)",
+"(iv)-(ii)-(i)-(iii)",
+"(iii)-(ii)-(iv)-(i)",
+"(i)-(iv)-(ii)-(iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-86",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In tungsten inert gas welding (GTAW) which polarity is used for welding Aluminium?",
+"options": [
+"Direct Current Reverse Polarity (DCRP)",
+"Direct Current Straight Polarity (DCSP)",
+"Alternating Current",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-87",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is not a part of water jet machining system?",
+"options": [
+"Transducer",
+"Accumulator",
+"Jet cutting nozzle",
+"Hydraulic pump"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-89",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In which surface preparation method the solvent white spirit, carbon tetra chloride and trichloroethylene is used?",
+"options": [
+"pickling",
+"degreasing",
+"blast cleaning",
+"flame descaling"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-90",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the type of surface protection by coating lubricating oil and grease?",
+"options": [
+"temporary treatment",
+"semi temporary treatment",
+"semi-permanent treatment",
+"permanent treatment"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-91",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A Bent snip is used for",
+"options": [
+"Bending the sheet",
+"Cutting the sheet along the curved line",
+"Removing the burr",
+"Making holes on the sheet"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-92",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A process in which the edge of the sheet is folded over itself to increases the stiffness of the part, is called",
+"options": [
+"Peen forming",
+"Hemming",
+"Dimpling",
+"Spinning"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-94",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A screw driver is specified by its",
+"options": [
+"Width of blade",
+"Length of blade",
+"Thickness and length of the blade",
+"Width of tip and length of the blade"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-95",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which type of hammer is used in repairing vehicle body to be heated and reshaped?",
+"options": [
+"Square checked face hammer",
+"Dome faced circular hammer",
+"Top circular and bottom square faced hammer",
+"Cylindrical top pane and round flat faced hammer"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-96",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Device which controls temperature in window AC is :",
+"options": [
+"Thermostat",
+"OLP",
+"Relay",
+"Selector switch"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-97",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Connecting rods are generally manufactured by",
+"options": [
+"milling",
+"forging",
+"boring",
+"extrusion"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-98",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Insulation material used in electric iron is :",
+"options": [
+"rubber",
+"plastic",
+"mica",
+"silica"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-14-2025-99",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "An electric locomotive gets its power from :",
+"options": [
+"Main transformer",
+"Overhead pantograph",
+"Motor blower",
+"Main rectifier"
+],
+"answer": 1,
+"explanation": ""
+}
+]

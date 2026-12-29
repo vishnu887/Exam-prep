@@ -1,0 +1,1247 @@
+[
+{
+"id": "psc-170-2025-8",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The order of convergence of Newton Raphson method is :",
+"options": [
+"0",
+"1",
+"2",
+"3"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-9",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Newton-Gregory Forward interpolation formula can be used :",
+"options": [
+"only for unequally spaced intervals",
+"only for equally spaced intervals",
+"for both equally and unequally spaced intervals",
+"for unequally intervals"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-10",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A wireframe model represents a solid using :",
+"options": [
+"Faces only",
+"Curves and points only",
+"Surface with normals",
+"Edges, vertices and curves"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-12",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A wedge is pushed under a block very slowly, The block moves up. Friction on the block from the wedge is:",
+"options": [
+"Up the plane",
+"Down the plane",
+"Horizontal",
+"Zero"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-13",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "For V-belt drives, the frictional holding capacity increases due to :",
+"options": [
+"Pulley diameter",
+"Groove angle",
+"Belt speed",
+"Belt thickness"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-14",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The load torque in an electrical drive generally :",
+"options": [
+"Always remains constant",
+"Depends only on speed",
+"Depends on speed and load nature",
+"Its independent of speed"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-15",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "For an induction motor drive, slip becomes negative during :",
+"options": [
+"Starting",
+"Plugging",
+"Regenerative braking",
+"Motoring"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-16",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "For a centrifugal pump operating at constant speed, if impeller diameter is increased by 10%, the head developed increases approximately by :",
+"options": [
+"10%",
+"21%",
+"33%",
+"46%"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-17",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Hydraulic efficiency is connected with :",
+"options": [
+"Leakage losses",
+"Bearing losses",
+"Electrical",
+"Losses Impeller friction and eddy losses"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-18",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Compared to centrifugal pumps, screw pumps have :",
+"options": [
+"Much lower NPSH_required",
+"Much higher NPSH_required",
+"Same NPSH_required",
+"No cavitation issues"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-19",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which motion profile gives zero jerk start and end?",
+"options": [
+"Simple harmonic motion",
+"Constant acceleration-deceleration",
+"Cycloidal motion",
+"Uniform motion"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-20",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "High-performance crankshafts are typically :",
+"options": [
+"Forged medium-carbon steel",
+"Nodular (spheroidal) cast iron",
+"Cast iron",
+"Bronze alloy"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-21",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "For a centrifugal pump, the head-discharge curve typically is :",
+"options": [
+"Head increases with discharge",
+"Head decreases with discharge",
+"Head remains constant with discharge",
+"Head first increases then decreases"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-23",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "For a pump running at constant diameter, doubling the RPM will change the developed head by :",
+"options": [
+"2 times",
+"4 times",
+"8 times",
+"16 times"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-25",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "For a DC shunt motor, the natural speed-torque curve is :",
+"options": [
+"Nearly horizontal",
+"Steeply rising",
+"Parabolic",
+"Hyperbolic"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-26",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Reynolds number is represented as the ratio of inertia force to :",
+"options": [
+"Pressure force",
+"Viscous force",
+"Gravity force",
+"Surface tension force"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-27",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "For an incompressible viscous flow between parallel plates, the velocity distribution due to pressure gradient is :",
+"options": [
+"Linear",
+"Parabolic",
+"Logarithmic",
+"Exponential"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-28",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The momentum equation for a control volume is based on :",
+"options": [
+"Conservation of energy",
+"Conservation of mass",
+"Newton’s second law of motion",
+"First law of thermodynamics"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-29",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "For irrotational flow, the vorticity is :",
+"options": [
+"Zero",
+"Constant",
+"Infinite",
+"Equal to velocity"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-32",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Bernoulli’s equation is derived from :",
+"options": [
+"Newton’s first law",
+"Law of momentum conservation",
+"Law of mass conservation",
+"Law of energy conservation"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-33",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "For a fillet weld subjected to transverse loading, the maximum stress occurs :",
+"options": [
+"At the toe of the weld",
+"At the throat section",
+"At the weld root",
+"Along the weld leg"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-34",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The sum of pressure head and potential head is termed as :",
+"options": [
+"datum head",
+"velocity head",
+"piezometric head",
+"static head"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-35",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The throat thickness of a fillet weld is :",
+"options": [
+"Equal to the leg length",
+"0.707 times the leg length",
+"1.414 times the leg length",
+"Half the leg length"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-36",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The maximum shear stress theory is also called :",
+"options": [
+"Rankine theory",
+"Mohr’s theory",
+"Von Mises theory",
+"Tresca theory"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-37",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The modulus of resilience is the area under the stress-strain curve up to :",
+"options": [
+"Yield point",
+"Ultimate point",
+"Fracture point",
+"Proportional point"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-38",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The ability of a material to absorb energy up to fracture is :",
+"options": [
+"Hardness",
+"Toughness",
+"Ductility",
+"Resilience"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-39",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The shear force at the supports of a simply supported beam with a central point load is :",
+"options": [
+"zero",
+"Maximum",
+"Half the load",
+"Equal to the load"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-41",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A ternary kinematic link is defined as:",
+"options": [
+"A link with three turning pairs",
+"A link which has three degrees of freedom",
+"A link that can rotate about three mutually perpendicular axes",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-42",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A higher kinematic pair is formed when :",
+"options": [
+"The pair has a surface contact between links",
+"The pair has a point or line contact between links",
+"The pair has no contact between links",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-44",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Grashaf’s law determines :",
+"options": [
+"The type of motion in a cam mechanism",
+"The feasibility of crank rotation in a four-bar chain",
+"The speed ratio of gears",
+"The efficiency of a linkage"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-45",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "If the line of movement of follower passes through the centre of rotation of cam such follower is known as :",
+"options": [
+"Conjugate follower",
+"Oscillating follower",
+"Roller follower",
+"Radial follower"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-46",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "When a series of gears are connected in such a way that two or more gears rotate about an axis with same angular velocity, it is known as :",
+"options": [
+"Compound gear train",
+"Planetary gear train",
+"Simple gear train",
+"Epicyclic gear train"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-47",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Static balancing requires :",
+"options": [
+"Balancing forces only",
+"Balancing couples only",
+"Balancing forces and couples",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-48",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The length of stroke in shaper can be adjusted by :",
+"options": [
+"Pawl and ratchet mechanism",
+"Indexing mechanism",
+"Sliding block in bull gear",
+"All of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-49",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Simple indexing is also called :",
+"options": [
+"Direct Indexing",
+"Plain Indexing",
+"Rapid Indexing",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-50",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The half-nut mechanism in lathe is essential for :",
+"options": [
+"Taper turning",
+"Facing",
+"Drilling",
+"Thread cutting"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-51",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "G/R ratio in material science is related to :",
+"options": [
+"Morphology of solidifying material",
+"Plasticity of material in mechanical forming",
+"Isotropic and anisotropic behaviour of a material",
+"Degree of cold working done on a material"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-52",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which one of the following serve as reservoirs of molten metal to supply any molten metal necessary to prevent porosity due to shrinkage during solidification?",
+"options": [
+"Runner",
+"Riser",
+"Sprue",
+"Gate"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-53",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Among the following metals, which one shows maximum volumetric solidification contraction?",
+"options": [
+"Magnesium",
+"Copper",
+"Aluminium",
+"Zinc"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-54",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Process of removing dissolved gases from molten metal :",
+"options": [
+"Peeling",
+"Purging",
+"Fettling",
+"Clogging"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-55",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Draft in a rolling process :",
+"options": [
+"increases with coefficient of friction between roll and strip, but decreases with roll radius",
+"increases with roll radius, but decreases with coefficient of friction between roll and strip",
+"decreases with both coefficient of friction between roll and strip and roll radius",
+"increases with both coefficient of friction between roll and strip and roll radius"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-56",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which one among the following is/are true with respect to spreading in rolling process?\n(i) Spreading is seen in rolling plates and sheets with high width-to-thickness ratios.\n(ii) Spreading is characterised by width of the strip remaining effectively constant during rolling.\n(iii) Spreading increases with increase in friction between roll and strip.",
+"options": [
+"(i), (ii), (iii)",
+"Only (ii)",
+"Only (iii)",
+"Only (i) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-57",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Barrelling effect is seen in forging when :",
+"options": [
+"upsetting hot workpieces between cold dies",
+"resistance to deformation remains same at top, bottom and centre of the material being forged",
+"upsetting is done using proper lubricant",
+"frictional forces that oppose the outward flow of the workpiece at the die interfaces are reduced"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-58",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Process of indenting (but not breaking through) the surface of a workpiece with a punch in order to produce a cavity or an impression is called :",
+"options": [
+"Hubbing",
+"Heading",
+"Piercing",
+"Swaging"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-59",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Brittle materials can be successfully extruded by :",
+"options": [
+"Impact extrusion",
+"Cold extrusion",
+"Hydrostatic extrusion",
+"Coaxial extrusion"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-60",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Ideally and without friction, the maximum possible reduction in cross-sectional area per pass during a drawing process for a perfectly plastic material is approximately :",
+"options": [
+"31%",
+"43%",
+"56%",
+"63%"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-61",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "For straight polarity arc welding, which of the following is/are correct?\n(i) the workpiece is positive and the electrode is negative\n(ii) weld penetration is deep\n(iii) welds are narrow",
+"options": [
+"All are correct",
+"Only (i) and (ii) are correct",
+"Only (i) and (iii) are correct",
+"Only (ii) and (iii) are correct"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-62",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Melting away of the base metal and the consequent generation of a groove in the shape of a sharp recess or notch result in :",
+"options": [
+"Undercutting",
+"Underfilling",
+"Lamellar tears",
+"Incomplete penetration"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-63",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In order to reduce brittleness and reduce residual stresses, steels hardened by heat treatment are subjected to :",
+"options": [
+"annealing",
+"normalising",
+"tempering",
+"quenching"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-64",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Process of making an existing hole dimensionally more accurate that can be achieved by drilling alone and to improve its surface finish :",
+"options": [
+"Centering",
+"Boring",
+"Reaming",
+"Countersinking"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-65",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which component of the lathe is used to move the tool radially in and out and to control its radial position?",
+"options": [
+"Tool post",
+"Apron",
+"Lead screw",
+"Cross slide"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-66",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "For a single-point cutting tool, which of the following rake is used for cutting tough/brittle materials?",
+"options": [
+"Negative rake",
+"Zero rake",
+"Positive rake",
+"Infinite rake"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-67",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following process is used for achieving the sharpness and trueness of the grinding wheel?",
+"options": [
+"Balancing",
+"Guarding",
+"Dressing",
+"Mounting"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-68",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a grinding wheel marking system, which of the following is the type-c abrasive material?",
+"options": [
+"Aluminium oxide",
+"Silicon carbide",
+"Zirconia alumina",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-69",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following milling cutter is NOT an arbor-mount type?",
+"options": [
+"Cylindrical cutter",
+"End-mill cutter",
+"Angle-mill cutter",
+"Straddle milling cutter"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-70",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a milling machine, which of the following device is used for machining holes spaced on a pitch circle diameter?",
+"options": [
+"Vice",
+"Dividing head",
+"Clamp",
+"Rotary table"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-71",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a drilling process, the chips are guided upward through spiral grooves called :",
+"options": [
+"Web",
+"Land",
+"Flute",
+"Shank"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-72",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a pull-type internal broach, the cutting teeth near the shank of the tool is :",
+"options": [
+"Roughening teeth",
+"Semi-finishing teeth",
+"Finishing teeth",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-73",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The property of tool materials against wear due to intense temperature and pressure is :",
+"options": [
+"Red Hardness",
+"Abrasion Resistance",
+"Toughness",
+"Chipping"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-74",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following factors are to be considered for the selection of sheet metal presses?",
+"options": [
+"Type of forming operation",
+"Size and shape of dies",
+"Tooling",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-75",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following formula is used for calculating the cutting force of press tools (S = shear strength, t = thickness, L = length)?",
+"options": [
+"F = SL/t",
+"F = St/L",
+"F = StL",
+"F = tL/S"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-76",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which type of press working dies are used for performing multiple operations in a single station?",
+"options": [
+"Simple Die",
+"Compound Die",
+"Progressive Die",
+"Combination Die"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-77",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The operation performed for punching pattern of holes in a sheet metal is called :",
+"options": [
+"Perforating",
+"Parting",
+"Notching",
+"Lancing"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-78",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following method is used for compensating “springback” in sheet metal operation?",
+"options": [
+"Flashing",
+"Beading",
+"Cupping",
+"Bottoming"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-79",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The process of removing extra materials from the sheared edges of the sheet metal is called :",
+"options": [
+"Nibbling",
+"Slitting",
+"Punching",
+"Shaving"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-80",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Beveling of the punch and die surfaces in sheet metal operation is to reduce :",
+"options": [
+"Scrap",
+"Stroke length",
+"Cutting force",
+"Blank size"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-81",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is used to prevent the lifting of sheetmetal along with the punch during the upward stroke?",
+"options": [
+"Puller",
+"Stripper",
+"Pilot",
+"Stopper"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-82",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The property of molding sand to allow hot air and gases to pass through the mold wall is called :",
+"options": [
+"Thermal stability",
+"Collapsibility",
+"Permeability",
+"Reusability"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-83",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In metal casting, which element in the gating system is used for compensating shrinkage during the solidification process?",
+"options": [
+"Runner",
+"Sprue",
+"Riser",
+"Cavity"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-84",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The six-point location principle in the design of locators will reduce the degrees of freedom to :",
+"options": [
+"Zero",
+"One",
+"Two",
+"Three"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-85",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In the design of a drill jig, which of the following is used for guiding the tool to the work piece?",
+"options": [
+"Base plate",
+"Drill bush",
+"Body",
+"Frame"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-86",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "NC contouring is an example of :",
+"options": [
+"incremental positioning",
+"point-to-point positioning",
+"absolute positioning",
+"continuous path positioning"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-87",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following code will give circular interpolation in a clockwise direction?",
+"options": [
+"G01",
+"G02",
+"G47",
+"G56"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-88",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What type of control system adjusts the output based on the rate of change of the input?",
+"options": [
+"Derivative control",
+"Proportional control",
+"Integral control",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-89",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Plotter accuracy is measured in terms of :",
+"options": [
+"Buffer size",
+"Vertical dimension",
+"Resolution",
+"Intelligence"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-90",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the least count of Vernier calipers?",
+"options": [
+"0.02",
+"0.1",
+"0.2",
+"0.01"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-91",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the use of ‘No Go’ gauges?",
+"options": [
+"Check roundness and size at the same time",
+"Check location and size at the same time",
+"Check several dimensions simultaneously",
+"Check a single element of a feature"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-92",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Process of wringing in slip gauge is due to :",
+"options": [
+"Vacuum",
+"Air friction",
+"Molecular adhesion",
+"Molecular cohesion"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-94",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Accurate centering of work mounted in an independent chuck can be determined by using :",
+"options": [
+"Surface gauge",
+"Dial indicator",
+"Center gauge",
+"Height gauge"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-95",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the principle of ‘Johannson Mikrokator’?",
+"options": [
+"Principle of interference",
+"Principle of transformer",
+"Optical Magnification",
+"Button spinning on a loop of string"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-96",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is the direct measure of surface finish in Wallace Surface dynamometer?",
+"options": [
+"Length of swing",
+"Angle of swing",
+"Time of swing",
+"Height of swing"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-98",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is not the type of FMS?",
+"options": [
+"Flexible transfer lines",
+"Flexible machining systems",
+"Flexible tool handling systems",
+"Flexible manufacturing cells"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-170-2025-99",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Cooperative supply chain relationships developed to enhance the overall business performance of both parties is a definition of :",
+"options": [
+"third-party logistics",
+"relationship marketing",
+"supply chain collaboration",
+"dovetailing"
+],
+"answer": 3,
+"explanation": ""
+}
+]

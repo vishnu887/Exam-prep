@@ -1,0 +1,1082 @@
+[
+{
+"id": "psc-607-2020-1",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "mention the term that received the print.",
+"options": [
+"Image carrier",
+"Ink",
+"Plate",
+"Printing substrate"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-2",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In which type of printing is ink transferred through the small pores ?",
+"options": [
+"Intaglio",
+"Gravure",
+"Offset printing",
+"Screen printing"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-4",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The preparation of ‘artwork’ is which step in the print production work flow ?",
+"options": [
+"Idea and concept",
+"Creative work",
+"Creative production",
+"Industrial production"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-5",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Flat bed cylinder press is the example of",
+"options": [
+"Offset",
+"Gravure",
+"Relief printing",
+"Nip printing"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-6",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which equipment is used for electronic colour separation given below ?",
+"options": [
+"Scanner",
+"Printing down frame",
+"lamination machine",
+"CTP"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-7",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Red filter is used to produce _________ plate.",
+"options": [
+"Orange",
+"magenta",
+"Cyan",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-8",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Choose the correct wavelength of visible light given below.",
+"options": [
+"500 – 600 nm",
+"700 – 800 nm",
+"400 – 600 nm",
+"400 – 700 nm"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-9",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Choose the name of the equipment given below, which has PmT as its main part.",
+"options": [
+"drum scanner",
+"Handheld scanner",
+"Flatbed scanner",
+"Camera"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-10",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which light represents the mixture of all colors ?",
+"options": [
+"Black",
+"White",
+"Red",
+"Green"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-14",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Name the mechanism used to replace a new roll of paper in the feed cycle without stopping the press.",
+"options": [
+"dancer roller",
+"drier and chill roller",
+"Splicer",
+"Turner bar"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-18",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "pH range of fountain solution for offset printing",
+"options": [
+"6 – 7",
+"2.5 – 4",
+"4.5 – 5.5",
+"6.5 – 7.5"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-19",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Double Sheet detector is a part of _________ unit of an offset machine.",
+"options": [
+"Registration",
+"Feeding",
+"Printing",
+"delivery"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-20",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The hardness of a blanket is measured by _________ instrument.",
+"options": [
+"durometer",
+"Vernier Caliper",
+"Screw Gauge",
+"Barometer"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-24",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The _________ occurs when small particles torn out of the surface of the paper during printing process.",
+"options": [
+"Electrostatic Assist",
+"Piling",
+"Hickies",
+"Picking"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-25",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Chalking is an example for _________ in offset printing.",
+"options": [
+"Ink problem",
+"Paper problem",
+"Printing problem",
+"Blanket problem"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-28",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Name the process used for removal of material from the surface of an object by vaporization, chipping or other erosive processes.",
+"options": [
+"Ablation",
+"Belting",
+"Altercation",
+"Absorbation"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-29",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which is the proofreading mark for “let it stand” where the change should be disregarded and the original is correct ?",
+"options": [
+"Pret",
+"Stet",
+"Still",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-30",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Software that acts as an intermediary between a CPU and a peripheral device",
+"options": [
+"device terminal",
+"Peripheral interface",
+"device driver",
+"Boot"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-31",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the file extension of Adobe InDesign software ?",
+"options": [
+"Iddx",
+"AIdd",
+"INdc",
+"Indd"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-33",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of these is an ultra-high resolution large-format computer output device for CTF ?",
+"options": [
+"Plate Setter",
+"Image Setter",
+"CT Setter",
+"laser Printer"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-34",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "device that modifies information into the required transmission format",
+"options": [
+"Bridging",
+"decoder",
+"ESCON",
+"Encoder"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-35",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Identify the digital printing process.",
+"options": [
+"Gravure",
+"PrintJet",
+"Inkjet",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-36",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Name the term that refers to relative thickness of text of a given size.",
+"options": [
+"Font tone",
+"Font weight",
+"modern",
+"Glyphs"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-38",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Name the transmission system capable of carrying many channels of communication simultaneously by modulating them on one of several carrier frequencies.",
+"options": [
+"Broadcast domain",
+"Broadband",
+"dAC-dual",
+"APPN"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-39",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Ink pigment does not bind to stock, identify this defect.",
+"options": [
+"Chalking",
+"descaling",
+"Blinding",
+"Piling"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-40",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the term used for printing material such as planned film or plates used on a previous job which are retained pending a possible reprint ?",
+"options": [
+"Archive material",
+"Standing matter",
+"Backup Plates",
+"Reprint Stock"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-41",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A computer program that is written and design for a specific need or purpose",
+"options": [
+"Application program",
+"Applette",
+"Buffer",
+"dAC"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-42",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which is the mark that is added to a letter to specify a specific accent or pronunciation ?",
+"options": [
+"Cesped",
+"Arc",
+"diacritic",
+"Bowl"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-44",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "When two objects of different color overlap in an artwork. Some times, the bottom color is removed. Name this process.",
+"options": [
+"Simulate",
+"Overlap",
+"Patchette",
+"Knock out"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-45",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of these is a computer’s startup operation ?",
+"options": [
+"Boot",
+"Starter",
+"FIPS-60",
+"Boyanet"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-46",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The term aniline printing is related to",
+"options": [
+"Flexography",
+"Rotary press",
+"Relief printing",
+"Screen printing"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-47",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The word paper is derived from",
+"options": [
+"Bamboo",
+"Papyrus",
+"Cellulose",
+"Pulp"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-48",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is bio-degradable inks ?",
+"options": [
+"Waterless offset inks",
+"Invisible inks",
+"magnetic inks",
+"Soy inks"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-49",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Ideal pH of dampening solution is",
+"options": [
+"3.5 to 4.5",
+"4.5 to 5.5",
+"5.5",
+"7"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-51",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is not essential for ink drying ?",
+"options": [
+"Polymerisation",
+"Viscosity",
+"Oxidation",
+"Evaporation"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-52",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Weight of 1000 sheets of paper of standard sheet size is known as",
+"options": [
+"Basis weight",
+"m. Weight",
+"GSm",
+"Ream"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-53",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The pigments are derived from living organisms is known as",
+"options": [
+"Organic pigments",
+"Inorganic pigments",
+"White pigments",
+"Black pigments"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-54",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is the most common way of generating copy for printing ?",
+"options": [
+"Computer",
+"Hot type",
+"Scanning",
+"Photocomposing"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-55",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The earliest form of a book was created by the Sumerians on",
+"options": [
+"Clay tablets",
+"Papyrus",
+"Pulp",
+"Combination of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-56",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which type of printing is based on the principle “Oil and Water does not mix together” ?",
+"options": [
+"Hydrophilic",
+"Oleophilic",
+"Waterless",
+"Planography"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-58",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Below are listed some type of blankets :\ni. Hard blanket – 80°A to 85°A hardness\nii. Soft blanket – 40°A to 45°A hardness\niii. medium blanket – 65°A to 70°A hardness\niv. Sandwich blanket – 70°A to 80°A hardness Which of the above answers are correct ?",
+"options": [
+"i, ii, iii",
+"i, ii, iv",
+"i, iii, iv",
+"ii, iii, iv"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-59",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "dandy rollers is associated with",
+"options": [
+"Offset machine",
+"Fordrinier machine",
+"Folding machine",
+"Press Console"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-60",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "__________ are solvents added to screen ink to alter viscosity and slow drying time.",
+"options": [
+"Retarders",
+"Thinners",
+"Wash up",
+"All of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-61",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A unique mechanism for bringing a new roll of paper into the feed cycle without stopping the press is called",
+"options": [
+"Web break",
+"Combination folding",
+"Flying splicer",
+"Inline stitching"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-63",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A chain delivery system uses this device to draw paper from the press and release it to the delivery pile",
+"options": [
+"Sucker feet",
+"Stationary guides",
+"Grippers",
+"Jogging guides"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-64",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "How many sheets are in a ream of paper ?",
+"options": [
+"1000",
+"100",
+"500",
+"24"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-66",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Squeegees blade is made of",
+"options": [
+"Wood",
+"Aluminium",
+"Rubber",
+"Iron"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-67",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The process that impresses a translucent design in paper is",
+"options": [
+"Embossing",
+"Water marking",
+"Calendering",
+"Furnishing"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-68",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following would be an acceptable pH value for a fountain solution ?",
+"options": [
+"9",
+"4.5",
+"3.5",
+"7"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-70",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Select the device used to control the speed of elevation of the pile table.",
+"options": [
+"Pile height governor",
+"Pile feeder",
+"Sucker foot",
+"Conveyor belts"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-71",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Roller hardness is measured with a",
+"options": [
+"densitometer",
+"Colourimeter",
+"Spectrophotometer",
+"Shore-durometer"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-74",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Currency or bank notes are printed on specially tough",
+"options": [
+"Bristol paper",
+"Rag based paper",
+"Bond paper",
+"Synthetic paper"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-75",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Presses that print on both sides of paper at the same time are known as",
+"options": [
+"digital offset presses",
+"Perfecting presses",
+"Waterless offset presses",
+"letter press"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-78",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Blanket-to-blanket web presses uses how many printing couple to print on both sides of the web simultaneously ?",
+"options": [
+"4",
+"2",
+"3",
+"1"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-79",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Cotton is the pure form of",
+"options": [
+"Protein",
+"Vitamins",
+"Cellulose",
+"Pulp"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-80",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "_________ is considered the inventor of modern gravure printing.",
+"options": [
+"Alois Senefelder",
+"Johannes Gutenberg",
+"Ina Rubel",
+"Karl Klietsch"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-81",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "_________ adhesive is used in perfect binding operations.",
+"options": [
+"dispersion",
+"Hot-melt",
+"Binding glue",
+"Binding paste"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-82",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Adding a thin strip of cotton or silk at top and bottom of the book block spine is called",
+"options": [
+"End paper",
+"Book mark",
+"Edge decoration",
+"Headbands"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-83",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "_________ is assembling the book cover by joining the cover parts.",
+"options": [
+"Binding",
+"Case making",
+"Stitching",
+"Sewing"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-84",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "_________ aids to visually check whether the gathered sections are in right order.",
+"options": [
+"Gathering marks",
+"Backstep marks",
+"Registrations marks",
+"Folding marks"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-85",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "_________ refers to the fixing of a single leaf to the outside of the section.",
+"options": [
+"Inserting",
+"Insetting",
+"Tipping-in",
+"Tipping-on"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-86",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In _________ process, the folded sections are placed inside each other in the ‘V’ form.",
+"options": [
+"Saddle stitching",
+"Side-stitching",
+"Perfect binding",
+"Side-sewing"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-87",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "_________ helps in attaching the book block to book cover.",
+"options": [
+"Cover paper",
+"Section paper",
+"End paper",
+"Headbands"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-88",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "_________ is used for case making.",
+"options": [
+"mill Board",
+"Folding Box Board",
+"Corrugated Board",
+"duplex Board"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-89",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In _________ process, the back edge of all the folded signatures is cut off and the sheets are bound with adhesives.",
+"options": [
+"Saddle stitching",
+"Thread sewing",
+"Thread sealing",
+"Perfect binding"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-90",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "_________ improves the opening properties of books.",
+"options": [
+"Rounding and Backing",
+"End paper",
+"Folding",
+"Headbands"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-91",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is not a function of packaging ?",
+"options": [
+"Identification of Product",
+"Stacking and Storage",
+"Containment",
+"deformation"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-92",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "_________ corrugated board has 2 flutes and 3 liners.",
+"options": [
+"Single wall",
+"Single faced",
+"double wall",
+"double faced"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-94",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "_________ is used for packaging fragile products.",
+"options": [
+"Blister pack",
+"Shrink wrap",
+"Stretch wrap",
+"Bubble wrap"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-95",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements is/are true ?\ni. Glass can be 100% recycled.\nii. metal can be moulded into variety of shapes.\niii. Poly Vinyl Chloride is used for packaging carbonated beverages.",
+"options": [
+"i only",
+"ii only",
+"iii only",
+"i and ii only"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-96",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which section is obtained when a vertical plane intersects both halves of a double right circular cone but does not pass through the apex of the cones ?",
+"options": [
+"Circle",
+"Ellipse",
+"Parabola",
+"Hyperbola"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-607-2020-99",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "____________ gears are used for power transmission in shafts intersecting at right angles.",
+"options": [
+"Spur",
+"Helical",
+"Bevel",
+"Worm"
+],
+"answer": 2,
+"explanation": ""
+}
+]

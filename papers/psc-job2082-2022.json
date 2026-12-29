@@ -1,0 +1,1217 @@
+[
+{
+"id": "psc-job2082-2022-1",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following staining procedure is employed for DNA ?",
+"options": [
+"Feulgen staining",
+"Negative staining",
+"Ziehl Neelsen staining",
+"Sudan black B staining"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-3",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The following statements are characteristic of metabolic plasmids.\ni. They carry genes for enzymes that degrade aromatic substances.\nii. They carry genes required for Rhizobium to induce legume nodulation.\niii. They contain genes that codes for an enterotoxin.\niv. They contain genes coding for antibiotic resistance.",
+"options": [
+"i and ii",
+"ii and iii",
+"Only iii",
+"iii and iv"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-4",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Pick out the false statement/statements against peptidoglycan of bacteria.\ni. The presence of D amino acids protects against degradation by most peptidases.\nii. D-alanine, D-glutamic acid and mesodiaminopimelic acid, present only in bacterial peptidoglycan are not found in other proteins.\niii. Many bacteria replace mesodiaminopimelic acid with L-lysine.\niv. All bacteria possess the peptide interbridge.",
+"options": [
+"i and ii",
+"ii and iii",
+"Only iv",
+"Only ii"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-5",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is/are not true regarding halophiles ?\ni. Halophiles grow optimally in the presence of NaCl or other salts at a concentration above 0.2 M.\nii. Halophilic prokaryotes accumulate enormous quantities of potassium in order to remain hypertonic to their environment.\niii. The plasma membrane and cell wall of Halobacterium are stabilized by low concentrations of sodium ion.\niv. Enzymes, ribosomes and transport proteins requires high potassium levels for stability and activity.",
+"options": [
+"i, ii and iii",
+"ii and iii",
+"Only iv",
+"Only i"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-6",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Match the given sterilant or disinfectants with their efficacy and choose the best answer given below.\nSterilant/Disinfectant | Efficacy\ni. Betapropiolactone (BPL) | a. Plastic wraps\nii. Ethylene oxide | b. Laboratory equipment\niii. Hexachlorophene | c. Safety cabinets\niv. Glutaraldehyde | d. Vaccines\nv. Vapourised hydrogen peroxide | e. Skin antiseptic",
+"options": [
+"i – b, ii – c, iii – d, iv – e, v – a",
+"i – c, ii – d, iii – e, iv – a, v – b",
+"i – d, ii – a, iii – e, iv – b, v – c",
+"i – c, ii – e, iii – a, iv – b, v – d"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-9",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Spikes containing neuraminidase and haemagglutinin are present in one of the following viruses.",
+"options": [
+"Hepatitis virus A",
+"Rabies virus",
+"Influenza virus",
+"Pox virus"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-10",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Amanitin, a mycotoxin, produced by Amanita verna causes the disease",
+"options": [
+"Aflatoxicosis",
+"Ergotism",
+"Mushroom poisoning",
+"Poultry haemorrhagic syndrome"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-11",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Greatest resolution is obtained by using a lens with",
+"options": [
+"Large possible numerical aperture and light of the shortest wavelength",
+"Small possible numerical aperture and light of the shortest wavelength",
+"Large possible numerical aperture and light of the longest wavelength",
+"Small possible numerical aperture and light of the longest wavelength"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-12",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Thin and distinctively shaped, Treponema pallidum , the causative agent of syphilis is better identified in clinical specimens, by using",
+"options": [
+"Phase contrast microscope",
+"Dark field microscope",
+"Fluorescent microscope",
+"Differential interference contrast microscope"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-13",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statement is not true of gel electrophoresis ?",
+"options": [
+"Charged molecules are placed in an electrical field and allowed to migrate towards the positive and negative poles",
+"The molecules separate as they move at different rates due to their differences in charge and size",
+"As DNA is negatively charged, it is loaded into wells at the negative pole of the gel and it migrates towards the positive",
+"Each fragment’s migration rate is directly proportional to the log of its molecular weight"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-14",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Choose the techniques which are effective in the purification of a virus preparation.\ni. Differential centrifugation\nii. Gradient centrifugation\niii. SDS PAGE\niv. Polyacrylamide gel electrophoresis",
+"options": [
+"i and ii",
+"ii and iii",
+"iii and iv",
+"i and iv"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-15",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is/are not true of sedimentation ?\ni. The sedimentation rate of a given particle will be zero when the density of the particle and the surrounding medium are equal.\nii. The greater the frictional coefficient is, the slower a particle will move.\niii. The greater the centrifugal force is, the slower the particle sediments.\niv. The denser the biological buffer system is, the slower the particle will move in a centrifugal field.",
+"options": [
+"i and ii",
+"i and iii",
+"Only iii",
+"Only iv"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-16",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Caesium chloride, widely employed in the density gradient centrifugation, is used for the\ni. Banding of DNA\nii. Isolation of plasmids\niii. Isolation of nucleoproteins\niv. Isolation of viruses",
+"options": [
+"Only i",
+"i and ii",
+"i, ii, iii and iv",
+"Only iv"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-18",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Match the substance and the reagent used in Colorimetric and UV absorption assays.\nSubstance | Reagent\ni. Amino acids | a. Diphenylamine\nii. Cysteine | b. Bial\niii. Protein | c. Ellman reagent\niv. DNA | d. Ninhydrin\nv. RNA | e. Coomassie blue",
+"options": [
+"i – b, ii – c, iii – d, iv – e, v – a",
+"i – d, ii – c, iii – e, iv – a, v – b",
+"i – c, ii – d, iii – e, iv – b, v – a",
+"i – e, ii – d, iii – c, iv – b, v – a"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-19",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Match the following and choose the best answer given below.\nSpectroscopic technique | Application\ni. NMR | a. Study metallo proteins\nii. EPR | b. Imaging of live samples\niii. SPR | c. Identification of sample constituents\niv. Infrared spectroscopy | d. Assess particle size\nv. Fluorescence spectroscopy e. Study the kinetics of antigen antibody interaction",
+"options": [
+"i – e, ii – b, iii – c, iv – d, v – a",
+"i – b, ii – c, iii – d, iv – a, v – e",
+"i – c, ii – d, iii – e, iv – a, v – b",
+"i – b, ii – a, iii – e, iv – c, v – d"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-20",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Isolation of eukaryotic mRNA from a mixture of total cellular RNA is carried out by _________ technique.",
+"options": [
+"Affinity chromatography",
+"Paper chromatography",
+"Thin layer chromatography",
+"Immuno blotting technique"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-21",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is/are correct relating to passive immunity ?\ni. Preformed antibodies are administered.\nii. There is no latent period.\niii. It involves the active functioning of the immune system.\niv. Immunity is long lasting.",
+"options": [
+"i and ii",
+"ii and iii",
+"iii and iv",
+"Only iv"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-24",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statement/statements is/are characteristic of secretory IgA (SIgA) ?\ni. Secretory piece present in SIgA is not produced by lymphoid cells.\nii. Secretory piece is believed to protect SIgA from denaturation by bacterial proteases.\niii. SIgA (MW about 4,00,000) is a smaller molecule than serum IgA.\niv. IgA fixes complement.",
+"options": [
+"i and ii",
+"ii and iii",
+"iii and iv",
+"Only iii"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-25",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The following is an/are example/examples of heterophile agglutination tests.\ni. Weil-Felix test\nii. Paul-Bunnel test\niii. Streptococcus MG agglutination test\niv. Widal test",
+"options": [
+"i, ii",
+"i, ii, iii",
+"Only iii",
+"i, iii, iv"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-26",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Complement participates in\ni. Type I hypersensitivity reaction\nii. Type II hypersensitivity reaction\niii. Type III hypersensitivity reaction\niv. Type IV hypersensitivity reaction",
+"options": [
+"i and ii",
+"ii and iii",
+"Only i",
+"iii and iv"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-27",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which HLA Class molecule/molecules is/are responsible for the graft-versus-host response ?",
+"options": [
+"HLA Class I",
+"HLA Class II",
+"HLA Class III",
+"HLA Class I and Class III"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-28",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following acts as an adjuvant in DPT vaccine ?",
+"options": [
+"Freund’s incomplete adjuvant",
+"Freund’s complete adjuvant",
+"Bordetella pertussis",
+"Aluminium hydroxide"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-29",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the deficiency leads to Wiskott-Aldrich syndrome ?",
+"options": [
+"T and B cell",
+"T cell",
+"B cell",
+"Complement"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-30",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statement/statements is/are true of tumour antigens ?\ni. Oncofetal antigens are found in embryonic and malignant cells.\nii. Carcinoembryonic antigen can be detected in the serum of patients with colon of carcinoma.\niii. The tumour associated transplantation antigens of virus induced tumours is virus specific.\niv. The tumour antigens are absent in the corresponding normal cells of the host.",
+"options": [
+"i, ii and iii",
+"i and ii",
+"ii and iii",
+"Only iv"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-31",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "O-linked oligosaccharides are added to the serine or threonine residues of proteins post-translationally in the Golgi apparatus while N-linked oligosaccharides are added cotranslationally to the asparagine residues of proteins in the endoplasmic reticulum. Which one of them can influence the folding of the protein the most ?",
+"options": [
+"O-linked oligosaccharides",
+"N-linked oligosaccharides",
+"Both O-linked and N-linked oligosaccharides show equal influence",
+"Both O-linked and N-linked oligosaccharides cannot influence"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-32",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Of the following lipid components, which one increases the fluidity of the cell membrane the most ?",
+"options": [
+"Cis unsaturated fatty acids",
+"Trans unsaturated fatty acids",
+"Long chain saturated fatty acids",
+"Medium chain saturated fatty acids"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-33",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "When a protein denatures",
+"options": [
+"Primary, secondary and tertiary structures are altered and its function is lost",
+"Secondary and tertiary structure are altered, but primary structure and its functions are retained",
+"Secondary and tertiary structure are altered, but primary structure is intact, though its function is lost",
+"Primary, secondary and tertiary structures is intact, but loses its function because of the changes in quaternary structure"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-35",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Receptors of peptide hormones are",
+"options": [
+"Cytoplasmic",
+"Nuclear",
+"Transmembrane",
+"All of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-36",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Scientist have identified a new species of plant from Western Ghats. To study its uniqueness, they isolated the DNA and prepared a cot value curve. Which of the following information is not possible to get, on analyzing the cot value curve ?",
+"options": [
+"Idea about genome size and complexity",
+"Understanding the relative proportion of single copy and repetitive sequence",
+"Idea on how many times a sequence repeats itself",
+"Determination of exact GC content"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-37",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following molecule is derived from cholesterol ?",
+"options": [
+"Prostaglandin",
+"Taurocholic acid",
+"Somatostatin",
+"Stearic acid"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-38",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Ammonium sulphate precipitation is commonly employed during the isolation of proteins. Which of the following technique can be used to remove ammonium sulphate from the solution after ammonium sulphate precipitation ?",
+"options": [
+"Lyophilization",
+"Chromatography",
+"Dialysis",
+"Electrophoresis"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-41",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The linking number of DNA",
+"options": [
+"Is a topological property",
+"Determines the degree of supercoiling",
+"Is the sum of Twist (Tw) and Writhe (Wr)",
+"All the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-44",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Eukaryotic RNA polymerase II transcribes",
+"options": [
+"18s rRNA",
+"tRNA",
+"mRNA",
+"5s rRNA"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-46",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Lac repressor protein in the absence of inducer binds to the operator and thereby",
+"options": [
+"Activates transcription",
+"Blocks transcription",
+"Attenuates transcription",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-47",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The phenomenon by which some t-RNA molecules recognize more than one codon is because of",
+"options": [
+"Watson-Crick base pairing",
+"Wobble base pairing",
+"Hoogsteen base pairing",
+"Purine-purine base pairing"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-50",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The plasmids which can be used for introducing new genes into plant cells are",
+"options": [
+"R plasmids",
+"Col plasmids",
+"Ti plasmids",
+"F plasmids"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-51",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Genes from higher organisms may be introduced into microbial cells so that the recipients become capable of synthesizing foreign proteins which are described as",
+"options": [
+"Isomeric proteins",
+"Conjugated proteins",
+"Heterologous proteins",
+"Fusion proteins"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-52",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The key factor/s affecting the hyphal morphology in submerged culture are\ni. The concentration of spores in the medium\nii. Design of the medium\niii. Shear conditions\niv. Volume of the medium Select the correct option from the following.",
+"options": [
+"Only i",
+"Only ii and iii",
+"Only i, ii and iii",
+"All the above i, ii, iii, iv"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-53",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The washout of the inoculum before an adapted culture is established is the main difficulty in using a",
+"options": [
+"Continuous-enrichment process",
+"Batch-enrichment process",
+"Fed-batch-enrichment process",
+"All the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-54",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The SSF bioreactor in which the bed is static or mixed only very infrequently (i.e., once per day) and air is blown forcefully through the bed is typically referred to as",
+"options": [
+"Tray bioreactor",
+"Packed-bed bioreactor",
+"Rotating drum bioreactor",
+"Gas-solid fluidized bed bioreactor"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-55",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Wine obtained from which one amongst the following is whitish and effervescent liquid, both of which properties derive from the fact that the fermenting organisms are numerous and alive when consumed ?",
+"options": [
+"Malus pumila",
+"Artemesia absinthium",
+"Vitis vinifera",
+"Elaeis guiniensis"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-56",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Who first of all proposed the utilization of microorganisms as one of the solutions to the oil recovery issue ?",
+"options": [
+"J. W. Beckman in 1926",
+"C. E. ZoBell in 1946",
+"D. R. Schmitt in 1975",
+"A. A. Grigoryan"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-57",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "An organic compound when exposed to a two-phase immiscible system, it will dispense itself between these two phases in a definite ratio called as",
+"options": [
+"Partition coefficient",
+"Segregation coefficient",
+"Distribution coefficient",
+"Diffusion coefficient"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-58",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The efficiency of solid particles as antifoam entities depends mainly on their\ni. Hydrophobicity\nii. Shape\niii. Size\niv. Volume Select the correct option from the following.",
+"options": [
+"Only i and iii",
+"Only ii and iii",
+"Only i and iv",
+"Only i, ii and iii"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-59",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "‘Porter’ and ‘Stout’ are varieties of",
+"options": [
+"Wine",
+"Beer",
+"Vinegar",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-60",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which one amongst the following is one of the method of enzyme microencapsulation ?",
+"options": [
+"Pervaporation",
+"Impingement",
+"Perstraction",
+"Coacervation"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-61",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which gene is responsible for Methicillin resistance in Staphylococcus aureus ?",
+"options": [
+"mec A gene",
+"Van A gene",
+"Van B gene",
+"erm gene"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-62",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "An invitro virulence test which is used for the toxigenicity testing of Diphtheria ?",
+"options": [
+"Schick test",
+"Dick test",
+"Elek’s gel precipitation test",
+"Sub cutaneous test"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-63",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Name the causative agent of diarrhea which is common in persons from developed countries visiting endemic areas.",
+"options": [
+"ETEC",
+"EHEC",
+"EPEC",
+"EAEC"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-64",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is a specific test for syphilis ?",
+"options": [
+"RPR",
+"TPHA",
+"VDRL",
+"All of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-65",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which one of the following is a non-neural vaccine for Rabies ?",
+"options": [
+"Semple vaccine",
+"BPL vaccine",
+"Infant mouse brain vaccine",
+"Purified chick embryo cell vaccine"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-66",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Covid 19 is a",
+"options": [
+"Non-enveloped RNA virus",
+"Enveloped DNA virus",
+"Enveloped RNA virus",
+"Non-enveloped DNA virus"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-67",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is a non-cultivable fungus ?",
+"options": [
+"Candida albicans",
+"Rhinosporidium seeberi",
+"Actinomyces",
+"Blastomyces dermatitidis"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-68",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Asexual reproductive structures of Zygomycetes are",
+"options": [
+"Sporangiospore",
+"Ascospore",
+"Basidiospore",
+"Fungi imperfecti"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-69",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which method of peripheral smear examination is useful for species identification of Malaria ?",
+"options": [
+"Thick smear",
+"Thin smear",
+"QBC",
+"Both thick and thin"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-70",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Kala azar is transmitted to humans by the bite of",
+"options": [
+"Mosquito",
+"Tsetse fly",
+"Tick",
+"Sand fly"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-71",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A yeast genus commonly found in fresh ground beef, poutry, kefir grains and caco beans, whose generic name means ‘shining white’",
+"options": [
+"Pichia",
+"Candida",
+"Saccharomyces",
+"Rhodotorula"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-72",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Depression in pH value of meat upon completion of rigor mortis is due to the conversion of 1% glycogen to",
+"options": [
+"Sialic acid",
+"Acetic acid",
+"Lactic acid",
+"Gluconic acid"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-73",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Choose the correct statement.",
+"options": [
+"At any temperature the ability of micro-organism to grow is reduced as the water activity is lowered.",
+"Range of water activity over which growth occurs is greatest at the optimum temperature of growth.",
+"The presence of nutrients increases the range of water activity over which the organisms can survive.",
+"All of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-74",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is not a prebiotic ?",
+"options": [
+"Inulin",
+"Fructooligosaccharide",
+"Lactose",
+"Lactulose"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-76",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "12-D concept is related to the probability of survival of __________ in foods.",
+"options": [
+"Clostridium botulinum",
+"Bacillus strearothermophilus",
+"Brevibacterium",
+"All of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-77",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The presence of __________ in Modified Atmospheric Package (MAP) gases can reduce the risk of botulism in seafood.",
+"options": [
+"Oxygen",
+"Hydrogen",
+"Helium",
+"Nitrogen"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-78",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The Z value for most of the bacteria ranges between",
+"options": [
+"40 – 70°C",
+"30 – 40°C",
+"20 – 25°C",
+"5 – 10°C"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-79",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "_________ are primary group of organisms involved in sauerkraut fermentation.",
+"options": [
+"Yeast",
+"Lactic acid bacteria",
+"Fungus",
+"Spore forming bacteria"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-81",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Secondary metabolites are produced during __________ phase of growth.",
+"options": [
+"Exponential",
+"Stationary",
+"Trophophase",
+"Lag"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-82",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Inner surface of bioreactors are coated with __________ to limit wall growth.",
+"options": [
+"Teflon",
+"Steel",
+"Brass",
+"Glass"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-83",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Carbon source that can be used for production of single cell protein",
+"options": [
+"Whey",
+"Cellulose",
+"Hydrocarbons",
+"All of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-85",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Yeast _________ is one of the commercially important source of lactase.",
+"options": [
+"Saccharomyces boulardi",
+"Torulopsis",
+"Pichia",
+"Klyveromyces lactis"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-86",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "________ are used for the circulation of steam and cooling water during the heating and cooling cycles of sterilization of the fermenter.",
+"options": [
+"Baffles",
+"Jacket",
+"Sparger",
+"Agitator"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-87",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "100 pounds of yeast can produce ___________ tonnes of protein within 24 hrs.",
+"options": [
+"2.5",
+"25",
+"250",
+"500"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-88",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "An optimum temperature above __________ °C is usually preferred for industrially important micro-organisms as it can reduce cooling cost.",
+"options": [
+"30",
+"40",
+"50",
+"37"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-89",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Workers in factory that work with amylase are at an increased risk of",
+"options": [
+"Arteriosclerosis",
+"Diabetes",
+"Asthma",
+"Ascites"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-90",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Example for catabolic product resulting from primary metabolism",
+"options": [
+"Citric acid",
+"Nucleic acid",
+"Lactic acid",
+"Enzyme"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-91",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "According to FSSAI regulations double toned milk should have a minimum fat and SNF of _________ respectively.",
+"options": [
+"3.0% and 8.0%",
+"1.5% and 8.5%",
+"1.5% and 9.0%",
+"3.5% and 8.5%"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-92",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Early blowing in canned dairy products is due to",
+"options": [
+"Bacillus",
+"Coliforms",
+"Clostridium",
+"All of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-93",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "________ is the chief immunoglobulin in milk and confers passive immunity.",
+"options": [
+"IgA",
+"IgG",
+"IgE",
+"IgM"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-95",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A psychrotrophic bacteria capable of producing thermostable proteases and lipases causing spoilage in milk",
+"options": [
+"Lactobacillus",
+"E. Coli",
+"Pseudomonas",
+"Leuconostoc"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-96",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "To reduce the microbial load and to encourage whey protein/casein interaction the milk for ________ manufacture is severely heated to 95°C for 5 min.",
+"options": [
+"Cream",
+"Yoghurt",
+"Ice cream",
+"All of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-97",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "As per FSSAI microbiological requirement for yeast and mold count in pasteurized butter are m = ________ and M = _________.",
+"options": [
+"10/g and 100/g",
+"50/g and 250/g",
+"20/g and 50/g",
+"20/g and 90/g"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-98",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The biochemical test used to check aroma producing starter culture based on its ability to produce acetyl methyl carbinol and diacetyl is",
+"options": [
+"Horrell Elliker test",
+"Hotis test",
+"Creatine test",
+"White Head and Cox test"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2082-2022-99",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Bacillus cereus poisoning is an example for",
+"options": [
+"Food infection",
+"Toxi infection",
+"Food intoxication",
+"None"
+],
+"answer": 1,
+"explanation": ""
+}
+]

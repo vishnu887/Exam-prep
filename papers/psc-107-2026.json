@@ -1,0 +1,1007 @@
+[
+{
+"id": "psc-107-2026-3",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The capacitance of a parallel plate capacitor is inversely proportional to",
+"options": [
+"Area of the plate",
+"Thickness of the plate",
+"Absolute permittivity",
+"distance between the plates"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-5",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The unit of inductance is",
+"options": [
+"Ohm",
+"Farad",
+"Henry",
+"Ampere"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-6",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is the minority charge carriers in a p-type extrinsic semiconductor ?",
+"options": [
+"Electrons",
+"Holes",
+"Both electrons and holes",
+"Positive ions"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-7",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which pentavalent impurities are used for doping a pure semiconductor crystal ?",
+"options": [
+"Arsenic and Antimony",
+"Boron and Aluminium",
+"Silicon and germanium",
+"Boron and gallium"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-8",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which is/are correct about a full wave bridge rectifier ?\ni. Rectifier efficiency is 81.2%.\nii. Output ripple frequency is twice the input frequency fs.\niii. Ripple factor is 1.21.",
+"options": [
+"Only i and ii",
+"Only ii and iii",
+"Only i and iii",
+"All of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-9",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The Zener diode is commonly used in _______________ circuits.",
+"options": [
+"Rectifier",
+"Filter",
+"Voltage regulator",
+"Amplifier"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-10",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Peak Inverse Voltage (PIV) across diode in a full wave centre tapped rectifier is",
+"options": [
+"Vm",
+"2 Vm",
+"Vm/2",
+"3 Vm"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-12",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Changes in operating point of a transistor results in",
+"options": [
+"Thermal runaway",
+"Unfaithful amplification",
+"Cutoff",
+"damage"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-14",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "For a cascaded amplifier, the overall gain is equal to the",
+"options": [
+"difference of individual gain",
+"Sum of individual gain",
+"Product of individual gain",
+"Ratio of stage gains"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-17",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "An improved version of Colpitts oscillator is",
+"options": [
+"Hartley oscillator",
+"Wien bridge oscillator",
+"RC phase shift oscillator",
+"Clapp oscillator"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-18",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which type of multivibrators are used as memory elements in shift register, counters etc. ?",
+"options": [
+"Astable multivibrators",
+"Free running multivibrators",
+"Bistable multivibrators",
+"monostable multivibrators"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-20",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The most suitable circuit for generating 1 KHz signal is",
+"options": [
+"Hartley oscillator",
+"Wien bridge oscillator",
+"Tuned collector oscillator",
+"Colpitts oscillator"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-21",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the base or radix of Hexadecimal number system ?",
+"options": [
+"2",
+"8",
+"10",
+"16"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-24",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In the below given logic families which one requires a Pull Up resistor at output for proper operation ?",
+"options": [
+"Emitter Coupled logic",
+"Schottky TTl",
+"Open Collector",
+"Tri State TTl"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-25",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Identify Universal gate from the below given.",
+"options": [
+"ANd",
+"NANd",
+"OR",
+"X-OR"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-26",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the frequency range for VLF radio waves ?",
+"options": [
+"3 to 30 Hz",
+"3 to 30 KHz",
+"0.3 to 3 KHz",
+"30 to 300 KHz"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-27",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In frequency modulation, what property of carrier wave is kept constant ?",
+"options": [
+"Amplitude and",
+"Frequency",
+"Phase angle",
+"Both"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-28",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the value of intermediate frequency in superheterodyne AM radio receiver ?",
+"options": [
+"88 KHz",
+"455 KHz",
+"105 mHz",
+"1710 KHz"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-29",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Pre-emphasis and de-emphasis are done for better",
+"options": [
+"Selectivity",
+"Sensitivity",
+"Noise immunity",
+"low frequency response"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-30",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the FM broadcast frequency range ?",
+"options": [
+"30 mHz to 75 mHz",
+"530 KHz to 1650 KHz",
+"3 to 75 mHz",
+"88 to 108 mHz"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-31",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which frequency band is commonly used for DTH satellite broadcasting ?",
+"options": [
+"LF band",
+"MF band",
+"Ku band",
+"VHF band"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-32",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which part in a dTH system convert satellite RF signals into intermediate frequency signals ?",
+"options": [
+"modulator",
+"lNB",
+"demodulator",
+"Television tuner"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-35",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which connector is commonly used for connecting coaxial cable to an LNB ?",
+"options": [
+"BNC",
+"RCA",
+"F-Type",
+"USB"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-36",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the nominal voltage of a single lead acid battery cell ?",
+"options": [
+"1.2 V",
+"3 V",
+"2 V",
+"12 V"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-37",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which semiconductor device is commonly used in high power inverter switching circuits ?",
+"options": [
+"lEd",
+"IgBT",
+"Transistor",
+"Tunnel diode"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-38",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the approximate output frequency of a standard domestic inverter in India ?",
+"options": [
+"25 Hz",
+"40 Hz",
+"100 Hz",
+"50 Hz"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-39",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which circuit is used to convert DC into AC in a single face inverter ?",
+"options": [
+"Clipper circuit",
+"Voltage doubler",
+"Bridge rectifier",
+"Bridge inverter"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-40",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the main function of a PWM circuit in an inverter ?",
+"options": [
+"To control the output",
+"To store electrical energy",
+"To increase battery capacity",
+"To measure resistance"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-41",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which material is most commonly used in solar photovoltaic cells ?",
+"options": [
+"Copper",
+"Aluminium",
+"Silicon",
+"Silver"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-42",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the function of charge controller in SPV system ?",
+"options": [
+"Convert dC to AC",
+"Prevents battery overcharging",
+"Increase battery voltage",
+"Connect modules to the grid"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-43",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which instrument is used to measure solar irradiance ?",
+"options": [
+"Wattmeter",
+"Anemometer",
+"Pyranometer",
+"lux meter"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-44",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which type of Panel generally has the highest efficiency ?",
+"options": [
+"Poly crystalline",
+"Thin film",
+"Mono crystalline",
+"Amorphous"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-45",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the approximate voltage generated by a single standard solar cell ?",
+"options": [
+"1V to 1.1V",
+"0.7V to 0.8V",
+"0.5V to 0.6V",
+"0.9V to 1V"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-46",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the basic working principle of an induction cooker ?",
+"options": [
+"Resistive heating",
+"Electromagnetic induction",
+"microwave radiation",
+"Convection heating"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-47",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "LCD TV works on the principle of",
+"options": [
+"Emission of cathode rays and light",
+"Emission of light",
+"Blocking of light",
+"Emission of cathode rays"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-48",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following material can be used to produce infrared LED ?",
+"options": [
+"Si",
+"gaAs",
+"CdS",
+"PbS"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-49",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the primary function of a Tweeter in a multiway speaker system ?",
+"options": [
+"Play low frequencies",
+"Play mid frequencies",
+"Play all frequencies",
+"Play high frequencies"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-50",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the operating frequency of bluetooth transceiver devices ?",
+"options": [
+"2.5gHz ISm",
+"2.6gHz ISm",
+"2.4gHz ISm",
+"2.7gHz ISm"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-51",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which type of safety sign has a triangular shape, a yellow background, a black border and a black symbol ?",
+"options": [
+"Warning sign",
+"mandatory sign",
+"Prohibition sign",
+"Information sign"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-52",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which method of extinguishing fire involves isolating the fire from the supply of oxygen by covering it with foam, sand etc. ?",
+"options": [
+"Starving",
+"Cooling",
+"Smothering",
+"Over heating"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-53",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "How many electrons are there in the valence shell of a semiconductor material ?",
+"options": [
+"2",
+"3",
+"4",
+"8"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-54",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which flux is used for soldering aluminium ?",
+"options": [
+"Kynal flux",
+"Rosin",
+"Zinc chloride",
+"Ammonium chloride"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-55",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A magnet has the property of producing magnetism in a nearby magnetic substance. This property is called",
+"options": [
+"magnetic attraction",
+"magnetic induction",
+"magnetic repulsion",
+"magnetic saturation"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-57",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the SI unit of flux density ?",
+"options": [
+"Henry",
+"Weber",
+"gauss",
+"Tesla"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-58",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which property of an electrical circuit opposes any change in current flowing through it ?",
+"options": [
+"Inductance",
+"Resistance",
+"Capacitance",
+"Conductance"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-59",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The lagging of magnetic flux density (B) behind the magnetising force (H) in a magnetic material is called",
+"options": [
+"Retentivity",
+"magnetic saturation",
+"Hysteresis",
+"Permeability"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-62",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In an RLC series circuit, what is the condition for electrical resonance ?",
+"options": [
+"Xl > XC",
+"Xl < XC",
+"Xl = XC",
+"R = Xl + XC"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-66",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which rule is used to find the direction of induced emf in DC generator ?",
+"options": [
+"Cork screw rule",
+"Right hand palm rule",
+"Fleming’s left hand rule",
+"Fleming’s right hand rule"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-67",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What happens to the generated EmF of a dC generator if the armature speed is doubled while the field flux per pole is reduced to half ?",
+"options": [
+"Remains unchanged",
+"doubles",
+"Becomes four times",
+"Reduces to half"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-72",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which method is used to control the speed of 3 Phase induction motor from Stator side ?",
+"options": [
+"By changing the applied frequency",
+"By rotor rheostat control",
+"By cascade operation",
+"By injecting emf in the rotor circuit"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-74",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the effect in increasing the field excitation current in alternator ?",
+"options": [
+"Prevents demagnetising",
+"Over voltage protection",
+"dead short circuit protection",
+"Alternator will be overloaded"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-75",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Why the synchronous motor fails to run at synchronous speed ?",
+"options": [
+"Open in damper winding",
+"defective pony motor",
+"Insufficient excitation",
+"Short in damper winding"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-76",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which is the position to use the instrument provided with spring control ?",
+"options": [
+"Any position",
+"Inclined position only",
+"Horizontal position only",
+"Vertical position only"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-77",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "How to achieve maximum accuracy in measurement using analog instrument ?",
+"options": [
+"Keep low input impedance",
+"Keep high input impedance",
+"Use short connecting lead",
+"Provides correct damping"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-78",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which quantity is measured by an electrodynamic type instrument ?",
+"options": [
+"Power",
+"Current",
+"Voltage",
+"Resistance"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-79",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the purpose of tap changing in power transformer ?",
+"options": [
+"maintain primary voltage constant",
+"Change voltage ratio in distribution",
+"maintain secondary voltage constant",
+"Load the transformer for maximum efficiency"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-80",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "How does the moisture is controlled in breather fitted on power transformers ?",
+"options": [
+"Using silica gel",
+"Using transformer oil",
+"Using sodium chloride",
+"Using ammonium jelly"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-81",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "If a ceiling fan has a radius distance from the centre of the motor to the blade tip of 600 mm, what is its sweep ?",
+"options": [
+"600 mm",
+"900 mm",
+"1200 mm",
+"2400 mm"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-82",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct regarding Electric Iron ?\ni. The heating element in an electric iron is typically made of nichrome wire because of its high resistance and high melting point.\nii. mica is commonly used as an insulating material between the heating element and the soleplate of the iron.\niii. The thermostat in an automatic electric iron works on the principle of thermal expansion of dissimilar metals.",
+"options": [
+"i and ii only",
+"ii and iii only",
+"i and iii only",
+"i, ii and iii"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-83",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What components serve as a protective safety feature to prevent the damage to the mixer motor due to excessive load or overheat ?",
+"options": [
+"Rubber basket",
+"Speed control switch",
+"Hexagonal nut",
+"Thermal overload relay/overload switch"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-85",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which type of lamp is most commonly preferred for highway and street lighting due to its high efficiency and penetration through fog ?",
+"options": [
+"Fluorescent lamp",
+"Sodium vapour lamp",
+"Halogen lamp",
+"Incandescent lamp"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-87",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is an effect of a “Phase-to-Ground fault” ?",
+"options": [
+"low voltage",
+"High power factor",
+"Zero current flow",
+"Increased system frequency"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-91",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which is considered the ultimate source of almost all energy forms on earth ?",
+"options": [
+"Wind energy",
+"Coal",
+"Solar energy",
+"Hydroelectric energy"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-95",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the voltage ratio (Line to Line vs Line to Neutral) in AC distribution line adopted for domestic consumers ?",
+"options": [
+"415V/240V",
+"240V/110V",
+"415V/110V",
+"11KV/415V"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-96",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which material is used to make negative plates in lead acid battery ?",
+"options": [
+"lead dioxide",
+"lead peroxide",
+"Spongy lead",
+"lead sulphate"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-97",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What purpose the hydrometer is used during charging of battery ?",
+"options": [
+"determine the AH capacity",
+"To measure battery voltage level",
+"determine the charging current",
+"Determine the specific gravity of electrolyte"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-107-2026-98",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which part is losing its weight during the electrolysis ?",
+"options": [
+"Separator",
+"Anode",
+"Cathode",
+"Electrolyte"
+],
+"answer": 1,
+"explanation": ""
+}
+]

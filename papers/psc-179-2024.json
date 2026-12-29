@@ -1,0 +1,1202 @@
+[
+{
+"id": "psc-179-2024-10",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Distance moved by a threaded fastener in one revolution is called :",
+"options": [
+"Pitch",
+"Lead",
+"Helix",
+"Displacement"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-11",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Apparent weight of a person having mass ‘m’ in a lift moving downward with acceleration ‘a’ can be expressed as. ..(g = acceleration due to gravity).",
+"options": [
+"m (g + a)",
+"g (m + a)",
+"m(g – a)",
+"a(m + g)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-12",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Select the correct statement from the following :\n1. The operator shall be familiar with the crane or Hoist operating characteristics and be aware of the safety rules for the operator.\n2. No crane, hoist or rigging hardware shall be loaded beyond the rated capacity, except for test purposes.",
+"options": [
+"Both 1 and 2 are correct",
+"Only 1 is correct",
+"Only 2 is correct",
+"Both 1 and 2 are wrong"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-13",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Identify the standard elevator component from the following :",
+"options": [
+"Car",
+"Hoist way",
+"Machine/Drive system",
+"All the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-14",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which safety feature stops elevator doors from closing if an obstacle is detected?",
+"options": [
+"Limit switch",
+"Photocell sensor",
+"Door Clutch",
+"Magnetic Lock"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-15",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What standard must safety goggles meet to ensure they provide adequate protection?",
+"options": [
+"ISO 9001",
+"ANSI Z87.1",
+"FDA Approval",
+"CE Class I"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-16",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Viscosity of petroleum oil for hydraulic lift is ——————.",
+"options": [
+"High",
+"Low",
+"Moderate",
+"Very high"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-17",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the purpose of the machine beam in a lift system?",
+"options": [
+"To control lift’s movement",
+"To support elevator equipment",
+"To guide the lift’s path",
+"To provide lighting in the lift"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-19",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "—————— is the distance between the car buffer striker plane and the striking surface of the car buffer.",
+"options": [
+"Pit maintenance work clearance",
+"Bottom car run by",
+"Bottom counter weight run by",
+"Bottom car clearance"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-20",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which operation is affected by power failure on elevator?",
+"options": [
+"Brake operations",
+"OSG operation",
+"Motor operations",
+"Buffer operations"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-21",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "From the following list which rotating elements is used to transmit power from one part to another part of machine?",
+"options": [
+"Fan",
+"Pulley",
+"Shaft",
+"Bearing"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-22",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The device used to correct elevator car level on both under run and over run is",
+"options": [
+"Levelling device",
+"Limit switch",
+"Breaking devices",
+"Land call button"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-23",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which device is used to prevent reversal of direction of escalator?",
+"options": [
+"Motor drive",
+"Controller",
+"Speed governor",
+"Braking system"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-24",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which one from the following is the purpose of pit switch?",
+"options": [
+"Change speed",
+"Stop lift",
+"Change direction",
+"Run lift"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-25",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Choose the safety component used in electrical traction elevator.",
+"options": [
+"Progressive gear",
+"Counter weight",
+"Guide rail",
+"Deflector sheave"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-26",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Name the type of gear used to transmit power from one rotating shaft to another whose axes are neither parallel not intersecting.\n(1) Spur gear\n(2) Spiral gear\n(3) Worm gear\n(4) Crown gear",
+"options": [
+"(1) only",
+"Both (1) and (2)",
+"(3) only",
+"Both (2) and (4)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-27",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "‘Both of the hoist way doors operates on same side one after other’- Identify the type?",
+"options": [
+"Collapsible gate",
+"Telescopic door",
+"Automatic door",
+"Swing door"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-28",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which is the name of scaffold parts and items?",
+"options": [
+"Adjustable reveal pin coupler",
+"Putlog end",
+"Shoring jack",
+"Base plate"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-29",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which switch operates before the car come into contact with the buffers?",
+"options": [
+"Final limit switch",
+"ARD",
+"OSG",
+"Pit switch"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-30",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The safety device to stop descending car and counter weight beyond normal limit in car is known as",
+"options": [
+"Over Speed Governor",
+"Limit switch",
+"Buffers",
+"Safety gear"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-31",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "How to inspect the engagement between the combs and the steps of escalator?",
+"options": [
+"Move escalator up",
+"Move escalator down",
+"Stable condition",
+"Move escalator up and down by inch button"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-32",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "How to eliminate hazard to trip an over speed governor located in a hoist way?",
+"options": [
+"Manual tripping",
+"Remote tripping",
+"Switch off supply",
+"Operate lift in opposite direction"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-33",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "SWL Means :",
+"options": [
+"Standard working load",
+"Stable working load",
+"Safe working load",
+"Side working load"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-34",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which is known as corrective maintenance?",
+"options": [
+"Predictive maintenance",
+"Breakdown maintenance",
+"Preventive maintenance",
+"Scheduled maintenance"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-35",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the function of emergency lights provided in lift car?",
+"options": [
+"To make call outside",
+"To indicate the control switches",
+"To make the way to exit",
+"To call the rescue team"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-36",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The arrangement of Escalators that minimizes the structural space requirements by “stacking” escalators that go in one direction is :",
+"options": [
+"Parallel",
+"Multiple parallel",
+"Crisscross",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-37",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The device which automatically actuates safety devices in the even of equipment over-speed is :",
+"options": [
+"Driving machinery",
+"Governor",
+"Electromechanical brake",
+"Caution Plate"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-38",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The semi-circle-shaped end of a balustrade at the upper and lower landing housing the switches for on/off, emergency etc. is :",
+"options": [
+"Newel",
+"Skirt Panel",
+"Step chain",
+"Escalator controller"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-39",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which component is used to detect people entering or leaving the car?",
+"options": [
+"Magnetic",
+"Infrared",
+"PVT",
+"Weight sensor"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-40",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the steps clearance through step run in guide of escalator?",
+"options": [
+"1 mm",
+"3 mm",
+"4 mm",
+"9 mm"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-41",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The device used to prevent the reversal of the direction of the escalator is:",
+"options": [
+"Braking system",
+"Controller",
+"Speed governor",
+"Motor drive"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-42",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Identify the input control system component is the elevator :",
+"options": [
+"Sensors",
+"Actuators",
+"Bells",
+"Displays"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-43",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The enclosure at either side of the moving steps, the decking or deckboard outside the moving handrails is known as :",
+"options": [
+"Comb",
+"Balustrading",
+"Deckboard",
+"Newel"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-44",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is a common material for bearing bushes?",
+"options": [
+"Copper",
+"Inconel",
+"Gun Metal",
+"Aluminium"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-45",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which among the following forms a part of an assembly that supports another part in the assembly?",
+"options": [
+"Shearing",
+"Bearing",
+"Governing",
+"Stradling"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-46",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is not true about worm gears?",
+"options": [
+"Silent and smooth operation",
+"Compact",
+"Low speed reduction",
+"All the mentioned are true"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-48",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Statement 1 : Worm gears are used in mechanisms for lifting operations.\nStatement 2 : Worm gears are advantageous to use in lifting operations as they support self-locking operation.",
+"options": [
+"Statement 1 is correct and statement 2 is incorrect",
+"Statement 1 is incorrect and statement 2 is correct",
+"Both statements are correct and statement 2 is correct explanation to statement 1",
+"Both statements are correct and statement 2 is not the correct explanation to statement 1"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-49",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The correct expansion of OSG in lift operation is :",
+"options": [
+"Over Speed Grip",
+"Over Speed Gear",
+"Over Speed Guide",
+"Over Speed Governor"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-50",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the switch Functions before the lift - car come into contact with the buffers?",
+"options": [
+"Pit Switch",
+"Final limit switch",
+"OSG",
+"ARD"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-51",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the form factor for sinusoidal AC?",
+"options": [
+"1",
+"1.11",
+"2.22",
+"4.44"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-52",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the reciprocal of reactance in an AC parallel circuit?",
+"options": [
+"Impedance",
+"Admittance",
+"Conductance",
+"Susceptance"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-53",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the power factor in a 3 phase power measurement of two wattmeters showing equal readings?",
+"options": [
+"0",
+"0.8",
+"0.5",
+"1"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-54",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "How much electrical energy is consumed in an electric iron rated as 750W/250V used for 90 Minutes?",
+"options": [
+"0.75 kWh",
+"1.25 kWh",
+"1.125 kWh",
+"1.5 kWh"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-55",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following materials has highest electrical conductivity?",
+"options": [
+"Steel",
+"Aluminium",
+"Copper",
+"Silver"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-56",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The capacitor are used across AC supply for",
+"options": [
+"Power Improvement",
+"Power factor improvement",
+"Current improvement",
+"Voltage improvement"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-58",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The Capacitive Reactance",
+"options": [
+"Decreases as frequency increases",
+"Applies only to series RLC circuits",
+"Increases as frequency increases",
+"Increases with the time constant"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-60",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The unit of impedance is",
+"options": [
+"Ohms",
+"Siemens",
+"Mho",
+"Henry"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-61",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "––––––––– is the measure of how much potential difference the insulation layer can withstand without breaking down.",
+"options": [
+"Insulation resistance",
+"Breakdown voltage",
+"RMS voltage",
+"Dielectric strength"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-62",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which cell is most often used in digital watches?",
+"options": [
+"Voltaic",
+"Mercury",
+"Lithium",
+"Silver oxide"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-63",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the term for the time taken by a fuse to interrupt the circuit in fault?",
+"options": [
+"Time factor",
+"Fusing factor",
+"Fusing current",
+"Cutt-off factor"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-64",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the purpose of ELCB?",
+"options": [
+"Detects the fault in circuit",
+"Monitors the residual current",
+"Protects the equipment from over load",
+"Protects from short circuit"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-65",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Oxygen is an example of :",
+"options": [
+"Para magnetic substance",
+"Diamagnetic substance",
+"Ferromagnetic substance",
+"Anti ferromagnetic substance"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-66",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the tool used to bend conduits?",
+"options": [
+"Coupler",
+"Hickey",
+"Pipe vice",
+"Bench vice"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-67",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What rule is applied to find the direction of magnetic fields in a solenoid coil?",
+"options": [
+"Cork screw rule",
+"Right hand palm rule",
+"Flemings left hand rule",
+"Flemings right hand rule"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-69",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the reason for supplying AC to the electrodes for measuring earth resistance?",
+"options": [
+"Provide electrostatic shield",
+"Protect the coils in the meter",
+"Reduce the value of current in the meter",
+"Avoid the effect of electrolytic emf interference"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-70",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "SI unit of permeance :",
+"options": [
+"Ampere turns",
+"Henry",
+"Ampere turns/Weber",
+"Weber/Square metre"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-71",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which rule is used to find the direction of induced emf in DC Generator?",
+"options": [
+"Cork screw rule",
+"Right hand palm rule",
+"Flemings left hand rule",
+"Flemings right hand rule"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-72",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Why Compensating Winding is provided in large DC Generators?",
+"options": [
+"Connect more loads",
+"Reduce commutation effect",
+"Neutralize armature reaction effect",
+"Increase the efficiency of Generator"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-73",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "How many parallel paths in Duplex Lap Winding in the armature of 4 pole DC motor?",
+"options": [
+"2",
+"4",
+"6",
+"8"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-74",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which DC Motor is suited for Heavy starting torque and high rate accelerated jobs?",
+"options": [
+"DC Series Motor",
+"DC Shunt Motor",
+"DC Differential Compound Motor",
+"DC Cumulative Compound Motor"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-76",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the reason to use a permanent capacitor in Fan Motor circuit?",
+"options": [
+"Speed regulation",
+"Lower power consumption",
+"Splitting of phase for torque",
+"Controlling Electric interference"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-77",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "As per IE Rules, clearance of low and medium voltage lines from building, vertical clearance is?",
+"options": [
+"5 meter",
+"7.5 meter",
+"3 meter",
+"2.5 meter"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-78",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "As per IE Rules, the permissible voltage drop in a lighting circuit is ___________ percentage of supply voltage plus 1 volt.",
+"options": [
+"2",
+"5",
+"3",
+"7"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-79",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The transformer is rated in:",
+"options": [
+"KWH",
+"KVA",
+"KW",
+"MW"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-80",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The condition for maximum efficiency for DC Generator:",
+"options": [
+"Eddy current loss = stray loss",
+"Hysteresis loss = Eddy current loss",
+"Copper loss = zero",
+"Variable loss = constant loss"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-81",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The impurities like antimony or phosphorus added to intrinsic semiconductor to form :",
+"options": [
+"P-type semiconductor",
+"N-type doped semiconductor",
+"A junction diode",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-82",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the meaning of maximum safe reverse voltage rating of a diode?",
+"options": [
+"Knee voltage",
+"Breakdown voltage",
+"Reverse breakdown voltage",
+"PIV"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-83",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "When the depletion region within a PN junction is reduced?",
+"options": [
+"Reverse bias condition",
+"No bias applied",
+"Forward bias condition",
+"All of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-85",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The operating point of a transistor is also known as :",
+"options": [
+"turning point",
+"pin point",
+"saturation point",
+"quiescent point"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-86",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the advantage of using bias in transistor circuits?",
+"options": [
+"Easily sets saturation",
+"Give maximum distortion",
+"Never reach saturation",
+"Provides positive feedback"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-87",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The function of a filter circuit in a rectifier is to :",
+"options": [
+"Remove DC components in an output",
+"Remove ripples from rectified output",
+"Supress harmonics in output",
+"Stabilise rectified output voltage"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-89",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the output frequency of the pulsating DC in a two diode full-wave rectifier?",
+"options": [
+"Double the input AC frequency",
+"Same as that of the input AC frequency",
+"Thrice the input AC frequency",
+"Half of the input AC frequency"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-90",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the transistor amplifier has highest voltage gain given below?",
+"options": [
+"Common base configuration",
+"Common collector configuration",
+"Common emitter configuration",
+"Common anode configuration"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-91",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A sine wave signal when observed on CRO, has positive half cycles measured as 2 divisions horizontally at a scale setting of 50 uS/div. The frequency of the signal is :",
+"options": [
+"5 KHz",
+"10 KHz",
+"100 KHz",
+"200 KHz"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-92",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In RC phase shift oscillator, Zi is input impedance and Zo is output impedance. Then :",
+"options": [
+"Zi of amplifier = Zo of phase shift network",
+"Zi of amplifier < Zo of phase shift network",
+"Zi of amplifier > Zo of phase shift network",
+"Zo of amplifier > Zi of phase shift network"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-93",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In the following counters, which one cannot count 1011 :",
+"options": [
+"Synchronous counter",
+"Asynchronous counter",
+"Decade counter",
+"Upcounter"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-95",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "If the voltage applied across base terminals of UJT is 12 V and intrinsic stand-off ratio is 0.6, find the minimum voltage at emitter to conduct emitter current :",
+"options": [
+"0.7 V",
+"6.5 V",
+"7.2 V",
+"7.9 V"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-96",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following component can be turned on or off by applying proper pulse to the cathode gate?",
+"options": [
+"SCR",
+"SCS",
+"TRIAC",
+"GTO"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-98",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is / are correct?\n(i) AC Drive has rectifier and inverter units\n(ii) AC Drive controls speed of AC motor\n(iii) VFD is a type of motor controller that adjusts frequency and voltage supplied to the motor, to control its speed\n(iv) Microcontrollers are not used in VFD",
+"options": [
+"Only (i), (ii) and (iii)",
+"Only (i), (ii) and (iv)",
+"Only (i), (iii) and (iv)",
+"All of the above (i), (ii), (iii) and (iv)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-179-2024-99",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Back-up delay time of inverter is around :",
+"options": [
+"5 mS",
+"500 mS",
+"5 uS",
+"500 uS"
+],
+"answer": 1,
+"explanation": ""
+}
+]

@@ -1,0 +1,1367 @@
+[
+{
+"id": "psc-118-2025-1",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Neoprene is chemically known as :",
+"options": [
+"Thermo Plastic elastomer",
+"SBR",
+"Poly chloroprene",
+"Acrylo nitrile butadiene"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-2",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The trade name for polyester fibre is :",
+"options": [
+"Teflon",
+"Terlene",
+"Nylon",
+"Viton"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-3",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Buna-S is :",
+"options": [
+"Rubber",
+"Plastic",
+"Ceramic",
+"Fibre"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-4",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Bakelite is produced by the condensation polymerization of _____________ and _____________.",
+"options": [
+"phenol and urea",
+"urea and formaldehyde",
+"phenol and formaldehyde",
+"formaldehyde and melamine"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-5",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following polymer has transparency?",
+"options": [
+"Poly methyl methacrylate",
+"Poly melamine formaldehyde",
+"LDPE",
+"Poly vinyl acetate"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-6",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is a copolymer?",
+"options": [
+"PVC",
+"SBR",
+"CR",
+"Teflon"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-7",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the apparatus that is utilized to add measured volumes of solution during titration?",
+"options": [
+"Measuring jar",
+"Burette",
+"Titration flask",
+"Funnel"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-8",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is required on an analytical balance to measure mass less than 10 mg with precision?",
+"options": [
+"weight box",
+"weighing bottle",
+"rider",
+"pan"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-9",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which apparatus is utilized to burn the rubber in the ash content experiment?",
+"options": [
+"Petrydish",
+"Ashtray",
+"Silicone crucible",
+"Silica crucible"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-10",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which type of centrifuge is used for determining the sludge content of latex?",
+"options": [
+"De Laval",
+"Alfa Laval",
+"Centrifuge with 2300 rpm",
+"Centrifuge with 6000 rpm"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-11",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the size of the sieve used for determining coagulum content?",
+"options": [
+"180 microns",
+"80 microns",
+"18 microns",
+"100 microns"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-12",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the friction ratio of a lab size mixing mill?",
+"options": [
+"1 : 1",
+"1 : 1.25",
+"1 : 2",
+"1.25 : 1"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-13",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the function of Vernier disc in a mixing mill?",
+"options": [
+"for the required uniform nip adjustment of rolls",
+"reduce thickness",
+"increase thickness",
+"control speed"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-14",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the principle behind a hydraulic press?",
+"options": [
+"Poisson’s equation",
+"Newton’s law",
+"Bernoulli’s theorem",
+"Pascal’s law"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-15",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which equipment provides data on the mass flow rate of plastic material per 10 minutes?",
+"options": [
+"ODR",
+"Mooney viscometer",
+"Melt flow index tester",
+"Flow meter"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-16",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The ratio of the energy of the intender after impact to its energy before impact. This principle is belonging to which experiment?",
+"options": [
+"Hardness",
+"Rebound resilience",
+"Tension set",
+"Compression set"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-18",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Modulus of rubber sample is determined by using :",
+"options": [
+"Universal testing machine",
+"Durometer",
+"Tension set apparatus",
+"Tripsometer"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-19",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the optimum pH content required to get better DRC in creaming of NR latex?",
+"options": [
+"Less than 7",
+"7 to 9.5",
+"9.5 to 10.8",
+"10.8 to 11.8"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-20",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the ammonia content usually preferred in low ammonia pentachlorophenate (LA-SPP) system?",
+"options": [
+"Less than 0.2%",
+"0.2%",
+"0.5%",
+"0.75%"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-21",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which is not the content of LABZ system?",
+"options": [
+"ZDC",
+"TMTD",
+"ZnO",
+"Ammonia"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-22",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which is the anticoagulant usually using in CV rubber?",
+"options": [
+"LATZ",
+"Boric acid and Ammonia",
+"Sodium sulphite",
+"Hydroxylamine and ammonia"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-23",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which anticoagulant is not preferred to prevent pre-coagulation of latex using for manufacturing of crepe rubber due to discolouration?",
+"options": [
+"Ammonia",
+"LATZ",
+"Sodium sulphite",
+"Formalin"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-24",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Why removal of magnesium in NR latex is essential?",
+"options": [
+"It increases oxidative degradation",
+"It decreases destabilization",
+"It stimulates bacterial proliferation",
+"It decreases the rate of coagulation"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-25",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Standard Revertex latex is the latex concentrated by ______________ method",
+"options": [
+"Creaming",
+"Evaporation",
+"Centrifugation process",
+"Electrodecantation"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-26",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which ISNR grade is using to manufacture pharmaceutical products?",
+"options": [
+"ISNR 3L",
+"ISNR 10",
+"ISNR CV",
+"All of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-27",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following acts as enzyme poison thereby inhibiting VFA formation in low ammonia preservative systems?",
+"options": [
+"TMTD",
+"ZDC",
+"ZnO",
+"Lauric acid"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-28",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The creaming agent used in natural rubber latex is/are :",
+"options": [
+"Tamarind seed powder",
+"Ammonium Alginate",
+"Sodium Alginate",
+"All of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-30",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which Indian standard is used to find out the volatile matter of natural rubber?",
+"options": [
+"3660 (part 1) 1972",
+"3400 (part XI) 1969",
+"3400 (part XXI) 1980",
+"3708 (part 8) 2005"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-31",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Nitrogen content in raw NR is estimated by converting it into _____________ using catalytic digestion.",
+"options": [
+"Nitric acid",
+"Ammonia",
+"Ammonium chloride",
+"Ammonium hydroxide"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-32",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The maximum possible amount of Ash content in ISNR 10 is :",
+"options": [
+"0.50%",
+"0.60%",
+"0.75%",
+"1.00%"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-33",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The rate travel of power actuated grip shall be _____________ in rubber tensile strength testing according to IS 3400.",
+"options": [
+"50 mm/min",
+"75 mm/min",
+"100 mm/min",
+"500 mm/min"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-34",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The decrease in thickness of a rubber which has been deformed under specific conditions of load, time and temperature is determined using :",
+"options": [
+"ASTM D 468",
+"ASTM D 790",
+"ASTM D 412",
+"ASTM D 395"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-36",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The hardness scale used for flexible rubber is :",
+"options": [
+"Shore 0",
+"Shore D",
+"Shore B",
+"Shore A"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-37",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which ASTM standard is used for conducting an abrasion test of rubber samples using a DIN abrader?",
+"options": [
+"ASTM D 4649",
+"ASTM D 5359",
+"ASTM D 5963",
+"ASTM D 412"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-38",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the peptizer using in the determination of dirt content of natural rubber?",
+"options": [
+"Potassium Chloride",
+"Copper sulphate",
+"Copper oleate",
+"Zinc Oxide"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-40",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The high melting point of Polypropylene (PP) is approximately :",
+"options": [
+"165°C",
+"200°C",
+"250°C",
+"120°C"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-41",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which property makes UPVC (Unplasticized Polyvinyl Chloride) suitable for outdoor applications?",
+"options": [
+"High flexibility",
+"High water absorption",
+"Good weathering resistance",
+"High crystallinity"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-42",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In flotation test, a sample floats in water. This indicates :",
+"options": [
+"PVC (Polyvinyl Chloride)",
+"PP (Polypropylene)",
+"Nylon",
+"Acrylic"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-43",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which material is often called “Bakelite”?",
+"options": [
+"Phenol formaldehyde",
+"Epoxy resin",
+"Polypropylene",
+"Nylon 6"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-44",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In sodium fusion extract test, a white precipitate soluble in ammonia indicates the presence of :",
+"options": [
+"Sulphur",
+"Nitrogen",
+"Phosphorus",
+"Chlorine"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-45",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The rigidity of polystyrene is mainly due to the presence of :",
+"options": [
+"Methyl group",
+"Phenylene ring",
+"Carboxyl group",
+"Hydroxyl group"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-46",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which additive is used to improve flexibility and plasticity of PVC?",
+"options": [
+"Filler",
+"Pigment",
+"Plasticizer",
+"Catalyst"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-47",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which is a common thixotropic agent in FRP?",
+"options": [
+"Cobalt octoate",
+"Fumed silica",
+"Antimony oxide",
+"Benzophenone"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-48",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The term “green strength” in rubber refers to :",
+"options": [
+"Strength of uncured rubber",
+"Resistance to aging",
+"Environmental safety of rubber",
+"Elasticity after vulcanization"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-49",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Plasticizers are classified under which main ingredient group?",
+"options": [
+"Activators",
+"Fillers",
+"Antioxidants",
+"Softners"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-50",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which coupling agent improves resin-fiber bonding in FRP?",
+"options": [
+"Phenol",
+"Silane",
+"Polyvinyl alcohol (PVA)",
+"Polyethylene glycol"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-52",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which reinforcement material is most commonly used in boat hulls?",
+"options": [
+"Carbon fiber",
+"Glass fiber",
+"Aramid fiber",
+"Bron fiber"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-53",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which residual monomer is associated with liver angiosarcoma in humans?",
+"options": [
+"Butadiene",
+"Propylene",
+"Styrene",
+"Vinyl chloride"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-54",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The process of converting uncured rubber into an elastic state is called :",
+"options": [
+"Polymerization",
+"Moulding",
+"Vulcanization",
+"Degradation"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-55",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which resin is a mild to moderate skin irritant but becomes non toxic after curing?",
+"options": [
+"Epoxy resin",
+"Polyester resin",
+"Phenolic resin",
+"Vinyl resin"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-56",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which resin is used for decorative laminates and table wares due to its excellent resistance to hot water?",
+"options": [
+"Urea-formaldehyde",
+"Melamine Formaldehyde",
+"Phenolic",
+"Furan"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-57",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Phenol vapours may cause :",
+"options": [
+"Hair loss",
+"Faster curing",
+"Hearing loss",
+"Respiratory irritation"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-58",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The primary vulcanizing agent used in most rubber compound is :",
+"options": [
+"Zinc oxide (ZnO)",
+"Sulphur",
+"Carbon black",
+"Stearic acid"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-59",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The monomers of butyl rubber are:",
+"options": [
+"Butadiene and Isobutylene",
+"Isobutylene and Isoprene",
+"Butadiene and Styrene",
+"Butadiene and Acrylonitrile"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-60",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements are correct for butyl rubber?\n(i) Very low gum tensile strength\n(ii) Low resilience\n(iii) Very low gas permeability\n(iv) Excellent Ozone resistance",
+"options": [
+"(i) and (ii)",
+"(ii) and (iii)",
+"(ii), (iii) and (iv)",
+"All of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-61",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which Plasticiser is most suitable with NBR?",
+"options": [
+"Ester type",
+"Aromatic oil",
+"Paraffinic oil",
+"Naphthenic oil"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-62",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Fuel hose is made of:",
+"options": [
+"IIR",
+"NBR",
+"SBR",
+"PBD"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-63",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following rubber have highest resilience?",
+"options": [
+"Butyl rubber",
+"PBD",
+"NR",
+"SBR"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-64",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which curing system results in excellent aging properties in butyl rubber Vulcanisates?",
+"options": [
+"Sulphur curing",
+"Peroxide curing",
+"Quinone dixime curing",
+"Resin curing"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-65",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The blend that combine the oil resistance, chemical resistance and flame resistance is :",
+"options": [
+"NBR/EPDM",
+"NBR/SBR",
+"NBR/PVC",
+"NBR/PBR"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-66",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "As the ACN content of NBR increases:\n(i) Elasticity increases\n(ii) Abrasion resistance increases\n(iii) Compatibility with plasticiser improves\n(iv) Low temperature flexibility improves",
+"options": [
+"Both (i) and (ii)",
+"Both (ii) and (iii)",
+"Both (iii) and (iv)",
+"All of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-67",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Heater bands used for heating the barrel of injection moulding machine is of :\n(1) Tubular heater\n(2) Catridge heater\n(3) Band heater\n(4) Natural gas heater",
+"options": [
+"Both (1) and (2)",
+"Both (1) and (4)",
+"(3)",
+"All of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-68",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Low compression ratio screw is used for :",
+"options": [
+"PET",
+"PMMA",
+"PTFE",
+"All of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-69",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following extruder is best for producing products with reduced porosity?",
+"options": [
+"Cavity transfer extruder",
+"Pin extruder",
+"Vented extruder",
+"Twin screw extruder"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-70",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Tangential rotors are the peculiarities of :",
+"options": [
+"Banbury mixer",
+"Intermix",
+"Extruder",
+"Two roll mixing mill"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-71",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Friction ratio of industrial two roll mixing mill is usually :",
+"options": [
+"1:2 to 1:4",
+"1:1 to 1:1.25",
+"1:1 to 1:1.4",
+"1:1 to 1:2"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-72",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Working principle of hydraulic press is based on :",
+"options": [
+"Newton’s law",
+"Power law",
+"Pascals law",
+"Poisson’s law"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-73",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What are the advantages of cold feed extruder?\n(1) Lower capital cost of equipment\n(2) Reduced labour cost\n(3) Better temperature control\n(4) Better dimensional control of the extruder",
+"options": [
+"(1) and (2)",
+"(2) and (3)",
+"(2) and (4)",
+"All of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-74",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The primary method for manufacturing jugs with integral handles is :",
+"options": [
+"Injection blow moulding",
+"Extrusion blow moulding",
+"Injection moulding",
+"All of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-75",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the function of styrene in unsaturated polyester based FRP formulation?",
+"options": [
+"Diluent and crosslinking agent",
+"Diluent",
+"Finishing agent",
+"Accelerator"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-76",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The reduction in size of particle agglomerate during mixing is achieved by :",
+"options": [
+"Subdivision",
+"Distributive mixing",
+"Dispersive mixing",
+"Viscosity reduction"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-77",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements are correct for the location of the gate in injection mould?\n(i) Location and size of the gate should be in a location where part functionality is not compromised\n(ii) Gating is recommended at the thickest section of the part\n(iii) The gate should not be located where the material can flow into a wall.\n(iv) Gate should be located so that flow occur around core pins and holes",
+"options": [
+"(i) and (ii)",
+"(i) and (iii)",
+"(ii) and (iii)",
+"All of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-78",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The method of producing plastic film and sheet by squeezing the plastic through the gap between two counter rotating cylinder is :",
+"options": [
+"Extrusion",
+"Calendering",
+"Sheet moulding",
+"Thermoforming"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-79",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The percentage by weight of the whole which is non-volatile in NR latex at a definite temperature in an open atmosphere is called :",
+"options": [
+"Ash content",
+"TSC",
+"DRC",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-80",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Device in chemical laboratory to protect from hazardous fumes, vapours and dust generated during experiments is :",
+"options": [
+"Fume cupboard",
+"Exhaust fan",
+"Windows and doors",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-81",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "High VFA in NR latex tend to :",
+"options": [
+"Stabilise the latex",
+"Destabilise the latex",
+"Changes the DRC of latex",
+"Changes the TSC of Latex"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-82",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Sludge content of latex can be determine using :",
+"options": [
+"Brookfield viscometer",
+"Ageing oven",
+"Centrifuge",
+"Ubbelohde viscometer"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-83",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Sieve residue is also called :",
+"options": [
+"Magnesium content",
+"Sludge content",
+"Dirt content",
+"Coagulum content"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-84",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Induction period of creaming of latex is prolonged when :",
+"options": [
+"Low DRC latex is used",
+"More amount of creaming agent than optimum quantity is used",
+"Aged latex is used",
+"Less amount of creaming agent than optimum is used"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-86",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Mixture of two liquids where one liquid is dispersed as droplets within the other is called:",
+"options": [
+"Dispersion",
+"Surfactant",
+"Emulsion",
+"Plasticiser"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-88",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The free alkali content of High ammonia latex is :",
+"options": [
+"0.5% max",
+"0.6% minimum",
+"0.3% minimum",
+"2.0% minimum"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-89",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "0.01N Oxalic acid solution is prepared in a 100 ml standard flask. The weight of Oxalic acid used to make the solution is :",
+"options": [
+"126 g",
+"63 g",
+"12.6 g",
+"6.3 g"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-90",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "An accurate device used in titration having a capacity of 50 ml and graduated to 0.1 ml.",
+"options": [
+"Pipette",
+"Measuring vessel",
+"Thermometer",
+"Burette"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-91",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Indicator used for titration between strong acid and strong base is :",
+"options": [
+"Methyl Red",
+"Methyl Orange",
+"Phenolphthalein",
+"Methylene blue"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-93",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Dicumyl Peroxide is used in Laboratories as :",
+"options": [
+"Accelerator",
+"Vulcanising agent",
+"Filler",
+"Antioxidant"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-94",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In Kjeldhal method trapping solution for ammonia is :",
+"options": [
+"Sulphuric acid",
+"Silver nitrate",
+"Lime water",
+"Boric acid"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-95",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Concentrated acids are always added to water for diluting in order to take care of :",
+"options": [
+"Exothermicity",
+"Enthalpy of solution",
+"Enthalpy of dissolution",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-96",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The indicator used in the titration of Oxalic acid with NaOH solution is :",
+"options": [
+"Phenolphthalein",
+"Bromophenol blue",
+"Methyl Orange",
+"Methyl Red"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-97",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "An indicator that is red in acidic solution and yellow in Basic solution is :",
+"options": [
+"Methylene blue",
+"Methyl red",
+"Phenolphthalein",
+"Methyl Orange"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-98",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "0.005 M EDTA disodium salt Dihydrate solution is prepared by dissolving :",
+"options": [
+"1.36 g in 1 litre water",
+"2.24 g in 1 litre water",
+"1.86 g in 1 litre water",
+"0.38 g in 1 litre water"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-118-2025-99",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Identify the type of chemical which must be stored under water :",
+"options": [
+"Carcinogenic chemicals",
+"Explosive chemicals",
+"Corrosive chemicals",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+}
+]

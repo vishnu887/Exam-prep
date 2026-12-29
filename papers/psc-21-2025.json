@@ -1,0 +1,587 @@
+[
+{
+"id": "psc-21-2025-3",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The rank of the matrix given by the system of equations 3x + y + z = 8, 2x – 3y – 2z = – 5, 7x + 2y – 5z = 0 is",
+"options": [
+"2",
+"3",
+"1",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-4",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "If A is matrix of order 5 and det A = 0 then rank of A will be",
+"options": [
+"5",
+"less than 5",
+"less than or equal to 5",
+"Cannot be determined"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-25",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The mean of a set of numbers is 54. If 5 is added to each of the members in the set, the mean of the new set is",
+"options": [
+"59",
+"54",
+"49",
+"50"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-33",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The probability mass function P(X) of the Poisson distribution satisfies P(X = 0) = P(X = 1). The variance is",
+"options": [
+"2",
+"1",
+"10",
+"–1"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-36",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "let X be a normal random variable with mean 1 and variance 4. The probability P(X < 0) is",
+"options": [
+"0.5",
+"greater than 0 but less than 0.5",
+"greater than 0.5 but less than 1",
+"1"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-38",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The value of the function f(x) for different values of x are f(1) = –1, f(2) = –1, f(3) = 1 and f(4) = 5. Then f(x) attains",
+"options": [
+"minimum value at x = 1.5",
+"maximum value at x = 1.5",
+"maximum value at x = 2.5",
+"minimum value at x = 2.5"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-39",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the following statements.\ni. lagranges interpolation formula is applicable only when arguments are equispaced.\nii. Newton’s forward interpolation formula is applicable only when arguments are equispaced.\nWhich of the above is/are correct ?",
+"options": [
+"i only",
+"ii only",
+"Both i and ii",
+"Neither i nor ii"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-45",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Polymer optical fibre of diameter 1 mm with high purity polymethyl methacrylate (PMMA) core of refractive index 1.54 and fluorinated polymer cladding of refractive index 1.456 are commercially available with a numerical aperture (NA) of 0.50. The acceptance angle of the fibre is",
+"options": [
+"21°",
+"30°",
+"45°",
+"60°"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-47",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The V-number of a multimode step-index fibre is 60. The number of modes guided through the fibre will be",
+"options": [
+"900",
+"1800",
+"90",
+"180"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-48",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In optical fibre technology, an optical fibre whose core has a refractive index that decreases with increasing radial distance from the fibre axis is known as",
+"options": [
+"single mode step-index fibre",
+"multimode step-index fibre",
+"graded-index fibre",
+"all of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-53",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which material is commonly used for manufacturing Zener diodes ?",
+"options": [
+"Silicon",
+"Gallium arsenide",
+"Germanium",
+"Copper"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-56",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "When Germanium is doped with Aluminum, what type of semiconductor is formed ?",
+"options": [
+"Intrinsic Semiconductor",
+"N-Type Semiconductor",
+"P-Type Semiconductor",
+"Insulator"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-57",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Potential difference must be applied across a Josephson junction to emit electromagnetic radiation at a frequency of 1209 terahertz (THz) is approximately",
+"options": [
+"0.483 V",
+"0.603 V",
+"0.725 V",
+"2.5 V"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-59",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Why are germanium diodes preferred as temperature sensors at low temperatures compared to silicon diodes ? Which statement is not correct ?",
+"options": [
+"lower Forward Voltage drop",
+"Faster Response Time",
+"lower Reverse leakage Current",
+"more Robust and durable"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-61",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What type of wave is typically used in industrial non-destructive testing ?",
+"options": [
+"Audible waves",
+"Ultrasonic waves",
+"Hypersonic waves",
+"Infrasonic waves"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-62",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following applications is associated with infrasonic waves ?",
+"options": [
+"medical imaging",
+"Satellite communication systems",
+"Seismic activity monitoring",
+"Cleaning and material characterisation"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-63",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The intensity of the sound wave is increased to 100 times, calculate the change in its decibel level.",
+"options": [
+"1 dB",
+"10 dB",
+"20 dB",
+"50 dB"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-64",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A SONAR system uses ultrasonic waves with a frequency of 20 kHz. If the speed of sound in water is 1500 m/s, calculate the wavelength of the wave.",
+"options": [
+"0.75 m",
+"0.075 m",
+"13.33 m",
+"3000 m"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-66",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Reverberation time refers to the duration it takes for the sound intensity to decrease by _____________ after the sound source has stopped emitting.",
+"options": [
+"10 dB",
+"20 dB",
+"40 dB",
+"60 dB"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-67",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Ultrasonics is used in pulsed doppler imaging to measure",
+"options": [
+"Bone density",
+"Blood flow velocity",
+"muscle strength",
+"Oxygen saturation"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-68",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the unit of sound absorption ?",
+"options": [
+"decibel",
+"Sabin",
+"Hertz",
+"Watt"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-69",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In which of the following mediums do acoustic waves (sound waves) travel the fastest ?",
+"options": [
+"Air",
+"Water",
+"Steel",
+"Vacuum"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-70",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The time taken for an ultrasonic wave to return to the SONAR after reflection from the ocean floor is 6 seconds. If the speed of sound in water is 1500 m/s, the depth of the ocean is",
+"options": [
+"3000 m",
+"4500 m",
+"6000 m",
+"9000 m"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-71",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which one of the following has two of its dimensions outside the nanometric range and one is within the nano range ?\ni. Nano films\nii. Nano wires\niii. Nano fibers\niv. Nano tubes",
+"options": [
+"Only iv",
+"Only iii",
+"Only ii",
+"Only i"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-73",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A green colored glass has\ni. cobalt oxide\nii. chromic oxide\niii. cadmium sulfide",
+"options": [
+"i",
+"iii",
+"ii",
+"i and iii"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-74",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following glass is shatter proof ?\ni. Borosilicate glass\nii. Photochromic glass\niii. Safety glass\niv. Soda glass",
+"options": [
+"i",
+"iii",
+"iv",
+"ii"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-75",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The proportion of which of the following constituent is regulated to avoid disintegration of cement ?\ni. lime\nii. iron oxide\niii. alumina\niv. sulfur trioxide",
+"options": [
+"iv",
+"iii",
+"i",
+"ii"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-76",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is an argillaceous raw material for the manufacture of Portland cement ?\ni. limestone\nii. Coal\niii. Clay\niv. Gypsum",
+"options": [
+"i",
+"ii",
+"iv",
+"iii"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-77",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The strength of Kevlar is due to\ni. Hydrogen bonding between carbonyl group and NH center\nii. Electrostatic forces\niii. Aromatic stacking interaction between adjacent strands",
+"options": [
+"i and ii",
+"i and iii",
+"ii alone",
+"ii and iii"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-78",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The base present in dNA but absent in RNA is\ni. Adenine\nii. Guanine\niii. Thymine\niv. Cytosine",
+"options": [
+"iii",
+"i",
+"ii",
+"iv"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-79",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In conducting polymers, doping can be done because they have\ni. low ionization potential\nii. high electron affinity\niii. high ionization potential\niv. low electron affinity",
+"options": [
+"i and iv",
+"ii and iii",
+"iii and iv",
+"i and ii"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-84",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A dye solution of concentration 0.06m displayed an absorbance of 0.06 at 470 nm while the test solution of same dye recorded an absorbance of 0.02 under the same experimental conditions. Calculate the unknown concentration of the test solution.",
+"options": [
+"0.01 m",
+"0.02 m",
+"0.2 m",
+"0.1 m"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-86",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In scanning electron microscopy, information regarding composition of a material can be obtained by analysing",
+"options": [
+"Primary electrons",
+"Secondary electrons",
+"Back scattered electrons",
+"Auger electrons"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-87",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a TlC experiment of a sample, two spots are appeared at 2.1 cm (X) and 4 cm (y) from the base line. Which of the following statement is correct regarding the nature of the compound ?",
+"options": [
+"X is more polar compared to y",
+"X is less polar compared to y",
+"Both X and y are of same polarity",
+"Polarity cannot be predicted using TlC"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-89",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The glass transition temperature of a polymer can be determined by",
+"options": [
+"Thermogravimetric analysis",
+"differential thermal analysis",
+"Scanning electron microscopy",
+"Column chromatography"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-90",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In HPlC, components in a mixture is separated by",
+"options": [
+"Difference in adsorption coefficients",
+"Difference in vapour pressure",
+"Difference in absorption coefficients",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-95",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct ?\ni. Waste water from electroplating industry is highly toxic due to the presence of metal cyanides.\nii. Waste water from textile industry has low biological oxygen demand.\niii. Waste water from petrochemical industry contains inorganic and organic sulphur compounds.",
+"options": [
+"Only i and ii",
+"Only ii and iii",
+"Only i and iii",
+"All of the above (i, ii and iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-96",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Example for an electrolyte used in lithium-ion cell is",
+"options": [
+"Lithium cobalt oxide",
+"Lithium hexafluorophosphate",
+"lithium iron phosphate",
+"lithiated graphite"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-21-2025-98",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which among the following is an anerobic method involved in waste water treatment ?",
+"options": [
+"Activated sludge process",
+"Tricking filter method",
+"Coagulation",
+"UASB process"
+],
+"answer": 3,
+"explanation": ""
+}
+]

@@ -1,0 +1,962 @@
+[
+{
+"id": "psc-85-2023-10",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a section, shear centre is a point through which, if the resultant load passes, the section will not be subjected to any :",
+"options": [
+"Bending",
+"Tension",
+"Compression",
+"Torsion"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-11",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "As the cube size increases, the strength of concrete :",
+"options": [
+"Decreases",
+"Remains constant",
+"Increases",
+"Insufficient data"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-12",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The early high strength of rapid hardening cement is due to its :",
+"options": [
+"Increased content of gypsum",
+"Burning at high temperature",
+"Increased content of cement",
+"Higher content of tricalcium silcate"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-13",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Los Angeles machine is used to test the aggregate for :",
+"options": [
+"Crushing strength",
+"Impact value",
+"Abrasion resistance",
+"Water absorption"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-14",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "According to IS:383, the coarsest sand falls under which grading zone :",
+"options": [
+"I",
+"II",
+"III",
+"IV"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-15",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Gypsum is typically added in cement to :",
+"options": [
+"Control setting time",
+"Control workability",
+"Control heat of hydration",
+"Increase strength"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-18",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A test facility setup costs Rs. 10,00,000/- at the time installation and its scrap values is Rs. 50,000 at the end of the useful life in 10 years. Adopting a straight line method for computation of depreciation, estimate the book value of the facility at the end of five years :",
+"options": [
+"Rs. 4,75,000",
+"Rs. 5,00,000",
+"Rs. 5,25,000",
+"Rs. 5,75,000"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-19",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A residential building is constructed at a cost of Rs 1,75,000/-. The total outgoing including sinking fund is Rs. 11,500/- per annum. If the owner desires 5% return on construction, then the gross monthly rent of the property is :",
+"options": [
+"Rs. 20,250.00",
+"Rs. 8,750.00",
+"Rs. 1,687.50",
+"Rs. 730.00"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-20",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The usable part of liveable area of a building is also known as :",
+"options": [
+"Carpet area",
+"Circulation area",
+"Horizontal circulation area",
+"Plinth area"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-24",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A surveyor measures a distance between two points on a map of representative fraction 1:100 is 60 m. But later he found that he used a wrong representative fraction of 1:50. What is the correct distance between the two points?",
+"options": [
+"30 m",
+"90 m",
+"45 m",
+"120 m"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-25",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The reduced bearing of a 10 m long line in N 30°E. The departure of the line is:",
+"options": [
+"10 m",
+"8.66 m",
+"7.52 m",
+"5.00 m"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-26",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The liquid limit of a saturated normally consolidated soil is 50%. The compression index of the for the virgin compression curve will be :",
+"options": [
+"0.36",
+"0.505",
+"0.605",
+"0.705"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-28",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The distance from the surface of the clay particle to the limit of attraction is termed as :",
+"options": [
+"Bipolar distance",
+"Rigid layer",
+"Diffuse Double layer",
+"Specific surface"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-30",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A clay is identified as normal Clay if the activity range is between :",
+"options": [
+"0.25 to 0.75",
+"0.75 to 1.25",
+"1.25 to 3",
+"0.15 to 0.25"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-32",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "At the toe of a dam the foundation soil has a porosity of 42%. If the specific gravity of the soil solids is 2.65. Determine the critical hydraulic gradient :",
+"options": [
+"1.16",
+"0.96",
+"0.86",
+"1.04"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-35",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Point bearing or tip resistance of bored piles in sand is :",
+"options": [
+"1/4 to 1/5 of driven pile",
+"1/2 to 1/3 of driven pile",
+"2 to 3 times of driven pile",
+"1/6 to 1/8 of driven pile"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-36",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The straight line representing successive state of stress in a test specimen of soil during loading and unloading is :",
+"options": [
+"Critical path",
+"Failure envelope",
+"Stress path",
+"Drained path"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In order to minimise sampling disturbance the area ratio should be:",
+"options": [
+"Zero",
+"As high as possible",
+"As low as possible",
+"Equal to unity"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-38",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The ultimate bearing capacity of a strip footing is reduced by 50% when the position of ground water table is at :",
+"options": [
+"Base of the footing",
+"The ground surface",
+"A depth D = 1.5B",
+"A depth D = 0.5 B"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-39",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "According to Terzaghi the curved surface of sliding in the passive case approximates to a :",
+"options": [
+"Parabola",
+"Hyperbola",
+"Friction Circle",
+"Logarithmic spiral"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-41",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A two span continuous beam ABC, with uniform flexural rigidity, is provided with fixed support at A and hinged supports at B and C. If AB = 4 m and BC = 3 m the distribution factors for BA and BC respectively are :",
+"options": [
+"0.6 and 0.4",
+"0.4 and 0.6",
+"0.5 and 0.5",
+"0.75 and 0.25"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-42",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The sag tie of a roof truss is subjected to :",
+"options": [
+"Tension",
+"Compression",
+"Shear",
+"None of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-43",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The static and kinematic indeterminacy of a single bay single storey portal frame, with fixed base, respectively are :",
+"options": [
+"3 and 3",
+"3 and 6",
+"6 and 3",
+"3 and 2"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A three hinged parabolic arch of span 8 m and rise 2 m has a concentrated Load of 50 kN at the crown. The arch will be subjected to a horizontal thrust equal to :",
+"options": [
+"25 kN",
+"100 kN",
+"0 kN",
+"50 kN"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Flexibility method is also called :\n(1) Force method\n(2) Compatability method\n(3) Equilibrium method\n(4) Displacement method",
+"options": [
+"All are correct",
+"1 and 2 are correct",
+"2 and 3 are correct",
+"1 and 3 are correct"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-46",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The number of plastic hinges required to convert a fixed beam into a mechanism is :",
+"options": [
+"4",
+"3",
+"2",
+"1"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-48",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A moving load of 200 kN passes from support A to B in a simply supported beam AB of span 10m. What is the maximum bending moment developed at a section taken at 6m from A?",
+"options": [
+"480 kNm",
+"240 kNm",
+"360 kNm",
+"180 kNm"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Maximum number of 20 mm diameter bolts that can be accommodated in 200 mm wide flat is :",
+"options": [
+"500",
+"4",
+"3",
+"2"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-50",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Prying force is developed in bolted connections due to :",
+"options": [
+"Bending",
+"Compression",
+"Shear",
+"Tension"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-51",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Loss of pre stress is not directly related to :",
+"options": [
+"Creep of concrete",
+"Shrinkage of concrete",
+"Grade of concrete",
+"Slipping of tendons from concrete"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-52",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A simply supported beam of span 4 m is subjected to an uniformly distributed load of 20 kN/m inclusive of self-weight. If the Limiting moment of resistance of the beam cross section is 40 kNm, the beam is to be designed as :",
+"options": [
+"Over reinforced",
+"Under reinforced",
+"Balanced",
+"Doubly reinforced"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-53",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The plastic moment capacity of rectangular section 255 kNm. The yield moment of the section in kNm is :",
+"options": [
+"170",
+"150",
+"160",
+"200"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-54",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A single bay single storey portal frame is subjected to two point loads at one third span and midspan in the beam and a horizontal Load at beam level. The total number of possible mechanisms is :",
+"options": [
+"2",
+"3",
+"4",
+"5"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-55",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following is the correct statement about R.C. retaining wall :",
+"options": [
+"Toe slab and heel slab are provided with reinforcements at top face",
+"Toe slab and heel slab are provided with reinforcement at bottom face",
+"Toe slab is provided with reinforcement at bottom face and heel slab at top face",
+"Toe slab is provided with reinforcement at top face and heel slab at bottom face"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-57",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Group-I contains dimensionless parameters and Group-II contains areas of significance for dynamic similarity :\nGroup – I | Group – II\n(K) Froud’s Number | (1) Flow over spillways\n(L) Reynold’s Number | (2) Flow around submerged bodies\n(M) Euler’s Number | (3) Capillary movement of water through soils\n(N) Weber Number | (4) Discharge through sluices Choose the correct matching out of the following combinations Codes (K) (L) (M) (N)",
+"options": [
+"1 2 3 4",
+"1 2 4 3",
+"2 1 3 4",
+"4 3 1 2"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-59",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Out of the following options given below, choose the wrong one with respect to the boundary layer thickness :",
+"options": [
+"Increases in the direction of flow",
+"Decreases as approach velocity increases",
+"Increases as kinematic viscosity increases",
+"Not dependent upon the pressure gradient in the direction of flow"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-61",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "List-I contains various irrigation efficiencies and List-II contains the procedure to calculate it :\nList – I | List – II\n(K) Water | (1) Ratio of the quantity of water delivered into the fields from\nConveyance | the outlet point of the channel to the water entering into\nefficiency | the channel at its starting point.\n(L) Water | (2) Ratio of the water beneficially used to the quantity of\napplication | water delivered. efficiency\n(M) Water storage (3) Ratio of the water stored in the root zone during irrigation\nefficiency | to the water needed in the root zone prior to irrigation.\n(N) Water use (4) Ratio of the quantity of water stored into the root zone of\nefficiency | the crops to the quantity of water actually delivered into the field.\nChoose the correct matching between List-I and List-II from the following options Codes (K) (L) (M) (N)",
+"options": [
+"1 2 3 4",
+"1 3 4 2",
+"1 4 3 2",
+"4 3 1 2"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-63",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "List-I gives the names for geological formations with respect to its ground water potentiality.\nList-II contains examples for the types given in List-I :\nList – I | List – II\n(K) Aquifer | (1) Gravel deposits\n(L) Aquitard | (2) Clay deposits\n(M) Aquifuge | (3) Granite rocks\n(N) Aquiclude | (4) Clay formations inter bedded with sand layers Choose the correct matching of List-I with List-II from the following options Codes (K) (L) (M) (N)",
+"options": [
+"1 2 3 4",
+"1 4 3 2",
+"4 3 2 1",
+"2 4 1 3"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The following statements are connected with the seepage of water through earthen dams. Choose the false statement from the given :",
+"options": [
+"The hydrostatic pressure on the phreatic line is equal to zero",
+"The flow of water below the phreatic line reduces the weight of the soil",
+"The phreatic line represents the top stream line",
+"The soil within the capillary fringe experiences reduction in shear strength"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-66",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Among the arch dams given below, choose the one which consume least quantity of concrete :",
+"options": [
+"Constant radius arch dam",
+"Constant angle arch dam",
+"Shell arch dam",
+"Variable radius arch dam"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The following statements are with respect to the canal falls, choose the wrong statement :",
+"options": [
+"In Sarda fall, for discharges above 14 Cumecs, trapezoidal crest having upstream side slope of 1:8 is provided",
+"In Ogee falls there is heavy draw down on the upstream side",
+"A trapezoidal notch fall provides a proportionate fall",
+"Well type falls are suitable for high drops and very low discharges"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Consider the following statements made with respect to the design of bottom floor of a Syphon Aqueduct :\n(I) Uplift due to water table occurs when the bottom slab is not depressed below the drainage bed\n(II) The maximum uplift due to water table occurs when there is no water flowing over the canal\n(III) The maximum uplift due to water table occurs when water table reaches up to the drainage bed level\n(IV) Maximum uplift due to seepage of water from the canal occurs when both canal and drain are running full\nChoose the correct statement combination from the options given below",
+"options": [
+"I, III and IV",
+"II, III and IV",
+"IV only",
+"III only"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-69",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "From the statements given below, choose the wrong one with respect to Lacey’s regime channels :",
+"options": [
+"Regime theory is not applicable to channels in initial regime",
+"Regime theory is applicable to channels which are either in true regime or in final regime",
+"Coarser the silt, more nearly the section attains a semi circle",
+"Channels flowing through the alluvium has the tendency to assume a semi elliptical section"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-71",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The rate of change of centrifugal acceleration for the design speed of 78 kmph in designing transition curve is :",
+"options": [
+"0.504",
+"0.490",
+"0.495",
+"0.510"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-72",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If ruling gradient is 1 in 25 and there is also a horizontal curve of radius 100 m, then compensated grade should be :",
+"options": [
+"3.00%",
+"3.05%",
+"3.90%",
+"3.25%"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-73",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If the tyre pressure is 0.56 and Mpa and wheel load is 40 kN then the radius of tyre contact area is :",
+"options": [
+"20.04 cm",
+"15.07 cm",
+"16.07 cm",
+"16.00 cm"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Mixer of coarser filler material with bitumen to remove any internal voids is called as :",
+"options": [
+"Modified bitumen",
+"Modified asphalt",
+"Mastic asphalt",
+"Straight-run bitumen"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-75",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The saturation flow in a traffic signal for a width of 4.5 to 5.0 m is normally :",
+"options": [
+"2250 PCU/Hour",
+"1950 PCU/Hour",
+"2900 PCU/Hour",
+"1890 PCU/Hour"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-76",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Shape of rotary type intersection which is suited for roads of equal importance carrying equal volumes intersect at equal angles is :",
+"options": [
+"Squarish",
+"Elliptical",
+"Irregular",
+"Circular"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-77",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If the proposed airport elevation is 400 m and length of runway is 1260 m then the correction for elevation as pre standard is :",
+"options": [
+"1290 m",
+"1300 m",
+"1378 m",
+"1360 m"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-78",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The reduction of runway length both in landing and takeoff due to head wind component is around :",
+"options": [
+"15%",
+"10 %",
+"0.70 %",
+"12 %"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-79",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If the permissible speed is 80 km.p.h. with a cant of 10 cm then the length of the transition curve on a B.G. line is :",
+"options": [
+"72 m",
+"44 m",
+"58 m",
+"60 m"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-80",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "This sort of points and crossings are not recommended for main lines or heavy fast moving rail traffic lines :",
+"options": [
+"Tandems",
+"Slips",
+"Three throws",
+"Gauntlet track"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-81",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "These signals are provided to furnish special information to the drivers of train are called :",
+"options": [
+"Co-acting signal",
+"Indicator signal",
+"Calling-on signal",
+"Routing signal"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-82",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Prevent the segment getting twisted out of the line braces are introduced at each joint of the arch segment in tunnel lining is called as :",
+"options": [
+"Wall plate",
+"Laggings",
+"Collar braces",
+"Posts"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-83",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Tunnelling method especially useful over soft strata/water bearing ground is known as :",
+"options": [
+"Plenum",
+"Steering method",
+"Primary lining",
+"Ground pressure"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-84",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The average height of the waves that are observed over a period, considering the highest one third of the waves in a group of waves is called as :",
+"options": [
+"High storm wave",
+"Significant wave",
+"Low storm wave",
+"Average wave"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-85",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "This force reduces the apparent weight and hence, the marine structures suffer these losses to a great extent unless the foundations are absolutely impervious is known as :",
+"options": [
+"External forces",
+"Solvent actions of sea water",
+"Sea insects",
+"Hydrostatic forces"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-86",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The total water consumption per capita demand (q) including domestic, industrial, commercial and civic or public use for an average Indian city, as per IS code may be taken as :",
+"options": [
+"135 l/c/d",
+"210 l/c/d",
+"240 l/c/d",
+"280 l/c/d"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-87",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Wholesome water is the one which does not contain :",
+"options": [
+"Pathogenic bacteria",
+"Suspended matter in quantities harmful to man",
+"Dissolved matter in quantities harmful to man",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-88",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The desirable limit of chlorides in drinking water as per BIS (IS 10500:1991) is :",
+"options": [
+"0.5 mg/l",
+"2.5 mg/l",
+"250 mg/l",
+"100 mg/l"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-90",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Clariflocculator is a :",
+"options": [
+"Plain sedimentation plant",
+"Aeration plant",
+"Coagulation and sedimentation plant",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-91",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following chemical compound can be used for dechlorination of water :",
+"options": [
+"Carbon dioxide",
+"Bleaching powder",
+"Sulphur dioxide",
+"Chloramines"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-85-2023-92",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A suitable layout for a water supply distribution system for a city of having a system of radial roads emerging from different centres, is :",
+"options": [
+"Dead end system",
+"Grid Iron system",
+"Ring system",
+"Radial system"
+],
+"answer": 3,
+"explanation": ""
+}
+]

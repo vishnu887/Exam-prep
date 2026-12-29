@@ -1,0 +1,1217 @@
+[
+{
+"id": "psc-job1390-2023-6",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A method that allows an input/output (I/O) device to send or receive data directly to or from the main memory, by bypassing the CPU to speed up memory operations is called as:",
+"options": [
+"Interrupt driven data transfer",
+"Serial memory access",
+"Direct memory access",
+"All of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-7",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Name the type of bus interconnected system used in computer systems to communicate CPU to memory is called as:",
+"options": [
+"Expansion bus",
+"Local bus",
+"System bus",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-8",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is the characteristics of RISC processor?",
+"options": [
+"Fewer addressing modes",
+"Less number of registers",
+"Multiple instruction size formats",
+"All of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-9",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Name the control unit design method used in computer design that uses fixed logic circuits to generate the control signals:",
+"options": [
+"Hardwired control unit design",
+"Architecture controlled control unit design",
+"Microprogrammed control unit design",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-10",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Name of the register in the computer processor which has the address of the next instruction to be executed form memory is:",
+"options": [
+"Memory buffer register",
+"Program counter",
+"Memory data register",
+"Instruction register"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-11",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the expansion of the abbreviation SIMD related to computer architecture?",
+"options": [
+"Single Input Stream Multiple Data Stream",
+"Single Instruction Stream Multiple Deep Stream",
+"Single Input Stream Multiple Deep Stream",
+"Single Instruction Stream Multiple Data Stream"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-12",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following uses optical storage techniques?",
+"options": [
+"DVD",
+"Hard Disk",
+"Floppy Disk",
+"All of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-13",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Indirect cycle in an instruction execution is related to:",
+"options": [
+"Fetching of opcode from memory",
+"Fetching of operand from memory",
+"Fetching of data from I/O device",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-14",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The technique used to increase throughput of the computer system, by overlapping the execution of instructions which are independent to each other is called as:",
+"options": [
+"Multicore processing",
+"Super scalar processing",
+"Instruction pipelining",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-15",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is false?",
+"options": [
+"DRAM is constructed using volatile memory techniques",
+"Hard Disk is constructed using nonvolatile memory techniques",
+"Flash is constructed using volatile memory techniques",
+"All of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-16",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Name the type computer memory used to quickly accept, store and transfer data and instructions that are being used immediately by the CPU:",
+"options": [
+"Hard disk",
+"SSD",
+"DVD",
+"None of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-17",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the expansion of the acronym LCD?",
+"options": [
+"Linear Crystal Display",
+"Linear Counter Display",
+"Liquid Counter Display",
+"Liquid Crystal Display"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-18",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A way of storing the same data in different places on multiple hard disks or solid-state drives (SSDs) to protect data in the case of a drive failure is called as:",
+"options": [
+"Redundant array of independent disks",
+"Hard Disk Drive",
+"Serial AT attachment",
+"Solid State Drive"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-19",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following memory is based on flash memory concept?",
+"options": [
+"Hard disk",
+"Solid state drive",
+"Magnetic tape",
+"Digital versitile Disk"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-20",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Applications of interrupt in computer system is:",
+"options": [
+"To handle hardware failures",
+"Transfer data between CPU and input output device",
+"For calling various operating services to other software application",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-21",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What distinguishes a patent from a trademark in particular?",
+"options": [
+"A trademark protects brand names and logos, while a patent protects inventions and innovations",
+"A trademark protects literary works, while a patent protects industrial designs",
+"A trademark protects inventions, while a patent protects brand names",
+"A trademark protects logos, while a patent protects artistic creations"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-22",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In terms of information rights, what does the term digital sovereignty mean:",
+"options": [
+"The right to access the internet freely and without restrictions",
+"The right to remain anonymous online",
+"The ability of a nation to control and protect its digital infrastructure and data",
+"The right to resell digital products without restrictions"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-23",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What does filter bubble mean when referring to the internet and morality?",
+"options": [
+"A protective measure against online harassment",
+"A practice of excluding certain content from search engine results",
+"A situation where individuals are only exposed to information and opinions that align with their existing beliefs",
+"A type of online advertising strategy"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-24",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In B2B e-commerce, what does the term reverse auction refer to:",
+"options": [
+"An auction where buyers compete to offer the highest price for a product or service",
+"An auction where sellers compete to offer the lowest price for a product or service",
+"An auction where both buyers and sellers negotiate prices",
+"An auction where the final price is determined by an Al algorithm"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-25",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What does VoIP mean in the context of IT and communication?",
+"options": [
+"Voice of Internet Protocol",
+"Virtual Office Information Processing",
+"Voice over Internet Protocol",
+"Visual Output information processing"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-26",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which IT communication technology is frequently used for contactless payments and keyless entry systems and allows the exchange of data between devices over short distances?",
+"options": [
+"Near Field Communication",
+"Radio-Frequency Identification",
+"Domain Name System",
+"Virtual private Network"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-27",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What does the safe sharing of patient data between various healthcare systems that supports coordinated treatment go by?",
+"options": [
+"Health Information Exchange",
+"Electronic Health Record",
+"Telemedicine",
+"Radiology information system"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-28",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What purpose do educational technology tools serve primarily in the classroom?",
+"options": [
+"To replace teachers with automated systems",
+"To enhance the learning experience and improve teaching efficiency",
+"To reduce access to educational resources",
+"To increase the cost of education"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-29",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the role of a state’s IT policy in promoting digital inclusion?",
+"options": [
+"To limit access to government services",
+"To ensure that all citizens have equal access to technology and digital resources",
+"To encourage technology monopolies",
+"To tax digital devices heavily"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-30",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is net neutrality in the context of internet freedom?",
+"options": [
+"The principle that all internet traffic should be treated equally by internet service providers",
+"The practice of blocking access to specific websites",
+"The requirement for government approval to access the internet",
+"The prohibition of using encryption on the internet"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-31",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In the context of professional ethics, what does the term fiduciary duty mean:",
+"options": [
+"A duty to prioritize personal interests over those of the client",
+"A duty to act in the best interests of the client and put their interests first",
+"A duty to disclose confidential client information to the public",
+"A duty to engage in unethical practices for financial gain"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-32",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which phrase describes the legal procedure by which the government can take over private property for public use, provided that the property owner receives just compensation?",
+"options": [
+"Eminent domain",
+"Copyright infringement",
+"Adverse possession",
+"Squatter’s rights"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-33",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What kind of liability restricts shareholders’ losses to the sum they invested in the business’s shares in a joint-stock company or corporation?",
+"options": [
+"General liability",
+"Joint liability",
+"Limited liability",
+"Collective liability"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-34",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which term is used to describe the process of borrowing money to buy securities in online trading?",
+"options": [
+"Leverage",
+"Diversification",
+"Risk management",
+"Portfolio optimization"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-35",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What part of business-to-consumer e-commerce involves convincing customers to buy more expensive or improved goods or services at the same time as or after their first purchase?",
+"options": [
+"Cross-selling",
+"Upselling",
+"Abandonment recovery",
+"Price comparison"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-36",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How many sub keys are generated from the original 56- bit key in DES algorithm?",
+"options": [
+"48",
+"56",
+"64",
+"16"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which function is used by 3DES?",
+"options": [
+"C = E (K3, D (K2, E (K1, p)))",
+"C = E (K3, E (K2, E (K1, p)))",
+"C = E (K3, D (K2, E (K3, p)))",
+"C = E (K3, E (K2, E (K2, p)))"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-38",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In UNIX system, which of the following allows two different users to use the same password:",
+"options": [
+"Process id",
+"Salt value",
+"Encryption",
+"Shell"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-39",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which method allows user to select his or her own password and reject non allowable passwords at the time of selecting password?",
+"options": [
+"Computer generated password",
+"Reactive password checker",
+"Proactive password checker",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-40",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "“Signature” in Intrusion Detection means:",
+"options": [
+"Known patterns of malicious data",
+"Digital signature used for authentication",
+"Firewall",
+"Hash value"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-41",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A ‘crime ware’ is a:",
+"options": [
+"A program to find malwares",
+"Toolkit to develop and deployment of malware",
+"Antivirus stored in an IC",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-42",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Expansion of BHO:",
+"options": [
+"Browser Helper objects",
+"Browser Handling objects",
+"Botnet Handling Objects",
+"Browser Hidden Object"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-43",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which is not a symmetric encryption algorithm?",
+"options": [
+"DES",
+"AES",
+"RSA",
+"Blowfish"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Caesar cipher uses:",
+"options": [
+"Transposition",
+"Substitution",
+"Exponentiation",
+"Hoaxes"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Computer systems under the control of one attacker by installing malware in it and that can be used to attack other systems is known as:",
+"options": [
+"Bomber",
+"Ada",
+"Zombie",
+"Bastion host"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-46",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following software is a presentation software?",
+"options": [
+"Microsoft Word",
+"Microsoft Excel",
+"Microsoft PowerPoint",
+"Microsoft Access"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the keyboard shortcut to insert a new slide in Microsoft PowerPoint presentation?",
+"options": [
+"Ctrl + N",
+"Ctrl + S",
+"Ctrl + M",
+"Ctrl + Shift + N"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-48",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statements is incorrect about Microsoft Excel charts?",
+"options": [
+"Data that is arranged in columns or rows on a worksheet can be plotted in a bar chart",
+"A scatter chart has horizontal ( x ) and a vertical ( y ) value axis",
+"Pie charts show the size of items in more than one data series",
+"Surface chart is useful when you want to find optimum combinations between two sets of data"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The file type .csv represents :",
+"options": [
+"Column separated validated file",
+"Comma separated values file",
+"Tab spaced values file",
+"Common space value file"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-50",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Let the G10 cell in a excel worksheet contain the formula = $A3 + $B3, if we copy the formula to the cell H10 the formula will be :",
+"options": [
+"$B3 + $C3",
+"$B4 + $C4",
+"$A3 + $B3",
+"$A4 + $B4"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-51",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is the vector file format?",
+"options": [
+"gif",
+"jpeg",
+"svg",
+"png"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-52",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which feature in Microsoft Word allows to attach some fields in a main document and automatically fills in the filed from a list of recipient information?",
+"options": [
+"Multiple Printing",
+"Merge Letter",
+"Mail Merge",
+"Thesaurus"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-53",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Shortcut to display displays the Thesaurus task pane in Microsoft Word is :",
+"options": [
+"Shift + F7",
+"Ctrl + F7",
+"F7",
+"F8"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-54",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which session break in Microsoft Word allows us to start a new session in the same page?",
+"options": [
+"Page Break",
+"Same Page Break",
+"Continuous",
+"Even Page"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-55",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which function is used to counts the number of cells that are not empty in a range?",
+"options": [
+"count",
+"countif",
+"counts",
+"counta"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-56",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "CTRL + Shift + ESC shortcut in Windows is used to :",
+"options": [
+"Shutdown",
+"Open Task Manager",
+"Restart",
+"Open Windows Explorer"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-57",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "—————— is a text editor or word processor feature that breaks lines between words to adjust them within specified margins.",
+"options": [
+"Line break",
+"Paragraph break",
+"Word Wrap",
+"Margin break"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-58",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "—————— files are the native file format of Adobe Photoshop.",
+"options": [
+"adp",
+"jpeg",
+"pdf",
+"psd"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-59",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which statement is incorrect about Taskbar in Windows 11?",
+"options": [
+"We can hide or display taskbar item",
+"We cannot change Taskbar icons alignment",
+"We can automatically hide the taskbar",
+"We can open Task Manager using taskbar"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-60",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the shortcut to open windows explorer application in Microsoft Windows?",
+"options": [
+"CTRL + Shift + w",
+"Windows Logo Key + e",
+"Windows Logo Key + w",
+"CTRL + Shift + e"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-63",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the purpose of creating an artistic background in Photoshop?",
+"options": [
+"To enhance the resolution and clarity of an image",
+"To remove unwanted elements from a photo",
+"To add visual interest and creativity to a design",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How can you apply various artistic effects to a background layer in Photoshop?",
+"options": [
+"By duplicating the layer multiple times",
+"By using the ‘‘Liquify’’ filter for distortion",
+"By adjusting the ‘‘Brightness/Contrast’’ settings",
+"By applying artistic filters from the ‘‘Filter Gallery’’"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-66",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What does the ‘‘Distort’’ filter in Photoshop allow you to do?",
+"options": [
+"Add various lighting effects to the image",
+"Adjust the sharpness and clarity of the image",
+"Warp and transform the image using different presets",
+"Apply different brushstrokes to the image"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What does the ‘‘Clone Stamp Tool’’ do in photo retouching?",
+"options": [
+"Duplicate selected area of an image and paint the area over another part of an image",
+"Adjusts the exposure and brightness levels of the image",
+"Applies artistic filters and effects to the image",
+"All of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-70",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the primary function of the Eyedropper Tool in Photoshop?",
+"options": [
+"To create complex selections in an image",
+"To add text and captions to an image",
+"To measure the size and dimensions of objects",
+"To sample and pick colors from an image"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-72",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "IPv6 has a more complex alphanumeric format, and it uses how many bits address:",
+"options": [
+"32 bits",
+"64 bits",
+"128 bits",
+"256 bits"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-73",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A WHOIS query in the context of domain names is used to find out:",
+"options": [
+"The web hosting provider of a website",
+"The availability of a domain name for registration",
+"The details related to a domain name or IP address",
+"The SSL certificate details of a website"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Specialized software that stores, processes, and serves web content to clients that request it over the Internet:",
+"options": [
+"Web Servers",
+"Web Browsers",
+"Domain Names",
+"URL’s"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-75",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "MIME headers are commonly used in which protocol(s)?",
+"options": [
+"In HTTP protocol only",
+"In email protocol only",
+"In email protocols and HTTP protocols",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-77",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "With the form tag, which attribute is used to specify the server-side script that will process the form data?",
+"options": [
+"Name",
+"Method",
+"Target",
+"Action"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-79",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which tag is used to embed another document within the current HTML document?",
+"options": [
+"Anchor tag",
+"iframe",
+"Link",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-80",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What type of language is JavaScript?",
+"options": [
+"Compiled language",
+"Assembly language",
+"Machine language",
+"Interpreted language"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-81",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the purpose of the addEvent Listener method in JavaScript?",
+"options": [
+"It adds a new element to the HTML document",
+"It creates a new event in the DOM",
+"It registers an event handler for a specified event on an element",
+"It defines a new event type"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-82",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the purpose of form validation in web development?",
+"options": [
+"Enhancing user interface design",
+"Ensuring secure data transmission",
+"Validating user inputs for accuracy and completeness",
+"Displaying ads on the web page"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-83",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How can you prevent a form from submitting when validation fails in JavaScript?",
+"options": [
+"By returning false in the onsubmit event handler",
+"By setting the validate attribute to false in the form tag",
+"By returning true in the onsubmit event handler",
+"By using the no Submit CSS class"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-84",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which style sheet is ideal when the style is applied to many pages?",
+"options": [
+"Internal",
+"Inline",
+"External",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-86",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "When the CPU needs to access memory, it first examines",
+"options": [
+"RAM",
+"ROM",
+"CACHE",
+"SSD"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-88",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "AVCHD is a format used for:",
+"options": [
+"Audio",
+"Video",
+"Image",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-89",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following file format is not a compressed format?",
+"options": [
+".png",
+".gif",
+".cr2",
+".tiff"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-90",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In “MAYA” which tool is used to rotate the camera’s view around a particular center of interest to achieve either a higher or lower vantage point, or a different side angle:",
+"options": [
+"Dolly",
+"Tumble",
+"Track",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-91",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement/statements are false for the tool ‘‘Director’’?\n(i) A shader provides instructions to the Shockwave 3D rendering engine on how represent the surface of the model\n(ii) A shader is part of a model\n(iii) All models created in Shockwave 3D by the newModel( ) function start with a built-in shader\n(iv) If you change a shader, the appearance of all the models that use that shader will change",
+"options": [
+"(i) and (ii) only",
+"(iii) and (iv) only",
+"(ii) only",
+"(iv) only"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-92",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following drawing mode is the default one when you draw rectangles, ovals or lines in ‘‘flash’’?",
+"options": [
+"Merge",
+"Object",
+"Primitive",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-93",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the followings statement/statements are not true for secondary storage devices?\n(i) High Access Time compared to Primary Storage\n(ii) Volatile\n(iii) Less costly compared to Primary Storage\n(iv) Used to transfer data from one computer to another",
+"options": [
+"(i) and (ii) only",
+"(ii) only",
+"(iii) only",
+"(i) and (iv) only"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-96",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which among the following is an audio file?",
+"options": [
+".RAW",
+".WAV",
+".WMV",
+".FLV"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-98",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which option is used to increase the volume of a sound gradually over its duration in flash?",
+"options": [
+"Increase",
+"Increase-Grad",
+"Fade In",
+"Fade Out"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1390-2023-99",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which among the following is a 3D local behaviour in ‘‘Director’’ library Palette?",
+"options": [
+"Mouse left",
+"Dolly Camera",
+"Orbit Camera",
+"Create Box"
+],
+"answer": 3,
+"explanation": ""
+}
+]

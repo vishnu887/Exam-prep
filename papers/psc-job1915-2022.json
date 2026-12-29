@@ -1,0 +1,1367 @@
+[
+{
+"id": "psc-job1915-2022-6",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A memory system has total of 16 memory chips, each with 12 address lines and 8 data lines. The total size of the memory system is",
+"options": [
+"64 KB",
+"48 KB",
+"32 KB",
+"16 KB"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-7",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The multiplexing of address and data buses is used in microprocessor",
+"options": [
+"To reduce the memory access time",
+"To reduce the number of pins on IC",
+"To reduce the hardware complexity",
+"To reduce the processing time"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-8",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Ready pin of a microprocessor is used",
+"options": [
+"To indicate that the microprocessor is ready to receive inputs",
+"To indicate that the microprocessor is ready to receive outputs",
+"To introduce wait states",
+"To provide direct memory access"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-9",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The type of microcontroller which does not have program memory on the chip is known as",
+"options": [
+"External memory microcontroller",
+"Embedded memory microcontroller",
+"CISC",
+"RISC"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-10",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The protocol standards that have the primary function of transferring data between the host system and mass storage devices",
+"options": [
+"PCI",
+"SCSI",
+"USB",
+"SATA"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-11",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is true?",
+"options": [
+"Process control block contains a boot strap program",
+"The entry of all the Process control block of the current processes is in Process Register",
+"Program control block represent each process in the operating system",
+"Process control block is a process type variable"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-12",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following instructions should be allowed in kernel and mode and not in user mode?\n(i) Disable all interrupts\n(ii) Read the time-of-day clock\n(iii) Set the time-of-day clock\n(iv) Change the memory map",
+"options": [
+"(i), (iii), (iv)",
+"(i), (ii), (iii), (iv)",
+"(ii), (iii), (iv)",
+"(i), (ii), (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-14",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The command that is used to remove executable permission from the user and assign read permission to the group and others for the file named ‘file 1’",
+"options": [
+"chmod u-x, go + r file1",
+"chmod g + x, uo + r file 1",
+"chmod g-x, go + r file 1",
+"chmod go + x, u-x file 1"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-15",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is the function of curl command?",
+"options": [
+"To search a file for a particular pattern",
+"To trace the route an IP packet follows to an Internet host",
+"To transfer data using URL syntax",
+"To list the currently running process"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-16",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "If the number of bits in the virtual address of a program is 8 and the page size is 16 bytes, the number of pages in virtual address space is",
+"options": [
+"8",
+"16",
+"32",
+"64"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-17",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Virtualization layer that enables multiple operating systems to share a single hardware host",
+"options": [
+"VMA",
+"VMS",
+"VMR",
+"VMM"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-18",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "At initialization, a java application needs to loads 25 libraries. Each library takes one disc access to load. The disc seek time to a random location is specified as 20 ms. The disc rotates at a rate of 3000 rpm. How long will it take to load all 25 libraries if they are loaded from random locations on the disc? (The time it takes to transmit data from a disc block once the head is positioned at the beginning of the block can be ignored.)",
+"options": [
+"0.5 sec",
+"0.75 sec",
+"1 sec",
+"1.5 sec"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-19",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Match the following\n(i) Redirect the output of one command into a. > another command\n(ii) Redirect output of a command into a new file. If the file already exists, over-write it b. |\n(iii) Redirect the output of a command onto the c. < end of an existing file\n(iv) Redirect a file as input to a program | d. >>",
+"options": [
+"(i): (b), (ii):c, (iii): d, (iv) :a",
+"(i): (b), (ii): a, (iii): d, (iv) :c",
+"(i): (c), (ii):d, (iii): a, (iv): b",
+"(i): c, (ii): a, (iii): b, (iv): d"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-20",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "For the page reference string 2, 3, 0, 1, 5, 4, 0, 1, 2, 5, 4, 3, 4, 2, 3, 5 compute the number of page faults following a LRU page replacement policy with 3 memory frames (initially empty)",
+"options": [
+"10",
+"12",
+"14",
+"16"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-21",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Let R (a,b,c) and S (d,e,f,) be two relations in which d is the foreign key of S that refers to the primary key of R. Consider the following four operations on R and S\n(i) Insert into R\n(ii) Insert into S\n(iii) Delete from R\n(iv) Delete from S Which of the following statements is true about the referential integrity constraint above?",
+"options": [
+"None of (i), (ii), (iii) or (iv) can cause its violation",
+"All of (i), (ii), (iii), and (iv) can cause its violation",
+"Both (i) and (iv) can cause its violation",
+"Both (ii) and (iii) can cause its violation"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-22",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is false?",
+"options": [
+"Ensuring durability is the responsibility of recovery management component",
+"Ensuring Isolation is the responsibility of concurrency management",
+"Ensuring atomicity and consistency is the responsibility of recovery management component",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-23",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "SQL Server allows for Transact-SQL stored procedures, triggers, and batches to refer to tables that don’t exist at compile time. This ability is called",
+"options": [
+"Deferred Name Resolution",
+"Deferred Name Permissions",
+"Indeferred Name Resolution",
+"Indeferred Name Permissions"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-24",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which-one of the following statements about normal forms is FALSE?",
+"options": [
+"BCNF is a stronger form of normalization than 3NF",
+"Loss less, dependency – preserving decomposition into BCNF is always possible",
+"Lossless, dependency – preserving decomposition into 3 NF is always possible",
+"Any relation with two attributes is BCNF"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-25",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is false?",
+"options": [
+"B + tree is used to store data in secondary memory",
+"B + tree is having the same performance as that of indexed sequential file",
+"B + tree allows rapid random access as well as rapid sequential access",
+"B + tree is a balanced tree"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-27",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "CAP theorem in NoSQL stands for",
+"options": [
+"Consistency, Availability, Partition tolerance",
+"Concurrency, Availability, Partition",
+"Consistency, Accuracy, Precision",
+"Concurrency, Atomicity, Partition tolerance"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-28",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "On which of the following is not related semantic web?",
+"options": [
+"SPARQL",
+"SKOS",
+"OWL",
+"None of above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-29",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements are False about big data?\n(i) The main components of Big data are map reduce, HDFS and YARN\n(ii) Big data processing utilize outside intelligence while taking decision\n(iii) Apache Pytarch is a Big Data Technology\n(iv) Hadoop is named after the sound Cutting’s laptop made during Hadoop development",
+"options": [
+"(i), (ii), (iii) and (iv)",
+"(ii), (iii) and (iv)",
+"(iii) and (iv)",
+"(iv) only"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-30",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A bank offers its account holders 9% interest if their balance is above Rs.20,000, else 5%. To achieve this, each of the following SQL statements is executed as separate transactions t1 and t2 t1: update account set balance = balance *1.5 where balance <=20,000 t2: update account set balance set balance = balance * 1.9 where balance > 20,000 Then t1 and t2",
+"options": [
+"t1 executed first followed by t2",
+"t2 executed first followed by t1",
+"Can be executed in any order",
+"Can be executed concurrently"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-31",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which is not true?",
+"options": [
+"article tag is available in HTML5",
+"hr tag does not have an end tag",
+"hgroup tag is for hiding something",
+"metatags are available in HTML5"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-32",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which is true?",
+"options": [
+"XHTML comes with a much stricter error handling than HTML.",
+"In XHTML, element names are case insensitive",
+"XHTML Attribute Values need not be Quoted",
+"XHTML Empty Elements need not be Closed"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-33",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "URL is a subset of",
+"options": [
+"Uniform Resource Indicator",
+"Uniform Resource Name",
+"Protocol",
+"Domain"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-34",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which is true?",
+"options": [
+"JavaScript does support automatic type conversion",
+"Negative Infinity is a number and present in JavaScript",
+"= = = is an operator present in javascript",
+"All are true"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-35",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Check whether the following terms are related to Web scraping.\n1. Web crawler\n2. Spider\n3. Bots\n4. Degauss Which of the following is true?",
+"options": [
+"1 is related",
+"1, 3 and 4 are related",
+"1, 2, 3 and 4 are related",
+"1, 2 and 3 are related"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-36",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Following are a few statements are about XML.\n1. XSLT is a popular XML technology\n2. SVG has no relation with XML\n3. SMIL can be used in XML for multimedia purpose\n4. SOAP uses XML Which is true?",
+"options": [
+"1, 2 and 3 are true",
+"1 and 4 are true",
+"1, 3 and 4 are true",
+"1, 2, 3 and 4 are true"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-37",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Following are statements are about CSS\n1. There are physical tags and logical tags\n2. Icon is an attribute of font\n3. DispCss is a media type used\n4. CSS box model is related to layout and design of elements Which is true?",
+"options": [
+"1,2 and 3 are true",
+"1 and 4 are true",
+"1,2 and 4 are true",
+"1,2, 3 and 4 are true"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-38",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "—————— contains all types of PHP code snippets and libraries.",
+"options": [
+"PEAR",
+"PHPBox",
+"PHPColl",
+"PHPpool"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-39",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Consider following statements.\n1. LAMP stands for Linux, Apache, MySQL, and PHP.\n2. WAMP stack uses Microsoft Windows.\n3. phpMyAdmin is a LAMP application for administering MySQL servers\n4. Wordpress cannot be installed with LAMP Which is true?",
+"options": [
+"1 and 3 are true",
+"1, 2 and 4 are true",
+"1, 3 and 4 are true",
+"1, 2 and 3 are true"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-40",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Consider the following matches.\n1. Microsoft | – IIS Server\n2. Webserver | – Apache\n3. Magento | – Debugging tool\n4. PHP | – Server side scripting Which is true?",
+"options": [
+"1, 2 and 4 are true",
+"1 and 3 are true",
+"1, 2 and 3 are true",
+"1 and 2 are true"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-41",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Switching method is best suited to analog transmission of voice signals",
+"options": [
+"Message",
+"Circuit",
+"Packet",
+"All of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-42",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Space division switching is applicable for",
+"options": [
+"Analog environment",
+"Digital environment",
+"Applicable for both",
+"Can not be used in analog and digital environments"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-43",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Consider the following statements about Datagram networks. Which is not true?",
+"options": [
+"There is no fixed route between nodes.",
+"Datagram communication is generally guided by User Datagram Protocol.",
+"Resources are allocated on demand on a Last-Come-First-Serve (LCFS) basis",
+"Known as connectionless switching"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-44",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is not true?",
+"options": [
+"SONET is an optical transmission interface",
+"Synchronous digital hierarchy is a compatible version of SONET",
+"The basic SONET building block consists of 810 octets",
+"DataRate corresponding to SONET STS-3 is 622.08 Mbps."
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-45",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which is NOT true?",
+"options": [
+"Code Division Multiplexing (CDM) uses spread spectrum communication",
+"In CDMA, the codes assigned to the stations are carefully generated codes called chip sequences",
+"In CDMA, it constricts bandwidth’s digital signals or frequencies",
+"Walsh Codes are most commonly used in the orthogonal codes of CDMA applications"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-46",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "—————— is a loss of power of a satellite downLink signal due to earth’s atmosphere.",
+"options": [
+"Geo-energy loss",
+"Path loss",
+"Wave strength loss",
+"Frequency loss"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-47",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which is not a valid statement?",
+"options": [
+"Because of its large wavelength, radio waves can penetrate through walls and similar structures.",
+"Radio waves can have wavelength from 1 mm – 100,000 km.",
+"Radio frequencies are sub-divided into six bands.",
+"Radio waves of high frequencies are never absorbed by rain or similar obstacles"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-48",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The common characteristic properties of the laser radiation are given as\n1. Monochromaticity\n2. Directionality\n3. Coherence\n4. High brightness Choose the correct from the below.",
+"options": [
+"1, 2, 3 and 4 are true",
+"Only 3, 4 are true",
+"1, 3 and 4 are true",
+"Only 2, 3 and 4 are true"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-49",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Moon bounce matches with",
+"options": [
+"Earth-moon-earth communication",
+"Radio communication",
+"Radio amateurs",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-50",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which is not true about statistical Time Division Multiplexing?",
+"options": [
+"It is less efficient than a synchronous TDM",
+"It allocates time slots dynamically on demands",
+"Facilitated by means of packet-mode or packet-oriented communication",
+"Communication channel is split into a random range of variable bit-rate data streams or digital channels"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-51",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The IEEE —————— standard uses Distributed Queue Dual Bus network form.",
+"options": [
+"802.6",
+"802.9",
+"802.14",
+"802.17"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-52",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In OSI model, the —————— layer is responsible for the flow control between the originating node and the destination node of a message.",
+"options": [
+"Application",
+"Data Link",
+"Network",
+"Transport"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-53",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The —————— hexadecimal digits of an ethernet address is an Organizationally Unique Identifier.",
+"options": [
+"First 2",
+"First 4",
+"First 6",
+"Last 4"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-54",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A network switch has 15 computers connected to it. If no VLANS are present, how many broadcast and collision domains are there, respectively?",
+"options": [
+"1,1",
+"1,15",
+"15,1",
+"15,15"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-55",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the broadcast address on the LAN with the router interface 192.168.16.40/29?",
+"options": [
+"192.168.16.41",
+"192.168.16.47",
+"192.168.16.55",
+"192.168.16.63"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-56",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The type of cable required for a router-to-switch connection is —————— and for a host-to-switch connection is",
+"options": [
+"Crossover, crossover",
+"Crossover, straight-through",
+"Straight-through, crossover",
+"Straight-through, straight - through"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-57",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "—————— is a technique used by distance vector protocols to prevent routing loops.",
+"options": [
+"Count-to-infinity",
+"Flooding",
+"Split horizon",
+"Time-to-live"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-58",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "If a 10 Mbps LAN needs a minimum frame size of 56 bytes (for collision detection), the minimum frame size required for a 100 Mbps LAN is —————— bytes.",
+"options": [
+"5.6",
+"56",
+"64",
+"560"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-59",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The bandwidth of a communication link is 256 Mbps. If the byte sequence number is of size 32 bits, what is the wrap-around time for sequence numbers?",
+"options": [
+"128s",
+"256s",
+"512s",
+"1024s"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-60",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which OFDMA-based IEEE wireless standard is also known as Wi-Fi 6?",
+"options": [
+"802.11ac",
+"802.11ax",
+"802.11be",
+"802.11g"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-61",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The ICMP message generated when the TTL field of a datagram becomes 0 (thereby causing the datagram to be discarded) is",
+"options": [
+"Destination Unreachable",
+"Network Unreachable for ToS",
+"Source Quench",
+"Time Exceeded"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-62",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In DNS, —————— records are used to point a domain or subdomain to another hostname.",
+"options": [
+"A",
+"AAAA",
+"CNAME",
+"MX"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-63",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "—————— is an example of a path vector routing protocol.",
+"options": [
+"BGP",
+"EIGRP",
+"IGMP",
+"IS-IS"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-64",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "After a manual MAC address change, —————— ARP may be used to inform other nodes about the new MAC address and the IP to MAC Mapping.",
+"options": [
+"Gratuitous",
+"Proxy",
+"Refresh",
+"Reverse"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-65",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The —————— is the result of a lack of synchronization between the sender and receiver regarding capacity of the flow of data or the size of the packet.",
+"options": [
+"Leaky Bucket Situation",
+"Poison Reverse Situation",
+"Silly Window Syndrome",
+"Sorcerer’s Apprentice Syndrome"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-66",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which among the following algorithms is used for TCP roundtrip time and time-out estimation?",
+"options": [
+"Bellman-Ford algorithm",
+"Ford-Fulkerson algorithm",
+"Jacobson’s algorithm",
+"Nagle’s algorithm"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-67",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which among the following fields is not a pad of UDP pseudo header in IPv4?",
+"options": [
+"Destination IP",
+"Destination Port",
+"Protocol field for UDP",
+"UDP length"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-68",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "If the hold timer between two BGP routers is set to 120 seconds, then KEEPALIVE messages will be exchanged every ––––––––––––– seconds.",
+"options": [
+"12",
+"24",
+"40",
+"60"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-69",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The MIME type audio/mpeg denotes a file with extension",
+"options": [
+".mpg",
+".mp3",
+".mp4",
+".3gp"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-70",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The IP multicast address range —————— denotes a local sub network.",
+"options": [
+"224.0.0.0 – 224.0.0.255",
+"224.0.1.0 – 224.0.1.255",
+"224.1.0.0 – 224.1.255.255",
+"224.3.0.0 – 224.4.255.255"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-71",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which among the following is the correct sequence of DHCP messages?",
+"options": [
+"DHCPDISCOVER, DHCPOFFER, DHCPREQUEST",
+"DHCPDISCOVER, DHCPREQUEST, DHCPOFFER",
+"DHCPREQUEST, DHCPDISCOVER, DHCPOFFER",
+"DHCPREQUEST, DHCPOFFER, DHCPDISCOVER"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-72",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Two switches are connected together with two crossover cables for redundancy. If Spanning Tree Protocol is disabled, then",
+"options": [
+"The MAC forwarding tables will not get updated",
+"The routing tables will not get updated",
+"There will be automatic load-balancing between the links",
+"There will be broadcast storms in the network"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-73",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In a Cisco router, which among the following access lists will prevent hosts in the range 172.16, 160.0 to 172.16. 191.0?",
+"options": [
+"access-list 10 deny 172.16.160.0 0.0.31.255",
+"access-list 10 deny 172.16.160.0 0.0.191.255",
+"access-list 10 deny 172.16.160.0 0.0.255.255",
+"access-list 10 deny 172.16.160.0 255.255.192.0"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-74",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which among the following wildcard masks ensure that the exact address will have to be matched on all 4 octets of the address?",
+"options": [
+"0.0.0.0",
+"1.1.1.1",
+"8.8.8.8",
+"255.255.255.255"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-76",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "When a router sets the metric for an unreachable link to infinity in the routing table, it is an example of",
+"options": [
+"Half-open connection",
+"Heartbeat timer",
+"Route Holddown",
+"Route Poisoning"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-77",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The default port for SSH client connections is",
+"options": [
+"22",
+"43",
+"443",
+"3306"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-78",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What part of DNS is flushed by the command ipconfig /flushdns ?",
+"options": [
+"Domain records",
+"Forward lookup zones",
+"Resolver cache",
+"TLD nameservers"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-79",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A router has three different routes to the same network in its routing table – static, RIP and EIGRP. The default route to the network would be",
+"options": [
+"EIGRP",
+"RIP",
+"Static",
+"Chosen randomly"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-80",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "When a DNS query message is created, a 1-bit —————— flag is used to indicate the action to be taken in case the DNS server does not have the required record.",
+"options": [
+"Authoritative DNS answer",
+"Message not truncated",
+"Recursion not available",
+"Recursion-desired"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-81",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Assurance that the sender of information is provided with proof of delivery and the recipient is provided with proof of the sender’s identity, so neither can later deny having processed the information is called",
+"options": [
+"Authentication",
+"Integrity",
+"Non repudiation",
+"Availability"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-82",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Two forms of risk assessment are:",
+"options": [
+"Analytical and assessment",
+"Technical and procedural",
+"Qualitative and quantitative",
+"Subjective and objective"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-83",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "An audit log is an example of what type of control?",
+"options": [
+"Containment",
+"Preventive",
+"Recovery",
+"Detection"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-84",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the default port id of https port",
+"options": [
+"80",
+"43",
+"443",
+"8433"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-85",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A packet filter firewall operates in the",
+"options": [
+"Application layer",
+"Network or transport layer",
+"Physical layer",
+"Data link layer"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-86",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following attacks will be protected by a firewall?",
+"options": [
+"Denial of service",
+"Phishing",
+"Shoulder surfing",
+"Dumpster diving"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-87",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is telnet port id",
+"options": [
+"21",
+"22",
+"23",
+"7"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-88",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the statements are not true to classify VPN systems?",
+"options": [
+"Protocols used for tunneling the traffic",
+"Securing the network from bots and malwares",
+"Whether VPNs are providing site-to-site or remote access connection",
+"Levels of security provided for sending and receiving data privately"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-89",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Site-to-site VPNs are also known as",
+"options": [
+"Switch-to-switch VPNs",
+"Peer-to-Peer VPNs",
+"Point-to-point VPNs",
+"Router-to-router VPNs"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-90",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Remote access VPNs rely on —————— and —————— for secure connection",
+"options": [
+"IPSec, SSL",
+"L2TP, SSL",
+"IPSec, SSH",
+"SSH, SSL"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-91",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "How many layers are there is the TCP/IP protocol architecture",
+"options": [
+"7",
+"6",
+"4",
+"5"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-92",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "—————— is used between a network management console and network devices (routers, bridges, intelligent hubs) to collect and exchange network management information.",
+"options": [
+"VLC",
+"SNMP",
+"DNS",
+"RIP"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-93",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "150.51.30.40 is a class —————— IP address",
+"options": [
+"A",
+"B",
+"C",
+"D"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-94",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The following is not a remote administration tool",
+"options": [
+"ssh",
+"telnet",
+"rsh",
+"csh"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-95",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The Active Directory domain database file —————— contains all domain data including password hashes for users, computers, trusts, etc.",
+"options": [
+"NTDS.dit",
+"IDS.dit",
+"DNS.dit",
+"DC.dit"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-96",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "—————— is a challenge-response authenticate protocol used to authenticate a client to resource on an Active Directory domain?",
+"options": [
+"LMS",
+"NTLM",
+"AD",
+"DMZ"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-97",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In an Active Directory Environment —————— is used for centralized management of computers in the domain",
+"options": [
+"Local account",
+"NTLM",
+"DHCP",
+"Group policy"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-98",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is not a major component of an active directory?",
+"options": [
+"Tree",
+"Forest",
+"Domain",
+"Schema"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1915-2022-99",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the file system for Active Directory?",
+"options": [
+"FAT",
+"EXT",
+"NTFS",
+"XFS"
+],
+"answer": 2,
+"explanation": ""
+}
+]

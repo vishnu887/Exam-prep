@@ -1,0 +1,767 @@
+[
+{
+"id": "psc-66-2023-1",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The smallest change in measured variable to which an instrument will respond is called",
+"options": [
+"Sensitivity",
+"Repeatability",
+"Precision",
+"Resolution"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-2",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The non coincidence of loading and unloading curves is known as",
+"options": [
+"drift",
+"Backlash",
+"Hysteresis",
+"Fidility"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-3",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Creep Error occurs in",
+"options": [
+"Energy meter",
+"Watt meter",
+"moving iron instruments",
+"moving coil instruments"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-4",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The scale of moving Iron Instruments are",
+"options": [
+"Uniform",
+"Non Uniform",
+"logarithmic",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-5",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "moving Coil and moving Iron Instruments can be distinguished from their",
+"options": [
+"Scale",
+"Pointer",
+"Terminal Connections",
+"Shape"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-7",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Inductance can be measured by which one of the following bridge ?",
+"options": [
+"Schering bridge",
+"Wein bridge",
+"Owen bridge",
+"maxwell bridge"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-8",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How many cycles of 15 kHz sinusoidal signal will appear on a CRO screen if the sweep frequency is 3 kHz ?",
+"options": [
+"10",
+"5",
+"4",
+"15"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-10",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A 1000 Hz sinusoidal voltage is applied to both X and y inputs of a CRO. Which one of the following wave form will appear on its screen ?",
+"options": [
+"Ellipse",
+"Circle",
+"Straight line",
+"Square"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-11",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "From the options below, which of them is not a threat to information security ?",
+"options": [
+"disaster",
+"Unchanged default password",
+"Information leakage",
+"Eavesdropping"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-12",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is a type of cyber attack ?",
+"options": [
+"Phishing",
+"SQl Injections",
+"Password Attack",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-13",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is the hacking approach where cyber-criminals design fake websites or pages for tricking or gaining additional traffic ?",
+"options": [
+"Pharming",
+"Website-duplication",
+"mimicking",
+"Spamming"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-15",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The process or mechanism used for converting ordinary plain text into garbled non-human readable text and vice-versa",
+"options": [
+"malware Analysis",
+"Exploit writing",
+"Reverse engineering",
+"Cryptography"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-16",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "__________ passwords are the next level of security.",
+"options": [
+"BIOS",
+"CmOS",
+"SmOS",
+"BOIS"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-17",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The __________ is a security app by microsoft which is a built-in one into Windows OS that is designed to filter network data from your Windows system and block harmful communications or the programs which are initiating them.",
+"options": [
+"Windows Security Essentials",
+"Windows Firewall",
+"Windows app blocker",
+"Windows 10"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-19",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An example of e-mail utility",
+"options": [
+"Word",
+"Outlook",
+"Explorer",
+"Excel"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-20",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Spreadsheets cannot",
+"options": [
+"do calculations",
+"plot graphs",
+"create graphics",
+"plot charts"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-21",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The SI unit for luminous intensity is",
+"options": [
+"lux",
+"Candela",
+"dioptre",
+"Joules per m"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-26",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is an invariant under Galilean transformation ?",
+"options": [
+"Position",
+"Velocity",
+"Acceleration",
+"Kinetic energy"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-29",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The unit of surface tension is",
+"options": [
+"Newton per meter",
+"Newton per square meter",
+"Newton per meter cube",
+"Newton"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-30",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An amount of heat Q raises the temperature of 1 g of material A by 3°C and 1 g of material B by 4°C. Which material has the greater specific heat capacity ?",
+"options": [
+"material A",
+"material B",
+"Both has same specific heat capacity but different heat capacity",
+"Both have same specific heat as well as heat capacity"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-31",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "One mole of an ideal gas undergoes isothermal expansion to double its initial volume at 100°C. In terms of the universal gas constant R, the amount of work done on the gas is approximately",
+"options": [
+"100 l n 2 R",
+"273 l n 2 R",
+"373 l n 2 R",
+"100 l n 5 R"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-35",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The type of pumping mechanism employed in a Ruby laser is",
+"options": [
+"Electrical",
+"Chemical",
+"Optical",
+"Thermal"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-39",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following quantities does not obey the principle of superposition ?",
+"options": [
+"Electric force",
+"Electrostatic field",
+"Electrostatic potential",
+"Electrostatic energy"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-40",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A conducting sphere carries a charge Q. The work required to move a charge from point on the surface to a diametrically opposite point.",
+"options": [
+"Is always zero",
+"depends on the charge transported",
+"depends on the radius of the sphere",
+"depends on the charge Q"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The unit of inductance is",
+"options": [
+"Weber",
+"Hertz",
+"Tesla",
+"Henry"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is called an acceptor circuit ?",
+"options": [
+"Series lCR circuit",
+"Parallel lCR circuit",
+"Series lC circuit",
+"Parallel lC circuit"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a logic gate, the output is low only when both inputs are high or only when both inputs are low and the output is high otherwise. Then the logic gate is",
+"options": [
+"OR",
+"NOR",
+"XOR",
+"NANd"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-50",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following particles does not obey Pauli’s exclusion principle ?",
+"options": [
+"Proton",
+"Neutron",
+"Electron",
+"Photon"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-53",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the normality of 1m sodium carbonate solution ?",
+"options": [
+"1N",
+"0.1N",
+"2N",
+"0.2N"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-55",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Identify one of the system which shows positive deviation from Raoult’s law.",
+"options": [
+"Chloroform-Acetone",
+"Water-HCI",
+"Ethanol-2-Propanol",
+"Ethanol-Benzene"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-56",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following is the cause for increase of molar conductance with dilution in the case of strong electrolytes ?",
+"options": [
+"Wein effect",
+"Kharasch effect",
+"Asymmetric effect",
+"Peroxide effect"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-57",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the relation between edge length and atomic radius for a unit cell in simple cubic system ?",
+"options": [
+"r = a/4",
+"r = a/2",
+"r = a/6",
+"r = a/8"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-58",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following liquid has the highest molar heat of vaporization ?",
+"options": [
+"Ethanol",
+"Ether",
+"Water",
+"Hydrogen fluoride"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-60",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following parameter is temperature dependent ?",
+"options": [
+"molality",
+"mole fraction",
+"molarity",
+"mass fraction"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-63",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What happens if ionic product of a salt exceeds its solubility product ?",
+"options": [
+"Solution becomes homogeneous",
+"Solution remains unsaturated",
+"Solution becomes super saturated",
+"Solution becomes saturated"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-64",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is Kevlar ?",
+"options": [
+"melamine-formaldehyde",
+"Phenol-formaldehyde",
+"Poly-para-phenyleneterethalimide",
+"Poly-meta-phenyleneisopthalimde"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following has the highest calorific value ?",
+"options": [
+"Coal",
+"Petrol",
+"methane",
+"lPG"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-66",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Choose the correct redox indicator.",
+"options": [
+"methylene blue",
+"diphenyl amine",
+"Eriochrome Black-T",
+"Thymol Blue"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following method is Top-down method for preparing nano materials ?",
+"options": [
+"Sol-Gel",
+"Ball milling",
+"Solvo-thermal",
+"Chemical vapor deposition"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-70",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Blue shift in UV-Vis spectroscopy refers to",
+"options": [
+"Shift to lower wavelength",
+"Shift to higher frequency",
+"Shift to higher wavelength",
+"Shift to higher energy"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-72",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What should be the ppm level of dissolved oxygen in potable water ?",
+"options": [
+"1 – 3 ppm",
+"4 – 6 ppm",
+"5 – 10 ppm",
+"0 ppm"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-73",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Itai-Itai disease is caused by exposure to which metal ?",
+"options": [
+"Hg",
+"Cr",
+"Pb",
+"Cd"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-77",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What are the different forms through which carbon nano tube exist ?\n1. Armchair\n2. linear\n3. Zigzag\n4. Spherical",
+"options": [
+"1 Only",
+"1 and 3",
+"2 Only",
+"3 and 4"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-78",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Endosulfan applied in cashew plantation belongs to which category of pesticide ?",
+"options": [
+"Organo phosphorous",
+"Organo chlorine",
+"Carbamate",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-79",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Name the person who developed 12 principles of Green Chemistry.",
+"options": [
+"Paul Anastas",
+"John Warner",
+"Paul Chirik",
+"K.N. Ganesh"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-81",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Find the next term of 1, 4, 11, 34, 101,....",
+"options": [
+"303",
+"304",
+"302",
+"305"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-82",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If 20% of an amount is 120, what will be 50% of that amount ?",
+"options": [
+"300",
+"360",
+"600",
+"250"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-83",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A hostel has sufficient food for 100 students for 80 days. After 20 days, 20 more students join the hostel. Now how many days the food will continue ?",
+"options": [
+"60",
+"64",
+"50",
+"54"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-85",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The heights and radii of a cone and hemisphere are same then the ratio of their volumes is",
+"options": [
+"1 : 2",
+"1 : 1",
+"1 : 4",
+"3 : 2"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-91",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The solution of the simultaneous equation 3x + 2y = 5, 2x + 5y = 7 is",
+"options": [
+"(2, 3)",
+"(2, 2)",
+"(1, 1)",
+"(1, – 1)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-66-2023-93",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Find the number of three digit numbers in which all the digits are distinct, odd and the number is a multiple of 5.",
+"options": [
+"72",
+"81",
+"12",
+"24"
+],
+"answer": 2,
+"explanation": ""
+}
+]

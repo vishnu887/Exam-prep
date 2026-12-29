@@ -1,0 +1,1382 @@
+[
+{
+"id": "psc-70-2026-1",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is a reduced scale?",
+"options": [
+"2 : 1",
+"1 : 1",
+"1 : 2",
+"1 : 0"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-2",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is the hardest pencil?",
+"options": [
+"3 H",
+"12 H",
+"HB",
+"9 H"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-3",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "When a right-angled triangle revolves about one of its sides forming the right angle, which solid is generated?",
+"options": [
+"Cone",
+"Pyramid",
+"Pentagon",
+"Prism"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-4",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which angle is greater than 180° but less than 360°?",
+"options": [
+"Straight angle",
+"Complementary angle",
+"Adjacent angle",
+"Reflex angle"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-5",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Chain thin double-dashed lines are used to indicate :",
+"options": [
+"Alternative and extreme positions of movable parts",
+"Hidden outlines",
+"Lines or surfaces to which a special requirement applies",
+"Leader lines"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-6",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which type of lettering is commonly used in engineering drawing?",
+"options": [
+"Script lettering",
+"Arial lettering",
+"Gothic lettering",
+"Italic lettering"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-7",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the usual ratio of the length to the width of arrow heads used in engineering drawing?",
+"options": [
+"1 : 2",
+"1 : 3",
+"3 : 1",
+"1 : 1"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-8",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "_________ are solids having a base surface that may be triangular, square, or polygonal, and as many slant triangular faces as there are sides in the base.",
+"options": [
+"Frustums",
+"Pyramids",
+"Cubes",
+"Cones"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-9",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A polygon with seven sides is called :",
+"options": [
+"Pentagon",
+"Decagon",
+"Heptagon",
+"Octagon"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-13",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The perimeter of circle is 314 mm, What is the radius of circle?",
+"options": [
+"3.5 cm",
+"4 cm",
+"45 cm",
+"5 cm"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-15",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "How many millimeters added to get one meter?",
+"options": [
+"100 mm",
+"1000 mm",
+"10000 mm",
+"100000 mm"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-16",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "How many sides in regular nanogon?",
+"options": [
+"6",
+"7",
+"8",
+"9"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-17",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What does CADD stands for?",
+"options": [
+"Computer Aided Design and Drafting",
+"Computer Aided Drawing and Designing",
+"Computer Application Design and Drafting",
+"Computer Assisted Drawing and Drafting"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-18",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which is NOT a basic command in AUTOCAD?",
+"options": [
+"Drawing Command",
+"Modifying Command",
+"ATTRIBUTE",
+"View/Zoom command"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-19",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which command is used to move a single or a set of objects to a new location on a drawing?",
+"options": [
+"COPY",
+"MOVE",
+"ROTATE",
+"TRIM"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-20",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which command is used to extend the Shorter Lines to meet another object?",
+"options": [
+"TRIM",
+"CHAMFER",
+"BREAK",
+"EXTEND"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-21",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What are the ARRAY PATTERNS available in AUTOCAD?",
+"options": [
+"RECTANGULAR, POLAR AND PATH",
+"LINEAR, CIRCULAR AND MIRROR",
+"MIRROR, OFFSET AND VERTICAL",
+"HORIZONTAL, VERTICAL AND LINEAR"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-22",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Shortcut key for ORTHO MODE IN AUTOCAD :",
+"options": [
+"F7",
+"F3",
+"F8",
+"F1"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-23",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What does 1200-dpi accuracy mean for Printer/Plotter?",
+"options": [
+"1200 pages printed per minute",
+"1200 dots printed in every inch",
+"1200 lines printed per inch",
+"1200 colours printed"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-24",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What are the two separate sets of functions in the data output model?",
+"options": [
+"Draw and Edit",
+"System Control and Data Storage",
+"View-Display Functions and Print/Plot Functions",
+"Layers and 3D"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-25",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What line is represented as space between two red lines in the field book?",
+"options": [
+"offset line",
+"chain line",
+"object line",
+"survey line"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-26",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the correction for refraction for a distance of 800 meters?",
+"options": [
+"0.07168 m",
+"0.007168 m",
+"0.05024 m",
+"0.005024 m"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-27",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which angle is very useful in open traverse by theodolite such as alignment of highways, railways etc.?",
+"options": [
+"vertical angle",
+"depression angle",
+"horizontal angle",
+"deflection angle"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-28",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the nature of earth work if the G.L. is 218 and F.L. is 220?",
+"options": [
+"cutting",
+"filling",
+"levelling",
+"drilling"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-29",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following method is used to find the radial distance in total station?",
+"options": [
+"reference line",
+"tie distance",
+"free station",
+"resection"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-30",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What least angle capable of measuring with best quality total station?",
+"options": [
+"0.2 arc second",
+"0.5 arc second",
+"0.6 arc second",
+"0.8 arc second"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-31",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which is a good projection for plotting airline connections?",
+"options": [
+"conic",
+"azimuthal",
+"cylindric",
+"planar"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-32",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which is the principle of GPS?",
+"options": [
+"resection",
+"trilateration",
+"trisection",
+"traversing"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-33",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which is the height of satellite from the earth?",
+"options": [
+"20,200 km",
+"20,000 km",
+"20,100 km",
+"20,250 km"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-34",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following types of rocks is dolerite classified as?",
+"options": [
+"Plutonic rock",
+"Volcanic rock",
+"Hypabyssal rock",
+"Metamorphic rock"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-35",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is added to fat lime to improve its hydraulic property?",
+"options": [
+"Marble powder",
+"Surki",
+"Crushed stone",
+"Gypsum"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-36",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following kilns is traditionally used for the burning and manufacturing of clay tiles?",
+"options": [
+"Bull’s Trench Kiln",
+"Sialkot Kiln",
+"Hoffman’s Kiln",
+"Clamp burning"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-37",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which ingredient in brick earth helps to mold the bricks into the required shape?",
+"options": [
+"Silica",
+"Lime",
+"Iron Oxide",
+"Alumina"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-38",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The type of cement produced by grinding clinkers formed by calcining a mixture of bauxite and lime is :",
+"options": [
+"High Alumina Cement",
+"Rapid Hardening Cement",
+"Portland Pozzolana Cement",
+"Blast Furnace Slag Cement"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-39",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The foundation in which a cantilever beam is used to connect two footing is called :",
+"options": [
+"Strip footing",
+"Combined footing",
+"Strap footing",
+"Stepped footing"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-40",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The horizontal distance between the vertical joints in successive courses is termed as :",
+"options": [
+"Lap",
+"Perpends",
+"Arrises",
+"Frog"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-41",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Small blocks of wood which are fixed on the trusses to prevent the sliding of purlin is called?",
+"options": [
+"Dragon beam",
+"Battens",
+"Gable",
+"Cleats"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-42",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which type of scaffolding is supported on movable ladders, tripods, or frames mounted on wheels, and used for minor repairs or painting inside a room?",
+"options": [
+"Cantilever scaffolding",
+"Suspended scaffolding",
+"Trestle scaffolding",
+"Patented scaffolding"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-43",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following types of flooring is specifically preferred when a noiseless floor is required in a building?",
+"options": [
+"Marble flooring",
+"Cork flooring",
+"Terrazzo flooring",
+"Granolithic flooring"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-45",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The colour scheme for indicating drainage sewerage work in building drawing while submitting plan for permit :",
+"options": [
+"Red dotted line",
+"Black outline",
+"Green line",
+"Brown dotted line"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-46",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "As per KPBR, the minimum height of latrine or bathroom is :",
+"options": [
+"1.80 m",
+"2.00 m",
+"2.10 m",
+"2.50 m"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-47",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The percentage provided for centage charges while preparing estimate is :",
+"options": [
+"1-2% of estimated cost",
+"3-5% of estimated cost",
+"5-10% of estimated cost",
+"10-15% of estimated cost"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-48",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Unit of measurement in MKS system for the work of brick work of thin partition wall :",
+"options": [
+"metre",
+"sq.m",
+"cu.m",
+"no."
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-50",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The expenses comes under general overhead cost :",
+"options": [
+"Handling of materials",
+"Travelling expenses",
+"Amenities of labour",
+"Workmen’s compensation"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-51",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The approximate quantity of work or out turn for an average artisan per day for the work of RCC work is :",
+"options": [
+"1 cu.m",
+"2 cu.m",
+"3 cu.m",
+"4 cu.m"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-52",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Value at the end of utility period without being dismantled is called :",
+"options": [
+"Scrap value",
+"Salvage value",
+"Book value",
+"Market value"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-53",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The clear headroom beneath and above the mezzanine floor shall not be less than :",
+"options": [
+"2.20 m",
+"2.10 m",
+"2.00 m",
+"2.30 m"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-54",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The maturing capacity of one cumec of irrigation water, when it is supplied to the crop continuously throughout its period is called ___________.",
+"options": [
+"Delta",
+"Duty",
+"Base period",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-55",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Example of diversion dam is ___________.",
+"options": [
+"Gravity dam",
+"Arch dam",
+"Weir",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-56",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Permanent canals are also termed as ___________.",
+"options": [
+"Permanent canal",
+"Feeder canal",
+"Conveyance canal",
+"Perennial canal"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-57",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "When the drain is over the canal, such cross drainage work is called ___________.",
+"options": [
+"Aqueduct",
+"Spill way",
+"Super passage",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-58",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "___________ is a solid obstruction put across the river to rise the water level and divert the water into the canal.",
+"options": [
+"Dam",
+"Weir",
+"Barrage",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-59",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "___________ is a structure constructed at the head of a canal talking off from a reservoir behind a weir or dam.",
+"options": [
+"Cross regulator",
+"Under sluices",
+"Canal head regulator",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-60",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The ratio of specific weight of fluid to the specific weight of standard fluid (that is generally taken as water at 4 degree celcius is known as ___________.",
+"options": [
+"Density",
+"Specific gravity",
+"Viscosity",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-61",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Pascals law indicates that pressure intensity at any point in a static liquid is ___________ in all directions.",
+"options": [
+"Unequal",
+"Different",
+"Perpendicular",
+"Equal"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-62",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The energy possessed by a fluid, by virtue of its position is called ___________.",
+"options": [
+"Kinetic energy",
+"Pressure energy",
+"Potential energy",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-63",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Articles or components which belong to the class of prisms having a constant and uniform cross sections throughout their length may be developed by the ____________ method.",
+"options": [
+"parallel line method",
+"radial line method",
+"triangulation method",
+"geometrical construction method"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-64",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the development of the curved surface of a cone?",
+"options": [
+"arc of a parabola",
+"segment of an ellipse",
+"sector of a circle",
+"segment of a circle"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-65",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The process of unfolding all the surfaces of an object on a plane is called ____________",
+"options": [
+"stretch",
+"development",
+"layout",
+"none of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-66",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The intersection of two plane surfaces is a ____________ line.",
+"options": [
+"curved",
+"hidden",
+"zig zag",
+"straight"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-67",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "How many methods are there for determining the line of intersection between surfaces to interpenetrating solids?",
+"options": [
+"2",
+"4",
+"3",
+"6"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-68",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the inner most portion of an external thread and the outermost portion of an internal thread?",
+"options": [
+"lead",
+"crest",
+"root",
+"depth of thread"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-70",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the width of hexagonal nut between flats?",
+"options": [
+"1.30 d + 5 mm",
+"1.30 d + 3 mm",
+"1.50 d + 8 mm",
+"1.50 d + 3 mm"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-71",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Weld symbols are grouped into ____________.",
+"options": [
+"4",
+"6",
+"2",
+"5"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-72",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "From the following which one is necessary for positioning of welding symbols?",
+"options": [
+"dashed line",
+"an arrow line per joint",
+"a continuous line",
+"all the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-73",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Foundation bolts are available from ____________",
+"options": [
+"M8 to M72",
+"M10 to M50",
+"M100 to M500",
+"M75 to M100"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-74",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which type of lock nut has a closed cavity on one end and a fiber ring is fitted inside it?",
+"options": [
+"slotted nut",
+"sawn nut",
+"castle nut",
+"simmond’s nut"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-75",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "From the following which one is used for joining number of parts together and dismandling without damaging any parts :",
+"options": [
+"welded joint",
+"screwed fastening",
+"rivetted joint",
+"soldering"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-76",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The pitch diameter in millimeter divided by the number of teeth is called :",
+"options": [
+"Pitch line",
+"Module",
+"Root circle",
+"Pitch point"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-77",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "When the angle between the shafts is 90° and two gears of a pair are equal, the gears are called?",
+"options": [
+"Spiral gear",
+"Worm gear",
+"Helical gear",
+"Mitre gear"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-78",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The radial height from the pitch circle to the tip of the tooth is called :",
+"options": [
+"Addendum",
+"Dedendum",
+"Tooth surface",
+"Clearance"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-79",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The localised movement of a belt on a pulley, resulting from the elastic stretch where it tends to stretch on the driving pulley and shorten on the driven pulley, is known as ___________.",
+"options": [
+"Slip",
+"Crowning",
+"Creep",
+"Camber"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-80",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The distance between the rivet center and plate edge is called ___________.",
+"options": [
+"Margin",
+"Pitch",
+"Back pitch",
+"Gauge line"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-81",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which formula is generally used for determine the maximum diameter of solid rivet?",
+"options": [
+"T",
+"2T",
+"3/4T",
+"3T"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-82",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which is used to support the head of the rivet which is already formed and also to prevent damage to the shape of the rivet head?",
+"options": [
+"Snap",
+"Rivet set",
+"Hand riveter",
+"Dolly"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-83",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What type of joint is made in cast iron pipe?",
+"options": [
+"Socket and spigot",
+"Solvent cement",
+"Screwed",
+"Adhesive"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-84",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which fitting is commonly used to provide flexibility in long pipelines?",
+"options": [
+"Tee",
+"Expansion loop",
+"Coupling",
+"Plug"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-85",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The center part of a pulley is called :",
+"options": [
+"Rim",
+"Spoke",
+"Groove",
+"Boss"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-86",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Velocity ratio of a chain drive is given by ___________.",
+"options": [
+"Driven teeth/Driver teeth",
+"Driver teeth/Driven teeth",
+"Driver speed/chain length",
+"Driven speed/Chain length"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-87",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In a cross belt drive, the direction of rotation of the driving and driven shaft is :",
+"options": [
+"Same",
+"Opposite",
+"Perpendicular",
+"Independent of each other"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-88",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In pneumatic system, a fluid system operated with :",
+"options": [
+"Oil",
+"Solid",
+"Air",
+"Water"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-89",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which element of pneumatic system to convert static energy of air into linear or rotary motion?",
+"options": [
+"Direction control valve",
+"Accutator",
+"Pilot valve",
+"Regulator"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-90",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which one of the following component is not a part of hydraulics system?",
+"options": [
+"Compressor",
+"Filter",
+"Acutator",
+"Pump"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-91",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which type fluid is typically used in the system of hydrulic jacks?",
+"options": [
+"Water",
+"Compressed air",
+"Specialized hydraulic oil",
+"Gasoline"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-92",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In drawing surface roughness is represented by ____________.",
+"options": [
+"Triangles",
+"Squares",
+"Circles",
+"Dots"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-93",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the term allowance refers to the system of limits & fits?",
+"options": [
+"Minimum clearence between shaft & hole",
+"Maximum clearence between shaft & hole",
+"Difference between maximum & minimum size of hole",
+"Difference between maximum & minimum size of shaft"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-94",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is an interchangeable system of manufacturing?",
+"options": [
+"Highly skilled labour is needed to operate the machine",
+"Individual fittings takes place",
+"Components can be produced on traditional machines",
+"The components assemble together at random"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-95",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which one of the fit is interference fit?",
+"options": [
+"Slide fit",
+"Running fit",
+"Force fit",
+"Shrink fit"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-96",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following control valves are direction control valve in hydraulic system?\n(i) Non return valve\n(ii) Solenoid control valve\n(iii) Pilot chock valve",
+"options": [
+"Only (i) & (ii)",
+"Only (i) & (iii)",
+"Only (ii) & (iii)",
+"All of the above (i), (ii) & (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-97",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following bearing is sliding contact bearing?",
+"options": [
+"Needle bearing",
+"Roller bearing",
+"Collar bearing",
+"Ball bearing"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-98",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which one of the following type friction occurs in an unlubricated journal bearing?",
+"options": [
+"sliding friction",
+"dry friction",
+"rolling friction",
+"fluid friction"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-70-2026-99",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In the following advantage of rolling contact bearing over sliding contact bearing :",
+"options": [
+"Low starting friction",
+"Generally less expensive",
+"Requires any of the lubricants",
+"Design of bearing is simple"
+],
+"answer": 0,
+"explanation": ""
+}
+]

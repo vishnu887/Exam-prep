@@ -1,0 +1,1187 @@
+[
+{
+"id": "psc-168-2024-9",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A transformer is an efficient device because it :",
+"options": [
+"It uses inductive coupling",
+"It uses capacitive coupling",
+"It uses electric coupling",
+"Is a static device"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-10",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the approximate efficiency of large transformers?",
+"options": [
+"95%",
+"75%",
+"85%",
+"65%"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-11",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In Silver Oxide cell, the anode is made up of :",
+"options": [
+"Silver Oxide",
+"Magnesium Oxide",
+"Zinc in an alkaline electrolyte",
+"Carbon in an alkaline electrolyte"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-13",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A device whose characteristics are very close to that of an ideal voltage source is a :",
+"options": [
+"Transistor",
+"DIAC",
+"FET",
+"Zener diode"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-14",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is a switching voltage regulator?",
+"options": [
+"79S40",
+"78S50",
+"78S40",
+"79S50"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-15",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Inverter is a device that :",
+"options": [
+"converts fixed dc power into variable dc power",
+"converts variable dc power into fixed dc power",
+"converts ac power into dc power",
+"converts dc power into ac power"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-16",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The resistance of voltmeter is usually",
+"options": [
+"Very low",
+"Low",
+"Medium",
+"High"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-17",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Unit of susceptibility is",
+"options": [
+"Webbers/meter square",
+"Henry per meter",
+"Tesla",
+"No units"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-18",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Range extension of Ammeter requires —————— with milli ammeter",
+"options": [
+"A shunt resistor",
+"A series resistor",
+"Series multiplier",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-20",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Air friction damping is used in the instrument which is",
+"options": [
+"Moving iron",
+"Moving coil",
+"Induction",
+"Hot wire"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-21",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In an R – L – C circuit, the phase of the current with respect to the circuit voltage will be",
+"options": [
+"Leading",
+"Same",
+"Lagging",
+"Depends up on the value of L and C"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-22",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following are used to increase the range of ammeters?",
+"options": [
+"Multipliers",
+"Shunts",
+"Control spring",
+"Potential transformers"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-23",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The power in a pure inductive circuit is",
+"options": [
+"Zero",
+"Unity",
+"Above unity",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-24",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "When ac voltage is connected to a PMMC meter, then",
+"options": [
+"The meter will get damaged",
+"The reading is zero",
+"Three pointer will oscillate to and fro",
+"The range of the pointer will move at all"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-25",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Value of current at resonance in a series RLC circuit is affected by the value of:",
+"options": [
+"L (Inductance)",
+"C (Capacitance)",
+"R (Resistance)",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-26",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The time base signal in a CRO is:",
+"options": [
+"A sinusoidal signal",
+"A square wave signal",
+"A sawtooth signal",
+"A triangular wave signal"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-27",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Ohm’s law is not applicable to:",
+"options": [
+"DC circuits",
+"High currents",
+"Small resistors",
+"Semi conductors"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-28",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The source of electron beam in a CRO is:",
+"options": [
+"Electron gun",
+"Grid",
+"Focussing anode",
+"Vertical deflection plates"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-29",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which one has negative temperature co-efficient of resistance?",
+"options": [
+"Copper",
+"Carbon",
+"Aluminium",
+"Iron"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-30",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The internal resistance of an ammeter should be:",
+"options": [
+"Very small",
+"Medium",
+"High",
+"Infinity"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-31",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "According to Krichoff’s first law current at a junction is:",
+"options": [
+"Sum of the incoming current",
+"Sum of the voltages",
+"Sum of the outgoing current",
+"Zero"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-32",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Dual beam oscilloscope has:",
+"options": [
+"Two screens",
+"Two different phosphor coatings",
+"Two electron guns",
+"Single beam with time multiplexing"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-33",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The “Superposition theorem” is essentially based on the concept of :",
+"options": [
+"Duality",
+"Linearity",
+"Reciprocity",
+"Non-linearity"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-34",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The signal to be observed on the screen of an oscilloscope is applied for:",
+"options": [
+"Across its vertical plates",
+"Across its horizontal plates",
+"To the horizontal amplifier",
+"To the trigger circuit"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-35",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The current carrying capacity of a copper wire having twice the diameter of another copper wire is:",
+"options": [
+"Twice as great",
+"Half as great",
+"Four times as great",
+"Three times as great"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-36",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In a CRO ‘X’ axis normally represents:",
+"options": [
+"Time",
+"Gain",
+"Voltage",
+"Current"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-37",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Moving Iron instruments have —————— scale.",
+"options": [
+"Squared",
+"Uniform",
+"Log",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-38",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The diode when reverse biased, the current flowing through it due to the minority carriers is called :",
+"options": [
+"Forward current",
+"Saturation current",
+"Eddy current",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-40",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The GBP of an OP-AMP is specified as 1 MHz What is the maximum gain that can be obtained using this Op-Amp at 1 kHz :",
+"options": [
+"10",
+"100",
+"1000",
+"10000"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-41",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Transistor test with ohm meter base to collector and emitter in forward bias and reverse bias condition show low resistance so transistor is :",
+"options": [
+"Good",
+"Open",
+"Short",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-43",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Current gain of a common emitter amplifier is :",
+"options": [
+"Ic/Ie",
+"Ib/Ic",
+"Ie/Ic",
+"Ic/Ib"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-44",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In crystal oscillator the crystal also convert electrical energy into ––––––––––– energy.",
+"options": [
+"Light energy",
+"Magnetic energy",
+"Mechanical energy",
+"Heat energy"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-45",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which transistor amplifier has an efficiency of about 85%?",
+"options": [
+"Class-A",
+"Class-B",
+"Class-C",
+"Class-AB"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-48",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The output of an oscillator may be square, triangular or saw tooth wave form, it is known as :\n(i) Sinusoidal oscillators\n(ii) Non sinusoidal oscillators\n(iii) Relaxation oscillators",
+"options": [
+"Only (i)",
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-49",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Clipper circuit has grate application in :\n(i) Radars\n(ii) Digital Computers\n(iii) Radio Receivers",
+"options": [
+"Only (i)",
+"Only (i) and (ii)",
+"Only (iii)",
+"Only (i), (ii) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-50",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Pin No 1 of IC LM 741 is :",
+"options": [
+"+ VCC",
+"– VCC",
+"Output",
+"Offset null"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-51",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Class B operation of amplifier, one in which the device current flows over :",
+"options": [
+"Half cycle",
+"Full cycle",
+"Quarter cycle",
+"Three quarters of cycle"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-52",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The maximum power of a 555 IC can dissipate is around :",
+"options": [
+"6 mW",
+"600 mW",
+"5 W",
+"4 W"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-53",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "IGBT has :",
+"options": [
+"High input impedance and large bipolar current carrying capability",
+"Low input impedance and large bipolar current carrying capability",
+"High input impedance and small bipolar current carrying capability",
+"Low input impedance and small bipolar current carrying capability"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-54",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "An IGBT is driven by :",
+"options": [
+"Emitter current",
+"Collector current",
+"Gate voltage",
+"Gate current"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-55",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Minimum amount of emitter current to place the UJT in negative resistance region is known as :",
+"options": [
+"Valley current",
+"Peak point current",
+"Saturation current",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-56",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Typical value of intrinsic stand off ratio of UJT vary from :",
+"options": [
+"0.4 to 0.9",
+"0.5 to 0.9",
+"0.4 to 1",
+"0.5 to 0.8"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-57",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The insulating layer of MOSFET is :",
+"options": [
+"Silicon monoxide",
+"Silicon dioxide",
+"Germanium oxide",
+"Germanium dioxide"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-59",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "For the biasing of JFET,",
+"options": [
+"gate always forward biased",
+"gate is either forward or reverse biased",
+"gate always reverse biased",
+"bias voltage is not required at gate terminal"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-60",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The maximum drain current (Id) of BFW 10 JFET is,",
+"options": [
+"25 mA",
+"10 mA",
+"100 mA",
+"20 mA"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-61",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The current through the SCR can be turned off :",
+"options": [
+"only by reducing the load current below the holding current",
+"only by removing the gate current",
+"by reducing the forward break over voltage",
+"by reducing the forward blocking voltage"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-62",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The terminals of TRIAC,",
+"options": [
+"Anode, Cathode, Gate",
+"Emitter, Base1, Base2",
+"Main terminal 1, Main terminal 2, Gate",
+"Gate, Emitter, Collector"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-63",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is a TRIAC?",
+"options": [
+"2N 2646",
+"BT 136",
+"DB 3",
+"TYN 640"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-64",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The DIAC acts in a similar manner to,",
+"options": [
+"two transistors connected in series",
+"two SCRs connected in antiparallel",
+"one diode and two resistors",
+"two diodes connected in reverse parallel"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-65",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Ratio between minimum fusing current and current rating is termed as :",
+"options": [
+"Ripple factor",
+"Cut off factor",
+"Fusing factor",
+"Form factor"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-66",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which type of MCB is designed to protect circuits with inductive load?",
+"options": [
+"L series MCB",
+"G series MCB",
+"DC series MCB",
+"Both L series and DC series MCB"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-67",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the full form of abbreviation ELCB used in electrical circuits?",
+"options": [
+"Electrical Live Contact Breaker",
+"Equipment Load Circuit Breaker",
+"Earth Leakage Circuit Breaker",
+"Earth Load Circuit Breaker"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-68",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A device which opens or closes an auxiliary circuit under predetermined condition in the main circuit?",
+"options": [
+"Resistor",
+"Capacitor",
+"Fuse",
+"Relay"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-69",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which type of DC motor has 2 field coils, one is connected in series with the armature and the other is connected parallel with the armature?",
+"options": [
+"Series motor",
+"Shunt motor",
+"Compound motor",
+"Induction motor"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-70",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "For 100% AM modulation calculate the power transmitted by carrier signal if total power is 6000 W :",
+"options": [
+"1000 W",
+"2000 W",
+"4000 W",
+"6000 W"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-71",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In Radio frequency spectrum Very Low Frequency (VLF) ranges from :",
+"options": [
+"3 – 30 Hz",
+"3 – 30 kHz",
+"3 – 30 MHz",
+"30 MHz – 3 GHz"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-72",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "An Omnidirectional antenna is designed to provide –––––––––– radiation pattern.",
+"options": [
+"0°",
+"90°",
+"180°",
+"360°"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-73",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following characteristics changes in Frequency Modulation?",
+"options": [
+"Carrier Wave frequency",
+"Modulating Wave frequency",
+"Carrier Wave Amplitude",
+"Modulating Wave Amplitude"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-74",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "According to Nyquist criteria of sampling theorem the sampling frequency is :",
+"options": [
+"Same as the signal frequency",
+"Twice the signal frequency",
+"4 times of signal frequency",
+"5 times of signal frequency"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-75",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which among the following is a digital modulation technique?",
+"options": [
+"AM",
+"FM",
+"Both AM and FM",
+"ASK"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-76",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following device interconnects two separate electrical circuits by means of light sensitive optical interface?",
+"options": [
+"LED",
+"LASER",
+"Optocoupler",
+"LDR"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-78",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which wireless technology link is used for mobile phone data transfer?",
+"options": [
+"SIM",
+"Barcode",
+"Bluetooth",
+"Multiplexer"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-79",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The core of Optical fiber is made of :",
+"options": [
+"Silica or Glass",
+"Copper or Aluminium",
+"Copper or Silver",
+"Tungsten"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-80",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The process of joining two ends of optical fiber using electric or mechanic means is :",
+"options": [
+"Soldering",
+"Splicing",
+"Crimping",
+"Spacing"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-81",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which among the following is not an advantage of Geosynchronous satellite?",
+"options": [
+"No need to switch from one satellite to other",
+"No coverage in polar region",
+"Remain stationary relative to earth station",
+"The effect of Doppler shift are negligible"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-82",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The combination of Receiver, Amplifier and Transmitter in Satellite communication is known as :",
+"options": [
+"Transducer",
+"Multiplexer",
+"Sensor",
+"Transponder"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-83",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "If the number 25 in the radix x number system is equivalent to 15 in decimal, what is the value of x ?",
+"options": [
+"3",
+"4",
+"5",
+"6"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-84",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements is correct?",
+"options": [
+"Decimal 10 is represented as 1000 in binary code",
+"Decimal 9 is represented as 1011 in Excess-3 code",
+"Decimal 9 is represented as 1010 in BCD code",
+"Decimal 10 is represented as 1111 in Gray code"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-87",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "How many select inputs are required for 1:32 demultiplexer?",
+"options": [
+"3",
+"4",
+"5",
+"6"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-88",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "How many 2-to-4-line decoders are required to implement a 4-to-16-line decoder?",
+"options": [
+"2",
+"3",
+"4",
+"5"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-89",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A 2 input XOR gate can be implemented using a 2:1 multiplexer by :",
+"options": [
+"Connecting one input to the select line, and the other to both data inputs",
+"Connecting one input to the select line, the second input to one data input and the complement of the second input to the other data input",
+"Connecting both inputs to the select line, leaving the data inputs unconnected",
+"Connecting one input to select line and the other input to data input, while grounding the second data input"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-90",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In a D flipflop, the complement of output is fed back to input. If the clock frequency is 30 Hz, what will be the frequency of the output?",
+"options": [
+"30 Hz",
+"60 Hz",
+"15 Hz",
+"10 Hz"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-93",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the ROM address space for an 8051 with 8 KB of on chip ROM?",
+"options": [
+"0000H to 1FFFH",
+"0000H to 2FFFH",
+"0000H to 7FFFH",
+"0000H to 0FFFH"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-94",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the behaviour of the reset pin in the 8051 microcontroller?",
+"options": [
+"The reset pin is active low and requires a low pulse to be activated",
+"The reset pin is active high and requires a low pulse to be activated",
+"The reset pin is active high and requires a high pulse to be activated",
+"The reset pin is active low and requires a high pulse to be activated"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-95",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Match the following addressing modes with their corresponding 8051 Instructions\n(1) Register | (i) MOV R5, #25H\n(2) Direct | (ii) ADD A, R7\n(3) Immediate | (iii) MOV A, @ R0\n(4) Register Indirect | (iv) MOV R0, 40H Select the correct match from the options given below",
+"options": [
+"(1)-(iii), (2)-(iv), (3)-(i), (4)-(ii)",
+"(1)-(iii), (2)-(i), (3)-(iv), (4)-(ii)",
+"(1)-(ii), (2)-(i), (3)-(iv), (4)-(iii)",
+"(1)-(ii), (2)-(iv), (3)-(i), (4)-(iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-96",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is an example of a passive transducer?",
+"options": [
+"Photovoltaic cells",
+"Thermocouple",
+"Piezoelectric transducer",
+"Strain gauge"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-97",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which characteristic of a thermistor makes it extremely suitable for precision temperature control systems?",
+"options": [
+"Low thermal conductivity",
+"High resistance variation with temperature",
+"Low specific heat",
+"Linear-temperature-resistance relationship"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-98",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is not an advantage of LVDT?",
+"options": [
+"Linearity",
+"High hysteresis",
+"Ruggedness",
+"High sensitivity"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-168-2024-99",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In an inductive transducer, increasing the reluctance of the core will",
+"options": [
+"Decrease the inductance",
+"Increase the inductance",
+"Stabilize the inductance",
+"Not affect the inductance"
+],
+"answer": 0,
+"explanation": ""
+}
+]

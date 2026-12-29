@@ -1,0 +1,1457 @@
+[
+{
+"id": "psc-114-2025-1",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Statement : “Insolvency of a partner requires revaluation of partnership assets and liabilities” Assumptions :\n1. Insolvency affects the financial position of a partnership firm\n2. The insolvent partner’s capital account will always have a credit balance. Which of these assumptions are implicit in the statement?",
+"options": [
+"Only assumption 1 is implicit",
+"Only assumption 2 is implicit",
+"Both 1 and 2 are implicit",
+"Neither 1 nor 2 is implicit"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-2",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Match the accounting concepts with their explanations :\nColumn A | Column B\n1. Going Concern | A. Business and owner are\nConcept | separate entities\n2. Money | B. Business will continue for\nMeasurement Concept | the foreseeable future\n3. Entity Concept | C. Only transactions measurable in money are recorded\n4. Accrual Concept | D. Revenue and expenses are recorded when they are incurred, not when cash is paid/received",
+"options": [
+"1-D, 2-B, 3-C, 4-A",
+"1-B, 2-A, 3-C, 4-D",
+"1-C, 2-B, 3-D, 4-A",
+"1-B, 2-C, 3-A, 4-D"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-3",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Statement : “Depreciation is charged on fixed assets every year.” Assumptions :\n1. Fixed assets lose value with time.\n2. Depreciation ensures fair reporting of asset values. Choose the correct assumption to the statement.",
+"options": [
+"Only Assumption 1",
+"Only Assumption 2",
+"Both Assumptions are correct",
+"Neither is correct"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-4",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Statement : “Accrual basis is better than cash basis for large businesses”. Assumptions :\n1. Accrual basis records income and expenses when they occur.\n2. Large businesses do not have cash transactions. Choose the matching assumption(s) :",
+"options": [
+"Only 1 matches",
+"Only 2 matches",
+"Both matches",
+"Neither matches"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-5",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In computerized accounting, the database where all accounting data is stored is called :",
+"options": [
+"Ledger",
+"Journal",
+"Data File",
+"Report File"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-6",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which schedule of the Companies Act specifies the format for preparing company balance sheets?",
+"options": [
+"Schedule I",
+"Schedule III",
+"Schedule IV",
+"Schedule V"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-7",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Commission paid to consignee for sales above a certain price is called :",
+"options": [
+"Ordinary Commission",
+"Overriding Commission",
+"Del Credere Commission",
+"Brokerage"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-8",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "On dissolution, the loan from a partner is :",
+"options": [
+"Credited to Realisation Account",
+"Debited to Realisation Account",
+"Paid before outsider’s liabilities",
+"Paid after outsider’s liabilities"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-9",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The accounting standard related to “Cash Flow Statements” is :",
+"options": [
+"AS 1",
+"AS 3",
+"AS 5",
+"AS 10"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-10",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The principle that revenue is recognized when it is earned, regardless of when cash is received, is called :",
+"options": [
+"Matching Principle",
+"Revenue Recognition Principle",
+"Cost Principle",
+"Consistency Principle"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-11",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the following statements about cost of equity capital :\n(i) Internal equity is raised through retained earnings.\n(ii) External equity refers to the issue of new shares.\n(iii) External equity is always cheaper than internal equity. Which of the above statements are correct?",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"Only (ii) and (iii)",
+"All (i), (ii) and (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-12",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the following statements regarding capital market conditions and capital structure :\n(i) Capital market conditions have little influence on the company’s financing decisions.\n(ii) In boom periods, companies may raise equity easily due to high share prices and lower flotation costs.\n(iii) During depression or uncertain periods, companies may prefer debt over equity. Which of the above statements are correct?",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"Only (ii) and (iii)",
+"All (i), (ii) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-13",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "According to Gordon’s model, which of the following statements are true?\n(i) Dividend per share is expected to grow when earnings are retained.\n(ii) Retention ratio is variable and changes with growth.\n(iii) The value of the firm is affected by dividend policy when the internal rate of return differs from the cost of capital.",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"Only (ii) and (iii)",
+"All (i), (ii) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-14",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the following statements regarding Capital Asset Pricing Model (CAPM) assumptions :\n(i) Security returns are normally distributed.\n(ii) Investors’ utility functions are assumed to be quadratic.\n(iii) The quantity of risky securities in the market is fixed. Which of the above statements are correct?",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"Only (ii) and (iii)",
+"All (i), (ii) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-15",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the following statements :\n(i) Interest on debt is a tax-deductible expense, making debt financing more attractive under corporate taxation.\n(ii) Retained earnings and dividends are also tax-deductible like interest expenses.\n(iii) Leveraged firms can offer higher combined income to shareholders and debt holders compared to unleveraged firms, under the same operating income.\nWhich of the above statements are correct?",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"Only (ii) and (iii)",
+"All (i), (ii) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-16",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the following statements regarding a share split :\n(i) In a share split, the face value of each share is reduced while the number of shares increases.\n(ii) A share split is undertaken to increase the market price of shares.\n(iii) A share split does not affect the total paid-up capital of a company. Which of the above statements are correct?",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"Only (ii) and (iii)",
+"All (i), (ii) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-17",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the following statements regarding working capital requirements :\n(i) In highly competitive markets, firms need to maintain higher working capital due to larger inventories and receivables.\n(ii) Prompt and adequate supply allows firms to maintain low inventory levels.\n(iii) If raw materials are available only seasonally, firms may need to carry large inventories year-round.\nWhich of the above statements are correct?",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"Only (ii) and (iii)",
+"All (i), (ii) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-18",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following are valid methods of improving liquidity?\n(i) Increasing the stock turnover to release tied-up funds.\n(ii) Postponing capital expenditures that are not urgent.\n(iii) Maintaining a high inventory level to ensure smooth production.",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"Only (ii) and (iii)",
+"All (i), (ii) and (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-19",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the following statements about financial conditions and dividend policy :\n(i) Liquidity constraints have no effect on dividend decisions if profits are available.\n(ii) A company with high financial leverage prefers to retain more earnings.\n(iii) Bonus shares can be issued to psychologically satisfy shareholders without actual cash outflow.\nWhich of the above statements are correct?",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"Only (ii) and (iii)",
+"All (i), (ii) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-20",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the following statements about gross working capital and net working capital :\n(i) Gross working capital refers to the total investment in current assets.\n(ii) Net working capital is the difference between current assets and current liabilities.\n(iii) Net working capital always remains positive for all firms. Which of the above statements are correct?",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"Only (ii) and (iii)",
+"All (i), (ii) and (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-21",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "_____________ is a responsibility centre for which costs are ascertained and accumulated for the purpose of control.",
+"options": [
+"Cost Centre",
+"Contribution Centre",
+"Control Centre",
+"Outlay Centre"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-22",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the following statements on Overheads in Costing. Identify the statement that is wrong :",
+"options": [
+"Overheads are basically classified into two - direct and indirect.",
+"Overheads includes indirect expenses",
+"Overheads can be further divided into production, administration and selling and distribution",
+"Overheads are distributed among various cost centres in an organisation"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-23",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Calculate ‘Economic Order Quantity’ from the following : (Amounts are in Rupees). Consumption per month-5000 Units; Price per Unit-20; Carrying cost per year-10%; Cost of placing and receiving an order-150",
+"options": [
+"866",
+"3000",
+"2700",
+"2340"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-24",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the following statements on Time Keeping and Time Booking. Identify the\nstatement that is wrong :",
+"options": [
+"Time Keeping is a system of recording the arrival and departure time of the workers",
+"Time Booking is a system of recording the time spend by the worker on each job",
+"Time Keeping is for administrative purpose while Time Booking is for costing purpose",
+"Attendance register is a method of Time Keeping while Time Recording Clock is a method of Time Booking"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-25",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the following statements on ‘Supplementary Rate Method’ of treating under/over absorption of overheads. Identify the statement that is wrong :",
+"options": [
+"This method is used when the amount of under/over absorbed overheads are large",
+"It is used when the under/over absorption of overheads are due to abnormal reasons",
+"In the case of under absorption, supplementary rates are positive and for over absorption it is negative",
+"Supplementary rates are calculated by dividing the amount of under/over absorption by the ‘actual base’"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-26",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Calculate ‘Profit/Volume Ratio’ from the following. Net Sales: 215000 (Year1) 245000 (Year2) : Total Cost: 180000 (Year1) 198000 (Year2)",
+"options": [
+"25%",
+"43%",
+"40%",
+"35%"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-27",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Following statements are on ‘Standard Costing’. Identify the wrong statement :",
+"options": [
+"It is a cost control system / technique",
+"The standards are established on the basis of scientific calculations",
+"It can be applied only after identifying ‘cost centres’ with defined areas of responsibility",
+"Standard costing can be used only by a firm with historical cost data"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-28",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the following situations. Identify in which situation ‘Time Rate’ system of wage payment is not considered as best :",
+"options": [
+"The job requires collective effort of a group of individuals",
+"The job require high quality and skilled workmanship",
+"The job require skills that are repeatedly applied with the help of tools",
+"The job is such that it require close supervision"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-29",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the following statements on Cost Control and Cost Reduction. Identify the wrong one :",
+"options": [
+"Cost control refers to executive actions of controlling cost to a previously fixed amount",
+"Cost reduction aim in reducing wastage and expenses and also increased production",
+"Cost control is preventive function while cost reduction is a corrective function",
+"Cost control is mainly applied on labour costs whereas cost reduction is applied mainly on material and overhead costs"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-30",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the following statements on ‘Marginal Costing’. Identify the statement that is wrong :",
+"options": [
+"Only variable costs are treated as production cost",
+"It is a method of costing like job costing or process costing.",
+"All fixed costs are written off from the profit for that period",
+"The value of the closing stock comprises only the variable cost components"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-31",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Who introduced Differential Piece rate wage system?",
+"options": [
+"Fredrick Winslow Taylor",
+"Fredrick Maslow Taylor",
+"Fredrick Edward Taylor",
+"Fredrick Henry Taylor"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-32",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A short-term plan at lower levels of management based on past performance of the organisation and is less uncertain :",
+"options": [
+"Strategic plan",
+"Corporate plan",
+"Proactive plan",
+"Tactical plan"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-33",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which principle of management is concerned with “right place for everything and for every man”?",
+"options": [
+"Equity",
+"Order",
+"Discipline",
+"Scalar chain"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-34",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What are the Big five personality traits as per five factor model theory?",
+"options": [
+"Neuroticism, Extraversion, Openness, Advanced",
+"Neuroticism, Extravasation, Openness, Agreeableness",
+"Neuroticism, Extraversion, Openness, Agreeableness",
+"Neuroticism, Extraversion, Operations, Agreeableness"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-35",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Who is the developer of Total Quality Management?",
+"options": [
+"Armand V. Feigenbaum",
+"W. Edward Deming",
+"Walter A. Shewhart",
+"Dr. J.J. Irani"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-36",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the Paternalistic leadership style?",
+"options": [
+"Ideographic model",
+"Authoritarian style",
+"Fatherly benevolence",
+"Complete freedom"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-37",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Who is the father of administrative management theory?",
+"options": [
+"Henry Fayol",
+"F.W. Taylor",
+"Elton Mayo",
+"Robert Kaplan"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-38",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "_____________ is the combining of several activities from a vertical cross section of the organisation into one job to provide the worker with more autonomy and responsibility, represents an increase in job depth.",
+"options": [
+"Job enlargement",
+"Job enrichment",
+"Job design",
+"Job empowerment"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-39",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The informal transmission of information, gossip or rumour from person to person is called as :",
+"options": [
+"Grapevine communication",
+"Informal communication",
+"Casual communication",
+"Scalar chain communication"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-40",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "“The leader who holding positive expectations for followers and they believing that they can do their best, as a result they inspire, empower, stimulate followers to exceed their normal performance level”. Identify the above leadership style.",
+"options": [
+"Transformational leader",
+"Laissez - faire leader",
+"Transactional leader",
+"Democratic leader"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-41",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements are FALSE with regard to the concept of Demand?\n(i) Demand for a commodity arises when there is a desire for such commodity backed by willingness to pay for it and ability to pay for it.\n(ii) Derived demand means demand of inputs that arise from the demand of some final products or some related goods.\n(iii) From the consumers point of view, market demand means the aggregate of all individual demands.",
+"options": [
+"Statement (i) alone is false",
+"Statement (ii) alone is false",
+"Statement (iii) alone is false",
+"None of the statements are false"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-43",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Find the TRUE statements from the following :\n(i) The concept of elasticity of demand was introduced by Alfred Marshal\n(ii) Perfectly inelastic demand means that the elasticity is equal to zero\n(iii) Relatively elastic demand refers to a situation where the elasticity is less than one.",
+"options": [
+"Statements (i) and (iii) alone are true",
+"Statements (i) and (ii) alone are true",
+"Statements (ii) and (iii) alone are true",
+"All statements are true"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-44",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements are WRONG with regard to the elasticity of demand?\n(i) Price elasticity of demand is calculated by dividing the proportionate change in the quantity demanded with the proportionate change in the price.\n(ii) Negative Income Elasticity refers to a situation where the increase in income leads to a corresponding increase in the quantity demanded.\n(iii) Advertisement elasticity of demand measures the degree of change in the quantity demanded for a given change in the advertisement cost.",
+"options": [
+"Statement (i) alone is wrong",
+"Statement (ii) alone is wrong",
+"Statement (iii) alone is wrong",
+"All the statements are wrong"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-45",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Identify the CORRECT statements from the following :\n(i) Change in the demand due to change in factors such as income, population, taste and preference (other than price) is called Extension or Contraction of demand.\n(ii) Change in the demand due to a change in the price (other things remain constant) is called as Shift in demand\n(iii) When the demand of commodity is related with the price of other commodity, it is called Cross demand.",
+"options": [
+"Statement (i) alone is correct",
+"Statement (ii) alone is correct",
+"Statement (iii) alone is correct",
+"All statements are correct"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-46",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Identify the FALSE statements with regard to demand forecasting :\n(i) Demand estimation means finding future values of demand where as demand forecasting involves finding the current demand\n(ii) Consumer clinics method of demand forecasting involves giving some amount of money to selected group of consumers and observing their consumption behaviour\n(iii) Delphi method of demand forecasting involves extensive consumer survey and subsequent empirical data analysis",
+"options": [
+"Statements (i) and (ii) alone are false",
+"Statements (ii) and (iii) alone are false",
+"Statements (i) and (iii) alone are false",
+"All statements are false"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-47",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Find out the TRUE statements from the following related to the production function :\n(i) Production function indicates the functional relationship between input and output (maximum quantity of output that can be produced from minimum quantities of inputs)\n(ii) Cobb-Douglas production function indicates the constant returns to scale but are called as log linear function.\n(iii) One of the managerial use of production function is that it helps to determine the minimum level of output by incurring high cost factor combination.",
+"options": [
+"Statements (i) and (ii) alone are true",
+"Statements (ii) and (iii) alone are true",
+"Statements (i) and (iii) alone are true",
+"All statements are true"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-48",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Find out the FALSE statement from the following :\n(i) Law of Diminishing Returns analyse production in the short run and Law of Returns to Scale analyse production in the long run\n(ii) Isoquants are upward rising curve from left to right.\n(iii) Iso-cost line indicates different combination of labour and capital for a given amount of money.",
+"options": [
+"Statement (i) alone is false",
+"Statement (ii) alone is false",
+"Statement (iii) alone is false",
+"All statements are false"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-49",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Identify the TRUE statements with regard to the pricing policies :\n(i) Barometric Pricing involves price leadership where one firm fix the price and other firms simply follows it\n(ii) Price Skimming in the case of a new product means charging a low price during its introduction and slowly increasing it in future\n(iii) Penetration Pricing for a new product involves charging a higher price during its introduction and slowly reduce it in future",
+"options": [
+"Statement (i) alone is true",
+"Statement (ii) alone is true",
+"Statement (iii) alone is true",
+"All statements are true"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-50",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Identify the WRONG statements from the following relating to Business Cycles:\n(i) The expansion phase of business cycle extends from trough to peak (depression to boom) while the contraction phase ranges from the peak to trough (boom to depression)\n(ii) Full employment or Prosperity phase indicates the optimum level of economic activities\n(iii) Recession means an upward movement of economic activities from the depression stage to the boom stage",
+"options": [
+"Statement (i) alone is wrong",
+"Statement (ii) alone is wrong",
+"Statement (iii) alone is wrong",
+"None of the statements are wrong"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-51",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The minimum number of members and directors of a public company :",
+"options": [
+"7 members and 7 directors",
+"7 members and 3 directors",
+"3 members and 7 directors",
+"3 members and 3 directors"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-52",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A person cannot be appointed as alternative director for :",
+"options": [
+"Women director",
+"Promoter director",
+"Whole-time director",
+"Independent director"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-53",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "XYZ-Ltd is a listed company the total number of directors in the company is 12. Out of this 12 directors how much directors should be the independent directors :",
+"options": [
+"At least one",
+"Two",
+"Three",
+"Four"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-54",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A meeting of the board may be called at shorter notice to transact urgent business subject to the condition that ____________, if any shall be present at the meeting.",
+"options": [
+"At least one independent director",
+"A women director",
+"A nominee director",
+"A whole-time director"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-55",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Audit committee may make omnibus approval for :",
+"options": [
+"Making of investment in other companies",
+"Related party transactions proposed to be entered into by the company",
+"Transferring of non-functional undertaking",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-56",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Where the winding up order has been made all the property and effects of the company shall be deemed to be in the custody of ___________ from the date of the order for the winding up of the company :",
+"options": [
+"The Tribunal",
+"Company Liquidator",
+"The Insolvency Professional",
+"The Resolution Professional"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-57",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "State, which among the following grounds, is incorrect for removal of the provisional liquidator or company liquidator, as liquidator of the company :",
+"options": [
+"Professional incompetence",
+"Misconduct",
+"Fraud or misfeasance",
+"Independent working having no conflict of interest"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-58",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Every director shall at the first meeting of the Board in which he participate as a director disclose :",
+"options": [
+"His concern or interest in any company",
+"His Director’s Identification number",
+"His permanent account number",
+"His bank account details for credit of sitting fees"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-59",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is correct?",
+"options": [
+"A company which was incorporated a year before can contribute any amount to any political party",
+"A Government company may contribute any amount to any political party",
+"A public company may contribute any amount to any political party",
+"A private company is not allowed to contribute any amount to any political party"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-60",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In case of a company where minimum ___________ percent members (in number) are relatives of promoters or are related parties, they are not precluded from voting on a resolution for approving any related party transaction.",
+"options": [
+"80",
+"85",
+"90",
+"95"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-61",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "How many companies are a part of Sensex?",
+"options": [
+"20",
+"30",
+"50",
+"100"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-62",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following Stock Exchanges has its index named as Sensex?",
+"options": [
+"Indian Commodity Exchange Limited",
+"Bombay Stock Exchange",
+"Calcutta Stock Exchange",
+"National Stock Exchange"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-63",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The term bulls and bears are associated with :",
+"options": [
+"Import and Export",
+"Banking",
+"Marketing",
+"Speculators"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-64",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "___________ is a type of investment vehicle consisting of a portfolio of stocks, bonds or other securities.",
+"options": [
+"Government securities",
+"Mutual funds",
+"Derivatives",
+"Shares"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-65",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is not a regulatory institution in Indian Financial System?",
+"options": [
+"RBI",
+"CIBIL",
+"SEBI",
+"IRDA"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-66",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is not an organized sector in India?",
+"options": [
+"Nationalised Banks",
+"Regional Rural Banks",
+"Co-operative Banks",
+"Chits and Money lenders"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-67",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is related with money market?",
+"options": [
+"Treasury bills",
+"Commercial money",
+"Cheques",
+"Shares"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-68",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following are called gilt edged securities?",
+"options": [
+"Shares of Public Limited Companies",
+"Stocks of Mutual Funds",
+"Government Securities",
+"Shares of Private Limited Companies"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-69",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A ___________ is authorized to buy, sell or deal in securities.",
+"options": [
+"Depository",
+"Credit Rating Agency",
+"Stock Broker",
+"All of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-70",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Shares and securities which can be held in electronic format constitute the :",
+"options": [
+"Fixed account",
+"Demat account",
+"Savings account",
+"Recurring account"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-71",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements is/are true?\n1. The Income Tax Act, 1961, extends to the whole of India, including Jammu and Kashmir.\n2. The Finance Act is passed every year to give effect to income tax provisions.",
+"options": [
+"Only 1",
+"Only 2",
+"Both 1 and 2",
+"Neither 1 nor 2"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-72",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the following statements about ‘Gross Total Income’ (GTI) :\n1. GTI is the sum of income under five heads before deductions\n2. GTI includes income that is exempt under Section 10. Which of the statements is/are correct?",
+"options": [
+"Only 1",
+"Only 2",
+"Both 1 and 2",
+"Neither 1 nor 2"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-73",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Match the following\nColumn A | Column B\n1. Section 80C | A. Medical Insurance Premium\n2. Section 80D | B. Interest on Savings Account\n3. Section 80TTA | C. Life Insurance Premium\n4. Section 80G | D. Donations",
+"options": [
+"1-A, 2-C, 3-B, 4-D",
+"1-C, 2-A, 3-B, 4-D",
+"1-C, 2-A, 3-D, 4-B",
+"1-B, 2-A, 3-D, 4-C"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-74",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the following statements :\n1. The income of a member of HUF from the family property is exempt.\n2. Scholarship granted to meet education costs is exempt.\n3. Commuted pension is always fully taxable. Which of the statements are correct?",
+"options": [
+"1 and 2 only",
+"1 and 3 only",
+"2 and 3 only",
+"All of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-75",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Section 10(10D) provides exemption for :",
+"options": [
+"Commuted pension",
+"Gratuity",
+"Maturity proceeds of life insurance policy",
+"Leave encashment"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-76",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Mrs. A received Rs. 1,80,000 as HRA. Rent paid : Rs. 8,000/month. Basic salary : Rs. 25,000/month. She lives in Delhi. What is the exempt HRA?",
+"options": [
+"Rs. 96,000",
+"Rs. 72,000",
+"Rs. 1,80,000",
+"Rs. 66,000"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-77",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements are correct?\n1. Income from house property is taxable only if there is rental income.\n2. Self-occupied property has nil annual value.\n3. Municipal taxes are deductible only if paid by the owner.",
+"options": [
+"Only 1",
+"2 and 3 only",
+"1 and 2 only",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-79",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The current (Year; 2025 Month; August) threshold limit for mandatory GST registration for service providers in the state of Kerala is Rs. ___________ lakh.",
+"options": [
+"Rs. 10 lakh",
+"Rs. 20 lakh",
+"Rs. 40 lakh",
+"Rs. 75 lakh"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-80",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What does GSTN stand for?",
+"options": [
+"Goods and Sales Tax Number",
+"Goods and Services Transfer Network",
+"Goods and Services Tax Network",
+"General Sales Tax Network"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-81",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Meera selects a shop because she knows that it offers a wide selection or the latest models or good after sales service, then she is influence by :",
+"options": [
+"Emotional Product motive",
+"Emotional patronage motive",
+"Rational product motive",
+"Rational patronage motive"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-82",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Toyota’s HyRider hybrid SUV has been on the market for several years. The vehicle’s benefits – such as fuel efficiency and eco-friendliness – are now widely known, and it has become a common choice among car buyers. Mr. Sharma, who had long resisted hybrid cars due to skepticism about new technology, finally decided to purchase the HyRider after seeing most of his friends and neighbours using it. Mr. Sharma’s adoption behaviour best represents which type of consumer?",
+"options": [
+"Late Majority",
+"Laggard",
+"Early Majority",
+"Late Legend"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-83",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A company notices that sales of one of its long-standing products have been steadily falling despite multiple promotional efforts. Competitors have introduced newer technologies, and customers have shifted to alternative solutions. In response, the company decides to reduce its marketing spend, limit distribution to only the most profitable regions, and gradually phase out the product. Which of the following strategies is the company most likely using during the decline stage of the product life cycle?",
+"options": [
+"Market penetration strategy",
+"Product development strategy",
+"Harvesting strategy",
+"Diversification strategy"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-84",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Hindustan Unilever Limited (HUL) offers a wide range of products under various categories. For example, it has multiple product lines such as personal care (e.g., Dove, Lifebuoy), home care (e.g., Surf Excel, Vim) and food and beverages (e.g., Bru, Knorr). Within the personal care line, HUL offers several brands and within the Dove brand, it offers shampoos, conditioners, body washes, soaps and lotions. Based on this information, which of the following statements best describes product mix characteristics of HUL?",
+"options": [
+"The number of product lines HUL offers represents the depth of its product mix",
+"The number of variants under the Dove brand represents the width of HUL’s product mix",
+"The total number of products across all categories reflects the length of HUL’s product mix",
+"Offering soaps, shampoos and lotions under Dove reflects the width of the Dove product line."
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-85",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A retail company uses customer data to personalize email offers based on past purchases, sends birthday discounts and provides customer service via chat support. These actions are most closely associated with which type of CRM strategy?",
+"options": [
+"Analytical CRM",
+"Operational CRM",
+"Collaborative CRM",
+"Strategic CRM"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-86",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A sales representative from a real estate company schedules a one-on-one meeting with a prospective buyer to explain features and close the deal. This is an example of :",
+"options": [
+"Public relations",
+"Personal selling",
+"Advertising",
+"Sales promotion"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-87",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A snack brand offers a “Buy 1 Get 1 Free” deal at supermarkets for a limited period to increase short-term sales. This is an example of :",
+"options": [
+"Super Marketing",
+"Advertising",
+"Bundle selling",
+"Sales promotion"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-88",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "After a product recall, a car manufacturer holds a press conference and issues a public apology to maintain customer trust. This is an example of :",
+"options": [
+"Personal selling",
+"Direct marketing",
+"Public relations",
+"Sales promotion"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-89",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A skincare company launches a television campaign showcasing the benefits of its new anti-aging cream. The ad reaches millions of viewers in a short time. What is the primary advantage of this form of advertising?",
+"options": [
+"Immediate sales closure",
+"Personalized communication",
+"Wide audience reaches",
+"Interactive communication"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-90",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A shampoo brand launches a large-scale advertising campaign on social media and TV to create strong customer demand, encouraging them to request the product in stores. This is an example of which strategy?",
+"options": [
+"Push strategy",
+"Trade marketing strategy",
+"Pull strategy",
+"Sales promotion strategy"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-91",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following audit procedures is used to confirm the existence of assets?",
+"options": [
+"Observation",
+"Analytical procedures",
+"Physical examination",
+"Vouching"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-92",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "___________ is a method of organising the accounting system of a business concern by which the duties of various clerks are arranged in such a way that the duty of one person is checked by another.",
+"options": [
+"Internal audit",
+"Internal check",
+"Internal control",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-93",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Why it is important to maintain an audit notebook?",
+"options": [
+"To provide evidence of the auditor’s independence",
+"To support the auditor’s opinion on the financial statements",
+"To comply with auditing standards and regulations",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-94",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What are audit files?",
+"options": [
+"Document that summarize the audit findings",
+"Document that include the financial statements of the auditor",
+"Documents that provide evidence of the audit work performed by the auditor",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-95",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is correct?\n(i) Audit planning is the specific guidelines and directions for efficient and effective completion of audit work on timely and daily basis so as to minimise audit risk.\n(ii) Audit planning helps in identifying potential problems.",
+"options": [
+"Both (i) and (ii) are correct",
+"Only (i) is correct",
+"Both (i) and (ii) are incorrect",
+"Only (ii) is correct"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-96",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "An audit programme should be :\n(i) Rigid and never modified\n(ii) Prepared before the audit programme\n(iii) Prepared after the audit programme\n(iv) Flexible and modified as per requirements",
+"options": [
+"Both (iii) and (iv) are correct",
+"Only (iv) is correct",
+"Both (ii) and (iv) are correct",
+"Only (ii) is correct"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-97",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Statement 1: The scope of valuation is wider than verification\nStatement 2: Valuation is done after vouching but before verification",
+"options": [
+"Statement 1 is true but 2 is false",
+"Statement 2 is true but 1 is false",
+"Both the statements are true",
+"Both the statements are false"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-98",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The case law of Sockockinsky Vs. Bright Graham and Co. is related to :",
+"options": [
+"Ownership of Audit files",
+"Ownership of Audit Notebook",
+"Ownership of Audit working papers",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2025-99",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is not an objective of internal control?",
+"options": [
+"Safeguarding assets",
+"Ensuring compliance with laws and regulations",
+"Providing assurance on the accuracy of financial statements",
+"Increasing profitability"
+],
+"answer": 3,
+"explanation": ""
+}
+]

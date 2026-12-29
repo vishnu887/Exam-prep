@@ -1,0 +1,1037 @@
+[
+{
+"id": "psc-63-2023-7",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "According to the drinking water quality specifications (IS : 10500), the desirable pH limit is :",
+"options": [
+"6.5 to 8.5",
+"5.5 to 7.5",
+"6.0 to 8.5",
+"6.0 to 8.0"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-8",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Given below are a few statements about water. Identify the wrong statement /\nstatements.\n(i) Pure water is tasteless, colourless and odourless.\n(ii) Hard water does not produce easy and ready lather with soap.\n(iii) Hardness level between 60 to 100 ppm is recommended for drinking water.\n(iv) Temporary hardness can be removed only by boiling of water.\n(v) Permanent hardness cannot be removed by boiling.",
+"options": [
+"(i) and (iii)",
+"(iii) and (iv)",
+"(iv)",
+"(v)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-10",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The amount of oxygen required for the complete oxidation of biologically active and biologically inert materials present in one litre sewage water using chemical oxidising agents such as potassium dichromate is called :",
+"options": [
+"Total Suspended Solids (TSS)",
+"Biological Oxygen Demand (BOD)",
+"Chemical Oxygen Demand (COD)",
+"Total Dissolved Solids (TDS)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-11",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "An instrument developed for measuring low turbidities in water :",
+"options": [
+"Nephelometer",
+"Jackson Candle turbidimeter",
+"Spectrophotometer",
+"Polarimeter"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-12",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "An instrument that measures the amount of light absorbed by a sample :",
+"options": [
+"Nephelometer",
+"Turbidimeter",
+"Spectrophotometer",
+"Polarimeter"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-13",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Glycerol can be separated from spent-lye in soap industry by using :",
+"options": [
+"Steam distillation",
+"Distillation under reduced pressure",
+"Fractional distillation",
+"Simple distillation"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-15",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is not an aromatic compound?",
+"options": [
+"Benzene",
+"Aniline",
+"Butene",
+"Naphthalene"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-16",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The concept of microbial fermentation is developed by :",
+"options": [
+"Robert Koch",
+"Louis Pasteur",
+"Edward Jenner",
+"Antonie Van Leeuwenhoek"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-17",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the role of bacterial pili?",
+"options": [
+"DNA replication",
+"Nutrient absorption",
+"Gram reaction",
+"Adhesion to surfaces"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-18",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Light source preferred for Lovibond comparator to ensure accurate color reading is :",
+"options": [
+"Ultra violet",
+"Infra red",
+"Tungsten lamp",
+"Fluorescent light"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-19",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "–————— is the selective medium used for the isolation of pseudomonas aeruginosa.",
+"options": [
+"Cetrimide Agar",
+"MCA",
+"Thayer Martin Agar",
+"Selenite F Broth"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-20",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "–————— is the method used to detect specific RNA sequences in a sample.",
+"options": [
+"Northern Blot",
+"Southern Blot",
+"Western Blot",
+"Gene Cloning"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-21",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The enzyme used in PCR technique is :",
+"options": [
+"Transferases",
+"Exonucleases",
+"Taq polymerase",
+"Reverse transcriptase"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-22",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which one of the following is a gram negative anaerobic bacterium?",
+"options": [
+"Clostridium tetani",
+"Listeria monocytogenes",
+"Bacillus anthracis",
+"Porphyromonas gingivalis"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-23",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "–————— is an enrichment medium.",
+"options": [
+"Blood Agar",
+"Tetrathionate broth",
+"RCM",
+"Peptone water"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-24",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "During ethanol production, which microorganism is primarily used for fermentation :",
+"options": [
+"Lactobacillus acidophilus",
+"Bacillus subtilis",
+"Saccharomyces cerevisiae",
+"Acetobacter species"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-25",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Name the nutrient rich medium extracted from malted barley after mashing and before boiling :",
+"options": [
+"Wort",
+"Mash",
+"Beer",
+"Ale"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-26",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which raw material used for ethyl alcohol production?",
+"options": [
+"Sulphuric acid",
+"Glycerine",
+"Molasses",
+"Benzene"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-27",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the molecular weight of Ethyl alcohol?",
+"options": [
+"46",
+"44",
+"52",
+"50"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-28",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the use of Bagasse?",
+"options": [
+"As a fuel",
+"As a medicine",
+"As a dye",
+"As a food colour"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-29",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following separation technique is used in the sugar manufacturing process?",
+"options": [
+"Filtration",
+"Crystallisation",
+"Distillation",
+"Ion exchange"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-31",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which is the by product of sugar manufacturing process?",
+"options": [
+"Molasses",
+"Glycerine",
+"Yeast",
+"Kerosene"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-32",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the role of sulphur dioxide in sugar manufacturing process?",
+"options": [
+"Catalyst",
+"Bleaching agent",
+"Oxidizing agent",
+"Acidifying agent"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-33",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which mixer mix solids by repeatedly lifting and dropping the material and rolling it?",
+"options": [
+"Banbury mixer",
+"Muller mixer",
+"Tumbling mixer",
+"Ribbon blender"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-34",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is very effective impellers over a wide range of viscosities?",
+"options": [
+"Propellers",
+"Turbines",
+"Paddles",
+"Shaft"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-35",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Generally, what is the relation between turbine diameter and tank diameter in mechanically agitated vessel for gas liquid system?",
+"options": [
+"Diameter of turbine is one - third of the tank diameter",
+"Diameter of the turbine is two - third of the tank diameter",
+"Diameter of the turbine is three - fourth of the tank diameter",
+"Diameter of the turbine is equal to the tank diameter"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-36",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is statement is correct?",
+"options": [
+"A propeller is an axial flow, low speed impeller",
+"A propeller is radial flow, high speed impeller",
+"A propeller is axial flow, high speed impeller",
+"A propeller is radial flow, low speed impeller"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-37",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which equipment mix solids by mechanical shuffling?",
+"options": [
+"Muller mixer",
+"Banberry mixer",
+"Ribbon blender",
+"Sigma mixer"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-38",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the full form of NIOSH in safety?",
+"options": [
+"National industrial organisation of safe health",
+"National institute of safety and health",
+"National institute of occupational safety and health",
+"National instruction for officer’s safe health"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-39",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is correct?",
+"options": [
+"Flash point temperature is higher than the fire point",
+"Fire point is equal to the boiling point",
+"Flash point is equal to the freezing point",
+"The fire point temperature is higher than the flash point"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-40",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In which classification of fire involves solid combustible materials like paper and wood?",
+"options": [
+"Class A fire",
+"Class B fire",
+"Class C fire",
+"Class D fire"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-41",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the best way of avoiding accident?",
+"options": [
+"Working without safety equipment",
+"Observing safety rules related to job and workplace",
+"Doing work in ancient way",
+"Doing work in one’s own way"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-42",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In house keeping which of the following denotes the cleanness in concept of 5S ?",
+"options": [
+"Sort",
+"Sustain",
+"Shine",
+"Standardize"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-43",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "According to the fire triangle what is the combination of fire?",
+"options": [
+"Fuel, Oxygen and heat",
+"Fuel, Oxygen and light",
+"Fuel, Carbon dioxide and heat",
+"Fuel, Light and Nitrogen"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-44",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is an unsafe act that causes accident?",
+"options": [
+"Wrong design of industry",
+"Poor light",
+"Failure to wear personal protective equipments",
+"Inadequate ventilation"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-45",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In fluids, which of the statement is incorrect?",
+"options": [
+"A fluid is a substance that has a definite shape",
+"A fluid is a substance which is capable of flowing if allowed to do so",
+"A fluid is a substance that has no definite shape of its own, but conforms to the shape of the containing vessel",
+"A fluid is a substance which undergoes continuous deformation when subjected to a shear force"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-46",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "If the density of a fluid is affected appreciably by changes in temperature and pressure, the fluid is said to be :",
+"options": [
+"Incompressible fluid",
+"Compressible fluid",
+"Either compressible or incompressible",
+"Neither compressible nor incompressible"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-47",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Density is defined as :",
+"options": [
+"Volume collected per time taken for collection",
+"Volume of the fluid per unit mass",
+"The resistance offered by a fluid to its continuous deformation",
+"Mass of the fluid per unit volume"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-48",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is a variable area meter?",
+"options": [
+"Orifice meter",
+"Venturi meter",
+"Rotameter",
+"Magnetic meter"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-49",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In Venturi meter, which of the following is used to measure the pressure difference?",
+"options": [
+"Rotameter",
+"U-tube manometer",
+"Orifice plate",
+"Venturi converging section"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-50",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which device is used to measure the point velocity by measuring the difference between impact pressure and static pressure?",
+"options": [
+"Rotameter",
+"Orifice meter",
+"Venturi meter",
+"Pitot tube"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-51",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about cathode rays?\n(i) They starts from cathode and move towards anode\n(ii) They consists of positivity charged particles\n(iii) They travel in straight line in the absence of electric or magnetic field\n(iv) They travels from anode to cathode. Choose the correct answer from the codes given below",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"Only (ii) and (iii)",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-55",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following type of orbital is spherical shape?",
+"options": [
+"s -orbital",
+"d -orbital",
+"p -orbital",
+"f -orbital"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-56",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Find out correct statement with respect to bond order :\n(i) Bond order is used to predict the stability of molecule\n(ii) If bond order is 2, it indicates presence of double bond\n(iii) Bond order is directly proportional to bond length\n(iv) Bond order can be an integer or a fraction Choose the correct answer from the codes given below :",
+"options": [
+"Only (i) and (ii)",
+"Only (i), (ii) and (iii)",
+"Only (i), (ii) and (iv)",
+"Only (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-59",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the main requirement for a molecule to form hydrogen bonds?",
+"options": [
+"High electronegativity",
+"Presence of only single bond",
+"Low Electronegativity",
+"Presence of hydrogen atoms bonded to highly electronegative atoms"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-64",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which among the following is/are intensive properties?\n(i) Mass\n(ii) Temperature\n(iii) Enthalpy\n(iv) Density Choose the correct answer from the codes given below :",
+"options": [
+"Only (i), (ii) and (iii)",
+"Only (i)",
+"Only (ii) and (iv)",
+"Only (i) and (iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-66",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the effect of increasing the concentration of a reactant on an equilibrium system?",
+"options": [
+"The equilibrium will shift to the left",
+"No effect on equilibrium",
+"The equilibrium will shift to the right",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-67",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are incorrect about equilibrium constant (K) :\n(i) It predicts the extent of reaction\n(ii) The value of K independent of initial concentrations of reactance and products\n(iii) K is the sum of reactant and product concentrations\n(iv) K is independent of temperature Choose the correct answer",
+"options": [
+"Only (i) and (iii)",
+"Only (iii) and (iv)",
+"Only (ii) and (iii)",
+"Only (ii) and (iv)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-68",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is an example of a Lewis base?",
+"options": [
+"Hydroxide ion",
+"Ammonia",
+"Carbonate ion",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-69",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In which field, Van’t Hoff was awarded the first Nobel prize in Chemistry?\n(i) Organic chemistry\n(ii) Vital force theory\n(iii) Stereo chemistry\n(iv) Theory of relativity",
+"options": [
+"(i), (iv)",
+"(i), (iii)",
+"(i), (ii)",
+"(ii), (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-70",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Represent the shape of HCN molecule from the geometry given below :",
+"options": [
+"Linear",
+"Tetrahedral",
+"Trigonal planar",
+"Pyramidal"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-71",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Select from the following, the highest electronegative organic compound :",
+"options": [
+"Methane",
+"Ethylene",
+"Acetylene",
+"Propene"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-74",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which is the most reliable test to detect Nitrogen, Sulphur and Halogen in an organic compound?",
+"options": [
+"Duma’s method",
+"Soda lime test",
+"Chromatography",
+"Lassaigne’s test"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-75",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Select the convenient method to prepare symmetric Alkanes from the reactions given below :\n(i) Decarboxylation\n(ii) Wurtz reaction\n(iii) Kolbe’s electrolytic method\n(iv) Hydrogenation of Akenes",
+"options": [
+"(i), (ii)",
+"(ii), (iii)",
+"(iii), (iv)",
+"none of above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-76",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "n – Butane melts at 138 K but n – Propane melts at 85.3 K. Propane have low melting point. Identify the correct reason behind it?",
+"options": [
+"Low packing efficiency",
+"Symmetric",
+"Weak Van der Waal’s force",
+"Non-polar"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-79",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Certain terms like mole fraction, molality is preferred to express the concentration of solution. Which factor helps to identify it?",
+"options": [
+"Mass",
+"Volume",
+"Temperature",
+"Pressure"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-80",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Plants absorb water from the soil through their roots. Where this process is applied?",
+"options": [
+"Adsorption",
+"Elevation of boiling point",
+"Osmosis",
+"Azeotrope"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-81",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In the association of Benzoic acid in Benzene, which value of Van’t Hoff factor given below is appropriate for it?",
+"options": [
+"1.5",
+"1",
+"0.5",
+"0"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-82",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "From the factors given relating to osmotic pressure of a solution, select the false\nstatement :",
+"options": [
+"directly proportional to mass of solute",
+"inversely proportional to volume",
+"directly proportional to concentration of solution",
+"directly proportional to molar mass of solute"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-84",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Value of rate constant in a reaction does not depend on :",
+"options": [
+"Order of reaction",
+"Temperature",
+"Concentration",
+"Rate of reactions"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-86",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "On increasing the temperature by 10 K, the rate of reaction doubles. Justify :",
+"options": [
+"As the velocity increases, number of collisions increased more than the threshold value",
+"Activation energy decreases",
+"Chemical bond between reacting molecules become weak",
+"Fraction of colliding molecules increases"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-88",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Carbolic acid is :",
+"options": [
+"An aqueous solution of phenol",
+"Phenyl benzoate",
+"Aqueous solution of formic acid",
+"Aqueous solution of acetic acid"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-89",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The IUPAC name of Anisole is :",
+"options": [
+"2-phenyl ethanol",
+"Methoxy benzene",
+"Phenyl methanol",
+"Benzyl alcohol"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-91",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Rectified spirit is :",
+"options": [
+"100% ethanol",
+"95% ethanol and 5% water",
+"98% ethanol and 2% water",
+"95% ethanol and 5% methanol"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-93",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Formaldehyde when treated with KOH gives methanol and potassium formate what is the name of this reaction?",
+"options": [
+"Perkins reaction",
+"Cannizaro reaction",
+"Clemmensen reaction",
+"Rosenmund reaction"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-95",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Grignard reagent is treated with formaldehyde followed by hydrolysis to form :",
+"options": [
+"Carboxylic acid",
+"Tertiary alcohol",
+"Secondary alcohol",
+"Primary alcohol"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-97",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements about protein structure is true?",
+"options": [
+"The primary structure of a protein refers to its three-dimensional shape",
+"The Secondary structure of a protein is stabilized by hydrogen bonds between the backbone amide and carbonyl groups",
+"The tertiary structure of a protein involves interactions between different polypeptide chain",
+"The Quarternary structure of a protein is determined solely by the sequence of amino acids in the polypeptide chain"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-98",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements accurately describes enzyme specificity and its relation to the enzyme-substrate complex ?",
+"options": [
+"Enzymes are highly specific due to the geometric complementarity between the enzyme’s active site and the substrate, which ensures that only substrates with matching shapes can blind",
+"Enzymes exhibit specificity through induced fit, where the enzyme undergoes a conformational change upon substrate binding, allowing a broader range of substrates to fit into the active site",
+"Enzyme specificity is primarily determined by the enzyme’s overall change distribution with substrates fitting into the active site based on electrostatic interactions alone",
+"Enzymes are non-specific and can catalyze reactions involving a wide variety of substrates due to their flexible active sites, which do not conform to the lock-and-key model"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-63-2023-99",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements about the DNA double helix structure is not correct?",
+"options": [
+"The two strands of DNA run in opposite directions, meaning one strand is 5’ to 3’ and the other is 3’ to 5’",
+"The backbone of each DNA strand is composed of alternating sugar and phosphate groups, connected by phospho-diester bonds",
+"The nitrogenous bases in DNA pair according to the base-pairing rules, with adenine pairing with thymine and guanine pairing with cytosine",
+"The DNA double helix has a uniform diameter due to the pairing of purines with purines and pyrimidines with pyrimidines"
+],
+"answer": 3,
+"explanation": ""
+}
+]

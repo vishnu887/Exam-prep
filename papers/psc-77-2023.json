@@ -1,0 +1,1037 @@
+[
+{
+"id": "psc-77-2023-1",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The voltage of a circuit is measured by a voltmeter having an input impedance comparable with the output impedance of the circuit thereby causing error in voltage measurement. This error is called",
+"options": [
+"Gross error",
+"Random error",
+"Error caused by loading effect",
+"Error caused by system"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-2",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The quantity whose magnitude has a definite repeating time cycle is",
+"options": [
+"Steady state periodic",
+"Transient",
+"Static",
+"Transient state periodic"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-3",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The _____ is the retardation in the response of a measurement system to changes in the measured quantity.",
+"options": [
+"Speed of response",
+"measuring lag",
+"Fidelity",
+"dynamic error"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-4",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The units whose sizes cannot be chosen independently are called",
+"options": [
+"derived units",
+"Fundamental units",
+"Absolute units",
+"Auxiliary units"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-6",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In mechanics three fundamental units are",
+"options": [
+"length, meter, time",
+"length, mass, time",
+"length, mass, torque",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-8",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Electrostatic type instruments are primarily used as",
+"options": [
+"Ammeter",
+"Wattmeter",
+"Voltmeter",
+"Ohmmeter"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-9",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In _________ instruments a small weight is attached to the moving system to produce a controlling torque.",
+"options": [
+"Gravity controlled",
+"Eddy current controlled",
+"Spring controlled",
+"mass controlled"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-10",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The __________ torque is necessary to avoid oscillations of the moving system about its final deflected position.",
+"options": [
+"Controlling torque",
+"dynamic torque",
+"Reaction torque",
+"damping torque"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-12",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "momentum =",
+"options": [
+"mass × Speed",
+"mass × Velocity",
+"mass × Acceleration",
+"mass × Time"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-13",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The physical quantity under measurement is called",
+"options": [
+"data transmission element",
+"Variable conversion element",
+"measurand",
+"data presentation element"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-15",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "dead band is usually expressed in percentage of",
+"options": [
+"Repeatability",
+"deviation",
+"linearity",
+"Span"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-16",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An undesired change in the output input relationship over a period of time is",
+"options": [
+"drift",
+"deviation",
+"Hysteresis",
+"Correction"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-17",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is not a method for measuring low value resistance ?",
+"options": [
+"Ammeter – voltmeter method",
+"Kelvin double bridge method",
+"Potentiometer method",
+"Direct deflection method"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-18",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Screen of the CRT is coated with",
+"options": [
+"Phosphor material",
+"Crystalline material",
+"Thermionic material",
+"Sulphur material"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-19",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The least interval between two adjacent discrete details which can be distinguished one from the other is called",
+"options": [
+"Precision",
+"Sensitivity",
+"Resolution",
+"Fidelity"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-20",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An ammeter reads 15.34 Amps. The absolute error in the measurement is – 0.11 Amps. determine the true value of current.",
+"options": [
+"15.23 Amps",
+"15.45 Amps",
+"13.94 Amps",
+"15.32 Amps"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-22",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Induction wattmeter is used to measure",
+"options": [
+"AC power",
+"dC power",
+"Both AC and dC power",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-24",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a CRO, which circuit is provided for synchronising two type of deflections so that horizontal deflection starts at the same point of the input vertical signal each time it sweeps.",
+"options": [
+"Focusing circuit",
+"Control circuit",
+"delay circuit",
+"Trigger circuit"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-25",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For making P type semiconductor, which material should not be added in extrinsic semiconductor material ?",
+"options": [
+"Galium",
+"Boron",
+"Arsenic",
+"Indium"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-28",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Electrical property of an electrical circuit or device to oppose any change in magnitude of current flow in a circuit is called",
+"options": [
+"Resistance",
+"Inductance",
+"Capacitance",
+"Impedance"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-35",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "When forward bias is applied to a PN junction diode, its",
+"options": [
+"Potential barrier is reduced",
+"Potential barrier is increased",
+"No change in potential barrier",
+"Junction offers very high resistance"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-36",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The charge on N type semiconductor is",
+"options": [
+"Positive",
+"Negative",
+"Positive or negative",
+"Electrically neutral"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If one diode in the centre-tapped full wave rectifier opens, then rectifier output will be",
+"options": [
+"No output",
+"No change in output",
+"Resembles output from a half wave rectifier",
+"Resembles output from a bridge full wave rectifier"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-39",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In common base amplifier which of the following is wrong ?",
+"options": [
+"Input impedance low",
+"Voltage gain about 150",
+"Used for audio frequency application",
+"Current gain is less than one"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-41",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Removal of emitter bypass capacitor from the common emitter amplifier results",
+"options": [
+"Reduced voltage gain",
+"Increased voltage gain",
+"No change in voltage gain",
+"Infinity voltage gain"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-43",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How many active devices are there in a single stage transistor amplifier ?",
+"options": [
+"1",
+"2",
+"4",
+"7"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The term not related to FET is",
+"options": [
+"Amplification factor",
+"AC drain resistance",
+"Intrinsic stand-off ratio",
+"Transconductance"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "UJT cannot be used",
+"options": [
+"As an oscillator",
+"In trigger circuits",
+"As an amplifier",
+"In pulse and voltage sensing circuits"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-46",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In the following components which can be used as controlled bidirectional switch ?",
+"options": [
+"Silicon controlled rectifier",
+"Diac",
+"dPdT",
+"Triac"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "2’s complement of the binary number 00010110",
+"options": [
+"11101001",
+"11101010",
+"00010111",
+"00010110"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-48",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In the following logic gates, which cannot be used as an inverter ?",
+"options": [
+"NOT GATE",
+"ANd GATE",
+"NANd GATE",
+"NOR GATE"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-50",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For a full adder, determine the output for the input A = 1, B = 0, and carry in = 1",
+"options": [
+"Sum = 0 with carry of 0",
+"Sum = 0 with carry of 1",
+"Sum = 1 with carry of 0",
+"Sum = 1 with carry of 1"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-51",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "On chip program memory of 8051 microcontroller is",
+"options": [
+"128 bytes",
+"4 KB",
+"32 KB",
+"64 KB"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-52",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Name the register which points to the address of the next instruction to be executed.",
+"options": [
+"Program counter",
+"Accumulator",
+"B register",
+"data pointer"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-53",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "From the following, which section comes first in SMPS with ac input ?",
+"options": [
+"Transformer",
+"Rectifier",
+"Inverter Chopper",
+"Chopper Controller"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-55",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Inverter performs opposite function of",
+"options": [
+"Rectifier",
+"Filter",
+"Regulator",
+"Amplifier"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-56",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "One of the following UPS has no transition time delay. It is",
+"options": [
+"OFF line UPS",
+"line interactive UPS",
+"Online UPS",
+"Standby UPS"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-58",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is a type of volatile memory ?",
+"options": [
+"ROm",
+"EEPROm",
+"Flash memory",
+"RAm"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-59",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is not a component of a computer network ?",
+"options": [
+"Router",
+"Hub",
+"Keyboard",
+"Switch"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-60",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following technology was used by intel to design its first 8-bit microprocessor ?",
+"options": [
+"NmOS",
+"HmOS",
+"PmOS",
+"TTl"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-61",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is a network topology ?",
+"options": [
+"HTTP",
+"TCP/IP",
+"Bus",
+"USB"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-62",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is NOT a memory type ?",
+"options": [
+"USB",
+"RAm",
+"ROm",
+"Cache"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-63",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is NOT an operating system ?",
+"options": [
+"Windows",
+"macOS",
+"Android",
+"Excel"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-64",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is the most commonly used architecture for personal computers ?",
+"options": [
+"RISC",
+"CISC",
+"ARm",
+"mIPS"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "EEPROm is basically a __________ memory.",
+"options": [
+"Volatile",
+"Random",
+"Non-volatile",
+"Sequential"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-66",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The Unix shell is both ____________ and ___________ language.",
+"options": [
+"Interpreter, scripting",
+"High level, low level",
+"Interactive, responsive",
+"Interpreter, executing"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which is the largest network in the world ?",
+"options": [
+"Peer-to-peer",
+"Intranet",
+"Extranet",
+"Internet"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-69",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Rotational displacement can be measured using",
+"options": [
+"Strain gauge",
+"lVdT",
+"Anemometer",
+"Shaft encoder"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-72",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In Coriolis densitometer, for measuring densities of fluid in the pipe __________ parameter is measured.",
+"options": [
+"mass",
+"Flow rate",
+"Volume",
+"Frequency of vibration"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-73",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In an industrial pressure thermometer the sensing element is usually made of",
+"options": [
+"Steel",
+"Brass",
+"Platinum",
+"Nickel"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The induced voltage generated in a electromagnetic flow meter is proportional to",
+"options": [
+"Flow rate",
+"Square root of flow rate",
+"Square of flow rate",
+"Logarithm of flow rate"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-76",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "load cell converts",
+"options": [
+"Force to strain",
+"Force to displacement",
+"Force to voltage",
+"Force to strain and force to displacement"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-78",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Stroboscope measures",
+"options": [
+"Frequency of light",
+"Frequency of vibrating object",
+"depression of freezing point",
+"liquid level"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-79",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a resistance potentiometer high value of resistance of POT leads to",
+"options": [
+"High value of sensitivity",
+"low value of sensitivity",
+"low value of non-linearity",
+"low error"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-82",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "This acts as a quenching gas in Geiger muller Counter",
+"options": [
+"Alcohol",
+"Argon gas",
+"Krypton",
+"Hydrogen"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-83",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "This law makes it possible to use extension wires of a metal different from the metals used for thermocouple",
+"options": [
+"law of intermediate temperature",
+"law of intermediate metals",
+"law of homogeneous metals",
+"law of proportionality"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-85",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If the reading of pH meter changes from 7 to 9, the hydrogen ion concentration of the solution is",
+"options": [
+"Will get halved",
+"Will get doubled",
+"Increases 100 times",
+"decreases 100 times"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-86",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Bolometer measures",
+"options": [
+"Air pressure",
+"Intensity of electromagnetic radiation",
+"Fluid velocity",
+"Specific gravity of liquids"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-88",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Telemetry system which normally uses self balancing potentiometer at the receiving end",
+"options": [
+"Voltage telemetry system",
+"Current telemetry system",
+"Frequency telemetry system",
+"Impulse telemetry system"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-90",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Recorder which records the relationship between two variables",
+"options": [
+"Graphic recorder",
+"Strip chart recorder",
+"multipoint recorder",
+"X-y recorder"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-91",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The signal selected by a multiplexer is converted into a constant voltage by",
+"options": [
+"Voltage doubler",
+"Filter",
+"Sample and hold circuit",
+"Voltage regulator"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-92",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A non-dispersive shifted fibre is",
+"options": [
+"Standard single mode fibre",
+"Standard multi mode fibre",
+"Coaxial cables",
+"Non zero dispersive shifted fibres"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-93",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Process of changing resting potential to action potential is known as",
+"options": [
+"Polarization",
+"Repolarization",
+"depolarization",
+"Unpolarising"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-94",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Sensitivity of an ECG is typically of",
+"options": [
+"1 cm/V",
+"0.1 cm/V",
+"10 mm/mV",
+"100 mm/mV"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-95",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Input to the controller is",
+"options": [
+"Reference signal",
+"measured value of the signal",
+"Error",
+"Servo signal"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-96",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The capacitance in force-current analogy is analogous to",
+"options": [
+"momentum",
+"displacement",
+"Velocity",
+"mass"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-97",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "It refers to the time for the process control loop to make necessary adjustments to the final control element",
+"options": [
+"dead zone",
+"dead time",
+"Process lag",
+"Control lag"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-98",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "_____________ lets the computer adjust process-loop setpoints for optimum process performance using standard analog control loops for control.",
+"options": [
+"Supervisory control",
+"Computer based control",
+"Smart transmitters",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-77-2023-99",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The master terminal unit in the SCAdA system can be a",
+"options": [
+"Web server",
+"Real time decision maker",
+"Analyzes data, data logging",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+}
+]

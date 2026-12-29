@@ -1,0 +1,1127 @@
+[
+{
+"id": "psc-129-2024-10",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which one of the following lamps has the lowest resistance?\n(i) 220 V 40 W\n(ii) 220 V 60 W\n(iii) 220 V 100 W\n(iv) 220 V 200 W",
+"options": [
+"220 V 40 W",
+"220 V 100 W",
+"220 V 60 W",
+"220 V 200 W"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-11",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Work done in moving a unit positive charge from infinity to a point is called :",
+"options": [
+"Potential difference",
+"Potential",
+"Potential gradient",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-12",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The term analogous to electric current in magnetic circuit is :",
+"options": [
+"MMF",
+"Reluctance",
+"Flux",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-13",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Direction of induced current in a coil rotating in a magnetic field can be determined by :",
+"options": [
+"Right hand thumb rule",
+"Flemings left hand rule",
+"Flemings right hand rule",
+"All of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-14",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "If three different capacitors are connected in series to a dc supply, the greater voltage will appear across the capacitor having –––––––––– capacitance.",
+"options": [
+"Largest",
+"Smallest",
+"Cannot be predicted",
+"Equal voltage will appear"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-15",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Three equal capacitors are provided. In which of the following combinations least equivalent capacitance value will be obtained?",
+"options": [
+"When all in series",
+"When all in parallel",
+"Two in series and the third one in parallel with the combination",
+"Two in parallel and third one in series with the combination"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-16",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "As per Flemings left hand rule fore finger indicates the direction of :",
+"options": [
+"Current",
+"Motion",
+"Induced emf",
+"Magnetic field"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-18",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which one of the following components will oppose changes in current through the circuit?",
+"options": [
+"Resistance",
+"Inductance",
+"Capacitance",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-19",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Three capacitors having capacitances 2F, 3F, 4F respectively are connected in series and in parallel. Calculate the equivalent capacitance for each combinations :",
+"options": [
+"9F in series and 10.083F in parallel",
+"9F in series and 0.923F in parallel",
+"0.923F in series and 9F in parallel",
+"10.083F in series and 9F in parallel"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-20",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "It is found that when the current through an inductive coil decreases from 8A to zero in 0.4 seconds, a 40 V emf is induced in it. The inductance of the choke coil is –––––––––– Henry.",
+"options": [
+"5",
+"10",
+"64",
+"2"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-24",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In an AC series circuit, higher Q factor indicate :",
+"options": [
+"Greater its band width",
+"Sharper its resonance",
+"Broader its response curve",
+"Narrower its pass band"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-25",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The symbol ‘j’ represents counterclockwise rotation vector through :",
+"options": [
+"180 degrees",
+"90 degrees",
+"360 degrees",
+"270 degrees"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-26",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The phase sequence of a three phase is reversed to the three phase load, then :",
+"options": [
+"Phase power is changed",
+"Phase current are changed",
+"Phase currents changed in angle but not in magnitude",
+"Total power consumed is changed"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-27",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The main problem occur in a low power factor circuit is :",
+"options": [
+"More power is consumed by the load",
+"Current required for a given load power higher",
+"Active power developed by a generator exceeds its rated output capacity",
+"Heat generated is more than the desired amount"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-28",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "For the same rating, the size of a three phase motor will be :",
+"options": [
+"Less in size",
+"More in size",
+"Same in size",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-29",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Three resisters are connected in delta and three phase supply given to that circuit then one resistor is open, power will be :",
+"options": [
+"Zero",
+"Reduced by 1/3",
+"Reduced to 1/3",
+"Unaltered"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-31",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The meter that is suitable only for direct current measurement is :",
+"options": [
+"Moving iron type",
+"Hot wire type",
+"Permanent magnet type",
+"Electro dynamic type"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-32",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The damping torque acts on the moving system of an indicating instrument only when it is :",
+"options": [
+"Stationary",
+"Near its full scale deflection",
+"Just starting to move",
+"Moving"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-33",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The full scale deflection current of a moving coil instrument is about :",
+"options": [
+"50 mA",
+"1 A",
+"2 A",
+"3 A"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-34",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Maxwell – Wein Bridge is used for measuring :",
+"options": [
+"Capacitance",
+"Dielectric loss",
+"Inductance",
+"Phase angle"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-35",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The main purpose of an instrument transformer use in ac measurement is :",
+"options": [
+"Provide high transformation ratio",
+"Eliminate instrument corrections",
+"Extend the range of an instrument",
+"Reduce the possibility of shock"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-36",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A 10 MHZ CRO has :",
+"options": [
+"5 MHZ sweep",
+"10 MHZ vertical oscillator",
+"10 MHZ supply frequency",
+"10 MHZ horizontal oscillator"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-37",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The two pressure coils of a single phase power factor meter have :",
+"options": [
+"The same dimensions and the same number of turns",
+"The same dimensions but different number of turns",
+"The same number of turns but different dimensions",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-38",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "An insulation megger is usually :",
+"options": [
+"Moving iron type instrument",
+"Electrostatic type instrument",
+"Hot wire type instrument",
+"Moving coil type instrument"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-39",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which instrument is most suitable for the measurement of 10 mV at 50 MHz?",
+"options": [
+"Moving iron voltmeter",
+"VTVM",
+"CRO",
+"Moving coil voltmeter"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-40",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Output of a digital multimeter is :",
+"options": [
+"Mechanical quantity",
+"Optical quantity",
+"Analog quantity",
+"Electrical quantity"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-41",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which is the best fire extinguisher used for subsiding the fire on electrical equipment?",
+"options": [
+"Liquid carbon dioxide",
+"Cold water",
+"Dry sand",
+"Heavy blanket"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-42",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is not a first aid treatment for an electric shock?",
+"options": [
+"Remove the victim from the electrical shock",
+"Begin CPR (Cardiopulmonary Resuscitation) if necessary",
+"Send the victim for the doctor",
+"Give water to the victim to drink"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-43",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The rated voltage of a standard lead-acid cell :",
+"options": [
+"1.2 volts",
+"1.5 volts",
+"2 volts",
+"6 volts"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-45",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The most common type of rechargeable battery used in electric vehicles :",
+"options": [
+"lead-acid battery",
+"nickel-cadmium battery",
+"lithium-ion battery",
+"All of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-46",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following material is used for making solar cell?",
+"options": [
+"Carbon",
+"Magnesium",
+"Sodium",
+"Silicon"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-47",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Solar cell converts light energy in to :",
+"options": [
+"thermal energy",
+"electrical energy",
+"chemical energy",
+"sound energy"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-48",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following device is having least tripping current?",
+"options": [
+"MCCB",
+"ELCB",
+"MCB",
+"Relay"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-49",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A typical output of a single junction silicon solar cell is ——————— volt.",
+"options": [
+"0.6",
+"1.2",
+"1.5",
+"2"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-50",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A safety device is used in an electric circuit for protecting the :",
+"options": [
+"Operator",
+"Equipment",
+"Electric circuit",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-51",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The purpose of an electric circuit breaker is :",
+"options": [
+"to protect an individual electrical circuit from excessive voltage flow",
+"to protect an individual electrical circuit from excessive current flow",
+"to serve as an ON-OFF switch",
+"to serve as an energy saving device"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-53",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The reciprocal of resistivity is known as :",
+"options": [
+"reluctance",
+"resistance",
+"conductivity",
+"inductance"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-54",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following can use as a star-delta starter?",
+"options": [
+"SPST",
+"SPDT",
+"TPST",
+"TPDT"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-55",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Candela is the unit of :",
+"options": [
+"flux density",
+"flux intensity",
+"luminous intensity",
+"luminous flux"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-56",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "——————— is used as filament in the incandescent lamps.",
+"options": [
+"Tungsten",
+"Copper",
+"Thorium",
+"Titanium"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-57",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The rewireable fuses are standardized for rated current up to ——————— Ampere.",
+"options": [
+"100",
+"200",
+"300",
+"500"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-58",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The ratio of illumination under normal working condition to the illumination when everything is clean is known as",
+"options": [
+"Depreciation factor",
+"Utilisation factor",
+"Absorption factor",
+"Reduction factor"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-59",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which type of earthing is preferred at places where soil is rocky with a earth bed over it?",
+"options": [
+"Pipe earthing",
+"Plate earthing",
+"Strip earthing",
+"Rod earthing"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-60",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The initial colour of a sodium vapour lamp when it is switched on :",
+"options": [
+"Pink",
+"Blue",
+"Yellow",
+"White"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-61",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The greatest eddy current loss occurs in ——————— of d.c machine.",
+"options": [
+"field poles",
+"yoke",
+"commutating",
+"armature poles"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-62",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In which of the following method the supply voltage to the separately excited d.c motor is revered?",
+"options": [
+"Forward motoring",
+"Forward regenerative braking",
+"Forward dynamic braking",
+"Forward plugging"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-63",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The rheostatic speed control method of d.c machine is very :",
+"options": [
+"economical",
+"efficient",
+"unsuitable for rapidly changing loads",
+"suitable for getting speeds above the normal"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-64",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The armature of a d.c machine having 10 poles is rotating at a speed of 10 revolutions per second. The number of hysteresis loops formed per second is :",
+"options": [
+"100",
+"10",
+"150",
+"50"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-65",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following DC motors can run on zero speed regulation even at loaded condition?",
+"options": [
+"Shunt motor",
+"Differential compound motor",
+"Series motor",
+"Cumulative compound motor"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-66",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The type of d.c generator for arc welding is :",
+"options": [
+"Series",
+"Shunt",
+"Cumulatively compound",
+"Differentially compound"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-67",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The line representing the critical resistance of a d.c generator ——————— its O.C.C.",
+"options": [
+"intersects",
+"runs parallel to",
+"just touches",
+"none of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-69",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Swinburne’s test cannot be performed on which of the following motors?",
+"options": [
+"Shunt DC motor",
+"Series DC motor",
+"Separately excited DC motor",
+"Conducted for all types of DC motors"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-70",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The torque-speed characteristics of a d.c shunt motor is :",
+"options": [
+"a rectangular hyperbola",
+"a drooping straight line",
+"a parabola",
+"none of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-71",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The starting torque of 3 phase induction motor is ——————— supply voltage.",
+"options": [
+"independent of",
+"directly proportional to",
+"directly proportional to square of",
+"none of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-74",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "When an induction motor is running at full load rotor reactance is –––––––––– rotor resistance.",
+"options": [
+"Comparable to",
+"Very large compared to",
+"Large compared to",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-75",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which type of alternator used is used in hydroelectric power station?",
+"options": [
+"Non salient pole",
+"Turbo generator",
+"Steam turbine",
+"Salient pole"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-76",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "All day efficiency is meant to judge the performance of a transformer :",
+"options": [
+"Distribution",
+"Auto",
+"Power",
+"Two winding"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-77",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A 10kVA, 230/1000 V single phase transformer the no load current will be about :",
+"options": [
+"0.5 A",
+"3 A",
+"8 A",
+"10 A"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-78",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A transformer transforms :",
+"options": [
+"Voltage",
+"Current",
+"Power",
+"Frequency"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-79",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "At leading power factor, the armature flux in an alternator :",
+"options": [
+"Distorts the rotor flux",
+"Aids the rotor flux",
+"Opposes the rotor flux",
+"Does not affects the rotor flux"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-80",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A transformer has full load copper loss of 400 W. The copper loss of at half full load will be :",
+"options": [
+"100 W",
+"200 W",
+"400 W",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-81",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following flip flop is not free from race around condition?",
+"options": [
+"D flip flop",
+"SR flip flop",
+"T flip flop",
+"Master slave JK flip flop"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-83",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The group of bits 10010 is serially shifted (LSB first) into a 5 bit parallel output right shift register with an initial state 10100. After 3 clock pulses, the register contains :",
+"options": [
+"11010",
+"01010",
+"10101",
+"01110"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-84",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "An 8 bit DAC produces an output of 0.05V for a digital input of 00000001. The full scale output voltage is nearly :",
+"options": [
+"22.8",
+"12.8",
+"27.8",
+"15.8"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-86",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The counter having most speed is :",
+"options": [
+"Synchronous counter",
+"Ripple counter",
+"Ring counter",
+"Johnson counter"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-87",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A 4 bit parallel adder circuit is to be implemented. For this the number of half adders and OR gates required if there is no initial carry is :",
+"options": [
+"8 half adders and 4 OR gates",
+"7 half adders and 3 OR gates",
+"8 half adders and 3 OR gates",
+"7 half adders and 4 OR gates"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-88",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The number of comparators in a 4 bit flash ADC is :",
+"options": [
+"5",
+"4",
+"16",
+"15"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-90",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The main purpose of flux in soldering is to :",
+"options": [
+"Reduce melting point",
+"Ensure proper texture",
+"Keep the metal surface clean and oxide free",
+"Reduce temperature"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-91",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "On comparing Centre tap and Full wave bridge rectifiers, the dominant advantage of bridge rectifiers is :",
+"options": [
+"Lower ripple factor",
+"Higher efficiency",
+"High current carrying capacity",
+"Lower peak inverse requirement for the diode"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-92",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A JFET, when properly biased act as, :",
+"options": [
+"Current controlled voltage source",
+"Current controlled current source",
+"Voltage controlled voltage source",
+"Voltage controlled current source"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-94",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A DIAC is equivalent to :",
+"options": [
+"A pair of four layer SCR’s",
+"Triac with two gates",
+"Diode with two resistors",
+"A pair of SCR’s"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-96",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The structure of IGBT is :",
+"options": [
+"pnpn structure connected by a MOS gate",
+"npnp structure connected by a MOS gate",
+"pnp structure connected by a MOS gate",
+"nnpp structure connected by a MOS gate"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-97",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Snubber circuit is used to :",
+"options": [
+"Limit the rate of conduction period of SCR",
+"Limit the rate of rise of voltage across SCR",
+"Limit the rate of rise of current across SCR",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-98",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The intrinsic stand-off ratio of a UJT can be :",
+"options": [
+"1.1",
+"1.5",
+"0.7",
+"1"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2024-99",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Larger the value of filter capacitor :",
+"options": [
+"Larger will be the peak to peak value of ripple voltage",
+"Larger will be the value of peak current in the rectifying diode",
+"Smaller the dc voltage across the load",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+}
+]

@@ -1,0 +1,1112 @@
+[
+{
+"id": "psc-634-2023-2",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Find out the measure of central tendency which requires data arrangement in descending or ascending order for its calculation.",
+"options": [
+"Arithmetic mean",
+"mode",
+"median",
+"All of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-3",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements are correct about numerical taxonomy ?\ni. It is a field primarily connected with procedural or operational problems.\nii. It includes the drawing of phylogenetic inferences from the data by statistical or other mathematical methods.\niii. It is not based on phenetic evidences but is based on phylogenetic probabilities.\niv. It is the numerical evaluation of the similarity between groups of organisms and the ordering of these groups into higher-ranking taxa on the basis of those similarities.",
+"options": [
+"Only i and iv",
+"Only i and iii",
+"Only i, ii and iv",
+"Only i, ii and iii"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-4",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Out of the total 64 codons, 61 codons code for 20 amino acids, this suggests",
+"options": [
+"Overlapping of codons",
+"Ambiguous nature of codons",
+"degeneracy of codons",
+"Collinearity of genetic code"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-5",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Given below are statements pertaining to ANOVA technique. Identify the incorrect\nstatement.",
+"options": [
+"The essence of ANOVA is that the total amount of variation in a set of data is broken down into two types, that amount which can be attributed to chance and that amount which can be attributed to specific causes.",
+"In ANOVA model, the different components of variance should follow multiplicative law.",
+"The purpose of ANOVA technique is to test the homogeneity of several population means.",
+"ANOVA test helps to determine the significance or randomness of the results of an experiment."
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-7",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The following statements are made on transposons.\ni. The two most common families of moderately repeated sequences in human dNA – the Alu and l1 families are dNA transposons.\nii. dNA transposons are segments of dNA that move from one place to another via a cut and paste mechanism.\niii. Approximately 40 percent of the human genome consists of dNA transposons and more than 3% consists of retrotransposons.\niv. Retrotransposons operate by means of a copy-and-paste mechansim that involves an RNA intermediate.\nWhich one of the following combinations of above statements is correct ?",
+"options": [
+"Only i and iv",
+"Only ii and iv",
+"Only i and iii",
+"Only ii and iii"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-10",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements is/are not correct about the term species ?\ni. It may be regarded as morphologically definable units, made up of groups of individuals which are not usually interbreeding and containing one or more gene pools.\nii. The biological species concept was advanced by Ernst mayr.\niii. It is a community of cross-fertilizing individuals linked together by bonds of mating and isolated reproductively from other species by barriers to mating.\niv. members of the same species are reproductively compatible, but are reproductively isolated from other species.",
+"options": [
+"Only i",
+"Only ii",
+"Only iii and iv",
+"Only i and ii"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-11",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Enlisted below are different types of sampling methods (Column – A) and explanation (Column – B), but not in the same order.\nColumn – A | Column – B\n1. Stratified sampling | p. Researchers select members of the population at a regular interval\n2. Probability sampling | q. Items for the sample are selected deliberately by the researcher\n3. Systematic sampling | r. The population is divided into several sub-populations that are individually more homogenous than the total population and then select item from each group to constitute a sample\n4. Non-probability sampling | s. Every item of the universe has an equal chance of inclusion in the sample\nChoose the correct combination.",
+"options": [
+"1 – s, 2 – r, 3 – p, 4 – q",
+"1 – q, 2 – p, 3 – s, 4 – r",
+"1 – r, 2 – p, 3 – s, 4 – q",
+"1 – r, 2 – s, 3 – p, 4 – q"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-16",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Given below are set of statistical methods (Column – A) and their applications in biological research (Column – B), but not in the same order.\nColumn – A | Column – B\n1. Regression analysis | p. Calculate the deviation between observed and expected values.\n2. Spearman’s coefficient of correlation q. Measure the spread of a distribution\n3. Variance | r. Prediction of value of a dependent variable based on known value of an associated variable\n4. Chi-square analysis | s. measure the degree of association between two variables\nChoose the correct combination.",
+"options": [
+"1 – r, 2 – s, 3 – q, 4 – p",
+"1 – s, 2 – p, 3 – r, 4 – q",
+"1 – q, 2 – r, 3 – s, 4 – p",
+"1 – p, 2 – q, 3 – s, 4 – r"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-21",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which one of the following microscopy works on the principle of interferometry to gain information about the optical path length of the sample, to see otherwise invisible features ?",
+"options": [
+"Nomarski microscopy",
+"Fluorescence microscopy",
+"Scanning electron microscopy",
+"Scanning tunneling microscopy"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-24",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Concentration of which of the following hormones increase in plants during senescence ?",
+"options": [
+"Auxin and gibberellin",
+"Cytokinins",
+"Ethylene and ABA",
+"Cytokinin and auxin"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-30",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Fluorescence In Situ Hybridization (FISH) techniques are used for the detection of",
+"options": [
+"mRNA",
+"Glycoprotein",
+"Specific DNA",
+"Protein sequences"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-31",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which among the following is not a primary nucleotide database ?",
+"options": [
+"NCBI",
+"EmBl",
+"ddBJ",
+"PIR"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-32",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Artificial competence in cells using calcium chloride method was discovered by",
+"options": [
+"mandel and Higa",
+"John Sanford",
+"douglas Bangham",
+"Newmann and Potter"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-33",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "dOT blot is a technique used to detect",
+"options": [
+"dNA",
+"RNA",
+"Proteins",
+"Recombinants"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-34",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The transfer of gene to target plant cell using a very thin needle is called",
+"options": [
+"liposome transfer",
+"microinjection",
+"Electroporation",
+"Gene gun"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-35",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which Committee has been constituted by the Government of India to keep a check on genetically modified research product ?",
+"options": [
+"ICmR",
+"GEAC",
+"NCCS",
+"IARI"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-36",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Homozygosity and heterozygosity of an individual can be determined by",
+"options": [
+"Test cross",
+"Back cross",
+"Self-fertilization",
+"Alleles"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-37",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which among the following is not an autosomal recessive genetic disorder ?",
+"options": [
+"Cystic fibrosis",
+"Haemophilia",
+"Sickle cell anemia",
+"Albinism"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-38",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which amino acid has the triplet codon GUU ?",
+"options": [
+"Gly",
+"Val",
+"Ala",
+"Asp"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-39",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following phase is involved in the conversion of chromatin to chromosome ?",
+"options": [
+"G1-phase",
+"S-phase",
+"m-phase",
+"G2-phase"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-40",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The phage transduces those bacterial genes only which are adjoining to the prophage is observed in",
+"options": [
+"lambda Phage",
+"P1 Phage",
+"Phage P22",
+"All of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-41",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is a dietary compound having epigenetic effect ?",
+"options": [
+"Curcumin",
+"Genistein",
+"Isothiocyanates",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-42",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Who coined the term “Chromosome” ?",
+"options": [
+"Sutton",
+"Hoffmeister",
+"Waldeyer",
+"Boveri"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-43",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which one among the following factors does not affect the Hardy Weinberg principle ?",
+"options": [
+"mutation",
+"Genetic drift",
+"Gene migration",
+"Nutrition"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-44",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following medium is composed of chemically defined compounds ?",
+"options": [
+"Selective media",
+"Synthetic media",
+"living media",
+"Natural media"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-45",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following component is an unorganised extracellular layer that surrounds the bacterial cell wall ?",
+"options": [
+"Slime layer",
+"Capsule",
+"Peptidoglycans",
+"lPS layer"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-46",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The primary agenda of the Kyoto Protocol is",
+"options": [
+"Control of Greenhouse Gases",
+"Save Energy",
+"Soil Conservation",
+"Save Water"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-47",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which method of sterilization is called fractional sterilization ?",
+"options": [
+"Autoclaving",
+"Boiling",
+"Tyndallization",
+"Pasteurization"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-48",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which among the following group of viruses causes SARS disease ?",
+"options": [
+"Corona viruses",
+"Rhino viruses",
+"Influenza viruses",
+"RSV"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-49",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which is an example of secondary air pollutant ?",
+"options": [
+"Carbon monoxide",
+"Acid rain",
+"Sulfur oxides",
+"lead"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-50",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Vineyard sprayer’s lung disease is due to chronic poisoning of",
+"options": [
+"Arsenic",
+"lead",
+"Copper",
+"mercury"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-51",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Examples of Echinoderm are",
+"options": [
+"Sea urchins",
+"Sand dollars",
+"Sea biscuits",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-52",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The maximum volume of air contained in the lung by a full forced inhalation is called",
+"options": [
+"Ventilation rate",
+"Tidal volume",
+"Vital capacity",
+"Total lung capacity"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-53",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Only right aortic arches are present in",
+"options": [
+"Birds",
+"mammals",
+"Reptiles",
+"Fishes"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-56",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Chromophil cells in annelids are concerned with the secretion of",
+"options": [
+"Amylase",
+"Protease",
+"lipase",
+"Cocoon"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-57",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Antioxidants fight against",
+"options": [
+"Viruses",
+"Fungus",
+"Free radicals",
+"Bacteria"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-58",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is the uncharged derivative of an acidic amino acid ?",
+"options": [
+"Cystine",
+"Tyrosine",
+"Serine",
+"Glutamine"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-60",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The systems that work together to regulate water balance of the body are",
+"options": [
+"digestive and cardiovascular",
+"Urinary and respiratory",
+"Cardiovascular and respiratory",
+"Urinary and cardiovascular"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-61",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following parts of the brain regulates the respiratory process ?",
+"options": [
+"The vagus nerve",
+"Cerebral peduncle",
+"medulla oblongata",
+"Cerebellum"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-62",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Isotopes of an element have a different number of",
+"options": [
+"Proton",
+"Neutron",
+"Electron",
+"Atom"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-63",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "digestion of proteins occurs in",
+"options": [
+"Ileum",
+"liver",
+"Pancreas",
+"Rectum"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-64",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The strongest bond is",
+"options": [
+"Electrostatic",
+"Covalent bond",
+"Hydrogen bonding",
+"Van der waals"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-65",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Name the first cell which is recruited at the place of infection.",
+"options": [
+"Nk cells",
+"Basophils",
+"Neutrophils",
+"macrophages"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-68",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "If there is any damage in the hypothalamus of brain, it may affect",
+"options": [
+"Regulation of body temperature",
+"decision making",
+"Co-ordination during locomotion",
+"Short-term memory"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-69",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Primary immune reaction is given by",
+"options": [
+"IgE",
+"Igm",
+"IgA",
+"IgG"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-70",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "‘‘Blood bank’’ of the body is",
+"options": [
+"lungs",
+"Heart",
+"Spleen",
+"liver"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-71",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The endocrine gland setting the biological clock of the body is",
+"options": [
+"Thyroid gland",
+"Pituitary gland",
+"Thymus gland",
+"Pineal gland"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-72",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "These substances will not stimulate an immune response unless they are bound to a larger molecule",
+"options": [
+"Antibody",
+"miligen",
+"Hapten",
+"Virus"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-73",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is not a plasma protein ?",
+"options": [
+"Fibrinogen",
+"Albumin",
+"Globulin",
+"Fibronectin"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-74",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "lining of the trachea is made up of",
+"options": [
+"Stratified epithelium",
+"Simple squamous epithelium",
+"Simple cuboidal epithelium",
+"Pseudostratified epithelium"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-75",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "How many types of antibodies are there ?",
+"options": [
+"Five",
+"Three",
+"Two",
+"Four"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-76",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Comprehension of spoken and written words takes place in which area of brain ?",
+"options": [
+"Broca’s area",
+"Wernicke’s area",
+"Association area",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-78",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "How many lobes are present in human left lung ?",
+"options": [
+"4",
+"2",
+"3",
+"1"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-79",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following compounds is not found in tears ?",
+"options": [
+"lysozyme",
+"lactoferin",
+"IgA",
+"IgE"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-80",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "B cells that produce and release large amounts of antibodies are called",
+"options": [
+"Neutrophils",
+"Killer cells",
+"Plasma cells",
+"Basophils"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-81",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "___________ is used to silence the expression of specific genes.",
+"options": [
+"Gene silencer",
+"dot blot technique",
+"RNA interference",
+"Protein interference"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-82",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "First gene responsible for human genetic disease was isolated by positional cloning was the gene of",
+"options": [
+"Sickle cell disease",
+"Cystic fibrosis",
+"marfan syndrome",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-83",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "___________ produced by genetic engineering is used to dissolve blood clot.",
+"options": [
+"Interferons",
+"Thymosin",
+"Beta Endorphin",
+"Urokinase"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-84",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Golden rice is a transgenic crop of the future with the following improved trait",
+"options": [
+"Insect resistance",
+"High lysine content",
+"High Vitamin A content",
+"Herbicide resistance"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-85",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "___________ is specially bred fish that could detect pollution by selectively fluorescing in the presence of environmental pollutants.",
+"options": [
+"Glo Fish",
+"F-Fish",
+"Flurofish",
+"Gemfish"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-86",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A monoclonal antibody that has catalytic activity",
+"options": [
+"Abzyme",
+"Antienzymes",
+"Allosteric enzymes",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-87",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "__________ are the substances added to vaccine preparation that help aid in the delivery of vaccine.",
+"options": [
+"Alums",
+"ligases",
+"Adjuvants",
+"Synzymes"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-88",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "mouse in which normal gene has been disabled is called",
+"options": [
+"Knock out mouse",
+"Knock in mouse",
+"Nude mouse",
+"SCId mouse"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-89",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In insects moulting hormone ecdysone are produced by",
+"options": [
+"Prothoracic gland",
+"Antennules",
+"mandibles",
+"Green glands"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-90",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Blastulae produced by spiral cleavage is called",
+"options": [
+"Coeloblastula",
+"discoblastula",
+"Stereoblastula",
+"Periblastula"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-91",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Tissue that produce signal that changes the cellular behaviour of other tissue",
+"options": [
+"Transducer",
+"Inducer",
+"Responder",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-92",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Coding regions of eukaryotes is called",
+"options": [
+"Introns",
+"Exons",
+"muton",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-93",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Exogenous agents that causes birth defects called",
+"options": [
+"Teratogens",
+"Royalactin",
+"Polyphenism",
+"Polymorphism"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-94",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Expanded form of BmP is",
+"options": [
+"Bone morphogenetic Proteins",
+"Bone marrow morphogenetic Proteins",
+"Bis Phenol Proteins",
+"Bipolar Interferons"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-95",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Capacity of undifferentiated cells to develop into any type of cell in the body of an organism is called",
+"options": [
+"Pleuripotent cells",
+"Totipotent cells",
+"Unipotent cells",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-96",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The entrance of more than one sperm during fertilization resulting the aneuploidy is called",
+"options": [
+"monospermy",
+"Polyspermy",
+"Induction",
+"Transduction"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-97",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The person from which pedigree is initiated is called",
+"options": [
+"Promoter",
+"lod score",
+"Proband",
+"Probe"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-98",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Trisomy 21 is called",
+"options": [
+"Edward Syndrome",
+"Patau Syndrome",
+"Cri-du-chat Syndrome",
+"down Syndrome"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-634-2023-99",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Who secured Nobel Prize in Physiology in 2022 ?",
+"options": [
+"Edward Philip",
+"Annie Ernaux",
+"Svante Paabo",
+"Alain Aspect"
+],
+"answer": 2,
+"explanation": ""
+}
+]

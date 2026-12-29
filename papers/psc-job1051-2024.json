@@ -1,0 +1,1187 @@
+[
+{
+"id": "psc-job1051-2024-10",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Neutral axis of a beam always coincides with :",
+"options": [
+"Axis passing through height h/2 from bottom",
+"Axis passing through bottom of beam",
+"Axis passing through height h/3 from bottom",
+"Axis passing through centroid"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-12",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "When mild steel is subjected to a tensile load, its fracture will conform to?",
+"options": [
+"Granular shape",
+"Cup and cone shape",
+"Fibrous shape",
+"Star shape"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-13",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The triple point of a pure substance is represented by a point in :",
+"options": [
+"P-V graph",
+"P-T graph",
+"U-V graph",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-14",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In an IC engine, the work input during the compression stroke is 200 kJ/kg. What is the change in internal energy of the working fluid if the heat rejected to the cooling water in the process is 100 kJ/kg?",
+"options": [
+"100 kJ/kg Gain",
+"100 kJ/kg Loss",
+"300 kJ/kg Gain",
+"300 kJ/kg Loss"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-15",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The expansion of a gas against vacuum is called :",
+"options": [
+"Vacuum expansion",
+"Free expansion",
+"Forced expansion",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-16",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Statement I : Heat cannot flow of itself from a body at lower temperature to a body at higher temperature, some work must be expended to achieve this.\nStatement II : Electrical energy is consumed to work the domestic refrigerator. Select the correct answer from the following :",
+"options": [
+"Statement I is correct, but Statement II is wrong",
+"Statement II is correct, but Statement I is wrong",
+"Both the Statements are correct, but Statement I is not the reason for Statement II",
+"Both the Statements are correct, and the Statement I is the reason for Statement II"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-18",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Select the wrong statement from the following :",
+"options": [
+"Energy of an isolated system is always constant",
+"Energy is an extensive property",
+"Specific volume is an intensive property",
+"When all the properties of a system have definite values, the system is said to exist in thermodynamic equilibrium"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-21",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Select the wrong statement from the following :",
+"options": [
+"Suction of air into the cylinder takes place at constant pressure in a Diesel cycle",
+"Burning of fuel takes place at constant pressure in a Diesel cycle",
+"Heat rejection process takes place at constant pressure in a Diesel cycle",
+"Heat addition takes place at constant pressure in a diesel cycle"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-22",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Select the correct statement from the following :",
+"options": [
+"For same compression ratio, efficiency of Diesel cycle is more than that of Otto cycle",
+"For same compression ratio, efficiency of dual cycle is more than that of Otto cycle",
+"For the same maximum temperature and pressure, efficiency of Diesel cycle is less than that of Otto cycle",
+"None of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-23",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A wall which is impermeable to the flow of heat is :",
+"options": [
+"A diathermic wall",
+"An adiabatic wall",
+"An isothermal wall",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-24",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In a cyclic process, heat transfers are +75 kJ, –25 kJ, +20 kJ and –15 kJ. What is the net heat loss during the cycle?",
+"options": [
+"40 kJ",
+"45 kJ",
+"–45 kJ",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-25",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is not an advantage of reheating Rankine cycle?",
+"options": [
+"Less Maintenance is required",
+"There is improvement in thermal efficiency of the turbine",
+"There is an increased output of the turbine",
+"Final dryness fraction of the steam is improved"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-26",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The ratio of heat drop over moving blade to the total heat drop in the stage of a reaction turbine is :",
+"options": [
+"Stage efficiency",
+"Degree of reaction",
+"Heat drop factor",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-27",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The frictional power of a single cylinder SI engine can be determined by :",
+"options": [
+"William’s Line method",
+"Morse Test",
+"Motoring Test",
+"Any of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-28",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The Free Air Delivered (F.A.D.) is less than the displacement of the compressor because :",
+"options": [
+"The fluid resistance through the air intake and valves prevents the cylinder being fully charged with air at atmospheric conditions",
+"On entering the hot cylinder the air expands",
+"Certain loss is caused by leakage",
+"All of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-29",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Adding insulation to a hot cylindrical pipe :",
+"options": [
+"Increases the rate of heat transfer",
+"Decreases the rate of heat transfer",
+"Increases the rate of heat transfer upto a particular thickness and then decreases",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-30",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The temperatures of the inner and outer surfaces of a 30 cm thick plane wall are 45°C and 25°C respectively. Thermal conductivity of the material is 80W/m K. The temperature at an interior point of the wall 24 cm distant from the outer wall is :",
+"options": [
+"43°C",
+"41°C",
+"35°C",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-31",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Two circular discs of diameter 20 cm each are placed 2 m apart. Their emissivities are 0.3 and 0.5 . The equivalent emissivity of the system is :",
+"options": [
+"0.15",
+"0.8",
+"0.1875",
+"0.2"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-32",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "When the compressor work input of gas turbine is reduced",
+"options": [
+"Gross work output is increased",
+"Gross work output is decreased",
+"Net work output is decreased",
+"Work ratio is increased"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-33",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In a counter flow heat exchanger, 10000 kg/h of an oil having a specific heat of 2090 J/kgK is cooled from 82°C to 50°C by 8000 kg/h of water entering at 25°C. What is the exit temperature of the water(assume Cp of water as 4180 J/kgK?",
+"options": [
+"40°C",
+"45°C",
+"42.25°C",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-34",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Select the wrong statement from the following :",
+"options": [
+"A part of liquid refrigerant evaporates during expansion in a vapour compression refrigeration system",
+"An electrolux refrigerator is a vapour absorption refrigeration system without any pump",
+"In aqua ammonia vapour absorption refrigeration system, incomplete rectification leads to accumulation of water in condenser",
+"In a Lithium bromide refrigeration system, water is used as the absorbent"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-35",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A refrigeration system operates on the reversed Carnot cycle. The higher temperature of the refrigerant is 27°C and lower temperature is –3°C. The capacity is 2TR. The power required to run the refrigeration system in kW is :",
+"options": [
+"0.222",
+"0.778",
+"0.7",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-37",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Select the correct statement from the following :",
+"options": [
+"Locomotive boiler is a water tube boiler",
+"Cornish boiler is a single tube boiler",
+"For a given power, water tube boilers occupy more floor area",
+"A fire tube boiler has a higher rate of steam production"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-38",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is not a commonly used boiler mounting?",
+"options": [
+"Pressure gauge",
+"Feed check valve",
+"Feed pump",
+"Blow-off cock"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-40",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "As temperature of the liquid increases, the NPSHA (Net Positive Suction Head Available) at the inlet of centrifugal pump :",
+"options": [
+"decreases",
+"increases",
+"remains constant",
+"fluctuates rapidly"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-41",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "If there is a 1% error in measuring head over the apex of a rectangular notch (H) , the error which occurs in the discharge is :",
+"options": [
+"0.66%",
+"1%",
+"1.33 %",
+"1.5%"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-42",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Darcy’s fraction factor is :",
+"options": [
+"proportional to Chezy’s coefficient",
+"inversely proportional to Chezy’s coefficient",
+"proportional to square of Chezy’s coefficient",
+"inversely proportional to square of Chezy’s coefficient"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-43",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Blood is an example of :",
+"options": [
+"Dilatant fluid",
+"Thixotropic fluid",
+"Pseudo plastic fluid",
+"None"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-44",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A turbine develops 7000 kw under a head of 20 m at 140 rpm, the turbine is a :",
+"options": [
+"Kaplan turbine",
+"Francis turbine",
+"Jonval turbine",
+"Bulb turbine"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-45",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The head against which a centrifugal pump has to work is known as :",
+"options": [
+"Euler head",
+"Total head",
+"Manometric head",
+"Dynamic head"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-46",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A jet of water of diameter 1 cm moving with a velocity of 25 m/s strikes a hinged square plate (uniform thickness) of weight 98 N at its centre. The angle through which the plate will swing is :",
+"options": [
+"20°",
+"30°",
+"45°",
+"60°"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-47",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A circular tank of diameter 2 m contains water upto a height of 4 m. The tank is provided with an orifice of 20 cm at the bottom. The time taken by water to completely empty the tank is approximately (cd = 0.6) :",
+"options": [
+"75 s",
+"100 s",
+"150 s",
+"200 s"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-48",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The diameter of the jet of a pelton wheel is 90 mm and the diameter of the runner is 1.08 m. The number of buckets is given by :",
+"options": [
+"15",
+"17",
+"19",
+"21"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-49",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A Pelton wheel turbine operates under a head of 250 m at a speed of 1400 rpm. To operate very close to the maximum efficiency, the mean diameter of the Pelton wheel is nearly :",
+"options": [
+"26",
+"32",
+"48",
+"62"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-50",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The degree of reaction of a Kaplan turbine is :",
+"options": [
+"0",
+"between 0 and 0.5",
+"between 0.5 and 1",
+"1"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-51",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The close pack sequence of ABAB is found in —————— crystalline arrangement.",
+"options": [
+"FCC",
+"BCC",
+"HCP",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-54",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Hume Rothery rule for extensive substitutional solid solubility states that the electronegativity values of solvent and solute be :",
+"options": [
+"negative",
+"positive",
+"close",
+"one negative and other positive"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-55",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Like bonds are preferred when enthalpy of mixing is :",
+"options": [
+"positive",
+"negative",
+"zero",
+"decreasing"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-56",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Statement 1 : The Burger’s vector of a screw dislocation is always perpendicular to the dislocation line.\nStatement 2 : There is no uniquely defined slip plane for a screw dislocation.",
+"options": [
+"Both Statements are true",
+"Both Statements are false",
+"Statement 1 is true, Statement 2 is false",
+"Statement 1 is false, Statement 2 is true"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-58",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Statement 1 : Eutectic reaction occurs when the melting points of the two components involved are far apart.\nStatement 2 : Peritectoid reaction involves only solid phases.",
+"options": [
+"Both Statements are true",
+"Both Statements are false",
+"Statement 1 is true, Statement 2 is false",
+"Statement 1 is false, Statement 2 is true"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-59",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements is true regarding Fick’s Laws of diffusion?",
+"options": [
+"Fick’s first law applies to time dependent concentration changes",
+"Fick’s second law applies to steady-state diffusion",
+"Fick’s first law describes the diffusion flux as proportional to the concentration gradient",
+"Fick’s second law is not related to concentration profiles"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-61",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Statement 1 : Brass is alloy formed of copper and tin\nStatement 2 : Brass is alloy of copper and zinc",
+"options": [
+"Both Statements are true",
+"Both Statements are false",
+"Statement 1 is true, Statement 2 is false",
+"Statement 1 is false, Statement 2 is true"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-62",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "During which heat treatment process is steel heated to a temperature above its critical range and then ‘slow cooled’ in air?",
+"options": [
+"Annealing",
+"Normalizing",
+"Tempering",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-63",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A ball and socket joint forms :",
+"options": [
+"sliding pair",
+"turning pair",
+"rolling pair",
+"spherical pair"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-64",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Effective tension on tight side is 1000 N and slack side is 500 N, linear velocity is 20 m/sec. The power transmitted for belt drive is :",
+"options": [
+"1 kW",
+"10 kW",
+"20 kW",
+"30 kW"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-65",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Dynamometer is a device, which is used to measure :",
+"options": [
+"speed of machine",
+"rpm of machine",
+"weight of the machine",
+"power developed by the machine"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-66",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The type of gears used to connect two non-parallel non-intersecting shafts are :",
+"options": [
+"straight spur gears",
+"straight bevel gears",
+"cross helical gears",
+"spiral gears"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-67",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In a gear trains where the axes of gears have motion are called :",
+"options": [
+"bevel wheel gear trains",
+"epicyclic gear trains",
+"reverted gear trains",
+"compound gear trains"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-68",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Governor power is defined as :",
+"options": [
+"product of governor effort and sleeve lift",
+"governor effort divided by sleeve lift",
+"product of governor effort and difference of radii of rotation for maximum and minimum speed",
+"none of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-69",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In an automobile, if the vehicle makes a left turn, the gyroscopic torque :",
+"options": [
+"increases the forces on the outer wheel",
+"decreases the forces on the outer wheel",
+"does not affect the forces on the outer wheel",
+"first decrease and then increase the forces on the outer wheel"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-70",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Longitudinal vibrations are said to occur when the particles of a body move :",
+"options": [
+"perpendicular to its axis",
+"parallel to its axis",
+"inclined at 45° to its axis",
+"in a circle about its axis"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-71",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The whirling speed of a rotating shaft carrying a mass m at the centre is :",
+"options": [
+"more than the natural frequency of transverse vibration of the system",
+"less than the natural frequency of transverse vibration of the system",
+"is equal to natural frequency of transverse vibration of the system",
+"is more or less depending upon the stiffness of the shaft"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-72",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is not a theory of elastic failure?",
+"options": [
+"maximum principal stress theory",
+"maximum shear stress theory",
+"maximum energy theory",
+"distortion energy theory"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-73",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is not a desirable property for shaft material?",
+"options": [
+"good wear resistance",
+"good machinability",
+"high strength",
+"high notch sensitivity"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-74",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The distance on the pitch circle from a point on a tooth to the corresponding point on the adjacent tooth is :",
+"options": [
+"face width",
+"diametral pitch",
+"circular pitch",
+"module"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-75",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The rating life for ball bearing is :",
+"options": [
+"directly proportional to the equivalent load",
+"inversely proportional to the equivalent load",
+"directly proportional to the cube of equivalent load",
+"inversely proportional to the cube of equivalent load"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-76",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Single plate clutches are used in :",
+"options": [
+"buses",
+"three wheelers",
+"scooters",
+"mopeds"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-77",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In casting, what is the primary function of a riser?",
+"options": [
+"To allow gases to escape",
+"To provide a reservoir for molten metal",
+"To shape the final product",
+"To support the mould"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-78",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which welding process uses a non-consumable tungsten electrode :",
+"options": [
+"MIG welding",
+"TIG welding",
+"SMAW",
+"Oxy-acetylene welding"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-79",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is NOT a yield criterion?",
+"options": [
+"Von Mises",
+"Tresca",
+"Mohr-Coulomb",
+"Bernoulli"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-80",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Tool wear is influenced by which factor?",
+"options": [
+"Cutting speed",
+"Workpiece material",
+"Tool material",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-81",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In CNC programming, which code represents a rapid traverse motion?",
+"options": [
+"G00",
+"G01",
+"M03",
+"M06"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-82",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which type of machine tool hold multiple tools?",
+"options": [
+"Milling machine",
+"Turret lathe",
+"Shaper",
+"Drill press"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-83",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following processes uses electrical discharge to machine hard metals?",
+"options": [
+"EDM",
+"ECM",
+"USM",
+"AJM"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-84",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which non-traditional machining process uses a high-velocity jet of water mixed with abrasive particles?",
+"options": [
+"EDM",
+"LBM",
+"AJM",
+"AWJM"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-85",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What does a coordinate measuring machine (CMM) primarily measure?",
+"options": [
+"Surface roughness",
+"Dimensional accuracy",
+"Hardness",
+"Electrical conductivity"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-86",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which method uses light interference to measure very small distances or surface irregularities?",
+"options": [
+"Interferometry",
+"Comparator",
+"Profilometry",
+"Micrometry"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-87",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which software is typically used for creating detailed engineering drawings and models?",
+"options": [
+"MATLAB",
+"CAD",
+"SPSS",
+"AutoLISP"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-88",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which tool material is most suitable for high-speed machining of tough alloys?",
+"options": [
+"High-speed steel (HSS)",
+"Carbon steel",
+"Tungsten carbide",
+"Cast iron"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-89",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A Public limited company is a type of :",
+"options": [
+"Joint stock company",
+"Proprietary company",
+"Partnership company",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-90",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The number of subordinates a superior can manage effectively is :",
+"options": [
+"Optimum control",
+"Span of control",
+"Effective control",
+"Control number"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-91",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Functional layout is also called :",
+"options": [
+"Group layout",
+"Product layout",
+"Line layout",
+"Process layout"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-92",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The crane which is provided with wheels and can be moved from one place to another as per requirement is called :",
+"options": [
+"Jib crane",
+"Pillar crane",
+"Gantry crane",
+"Bridge crane"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-94",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The function that executes production planning is :",
+"options": [
+"Scheduling",
+"Loading",
+"Dispatching",
+"Routing"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-95",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In inventory model cost of capital is a component of :",
+"options": [
+"Ordering cost",
+"Carrying cost",
+"Shortage cost",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-96",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Whenever subgroup size is variable the attribute control chart used is :",
+"options": [
+"R chart",
+"C chart",
+"np chart",
+"p chart"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-97",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "If two components each with reliability 0.9 are connected in parallel, the system reliability is :",
+"options": [
+"0.81",
+"0.99",
+"0.97",
+"0.89"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-98",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The process of attracting top talented people to an organization is :",
+"options": [
+"Recruitment",
+"Selection",
+"Interview",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1051-2024-99",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In simplex method for solving linear programming problem, the variable which is adding to a < = constraint is called :",
+"options": [
+"Feasible variable",
+"Decision variable",
+"Surplus variable",
+"Slack variable"
+],
+"answer": 3,
+"explanation": ""
+}
+]

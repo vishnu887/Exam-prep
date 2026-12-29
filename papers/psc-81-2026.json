@@ -1,0 +1,902 @@
+[
+{
+"id": "psc-81-2026-1",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "digital voltmeter has a read out range from 0 to 999 counts. Find resolution of the meter if full scale reading is 9.999 V is",
+"options": [
+"1 V",
+".01 V",
+"1 mV",
+"10 mV"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-2",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "degree at which an instrument indicates the changes in measured variable without dynamic error is called",
+"options": [
+"Speed of response",
+"Fedility",
+"Threshold",
+"Reproducibility"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-3",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The function of shunt in an ammeter is to",
+"options": [
+"by pass the current",
+"increase the resistance of the ammeter",
+"increase the sensitivity of ammeter",
+"none of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-5",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The multiplier and the meter coil in a voltmeter are in",
+"options": [
+"Series",
+"Parallel",
+"Series-Parallel",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-6",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which bridge circuit is to be used for measurement of inductance having high value ?",
+"options": [
+"maxwell’s bridge",
+"maxwell Wein bridge",
+"Hay’s bridge",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-7",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The most suitable method of measuring the resistance of a pure copper wire of length 10 cm and diameter 1 mm is",
+"options": [
+"Two wire method",
+"Three wire method",
+"Four wire method",
+"Ellipsometry"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-8",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The sweep generator of a CRO is used to produce",
+"options": [
+"Sinusoidal voltage for the horizontal deflection of electron beam",
+"Saw tooth voltage for the vertical deflection of electron beam",
+"Sinusoidal voltage for the vertical deflection of electron beam",
+"Saw tooth voltage for the horizontal deflection of electron beam"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-9",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Sinusoidal voltage is applied to CRO, vertical distance between positive and negative peak is 10 cm. Scale of the CRO is kept at 2 mV/cm, then the peak voltage is",
+"options": [
+"20 mV",
+"10 mV",
+"5 mV",
+"40 mV"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-10",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A CRO screen has ten division on horizontal scale, if a voltage signal of 10 sin (314t + 45°) is examined with a time base setting of 10 msec/div, the number of cycle of signal displayed on the screen will be",
+"options": [
+"1 cycle",
+"2 cycles",
+"5 cycles",
+"10 cycles"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-11",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is not a moral dimension of ethical, social and political issues in an information society ?",
+"options": [
+"Accountability and Control",
+"Quality of life",
+"System Security",
+"System Quality"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-12",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In India, the duration of registration of trademark is",
+"options": [
+"20 years",
+"10 years",
+"15 years",
+"12 years"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-13",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is not related to network security ?",
+"options": [
+"Spooling",
+"Spoofing",
+"Phishing",
+"Sniffing"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-14",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which property of network security is used to protect data from unauthorized modification deletion or addition ?",
+"options": [
+"Confidentiality",
+"Authenticity",
+"Integrity",
+"Non-Repudiation"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-15",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In which type of doS attack, the attacker send a forged packet with the same source IP address and destination IP address to drive the target system crazy ?",
+"options": [
+"PoD attack",
+"ICMP flood attack",
+"Smurf IP attack",
+"land attack"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-17",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In mS word, hyphenation option is placed under _________ menu.",
+"options": [
+"Page layout",
+"View",
+"Insert",
+"Review"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-18",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The short cut keys used to find and replace a text in a word document is",
+"options": [
+"Ctrl + X",
+"Ctrl + H",
+"Ctrl + R",
+"Ctrl + F"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-19",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In mS Excel __________ chart is used when you have only one data series and all values are positive.",
+"options": [
+"Column Chart",
+"line Chart",
+"Scatter Chart",
+"Pie Chart"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-20",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following function is used in mS Excel to count the number of cells in a range that are non empty ?",
+"options": [
+"COUNTIF",
+"COUNTA",
+"COUNTIFS",
+"COUNTBlANK"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-21",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The pitch of a screw gauge is 1 mm and there are 100 divisions on the circular scale. Is it possible to measure thickness of a human hair having diameter 0.005 mm using this screw gauge ?",
+"options": [
+"yes",
+"No",
+"Not enough data",
+"depend on the operator"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-25",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "If the kinetic energy of a moving body becomes four times of its initial value. The new linear momentum will be",
+"options": [
+"Eight times of the initial value",
+"Four times of the initial value",
+"Two times of the initial value",
+"Remains the same"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-26",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Total energy of a pendulum performing simple harmonic motion is",
+"options": [
+"Same at every point",
+"maximum at extreme points",
+"maximum at mean position",
+"minimum at mean position"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-27",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The young’s modulus for perfectly rigid body is",
+"options": [
+"Zero",
+"1 Pascal",
+"3 Pascal",
+"Infinity"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-29",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A weightlifter holds a weight of 180 kg on his shoulders for 1 minute. Calculate the work done.",
+"options": [
+"180 N",
+"180 J",
+"0 J",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-30",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The door of a running refrigerator is kept opened in a room. Temperature of the room",
+"options": [
+"decreases",
+"Increases",
+"Remains constant",
+"may increase or decrease"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-31",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The colour of a star is an indication of its",
+"options": [
+"Size",
+"density",
+"Temperature",
+"distance from earth"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-32",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "200 J of heat is added to a working substance. Internal energy is raised from 30 J to 70 J during the process. The amount of external work done is",
+"options": [
+"40 J",
+"100 J",
+"130 J",
+"160 J"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-34",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A convex lens has a focal length of 10 cm. What is the power of the lens in diopter ?",
+"options": [
+"1d",
+"2d",
+"5d",
+"10d"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-35",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "When light travels from one medium to other which property remains constant ?",
+"options": [
+"Frequency",
+"Wavelength",
+"Velocity",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-36",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is not conserved during Raman scattering ?",
+"options": [
+"Energy",
+"momentum",
+"Kinetic Energy",
+"mass"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-37",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is not an electromagnetic wave ?",
+"options": [
+"Beta rays",
+"Gamma rays",
+"X rays",
+"light rays"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-38",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The radius of a spherical Gaussian surface is doubled, what will be the change for electric flux through the surface ?",
+"options": [
+"Increases two times",
+"Increases four times",
+"decreases two times",
+"No change"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-39",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "If current through a wire is increased 4 times what will be the change in heat produced ?",
+"options": [
+"decreases four times",
+"Increases four times",
+"Increases sixteen times",
+"No change"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-41",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The horizontal and the vertical components of earth’s magnetic field at a place is equal. The angle of dip at that place will be",
+"options": [
+"0°",
+"30°",
+"45°",
+"90°"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-43",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Voltage and frequency of domestic power supply in India is",
+"options": [
+"220 kV, 50 Hz",
+"220 V, 100 Hz",
+"220 kV, 50 kHz",
+"220 V, 50 Hz"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-46",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is a universal gate ?",
+"options": [
+"OR gate",
+"XOR gate",
+"NOR gate",
+"ANd gate"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-47",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Output of an electronic Oscillator will be a __________ signal.",
+"options": [
+"AC",
+"dC",
+"Either AC or dC",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-48",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Voltage gain of an amplifier is 100. What will be the gain in dB ?",
+"options": [
+"5",
+"10",
+"20",
+"40"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-49",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Collector-Base junction of a Common Emitter Amplifier is",
+"options": [
+"Forward biased",
+"Reverse biased",
+"Not biased",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-50",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the hydrogen spectrum series is in the visible region ?",
+"options": [
+"lyman series",
+"Balmer series",
+"Bracket series",
+"Pfund series"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-52",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "If the angle of contact between the liquid and container is 90 degrees then ? (C is the cohesive and A is the Adhesive force)",
+"options": [
+"C > A",
+"C = A",
+"C < A",
+"C is not equal to A"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-56",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Elevation in the boiling point for 1 molal solution of glucose is 2 K. The depression in the freezing point of 2 molal solutions of glucose in the same solvent is 2 K. The relation between Kb and Kf is",
+"options": [
+"Kb = 0.5 Kf",
+"Kb = 2 Kf",
+"Kb = 1.5 Kf",
+"Kb = Kf"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-58",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is not a secondary cell ?",
+"options": [
+"leclanche cell",
+"lead storage cell",
+"mercury cell",
+"Nickel-cadmium cell"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-63",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is/are thermosetting polymer/s ?\ni. Teflon\nii. Bakelite\niii. Polypropylene\niv. Polystyrene",
+"options": [
+"i and ii",
+"iii and iv",
+"Only i",
+"Only ii"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-64",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Epoxy resins are used as",
+"options": [
+"detergents",
+"Insecticides",
+"Adhesives",
+"moth repellents"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-65",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which one of the following is used as a binder in paints ?",
+"options": [
+"Titanium dioxide",
+"Novolac",
+"Phthalocyanine",
+"Silicones"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-66",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which among the following is a non-permitted colour ?",
+"options": [
+"Ponceau",
+"Brilliant blue FCF",
+"Tartrazine",
+"Rhodamine"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-68",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Liquified Petroleum Gas consists of",
+"options": [
+"Nonane and octane",
+"Propane and butane",
+"Hexane and benzene",
+"Nitrogen and ethane"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-69",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following explosives is known as Nobel’s oil ?",
+"options": [
+"CTT",
+"TNT",
+"TNG",
+"RdX"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-71",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Nano sized polymers built from branched units are called",
+"options": [
+"dendrimers",
+"Composites",
+"Carbon-based materials",
+"metal-based materials"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-74",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "On increasing pH, phenol shows\ni. Bathochromic shift\nii. Blue shift\niii. Red shift\niv. Hypsochromic shift",
+"options": [
+"i and iv",
+"i and iii",
+"ii and iv",
+"ii and iii"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-76",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the number of vibrational degrees of freedom in Toluene ?",
+"options": [
+"39",
+"15",
+"18",
+"40"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-77",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "As per the Central Pollution Control Board of India, BOd of treated sewage should be",
+"options": [
+"less than 25 mg/l",
+"less than 15 mg/l",
+"less than 10 mg/l",
+"less than 20 mg/l"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-78",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Wheezing is the most important health hazard caused by",
+"options": [
+"Carbon monoxide",
+"Carbon dioxide",
+"Nitrogen dioxide",
+"Sulphur dioxide"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-79",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statements are correct regarding minamata disease ?\ni. It is an infectious disease.\nii. It was caused by consumption of fish containing lead.\niii. It was caused by consumption of fish containing mercury.\niv. It was caused by consumption of fish containing cadmium.\nv. It affects the central nervous system.\nvi. It affects respiratory system.",
+"options": [
+"iii and vi are correct",
+"iii and v are correct",
+"i and ii are correct",
+"ii and vi are correct"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-80",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is a green solvent used for bleaching clothes ?",
+"options": [
+"Hydrogen peroxide",
+"Benzene",
+"Water",
+"Liquified carbon dioxide"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-81",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In a code language, SmART is written as mACKO. How will CROWN be written in the same language ?",
+"options": [
+"FKETB",
+"GKETB",
+"GKESB",
+"GKETC"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-82",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Suppose a bus covers a distance at 40 kmp/h and an equal distance at 60 kmp/h. Then what is the average speed during the whole journey ?",
+"options": [
+"55",
+"45",
+"48",
+"50"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-83",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In what time will Rs. 20,000 becomes Rs. 21,632 at 4% per annum interest compounded yearly ?",
+"options": [
+"5",
+"4",
+"3",
+"2"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-93",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In how many ways can we select 5 books out of 10, of which a particular book is not included ?",
+"options": [
+"108",
+"120",
+"124",
+"126"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-81-2026-99",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The solution of the differential equation sinydx + xcosydy = 0 is",
+"options": [
+"ycosx = c",
+"xcosy = c",
+"xsiny = c",
+"ysinx = c"
+],
+"answer": 2,
+"explanation": ""
+}
+]

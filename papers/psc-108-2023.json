@@ -1,0 +1,1097 @@
+[
+{
+"id": "psc-108-2023-1",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "According to this accounting principle, the inventory is valued at “cost price or market price whichever less”.",
+"options": [
+"materiality principle",
+"Conservatism principle",
+"Consistency principle",
+"matching principle"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-2",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Accounting standard 25 relates to",
+"options": [
+"Cash flow statement",
+"Depreciation accounting",
+"Intangible Assets",
+"Interim financial reporting"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-3",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Pass rectifying journal entry. A credit purchase of Rs. 1,000 from Ram was entered through the sales book.",
+"options": [
+"Sales account dr. Rs. 1,000 To Ram account Rs. 1,000",
+"Purchase account dr. Rs. 1,000 To Sales account Rs. 1,000",
+"Sales account dr. Rs. 1,000 Purchase account dr. Rs. 1,000 To Ram account Rs. 2,000",
+"Purchase account dr. Rs. 1,000 Sales account dr. Rs. 1,000 To Ram account Rs. 1,000 To Suspense account Rs. 1,000"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-4",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If closing stock is given inside the trial balance, it will be",
+"options": [
+"Credited to trading account",
+"Shown as an asset in the balance sheet",
+"Credited to trading account and shown as an asset in the balance sheet",
+"Credited to profit and loss account"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-5",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A business has earned an average profit of Rs.80,000 during the last few years and the normal rate of return in a similar type of business is 10%. Find out the value of goodwill by capitalization method, given that assets of the firm amount to Rs. 7,50,000 and liabilities Rs. 1,00,000.",
+"options": [
+"Rs. 1,50,000",
+"Rs. 50,000",
+"Rs. 6,50,000",
+"Rs. 7,00,000"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-7",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "ln the Tally accounting package, the voucher which is used to record the deposit of cash into the bank account is",
+"options": [
+"Journal voucher",
+"Payment voucher",
+"Receipt voucher",
+"Contra voucher"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-8",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "ln case the shares are forfeited, the capital account is debited by",
+"options": [
+"Nominal value of shares",
+"Called up amount on shares",
+"Paid up amount on shares",
+"Uncalled up amount on shares"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-9",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The minimum rate of return that a firm must earn on its investments to maintain the market value of its shares.",
+"options": [
+"Internal Rate of Return (lRR)",
+"Cost of Capital",
+"Net Present Value (NPV)",
+"Total Shareholder Return (TSR)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-11",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A company with a high debt-to-equity ratio is said to have",
+"options": [
+"Low financial leverage",
+"High financial leverage",
+"Neutral financial leverage",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-13",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Vidhya Enterprises require 90000 units of a certain item annually. The cost per unit is Rs.3, the cost per purchase order is Rs. 300 and the inventory carrying cost is Rs.6 per unit per year. What is EOQ?",
+"options": [
+"4500 units",
+"3000 units",
+"1800 units",
+"1500 units"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-14",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the formula for calculating the current ratio ?",
+"options": [
+"Current Assets / Total Assets",
+"Current liabilities / Current Assets",
+"Total liabilities / Current Assets",
+"Current Assets / Current liabilities"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-17",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The total cost of a product is Rs. 33,000. If the profit is 25% of the selling price, calculate the amount of profit.",
+"options": [
+"Rs. 8,250",
+"Rs. 11,000",
+"Rs. 10,300",
+"Rs. 10,000"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-18",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "When prices of materials are falling, which method of the material issue is suitable ?",
+"options": [
+"FIFO",
+"lIFO",
+"Average cost",
+"Base stock"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-19",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The total expense for producing 940 units of a product is Rs. 2,880 and the total expense for producing 500 units of that product is Rs. 2,000. Calculate the variable cost per unit of the product.",
+"options": [
+"3",
+"4",
+"2",
+"1"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-20",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "BEP occurs at the intersection of",
+"options": [
+"Total cost line and sales line",
+"Fixed cost line and variable cost line",
+"Fixed cost line and sales line",
+"Variable cost line and sales line"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-28",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the most effective way to motivate employees according to equity theory ?",
+"options": [
+"Offering incentives based on their performance",
+"Providing equal rewards for all employees",
+"Offering rewards that are proportional to an employee’s input",
+"Providing rewards based on the company’s financial situation"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-29",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An organizational structure in which employees have a direct reporting relationship to two or more superiors is known as a",
+"options": [
+"matrix structure",
+"Flat structure",
+"Hierarchical structure",
+"Network structure"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-30",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the primary goal of TQm ?",
+"options": [
+"To improve organizational efficiency",
+"To increase customer satisfaction",
+"To reduce costs",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-33",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is a fundamental economic problem that managerial economics addresses ?",
+"options": [
+"Scarcity of resources",
+"Abundance of resources",
+"lack of government intervention",
+"Excess government intervention"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-35",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A perfectly competitive market is characterized by",
+"options": [
+"A single seller",
+"many buyers and many sellers",
+"A single buyer",
+"many buyers and a single seller"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-36",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Production function represents the relationship between",
+"options": [
+"Total cost and total revenue",
+"Total cost and quantity produced",
+"Quantity produced and total revenue",
+"Inputs and outputs"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A good with a price elasticity of demand greater than one is considered to be",
+"options": [
+"Elastic",
+"Inelastic",
+"Unit elastic",
+"Perfectly inelastic"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-38",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What type of pricing strategy involves setting prices low to quickly gain market share ?",
+"options": [
+"Cost-plus pricing",
+"Skimming pricing",
+"Penetration pricing",
+"Premium pricing"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-39",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What type of demand forecasting involves using historical sales data to predict future demand ?",
+"options": [
+"Time-series analysis",
+"Regression analysis",
+"Judgmental forecasting",
+"Causal forecasting"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-40",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the term used to describe a period of economic contraction characterized by decreasing Gross domestic Product (GdP), rising unemployment, and declining investment ?",
+"options": [
+"Business cycle",
+"Economic recession",
+"Inflation",
+"Gross Domestic Product (GDP)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-41",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Sec. 149 deals with",
+"options": [
+"meeting of audit committee",
+"No. of directors",
+"Register of shareholders",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-42",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Every public company must at least have _________ directors.",
+"options": [
+"3",
+"1",
+"2",
+"5"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-43",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A person stays in India in more than 182 days can be a ___________ director.",
+"options": [
+"Women",
+"Resident",
+"Independent",
+"Additional"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Who can file a petition for winding up ?",
+"options": [
+"The company",
+"The director",
+"The court",
+"The liquidator"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The __________ is a quasi judicial body in India that adjudicates issues relating to Indian Companies.",
+"options": [
+"The court",
+"National Company Appellate Tribunal",
+"Securities Exchange Board of India",
+"None"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-46",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Identify the duties of a liquidator.",
+"options": [
+"Custody of company property",
+"Appointment of committee of inspection",
+"Proceedings in winding up",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-48",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The first meeting of the shareholders of a public limited company which is mandatory as per the Companies Act is known as",
+"options": [
+"Annual general meeting",
+"Statutory meeting",
+"Board meeting",
+"Extra ordinary general meeting"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "__________ is the process where the issue price of a security is determined by demand and supply forces in capital market.",
+"options": [
+"Guaranteeing",
+"Book building",
+"Pricing",
+"Free settlement"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-50",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which is not a function of new issue market ?",
+"options": [
+"Propagation",
+"Underwriting",
+"distribution",
+"listing"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-51",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "__________ is an organized market for the buying and selling of second hand listed securities.",
+"options": [
+"money market",
+"Stock exchange",
+"Capital market",
+"Treasury bill market"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-52",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A __________ is an organization which holds the shares in the form of electronic accounts in the same way a bank holds the money.",
+"options": [
+"Bombay stock exchange",
+"depository",
+"Rematerialisation",
+"None"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-54",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "__________ is the process of investment by which a sponsor or syndicate of investors making direct investment in a company.",
+"options": [
+"Tender method",
+"Bought out deals",
+"Offer for sale",
+"Private placement"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-55",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Supervise and control the functioning of stock exchange",
+"options": [
+"SEBI",
+"RBI",
+"BSE",
+"None"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-56",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which is not a function of capital market ?",
+"options": [
+"Promotion of savings and investment",
+"Efficient allocation of funds among competing uses",
+"Providing liquidity to investors",
+"Helps to avoid wide seasonal fluctuations in the interest rates"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-58",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "long term capital loss can be set off from which of the following ?",
+"options": [
+"Short term capital gain only",
+"long term capital gain only",
+"Income from business and profession",
+"Capital gain head of income"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-59",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In which of the following long term assets, cost indexation benefit is allowed ?",
+"options": [
+"debentures issued by the company",
+"Self generated goodwill of a business",
+"Bonus shares alloted on April",
+"Jewellery"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-60",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Calculate the gross annual value from the following details : municipal value ₹ 45,000. Fair rental value ₹ 50,000. Standard rent ₹ 48,000. Actual rent ₹ 42,000.",
+"options": [
+"₹ 50,000",
+"₹ 48,000",
+"₹ 45,000",
+"₹ 42,000"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-61",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "minimum Alternative Tax (mAT) is imposed on which of the following ?",
+"options": [
+"All companies",
+"Public limited companies only",
+"Private limited companies only",
+"Partnership firms and companies"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-62",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Unabsorbed depriciation which could not be set off in the same assessment year, can be carried forward up to",
+"options": [
+"4 years",
+"8 years",
+"10 years",
+"Indefinite period"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-64",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Under capital gain head of the Income Tax Act, 1961, the income from sale of household furniture is",
+"options": [
+"Taxable income",
+"Capital gain",
+"Revenue gain",
+"Exempted income"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Black box model in a marketing relates to",
+"options": [
+"marketing planning",
+"marketing mix",
+"marketing control",
+"Consumer behaviour"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-66",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Items considered part of the augmented product, do not include",
+"options": [
+"Guarantee",
+"Warranty",
+"Complementary products",
+"Channels of distribution"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following can be used by a company as communication mix to reach the target customers ?\na. Advertising\nb. Sales promotion\nc. Events\nd. Public relations\ne. direct marketing\nf. Personal selling Codes :",
+"options": [
+"a, b, d and f",
+"a, b, e, and f",
+"a, b, d, e and f",
+"a, b, c, d, e and f"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following is not a stage in the product life cycle ?",
+"options": [
+"Introduction",
+"Growth",
+"Equilibrium",
+"decline"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-71",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is not a method of segmenting a market ?",
+"options": [
+"Behavioral segmentation",
+"Psychographic segmentation",
+"Benefits segmentation",
+"Customers segmentation"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-72",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Select the phases of product life cycle :\na. Initiation\nb. decline\nc. Boom\nd. Introduction\ne. maturity\nf. Growth Codes :",
+"options": [
+"a, c, e, and f",
+"a, b, c and d",
+"d, f, e and b",
+"b, c, e and f"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-73",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Audit conducted by the employee of the organisation",
+"options": [
+"Internal audit",
+"Interim audit",
+"Performance audit",
+"Statutory audit"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Working papers which are filled systematically and orderly",
+"options": [
+"Audit manual",
+"Audit procedure",
+"Audit files",
+"Audit memorandum"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-75",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Automatic review of operations is termed as",
+"options": [
+"Internal audit",
+"Internal check",
+"Audit procedure",
+"Internal control"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-76",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Comparing entries in the books of accounts in the documentary evidence is called",
+"options": [
+"Vouching",
+"Verification",
+"Valuation",
+"Comparison"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-77",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Providing the truth about the correctness and authenticity of assets and liabilities stated in the balance sheet is called",
+"options": [
+"Vouching",
+"Verification",
+"Valuation",
+"Comparison"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-78",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "The company auditor must be a chartered accountant within the meaning of the",
+"options": [
+"Certified Authority of India",
+"Chartered Accountants Association",
+"Chartered Accountant Act, 1969",
+"Chartered Accountant Act, 1949"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-79",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The first auditors of a newly started company are appointed by whom ?",
+"options": [
+"Statutory Association",
+"Accounting Association",
+"Board of directors",
+"Financial Creditors of the Company"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-80",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Critical examination of books of accounts",
+"options": [
+"Auditing",
+"Investigation",
+"Routine checking",
+"Book keeping"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-81",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is known as the backbone of the computer system ?",
+"options": [
+"CPU",
+"motherboard",
+"RAm",
+"IO Slots"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-82",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is used to provide support and control for the main memory ?",
+"options": [
+"PCI",
+"South bridge",
+"North bridge",
+"IdE"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-83",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How many pins does ddR4 RAm modules have ?",
+"options": [
+"288",
+"260",
+"184",
+"168"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-84",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A program loaded into memory and executing is called a",
+"options": [
+"Process",
+"Thread",
+"Job",
+"Function"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-88",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How to convert a column of data into rows in mS-Excel ?",
+"options": [
+"Cut and Paste",
+"Paste Special and Transpose",
+"Conditional Formatting",
+"data and Filter"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-89",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following function is used to rounds a number up to the nearest integer or to the nearest multiple of specified significance ?",
+"options": [
+"ROUNd",
+"FlOOR",
+"EXACT",
+"CEIlING"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-90",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following in mS-PowerPoint helps the presenter to remember what to say while presenting ?",
+"options": [
+"Comment",
+"Text",
+"Notes",
+"Footer"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-91",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The process of hiding certain data from the users and showing only the required information to them is known as",
+"options": [
+"Encapsulation",
+"Abstraction",
+"Inheritance",
+"Polymorphism"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-92",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What will be the output of the following C++ statement ? (10 – 15) ? ((10 – 10) ? cout<<“–5” : cout<<“0”) : ((10+10) ? cout<<“10” : cout <<“20”);",
+"options": [
+"– 5",
+"0",
+"10",
+"20"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-94",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An item has direct access scope inside of the class module in which the item is declared, as well as in all derived classes in the same project. Which of the following is used to declare that item ?",
+"options": [
+"Private protected",
+"Protected",
+"Protected friend",
+"Friend"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-95",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is known as a set of entities of the same type that share the same properties, or attributes ?",
+"options": [
+"Tuples",
+"Entity Relation model",
+"Relation set",
+"Entity set"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-96",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following operator is used to compare a value to a list of literals values that have been specified ?",
+"options": [
+"IN",
+"lIKE",
+"ANy",
+"All"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-98",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is used to respond to requests for web pages ?",
+"options": [
+"Web Server",
+"Web Browser",
+"Search Engine",
+"URl"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-108-2023-99",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which is the correct HTml codes for a vertical frameset with 3 frames ?",
+"options": [
+"<frameset cols=“50%,25%,25%”>",
+"<frameset rows=“50%,25%,25%”>",
+"<frame cols=“50%, 25%,25%”>",
+"<frame rows = “50%, 25%, 25%”>"
+],
+"answer": 0,
+"explanation": ""
+}
+]

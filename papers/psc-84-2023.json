@@ -1,0 +1,827 @@
+[
+{
+"id": "psc-84-2023-8",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Constraints on a simple pendulum with rigid support is :",
+"options": [
+"Holonomic",
+"Nonholonomic",
+"Rheonomous",
+"Holonomic and Scleronomous"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-24",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If the number density of a non-relativistic free electron gas in three dimension is increased 8 times, ground state pressure of the system will:",
+"options": [
+"Increase by a factor of 32",
+"Increase by a factor of 8",
+"Decrease by a factor of 8",
+"Decrease by a factor of 2"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-32",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A first order low-pass Butterworth filter has a passband gain of 2. If the gain at 1kHz is 1.41, what will be the gain at 10 kHz?",
+"options": [
+"2",
+"1",
+"0.1",
+"0.2"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-33",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Calculate the modulation depth, when a transmitter radiates a signal of 10.125 kW after modulation and 9kW without modulation of the signal :",
+"options": [
+"80%",
+"67%",
+"50%",
+"100%"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-35",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is incorrect about satellite communications?",
+"options": [
+"A communication satellite is repeater between many transmitting stations and many receiving stations",
+"Uplink frequency is higher than downlink frequency",
+"The Global Positioning System uses ‘one way communication’ from satellite to users, so that user does not require a transmitter",
+"None of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-36",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is Register Indirect Addressing?",
+"options": [
+"MVI A,05 H",
+"MOV A, B",
+"MOV A, M",
+"LDA 2500H"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A microprocessor acts as a central processing unit for a microcomputer. Which of the following can be part/parts of such a microprocessor?",
+"options": [
+"Registers",
+"RAM",
+"Peripheral Devices",
+"All the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-40",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following combination of registers are used as register pairs for 16-bit operations in 8085?",
+"options": [
+"B-D",
+"C-E",
+"E-L",
+"H-L"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-41",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An 8-bit Analog to Digital converter operates over a range of 0–10.24 V. The binary representation of 2.56V signal is:",
+"options": [
+"00000010",
+"00010000",
+"00000100",
+"01000000"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-42",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is true about sample and Hold circuit?",
+"options": [
+"It stabilizes the comparator’s threshold voltage during conversion process",
+"It stabilizes the input analog signal during conversion process",
+"The analog signal frequency should be significantly higher than the frequency of Sample-Hold voltage",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-43",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statements are correct for Beta plus decay?\n(i) Can happen if the daughter nucleus is more stable than the mother nucleus\n(ii) Can take place only if the rest mass of the parent nuclide is at least two electron masses\n(iii) A neutron is converted to a proton\n(iv) Conserves Lepton number",
+"options": [
+"(i), (ii) and (iii)",
+"(ii), (iii) and (iv)",
+"(i), (ii) and (iv)",
+"(i), (iii) and (iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The binding energy per nucleon :",
+"options": [
+"increases steadily as we go to heavier elements",
+"decreases steadily as we go to heavier elements",
+"is approximately constant throughout the periodic table, except for very light nuclei",
+"has a maximum near iron in the periodic table"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The conditions under which Fick’s law was derived are:\n(i) Flux contributions are negligible beyond a few mean free paths\n(ii) Contribution to the flux is mostly from in-elastic scattering reactions\n(iii) Neutron flux is slowly varying\n(iv) Neutron flux is dependent of time",
+"options": [
+"(i) and (ii) are correct",
+"(ii) and (iii) are correct",
+"(ii) and (iv) are correct",
+"(i) and (iii) are correct"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The stable nuclei for a mass number 27 will have an atomic number corresponding to::",
+"options": [
+"Sodium",
+"Aluminium",
+"Magnesium",
+"Silicon"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-50",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The attenuation mechanism due to optical fibers is because of:",
+"options": [
+"dispersion and absorption and depends on cladding and not core material",
+"absorption and scattering and depends on cladding and core material",
+"dispersion and scattering and depends on core material alone",
+"absorption alone but depends on cladding and core material"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-51",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In semiconductor laser, the emission of radiation is :",
+"options": [
+"Is perpendicular to the direction of the exciting electron",
+"Is parallel to the direction of the exciting electron",
+"Is longitudinal to the direction of the exciting electron",
+"Is antiparallel to the direction of the exciting electron"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-53",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The relative index change of a fibre is 0.0032 and the core refractive index is 2. Then its numerical aperture is :",
+"options": [
+"0.016",
+"0.017",
+"0.16",
+"0.17"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-54",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A fibre cable has an acceptance angle of 30° and a core index of refraction 1.6. The refractive index of cladding is:",
+"options": [
+"1.52",
+"1.65",
+"1.71",
+"1.75"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-56",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The pulsing technique that is capable of producing the shortest pulse is:",
+"options": [
+"Q-switching",
+"Mode-locking",
+"Cavity damping",
+"Mechanical Chopper"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-59",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The larmour frequency of a F-19 with gyromagnetic ratio 40.05 MHz/T in a magnetic field strength of 3 T is about:",
+"options": [
+"60 MHz",
+"30 MHz",
+"180 MHz",
+"120 MHz"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-61",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The rotational Raman spectra of symmetric top molecule, the frequencies of R-branch lines appear as:",
+"options": [
+"equally spaced lines with spacing equal to B",
+"equally spaced lines with spacing equal to 2B",
+"equally spaced lines with spacing equal to 3B",
+"equally spaced lines with spacing equal to 4B"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-63",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Concerning nuclear spin and NMR, which of the following statements is false?:",
+"options": [
+"Nuclei with I = 0 readily undergo NMR",
+"Alt nuclei can undergo NMR except those containing even numbers of both protons and neutrons",
+"Every element in the periodic table has at least one isotope that can undergo NMR",
+"Across the periodic table nuclear spins with values ranging from 0 to 8 is found to undergo NMR"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-66",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which is the correct statement with regard to the Einstein-Debye phonon model?",
+"options": [
+"Total specific heat depend on electronic specific heat proportional to square of temperature and Vibrational specific heat proportional to cube of temperature",
+"Total specific heat depend on electronic specific heat proportional to cube temperature and Vibrational specific heat proportional to square of temperature",
+"Total specific heat depend on electronic specific heat and Vibrational specific heat where both are proportional to cube of temperature",
+"Total specific heat depend on electronic specific heat proportional to temperature and Vibrational specific heat proportional to cube of temperature"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The critical field of a superconductor at 2K having critical temperature of 8K at zero magnetic field and critical field of 0.04 T at 0 K is:",
+"options": [
+".0075 T",
+".0375 T",
+".0625T",
+".0525 T"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-69",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The incorrect statement regarding first Brillouin zone is :",
+"options": [
+"It is the first Wigner-Seitz cell about a reciprocal lattice point in reciprocal space",
+"The locus of points in reciprocal space that have no Bragg planes between them and the origin",
+"is the region of reciprocal space in which a point has one Bragg Plane between it and the origin",
+"is the region of that is a subset of the region enclosed by the 2nd Bragg plane in all directions"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-70",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The temperature above which an anti-ferromagnetic material becomes paramagnetic is the :",
+"options": [
+"Critical temperature",
+"Curie temperature",
+"Weiss temperature",
+"Neel Temperature"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-71",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The main objective/s of learning is/are :\n(i) To gather information about student weaknesses.\n(ii) Modification of behaviour.\n(iii) To adopt innovative methods of teaching.\n(iv) To identify the areas of further improvement in teaching learning process.",
+"options": [
+"(i) and (ii) only",
+"(ii), (iii) and (iv) only",
+"(i), (ii) and (iii) only",
+"(ii) only"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-72",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The evaluation to assess the overall effectiveness of a program and grade the pupil is :",
+"options": [
+"Diagnostic evaluation",
+"Formative evaluation",
+"Summative evaluation",
+"Continuous evaluation"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-73",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Backward exploration is a shortcut that makes the process of problem solving quick and efficient. What does backward exploration mean?",
+"options": [
+"It is a process in which we analyse the previous solutions of a problem, apply them to the problem and check which is relevant one.",
+"It refers to envisioning the end or ultimate goal to determine the best strategy to achieve a goal by solving a problem.",
+"A set of rules to be followed to perform a specific task.",
+"A cognitive bias that limits the use of an object in a particular way."
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the sequence of steps of lesson planning?\n(i) Followup activity\n(ii) Developmental activity\n(iii) Setting of specific objectives\n(iv) Introductory activity\n(v) Recapitulation",
+"options": [
+"(i), (ii), (iii), (iv), (v)",
+"(ii), (iii), (iv), (v), (i)",
+"(iii), (iv), (ii), (v), (i)",
+"(iv), (ii), (i), (iii), (v)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-75",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "At which of the following stages of Piaget’s theory of cognitive development is a child confronted with confusing ideas?",
+"options": [
+"Concrete operational stage",
+"Sensorimotor stage",
+"Formal operational stage",
+"Preoperational stage"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-76",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Match the statement given in the List A with the List B :\nList A | List B\n(i) Research by the user for the user | (1) Experimental research\n(ii) Research to establish the existence of (2) Fundamental research cause-and-effect relationship between two variables\n(iii) Research for adding new knowledge (3) Action research to the existing repository of knowledge\n(4) Applied research\n(i) (ii) (iii)",
+"options": [
+"(3) (2) (1)",
+"(4) (3) (1)",
+"(3) (1) (2)",
+"(4) (1) (2)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-77",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following refers to the authenticity or genuineness of the document?",
+"options": [
+"External Criticism",
+"External Validity",
+"Internal Validity",
+"Internal Criticism"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-78",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is the correct sequence of steps in historical research?\n(i) Identify primary and secondary data sources.\n(ii) Analyze the data and develop a narrative exposition of the findings.\n(iii) Evaluate the authenticity and accuracy of source materials.\n(iv) Collection of data",
+"options": [
+"(i), (iv), (iii), (ii)",
+"(ii), (iii), (iv), (i)",
+"(ii), (iv), (i), (iii)",
+"(iii), (i), (iv), (ii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-79",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following options most appropriately explains ‘Research Ethics’?",
+"options": [
+"It states how to write a research report with stylistic language.",
+"To avoid presenting other’s work as own",
+"Description of methodology",
+"It provides a common set of do’s and don’ts of conducting ethical research"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-80",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An academic lecture or presentation to an audience on certain topics of educational nature, it is called :",
+"options": [
+"Conference",
+"Workshop",
+"Seminar",
+"Symposium"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-81",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The Constitution of India exhibits federal characteristics, eventhough it does not explicitly define India as a federal state. Which of the following statements are TRUE about the federal characteristics of the Indian Constitution?\n(i) The Constitution provides for an independent and impartial judiciary.\n(ii) The Constitution establishes institutional checks and balances to limit the power of both states and the centre.\n(iii) The central government possesses more powers than state governments, making the constitution more unitary in nature.",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (i) and (iii)",
+"All the above (i), (ii) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-82",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The Indian Constitution includes a comprehensive chapter on fundamental rights. Which of the following statements regarding fundamental rights in the Indian Constitution is/are TRUE?\n(i) The right to life and liberty prohibits discrimination based on religion, race, caste, sex, or birthplace.\n(ii) Individuals can approach the judiciary in India to enforce their fundamental rights under the right to constitutional remedy.\n(iii) Cultural and educational rights protect the interests of minorities by preserving their language, script and culture.",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (i) and (iii)",
+"All the above (i), (ii) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-83",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is NOT true about the Indian judiciary?",
+"options": [
+"It is responsible for interpreting the Constitution",
+"It consists of the Supreme Court and several High Courts in different states",
+"It serves as a check on the powers of the executive and legislative branches of the government",
+"The doctrine of “due process of law” gives the judiciary more power than the legislature."
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-84",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Find the appropriate match between the colunms of constitutional Amendments in India and the Goals of Amendment in the following table. Then, select the correct answer group :\nConstitutional Amendments | Goals of Amendment\n(i) 102nd Amendment | (1) The Bill aims to give State governments the power to identify socially and educationally backward OBCs\n(ii) 103rd Amendment | (2) To extend the reservation of seats for Scheduled Castes and Scheduled Tribes in the Lok Sabha and State Assemblies until 2030\n(iii) 104th Amendment | (3) To reserve seats for economically weaker sections of society in government educational institutions and public employment.\n(iv) 105th Amendment | (4) Create a National Commission for Backward Classes and grant the President the authority to identify socially and educationally disadvantaged groups.\n(i) (ii) (iii) (iv)",
+"options": [
+"(1) (2) (3) (4)",
+"(2) (1) (4) (3)",
+"(3) (2) (1) (4)",
+"(4) (3) (2) (1)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-85",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Though instituted much later, the fundamental duties are an inevitable part of the Indian Constitution. Which of the following statement is/are TRUE about the fundamental duties enshrined in the Constitution?\n(i) They are a set of moral and ethical obligations that every citizen of India is expected to fulfil.\n(ii) These are not legally enforceable but promote responsibility and patriotism among citizens.\n(iii) They cover a specific range of areas and are limited to duties related to the Constitution, the national flag and anthem.\n(iv) They are complementary to the fundamental rights enshrined in the Indian Constitution.",
+"options": [
+"Only (i), (ii) and (iii)",
+"Only (ii), (iii) and (iv)",
+"Only (i), (ii) and (iv)",
+"All the above (i), (ii), (iii) and (iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-86",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is NOT one of the effects of the emergency provisions mentioned in the Indian Constitution?",
+"options": [
+"The President can issue ordinances that have the same force as Acts of Parliament.",
+"The life of the Rajya Sabha can be extended by one year at a time.",
+"The Centre can give directions to the state governments on any matter.",
+"The fundamental rights of citizens can be suspended during a national emergency."
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-87",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The Constitution of India contains an exclusive provision for amendment. Which of the following statements is TRUE about the amendment procedure in the Constitution of India?\n(i) Amendments related to the admission or establishment of new states can be made by a simple majority of the two houses of Parliament.\n(ii) The amendment procedure balances the need for flexibility with the need for stability and continuity.\n(iii) The parliament has initiated the “basic structure” doctrine of the Constitution, which cannot be amended.",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (i) and (iii)",
+"All the above (i), (ii) and (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-88",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statements about the Directive Principles of State Policy (DPSP) in the Indian Constitution is NOT true?",
+"options": [
+"The DPSPs are meant to guide the government in its policy-making and decision- making.",
+"The Directive Principles aim to improve people’s welfare by incorporating socio- economic and political conditions into all aspects of life.",
+"The DPSPs are enforceable by any court in India.",
+"The DPSP seeks to establish economic and social democracy in the country."
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-89",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which among the following are the functions of the NHRC?\n(i) To enquire complaints of violation of human rights or negligence in the prevention of violation by a public servant\n(ii) To study human rights treaties and international instruments, and recommend their effective implementation to the government.\n(iii) To spread human rights awareness and encourages efforts in human rights literacy at national and international levels.\n(iv) To hear complaints related to service matters and matters that are sub-judice.",
+"options": [
+"Only (i), (ii) and (iii)",
+"Only (ii), (iii) and (iv)",
+"Only (i), (iii) and (iv)",
+"All the above (i), (ii), (iii) and (iv)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-90",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which among the following are the functions of the Union Public Service Commission?\n(i) Conducting interviews and assessments for various military positions\n(ii) Conducting competitive examinations for various civil services positions.\n(iii) Selecting candidates for various civil services positions based on merit and performance.\n(iv) Advising the government on matters related to personnel management and recruitment.",
+"options": [
+"Only (i), (ii) and (iii)",
+"Only (ii), (iii) and (iv)",
+"Only (i), (iii) and (iv)",
+"All the above (i), (ii) (iii) and (iv)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-91",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which statement is/are incorrect regarding the Ramon MagSaySay Award?\n(i) It is known as the “Nobel Prize of Asia”.\n(ii) Dalailama is the first recipient of this Award as spiritual leader.\n(iii) Blessed Mother Teresa is a recipient of this Award in 1986.\n(iv) Dr. M.S. Swaminathan is not a recipient of this Award.",
+"options": [
+"(i) and (ii) only",
+"(i) and (iii) only",
+"(ii) and (iii) only",
+"(iii) and (iv) only"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-92",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "ICC Men’s T20 world cup held in November 2022. Which statement is/are correct regarding the final match?\n(i) It was played at Melbourne Cricket Ground on 13th November 2022.\n(ii) England won the match by 5 wickets.\n(iii) Kumar Dharmasena was an on-field umpire in the match.\n(iv) Joe Root of England was the ‘Player of the Match’.",
+"options": [
+"(i) and (ii) only",
+"(i), (ii) and (iii) only",
+"(i), (ii) and (iv) only",
+"(ii), (iii) and (iv) only"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-93",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Write the chronological order of the formation of the following socio-religious reform movements of Kerala :\n(i) Islam Dharma Paripalana Sangham.\n(ii) Vaala Samudaya Parishkarani Sabha.\n(iii) Samathwa Samajam\n(iv) Sadhu Jana Paripalana Sangham.",
+"options": [
+"(i), (ii), (iii), (iv)",
+"(ii), (iii), (iv), (i)",
+"(iii), (i), (iv), (ii)",
+"(iv), (iii), (i), (ii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-94",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which statement is/are incorrect regarding the Paliyam Sathyagraha?\n(i) It was officially inaugurated by Panampilly Govinda Menon.\n(ii) It was the first post independent Satyagraha organized in Kerala.\n(iii) It was supported by women from all parts of Kerala.\n(iv) A.G. Velayudham was killed in police lathi charge.",
+"options": [
+"(i) only",
+"(ii) only",
+"(iii) only",
+"(iv) only"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-95",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The Abstention Movement was a historic event in Travancore history. From the following\nstatements, find out the wrong statement/statements :\n(i) It was a joint venture of the Ezhava, Muslim and Christian Communities.\n(ii) C. Kesavan, delivered the famous ‘Kozhencherry Speech’ on May 11, 1934.\n(iii) Franchise was widened by reducing the property qualification.\n(iv) It brought the issue of responsible government in Travancore.",
+"options": [
+"(i) only",
+"(ii) only",
+"(i) and (ii) only",
+"(iii) and (iv) only"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-96",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Match the following :\n(i) Rajyasamacharam (1) Moorkoth Kumaran\n(ii) Vivekodayam (2) Swami Guruprasad\n(iii) Gajakesari | (3) Basel Mission Society\n(iv) Mithavadi | (4) Ezhava Gazette\n(i) (ii) (iii) (iv)",
+"options": [
+"(2) (1) (4) (3)",
+"(3) (4) (1) (2)",
+"(4) (1) (2) (3)",
+"(3) (4) (2) (1)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-97",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Find out the incorrect statement/statements from the following :\n(i) Bhaskara Menon is regarded as the first detective novel in Malayalam.\n(ii) Kerala Sangeetha Nataka Academy was inaugurated by Pandit Jawaharlal Nehru, the then Prime Minister of India, on 26 April 1958.\n(iii) M.K. Sanu was the President of Purogamana Kala Sahithya Sangham during 1988-90.\n(iv) Lilathilakam is a 16th Century treatise on Malayalam grammar and poetics.",
+"options": [
+"(i) only",
+"(ii) and (iv) only",
+"(i) and (iii) only",
+"(iv) only"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-98",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Match the following :\n(i) Parvathy Nenmenimangalam (1) Agnipushpangal\n(ii) Lalithambika Antharjanam (2) KPCC President in 1944\n(iii) A.V. Kuttimalu Amma | (3) Founder and editor of the journal “Shreemati”\n(iv) Justice Anna Chandy | (4) Antharjana Samajam\n(i) (ii) (iii) (iv)",
+"options": [
+"(4) (1) (2) (3)",
+"(3) (4) (1) (2)",
+"(2) (4) (3) (1)",
+"(1) (3) (4) (2)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-84-2023-99",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Find out the wrong pair from the following table :\n(i) Dr. Ayyathan Gopalan | – Rao Sahib\n(ii) K.P. Vallon | – ‘Adhakrithan’ magazine\n(iii) P.K. Chathan Master | – Member of Legislative Assembly from Chelakkara\n(iv) T.K. Krishnaswami Iyer | – Called ‘Untouchable Brahmin’",
+"options": [
+"(i) only",
+"(ii) only",
+"(iii) only",
+"(iv) only"
+],
+"answer": 2,
+"explanation": ""
+}
+]

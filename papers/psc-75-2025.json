@@ -1,0 +1,1277 @@
+[
+{
+"id": "psc-75-2025-6",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The OLS estimator is BLUE because :",
+"options": [
+"It is always biased",
+"It works with heteroscedastic data",
+"It requires no assumptions",
+"It has minimum variance"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-7",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Match the following :\n(i) Kurtosis | (a) Durbin-Watson test\n(ii) Heteroscedasticity | (b) Variance inflation factor\n(iii) Autocorrelation | (c) Breusch-Pagan test\n(iv) Multicollinearity | (d) Peakedness of distribution",
+"options": [
+"(i)-(d), (ii)-(c), (iii)-(a), (iv)-(b)",
+"(i)-(c), (ii)-(d), (iii)-(b), (iv)-(a)",
+"(i)-(d), (ii)-(c), (iii)-(b), (iv)-(a)",
+"(i)-(c), (ii)-(d), (iii)-(a), (iv)-(b)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-9",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is not typically a component of financial modelling?",
+"options": [
+"Forecasting financial statements",
+"Discounted Cash Flow analysis",
+"Psychological bias identification",
+"Sensitivity analysis"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-11",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is not a component of personal finance?",
+"options": [
+"Managing personal savings",
+"Investing in stocks and bonds",
+"Corporate tax planning",
+"Retirement planning"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-12",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "An employee of a listed company uses confidential financial data to trade company shares before the information is publicly released. What kind of malpractice does this situation represent?",
+"options": [
+"Insider Trading",
+"Market Manipulation",
+"Front Running",
+"Price Rigging"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-13",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Arrange the investment steps :\n(i) Asset allocation\n(ii) Risk assessment\n(iii) Performance monitoring\n(iv) Security selection",
+"options": [
+"(ii), (i), (iv), (iii)",
+"(ii), (iv), (i), (iii)",
+"(iv), (ii), (i), (iii)",
+"(iv), (i), (ii), (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-14",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The tendency of investors to hold losing investments too long and sell winning investments too soon is called :",
+"options": [
+"Overconfidence bias",
+"Disposition effect",
+"Herding behaviour",
+"Anchoring bias"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-15",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Match the derivative instruments with their key characteristics :\nA | B\n(i) Futures | (a) Agreement to exchange cash flows\n(ii) Options | (b) Right but not obligation to buy or sell\n(iii) Forwards | (c) Customized OTC agreement\n(iv) Swaps | (d) Standardized exchange-traded contract",
+"options": [
+"(i)-(d), (ii)-(b), (iii)-(c), (iv)-(a)",
+"(i)-(a), (ii)-(c), (iii)-(b), (iv)-(d)",
+"(i)-(c), (ii)-(a), (iii)-(d), (iv)-(b)",
+"(i)-(b), (ii)-(d), (iii)-(a), (iv)-(c)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-17",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "According to the Efficient Market Hypothesis, which of the following statements is true?",
+"options": [
+"Stock prices always reflect the intrinsic value of the security",
+"It is impossible to outperform the market consistently through technical or fundamental analysis",
+"Past price movements can be used to predict future price movements",
+"Market prices are random and have no relationship to underlying economic fundamentals"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-18",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The Sharpe Ratio is used to measure :",
+"options": [
+"The total risk of the portfolio",
+"The portfolio’s return relative to the risk-free rate",
+"The portfolio’s excess return per unit of risk",
+"The portfolio’s return relative to its benchmark"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-19",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which is not an example of a financial derivative?",
+"options": [
+"Interest rate swap",
+"Equity futures",
+"Gold futures on commodity exchanges",
+"Currency options"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-20",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Identify the correct set of assumptions for Markowitz Portfolio Theory :\n(i) Investors are rational and risk-averse\n(ii) Returns are normally distributed\n(iii) Investors care only about mean and variance of returns\n(iv) Markets are always inefficient",
+"options": [
+"(i), (ii) and (iii) only",
+"(i) and (iv) only",
+"(ii) and (iv) only",
+"All of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-21",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In derivatives trading, lot size refers to :",
+"options": [
+"The minimum number of contracts an investor must buy or sell",
+"The fixed number of units of the underlying asset in one contract",
+"The total number of trades allowed per day",
+"The maximum size of a portfolio"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-22",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following taxes was not subsumed under GST?",
+"options": [
+"Central Excise Duty",
+"Service Tax",
+"Customs Duty",
+"State VAT"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-23",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following scenarios would be considered deemed ownership under the Income Tax Act?",
+"options": [
+"Tenant occupying a property for more than 12 months",
+"Person transferring property without registration",
+"Lessee with a lease agreement of less than 12 months",
+"Individual holding property under a Power of Attorney"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-24",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which assessment is referred to as “summary assessment” under Section 143(1)?",
+"options": [
+"Regular assessment",
+"Best judgment assessment",
+"Intimation-based assessment",
+"Scrutiny assessment"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-25",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Subha, aged 35, has a salary income of Rs. 8,00,000 during the financial year 2023-24. She claims a deduction of Rs. 1,50,000 under Section 80C. Calculate Subha’s total income tax liability for Assessment Year 2024-25 under the old tax regime :",
+"options": [
+"Rs. 44,200",
+"Rs. 32,500",
+"Rs. 72,500",
+"Rs. 33,800"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-26",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the following statements regarding GST, and select the correct statements :\n(i) A multi-stage tax system\n(ii) Elimination of cascading effect\n(iii) A unified direct tax system in the country\n(iv) Reduction in compliance burden",
+"options": [
+"All of the above",
+"(i) and (ii) only",
+"(ii), (iii) and (iv) only",
+"(i), (ii) and (iv) only"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-27",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Match the following :\nTypes of Returns | Filing Due Date\n(i) ITR-1 | (a) July 31\n(ii) ITR-3 | (b) September 30\n(iii) ITR-5 | (c) October 31\n(iv) ITR-7 | (d) November 30",
+"options": [
+"(i)-(a), (ii)-(b), (iii)-(c), (iv)-(d)",
+"(i)-(a), (ii)-(c), (iii)-(b), (iv)-(d)",
+"(i)-(b), (ii)-(a), (iii)-(c), (iv)-(d)",
+"(i)-(d), (ii)-(a), (iii)-(b), (iv)-(c)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-28",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is not exempted from tax under section 10 of the Income Tax Act, 1961?",
+"options": [
+"Income from agricultural land",
+"Gratuity received by a government employee",
+"Dividend income from Indian companies",
+"Income from winnings of lotteries"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-29",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A company has a variable cost of Rs. 60 per unit and fixed costs of Rs. 2,00,000. If the desired profit is Rs. 1,00,000 and expected sales are 10,000 units, the selling price per unit under Marginal Costing should be :",
+"options": [
+"Rs. 70",
+"Rs. 80",
+"Rs. 90",
+"Rs. 100"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-30",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A company can produce a component at a variable cost of Rs. 50 per unit. The same component is available in the market at Rs. 45 per unit. If the fixed cost is unavoidable, what should the company do :",
+"options": [
+"Make the component",
+"Buy the component from the market",
+"Partially make and buy",
+"Cannot be determined"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-32",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A chemical company has three processes in sequence. During a month, Process 1 produces 10,000 units, but 1,000 units are defective and scrapped. Process 2 receives only good units from Process 1 and produces 8,500 units. Which statement best describes the process costing application here?",
+"options": [
+"Process costing cannot be applied due to defective units",
+"Scrap losses must be incorporated into process cost calculations",
+"Job costing is more appropriate than process costing",
+"Costs should be traced only to final output"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-33",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is not one of the Cost Accounting Standards issued by the Institute of Cost Accountants of India?",
+"options": [
+"CAS 1 : Material Cost",
+"CAS 4 : Labour Cost",
+"CAS 8 : Selling and Distribution Overheads",
+"CAS 12 : Fixed Assets"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-34",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which Lean manufacturing tool focuses on identifying and eliminating non-value-added activities?",
+"options": [
+"Kaizen",
+"Value Stream Mapping",
+"Benchmarking",
+"Six Sigma"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-35",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A factory finds that 80% of defects come from 20% of machines. Using Pareto Analysis, what action is recommended?",
+"options": [
+"Focus maintenance and quality checks primarily on those 20% machines",
+"Discard the 20% machines immediately",
+"Inspect all machines equally",
+"Replace all machines at once"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-36",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements are correct about Ind AS (Indian Accounting Standards)?\n(i) Ind AS are converged with IFRS but not identical to IFRS\n(ii) Ind AS is applicable to companies listed in stock exchanges outside India\n(iii) Ind AS allows the use of the LIFO method for inventory valuation",
+"options": [
+"Only (i)",
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-38",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "English",
+"question": "Which of the following statements correctly describes the ‘Double Account System’?",
+"options": [
+"A system where current and capital accounts are shown separately in one statement",
+"Used by companies following the cash basis of accounting",
+"Adopted by software companies under Ind AS",
+"Applicable only for banking institutions"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-39",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is not a method of calculating purchase consideration in amalgamation?",
+"options": [
+"Net asset method",
+"Intrinsic value method",
+"Net payment method",
+"Shareholder value method"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-40",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is NOT a valid objective of the Insolvency and Bankruptcy Code (IBC), 2016?",
+"options": [
+"Maximisation of the value of assets",
+"Timely resolution of insolvency",
+"Protection of only operational creditors",
+"Promotion of entrepreneurship"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-41",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following are true regarding Accounting for Internal Reconstruction?\n(i) It involves writing off accumulated losses.\n(ii) It results in the liquidation of the company.\n(iii) It may include revaluation of assets and liabilities.",
+"options": [
+"Only (i)",
+"Only (ii) and (iii)",
+"Only (i) and (iii)",
+"All of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-42",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The main purpose of preparing voyage accounts is to :",
+"options": [
+"Record cash inflows from sea trade",
+"Compute the profit or loss for each trip or voyage",
+"Allocate ship maintenance charges",
+"Track employee productivity on the board"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-43",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements are true about Joint Ventures in international business?\n(i) It allows sharing of risk and technology.\n(ii) It requires full ownership by the foreign company.\n(iii) It can provide access to local market knowledge.",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"All of the above",
+"Only (ii) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-45",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following best explains the disequilibrium in the Balance of Payments (BoP) of a country?",
+"options": [
+"Equal value of exports and imports",
+"Excess of capital inflows over capital outflows",
+"Persistent current account deficit not balanced by capital inflows",
+"Fixed exchange rate system"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-46",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Match the Institutions with their Respective Roles :\nInstitution | Role\n(i) IMF | (a) Political risk insurance for investors\n(ii) IFC | (b) Lending to the private sector in developing countries\n(iii) MIGA | (c) Currency stability and global liquidity\n(iv) ICSID | (d) Investment dispute resolution",
+"options": [
+"(i)-(c), (ii)-(b), (iii)-(a), (iv)-(d)",
+"(i)-(a), (ii)-(c), (iii)-(b), (iv)-(d)",
+"(i)-(b), (ii)-(a), (iii)-(c), (iv)-(d)",
+"(i)-(d), (ii)-(b), (iii)-(a), (iv)-(c)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-47",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "According to the Purchasing Power Parity (PPP) theory, a country’s exchange rate should adjust to reflect changes in :",
+"options": [
+"Its interest rates",
+"Its inflation differentials relative to another country",
+"Its trade surplus",
+"Its fiscal deficit"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-48",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following are features of the forward foreign exchange market?\n(i) It deals with contracts for future delivery of foreign currency\n(ii) It is used primarily for hedging currency risk\n(iii) The exchange rate is fixed at the spot market rate",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"All of the above",
+"Only (i)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-49",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following accurately reflects the function of UNCTAD in international business?",
+"options": [
+"Ensuring WTO compliance in developing countries",
+"Promoting investment protection treaties",
+"Assisting developing countries in trade and development issues",
+"Issuing global interest rate benchmarks"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-50",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements are correct about the Japanese management system?\n(i) It emphasises long-term employment and loyalty\n(ii) It follows individual performance-based promotion\n(iii) It promotes consensus-based decision-making",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (i) and (iii)",
+"All of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-53",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is not a force influencing group behaviour in organisations?",
+"options": [
+"Group cohesiveness",
+"Perceived group status",
+"Formal communication channels",
+"Interpersonal attraction"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-54",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following are considered pillars of TQM?\n(i) Customer focus\n(ii) Employee involvement\n(iii) Profit maximisation",
+"options": [
+"Only (i)",
+"Only (i) and (ii)",
+"All of the above",
+"Only (ii) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-55",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which leadership style involves high concern for people and high concern for production?",
+"options": [
+"Country Club",
+"Team Leadership",
+"Authoritarian",
+"Impoverished"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-56",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "According to Maslow’s Hierarchy of Needs, which of the following needs is fulfilled when an employee receives promotions and recognition?",
+"options": [
+"Physiological needs",
+"Safety needs",
+"Esteem needs",
+"Belongingness needs"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-57",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following are objectives of corporate governance?\n(i) Protection of shareholder rights\n(ii) Transparency and accountability in corporate operations\n(iii) Maximising tax benefits for companies",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (i) and (iii)",
+"All of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-59",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is a mandatory CSR activity under Section 135 of the Companies Act, 2013?",
+"options": [
+"Building employee recreation centres",
+"Promoting gender equality and women’s empowerment",
+"Sponsoring advertisements",
+"Increasing brand awareness"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-60",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which corporate governance model, characterized by concentrated ownership and a two-tier board structure with representation for both shareholders and employees, suggests that control often lies with a few dominant shareholders within this framework?",
+"options": [
+"Anglo-American Model",
+"German Model",
+"Japanese Model",
+"OECD Model"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-61",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following best defines whistleblowing?",
+"options": [
+"Disclosure of private employee grievances",
+"Reporting of unethical or illegal acts within an organisation by an insider",
+"Leaking confidential financial information to competitors",
+"Announcing company performance to shareholders"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-62",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is not a responsibility of the Audit Committee under the Companies Act, 2013?",
+"options": [
+"Review financial statements",
+"Oversee internal audit",
+"Approve share buyback schemes",
+"Recommend appointment of auditors"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-63",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following best describes the relationship between law and ethics in business?",
+"options": [
+"Ethics always override the law",
+"All ethical practices are legally enforceable",
+"Ethics and law often overlap, but ethics go beyond legal compliance",
+"Law and ethics are completely unrelated"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-64",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following are components of financial management decisions?\n(i) Financing decisions\n(ii) Investment decisions\n(iii) Dividend decisions",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"All of the above",
+"Only (i)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-65",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "According to Modigliani and Miller (MM) theory under no taxes, the value of a firm is :",
+"options": [
+"Maximised at 100% debt",
+"Maximised at 100% equity",
+"Independent of capital structure",
+"Directly proportional to operating income"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-66",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is an advantage of lease financing over term loans?",
+"options": [
+"Ownership at inception",
+"Tax deduction on principal",
+"No impact on the asset side of the balance sheet",
+"Avoids upfront capital investment"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-67",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In EBIT-EPS analysis, the point of indifference is defined as the level of EBIT at which :",
+"options": [
+"Financial leverage becomes zero",
+"EPS under the two financing options is the same",
+"Company breaks even",
+"Capital structure is optimum"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-68",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following assumes that the firm has no retained earnings and finances all investments externally?",
+"options": [
+"Gordon’s Model",
+"Walter’s Model",
+"MM Dividend Irrelevance Model",
+"Residual Dividend Policy"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-69",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which combination indicates combined leverage in a firm?",
+"options": [
+"Contribution / EBIT",
+"EBIT / EBT",
+"Contribution / EBT",
+"Sales / Contribution"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-70",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which ratio is best used to assess a firm’s short-term liquidity?",
+"options": [
+"Debt Equity Ratio",
+"Interest Coverage Ratio",
+"Current Ratio",
+"Operating Profit Margin"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-71",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which is not a characteristic of Problem Based Learning?",
+"options": [
+"Teacher as facilitator",
+"Learner as self-regulated",
+"Presentation of ill-structured problems",
+"Specification of a predetermined end product"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-72",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Field dependent learners are :",
+"options": [
+"Analytical",
+"Relying on internal cues",
+"Social and Co-operative",
+"Self-directed"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-73",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Two statements are given below :\n(i) Culturally responsive teaching recognizes the importance of creating an environment where all students feel valued, respected, and understood.\n(ii) Avoiding culturally sensitive assessments helps ensure that all students have an equal opportunity to succeed. Select the correct one with respect to these statements",
+"options": [
+"Both Statement (i) and Statement (ii) are correct",
+"Statement (i) is correct, but Statement (ii) is wrong",
+"Statement (i) is wrong but Statement (ii) is correct",
+"Both statement (i) and Statement (ii) are wrong"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-74",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Learner related factors affecting teaching are :\n(i) Previous experience of the learner\n(ii) Maturity level of the learner\n(iii) Parental education of the learner",
+"options": [
+"(i), (ii) and (iii)",
+"(i) and (ii)",
+"(ii) and (iii)",
+"(i) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-75",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A mathematics teacher asks students to write a reflective journal to document their approach, strategies, and thought processes as they work through the mathematics problem. The assessment in this case is :",
+"options": [
+"Assessment as learning",
+"Assessment of learning",
+"Summative assessment",
+"No assessment possible"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-76",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Two statements are given below :\nStatement (i) : Internal validity of an experimental research is always ensured statistically.\nStatement (ii) : Internal validity examines the extent to which systematic error is present in the experimental research.\nWhich among the following is true with respect to these statements?",
+"options": [
+"Both statement (i) and (ii) are correct",
+"Statement (i) is correct, but (ii) is incorrect",
+"Statement (i) is incorrect, but (ii) is correct",
+"Both statement (i) and (ii) are incorrect"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-77",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which qualitative research approach is primarily concerned with understanding the lived experience?",
+"options": [
+"Case study",
+"Ethnography",
+"Grounded theory",
+"Phenomenology"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-78",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Dr. X uses their own published work without indicating that it has been published earlier. This is a case of :",
+"options": [
+"Accidental Plagiarism",
+"Auto Plagiarism",
+"Source based Plagiarism",
+"Originality"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-79",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Formulation of hypothesis helps in :\n(i) Making the study focused\n(ii) Reporting the results objectively\n(iii) Review of related studies",
+"options": [
+"(i) and (ii)",
+"(i) and (iii)",
+"(ii) and (iii)",
+"(i), (ii) and (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-80",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the following statements :\n(i) Conference and symposium focus on dissemination of knowledge\n(ii) Conference is a smaller event compared to symposia\n(iii) In conference there will be presentations by researchers, professionals and experts on their latest research findings, exchange ideas and network.\n(iv) A symposium is usually centred on a specific theme or topic. Which statements are correct?",
+"options": [
+"(i) (ii) and (iii)",
+"(i), (ii) and (iv)",
+"(i), (iii) and (iv)",
+"(ii), (iii) and (iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-81",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the following statement(s) in respect of Anti-defection Law in India :\n(i) The 10th schedule of the Constitution of India is about Anti -Defection Law.\n(ii) The decision on disqualification questions on the ground of defection is referred to the President who will take a decision on the advice of Election Commission.\n(iii) All proceedings in relation to the disqualification under this Schedule are considered to be proceedings in Parliament or the Legislature of a state as is the case.\nWhich of the statement(s) given below is/are correct?",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (i) and (iii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-82",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement(s) is/are correct about GST Council?\n(i) The Union Finance Minister is the Chairperson of the GST Council\n(ii) The Prime Minister of India is not a member of the GST Council\n(iii) The Finance Secretary of the Government of India is a member of the GST Council",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"Only (ii) and (iii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-83",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement(s) is /are true with reference to the Joint sitting of the Parliament?\n(i) According to Article 108, the President can make rules for the procedure of the joint sitting after due consultation with the Chairman of the Council of States and the Speaker of the House of the People.\n(ii) The President of India has the power to call a joint sitting\n(iii) In the absence of the Speaker and the Deputy speaker of the Lok Sabha, the joint sitting of the Parliament is presided by the Chairman of the Rajya Sabha",
+"options": [
+"Only (i) and (iii)",
+"Only (ii) and (iii)",
+"Only (ii)",
+"Only (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-84",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which statement(s) regarding the Estimates Committee is/ are True?\n(i) The Estimates Committee is the Largest Committee of the Parliament\n(ii) The term of the committee is Two years\n(iii) Estimates committee consisting of members from both Houses of Parliament",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (i)",
+"Only (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-85",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements about Emergency provisions under the Constitution of India is/are not correct?\n(i) Proclamation of Emergency must be approved by the two houses of Parliament with special majority within two months\n(ii) Every resolution approving the Proclamation of Emergency or its continuance must be passed by either house of Parliament by a special majority\n(iii) The 44th Amendment Act made the Declaration of National Emergency immune to Judicial review.",
+"options": [
+"Only (i)",
+"Only (ii) and (iii)",
+"Only (ii)",
+"Only (i) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-86",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the statements given below :\n(i) 42nd Amendment Act of 1976 moved Four subjects from the State List to the Concurrent List.\n(ii) Article 248 empowers the Parliament to legislate with respect to a matter in the State List in the national interest.\n(iii) Establishment of standards of weight and measure is included in the Union List. Which of the following statement(s) is/are correct regarding the 7th Schedule of the Constitution of India?",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (ii)",
+"Only (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-87",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement(s) is/are correct about Domestic Violence Act of 2005?\n(i) Section 16 deals with Proceedings to be held in Camera\n(ii) Section 3 deals with Definition of Domestic violence\n(iii) Section 22 deals with the Duties and Functions of the Protection Officers",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (i) and (iii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-88",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement(s) regarding Central Information Commission is /are correct?\n(i) The Central Information Commission is a statutory body, set up under Section 18 of the Right to Information Act in 2005\n(ii) It consists of a Chief Information Commissioner and not more than Eight Information Commissioners\n(iii) Section 14 of the Right to Information Act 2005 deals with Removal of the Chief Information Commissioner or Information Commissioners",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"Only (iii)",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-89",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "With reference to the sections of The Wildlife Protection Act 1972, consider the following\nstatements :\n(i) National Board for Wildlife was constituted under Section 5A.\n(ii) National Tiger Conservation Authority was constituted under section 38L.\n(iii) Section 6 of the Act deals with Prohibition of hunting. Which of the above statement(s) is/are not correct about Wildlife Protection Act 1972?",
+"options": [
+"Only (i) and (iii)",
+"Only (iii)",
+"Only (ii)",
+"Only (ii) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-90",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the following statements regarding 8th Schedule of the Constitution of India :\n(i) The 71st Amendment to the Indian Constitution included Konkani, Manipuri and Nepali languages in the 8th Schedule.\n(ii) The Sindhi language was added in the 8th Schedule by the 31st Amendment Act.\n(iii) Bodo, Dongri, Maithili and Santhali were added by the 92nd Amendment Act. Which of the above statement(s) is/are correct?",
+"options": [
+"Only (i)",
+"Only (ii)",
+"Only (i) and (ii)",
+"Only (i) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-91",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "‘Devagita’ is a well-known Malayalam translation of Jayadev's “Geeta Govinda’’. Name the poet who translated it into Malayalam :",
+"options": [
+"Pala Narayanan Nair",
+"Vyloppilli Sreedhara Menon",
+"ONV Kurup",
+"Changampuzha Krishna Pillai"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-92",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The author of the book entitled ‘Wonder that was India’ :",
+"options": [
+"A.L. Basham",
+"Jawaharlal Nehru",
+"Karl Marx",
+"Vincent Smith"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-93",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Three Language formula for education was proposed by :",
+"options": [
+"Kothari commission",
+"Muhammad committee",
+"Sachar committee",
+"Radha Krishnan committee"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-94",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The Peasant uprising of Malabar was known as :",
+"options": [
+"Kuricha Rebellion",
+"Mappila Rebellion",
+"Freedom Struggle",
+"Channar Revolt"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-95",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The Gayathri Mantra is the most reversed Vedic Mantra in Hinduism. Which Vedic Sage is considered as the author of Gayathri Mantra?",
+"options": [
+"Sage Viswamitra",
+"Sage Agasthya",
+"Sage Angiras",
+"Sage Kashyapa"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-96",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Tinkathia system is associated with which one of the following movement?",
+"options": [
+"Champaran Satyagraha",
+"Kheda Satyagraha",
+"Non-Cooperation Movement",
+"Mappila Rebellion"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-97",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Who was Saradamani?",
+"options": [
+"Wife of Ram Mohan Roy",
+"Wife of Rama Krishna Paramahamsa",
+"Mother of Vivekanand",
+"Daughter of Kesab Chandra Sen"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-98",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Community development programme is implemented at the :",
+"options": [
+"Village level",
+"Block level",
+"District level",
+"Regional level"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2025-99",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which one of the following is wrongly listed with regard to Kanpur conspiracy case?",
+"options": [
+"S.A. Dange",
+"Muzaffar Ahmed",
+"Nalini Gupta",
+"M.N. Roy"
+],
+"answer": 3,
+"explanation": ""
+}
+]

@@ -1,0 +1,872 @@
+[
+{
+"id": "psc-137-2023-5",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which molluscan family is commonly referred to as tusk shells ?",
+"options": [
+"Polyplacophora",
+"Scaphopoda",
+"Solenogastres",
+"Caudofoveata"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-7",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Paedomorphosis, the displacement of ancestral larval or juvenile features into a descendant adult, can be produced by",
+"options": [
+"Neoteny",
+"Progenesis",
+"Postdisplacement",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-9",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is not an ‘archosaur’ ?",
+"options": [
+"Snake",
+"dinosaur",
+"Crocodile",
+"Bird"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-10",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is referred to as simple associative learning ?",
+"options": [
+"Sensitization",
+"Operant Conditioning",
+"Insight learning",
+"latent learning"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-15",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "According to Fick’s law, the rate of diffusion across biological membranes is inversely proportional to which of the following factors ?",
+"options": [
+"molecular weight and membrane thickness",
+"Temperature and solubility",
+"Permeability and concentration gradient",
+"Surface area and diffusion coefficient"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-16",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which unit is equivalent to one radioactive disintegration per second ?",
+"options": [
+"Curie (Ci)",
+"Rutherford (Rd)",
+"Sievert (Sv)",
+"Gray (Gy)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-17",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which type of radiation is most likely to cause direct damage to nucleic acids within cells ?",
+"options": [
+"Alpha particles",
+"Beta particles",
+"X-rays",
+"Gamma rays"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-19",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What type of probe is commonly used in atomic force microscopy ?",
+"options": [
+"Optical fibre",
+"Electron beam",
+"Scanning probe",
+"Cantilever"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-21",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Widening and distortion of the QRS complex on ECG is indicative of",
+"options": [
+"AV-block",
+"Atrial flutter",
+"Right bundle branch block",
+"SA-block"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-22",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following nanoparticle antioxidants can act as a mitochondrial protectant ?",
+"options": [
+"Platinum",
+"Gold",
+"Fullerene",
+"Cerium oxide"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-23",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is true with respect to gastro intestinal contraction ?\ni) Rhythm of gastro intestinal contraction is determined mainly by the slow undulating changes in the resting membrane potential.\nii) Slow waves might result from slow undulations of the pumping activity of Sodium Potassium pump.\niii) Slow waves by themselves cause muscle contraction in most parts of gastro intestinal tract.",
+"options": [
+"i and iii only",
+"ii and iii only",
+"i and ii only",
+"All the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-24",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following are true with dNA vaccines ?\ni) no risk of vaccines becoming fatal\nii) provide both humoral and cellular immunity\niii) stability of vaccines for storage and shipping\niv) limited to protein immunogens",
+"options": [
+"i, ii and iii",
+"ii, iii and iv",
+"i, ii and iv",
+"All the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-26",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The criteria for selecting a marker to measure glomerular filtration rate is\ni) Should be of low molecular weight and freely filtered\nii) Shouldn’t be produced by the body\niii) Shouldn’t be reabsorbed by the renal tubule\niv) Should be secreted by the renal tubule",
+"options": [
+"i and ii",
+"iii and iv",
+"All the above",
+"i, ii and iii"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-27",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Pain of heart is most often experienced as pain of arm, back and neck. This is attributed to\ni) dermatomal principle\nii) According to convergence-projection theory\niii) Prolonged visceral stimulus facilitates somatic nociceptors, which in turn stimulate secondary neurons and brain is unable to determine whether the pain comes from heart or from area of referral.",
+"options": [
+"iii only",
+"i and ii only",
+"All the above",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-29",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is a mismatching pair ?\ni) lgG : can cross placenta\nii) IgE : binds to mast cells\niii) IgA : binds to macrophages",
+"options": [
+"i and ii",
+"ii and iii",
+"iii only",
+"i only"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-31",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "When the surface tension of the alveoli in the lungs of a baby is doubled, the pressure in the alveoli",
+"options": [
+"is doubled",
+"becomes half",
+"increases four times",
+"becomes one fourth"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-38",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An intellectual property protection granted under Indian law to the creators of original work is known as",
+"options": [
+"patent",
+"trademark",
+"copyright",
+"copyleft"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-39",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What of the following are common about hyaluronic acid, heparin and keratan sulphate ?\ni) unique to animals and bacteria\nii) all are glycosaminoglycans\niii) they are found covalently attached to protein",
+"options": [
+"i and ii",
+"i and iii",
+"i, ii and iii",
+"iii only"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-41",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following are the software for checking plagiarism ?\ni) turnitin\nii) urkund\niii) Quillbot",
+"options": [
+"ii and iii",
+"i and ii",
+"All the above",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-42",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The number of possible secondary conformation of a protein is limited by\ni) Restriction of rotation about alpha carbonyl carbon and alpha amide nitrogen\nii) Restriction of rotation about alpha carbon and alpha amide nitrogen\niii) Steric hindrance imposed by shapes and sizes of the amino acid side chains",
+"options": [
+"i and ii",
+"i and iii",
+"ii and iii",
+"i, ii, and iii"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is false regarding Warburg effect ?\ni) very high rate of glycolysis followed by lactic acid fermentation\nii) occurs even in well oxygenated condition\niii) it is a consequence of damage to mitochondria",
+"options": [
+"i",
+"ii",
+"iii",
+"i and ii"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "lesch-Nyhan syndrome is characterized by\ni) excess of HGPRT and elevated concentration of PRPP\nii) increased rate of purine biosynthesis by de novo pathway\niii) over production of urate",
+"options": [
+"i only",
+"ii only",
+"ii and iii",
+"All the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The structural change which leads to crossover suppression and position effect is",
+"options": [
+"deletion",
+"Translocation",
+"duplication",
+"Inversion"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-48",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Cytological manifestation of crossing over during meiosis is visible in the form of",
+"options": [
+"Chiasma",
+"diakinesis",
+"Synaptonemal complex",
+"Sister chromatid exchange"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The first successful vaccine against cancer was prepared for",
+"options": [
+"Breast cancer",
+"Colon cancer",
+"Cervical cancer",
+"Oral cancer"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-51",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The pore-like connections between adjacent cells is an example for",
+"options": [
+"desmosomes",
+"Gap junctions",
+"Tight junctions",
+"Cell junctions"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-52",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Origin of replication usually contains",
+"options": [
+"GC rich sequences",
+"AT rich sequences",
+"Both GC and AT rich sequences",
+"No specific stretch of sequences"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-54",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A DNA sequence that has been modified in such a way that it is unable to produce a functional protein is termed as",
+"options": [
+"Satellite dNA",
+"Interrupted genes",
+"Junk genes",
+"Selfish DNA"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-57",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The type of mutation that is imposed by transposons is",
+"options": [
+"Silent mutation",
+"Reverse mutation",
+"Polar mutation",
+"Frame shift mutation"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-58",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The information retrieval tool of NCBI GenBank is",
+"options": [
+"STAG",
+"Entrez",
+"TextSearch",
+"Sequin"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-61",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The group of cells of amphibian blastula capable of inducing the organizer is called",
+"options": [
+"Hypoblast",
+"Hensen’s node",
+"Nieuwkoop centre",
+"dorsal blastopore lip"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If hydra is fragmented into different parts, separate group of cells re-pattern themselves into various small hydra. Such a mode of development is termed as",
+"options": [
+"Regeneration",
+"Epimorphosis",
+"Healing",
+"morphallaxis"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-66",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "during gamete formation, if there is no crossing over, the pair of alleles segregate during",
+"options": [
+"Cleavage",
+"mitosis",
+"meiosis I",
+"meiosis II"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The maximum frequency of recombination that can occur between two loci is",
+"options": [
+"25%",
+"50%",
+"75%",
+"100%"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A sex-linked genetic disorder in which the affected children mutilate themselves is",
+"options": [
+"Patau syndrome",
+"Cri-du-chat syndrome",
+"lesch-Nyhan syndrome",
+"Tay-Sachs syndrome"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-69",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A gene inherited from mother is not expressed in the offspring, but the same gene when inherited from father is expressed in both male and female offspring. This phenomenon is the characteristic feature of gene",
+"options": [
+"Imprinting",
+"Silencing",
+"deletion",
+"Recombination"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-70",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The newborn baby of a mother having blood group AB, Rh-positive, and father having blood group O, Rh-negative, got mixed with other babies in the hospital. The baby with which of the following blood groups is expected to be of the aforesaid couple ?",
+"options": [
+"AB, Rh-negative",
+"B, Rh-positive",
+"O, Rh-positive",
+"O, Rh-negative"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-71",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In human females, there is inactivation of one X-chromosome for dosage compensation due to",
+"options": [
+"Formylation",
+"Acetylation",
+"Phosphorylation",
+"methylation"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-73",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is/are the possible consequence/s of heavy sand mining in river beds ?\na. decreased salinity in water\nb. Pollution of ground water\nc. lowering of the water table\nd. None of these Select the correct answer",
+"options": [
+"a only",
+"b and c only",
+"a & c only",
+"a, b & c"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which segment of GPS consists of satellite ?",
+"options": [
+"Control",
+"Space",
+"User",
+"Navigation"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-75",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is the range of environmental conditions in which each of the species survives ?",
+"options": [
+"Real niche",
+"Optimal niche",
+"Habitary niche",
+"Fundamental niche"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-76",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "When did the Ramsar Convention treaty came into force in India ?",
+"options": [
+"15 Jan. 1982",
+"17 march 1989",
+"23 July 1979",
+"01 Feb. 1982"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-77",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "There occurs the diminishing along the food chain in the amount of",
+"options": [
+"Energy",
+"Heat",
+"Food",
+"Temperature"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-79",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "When did the Wildlife Protection Act, 1972, come into force ?",
+"options": [
+"01 April 1972",
+"01 march 1973",
+"09 September 1972",
+"23 April 1972"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-80",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "World’s largest conservation programme is",
+"options": [
+"Food and Agriculture Organization",
+"World Health Organization",
+"World Food Programme",
+"World Wild life Fund"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-82",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which group of vertebrates comprises the highest number of endangered species ?",
+"options": [
+"Birds",
+"Reptiles",
+"mammals",
+"Fishes"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-83",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A disease which may result from down syndrome is",
+"options": [
+"Cancer",
+"Cellulitis",
+"Celiac disease",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-85",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Scientists from which country discovered a new giant carnivorous dinosaur species ‘meraxes gigas’ ?",
+"options": [
+"USA",
+"Argentina",
+"China",
+"Australia"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-86",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "‘Peacock softshell turtles’ or ‘Nilssonia Formosa’ are found in which country ?",
+"options": [
+"myanmar",
+"India",
+"Indonesia",
+"Sri lanka"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-87",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following causes Poliomyelitis ?",
+"options": [
+"dengue virus",
+"Enterovirus",
+"mumps virus",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-88",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Night blindness is caused by the deficiency of",
+"options": [
+"Vitamin A",
+"Vitamin B",
+"Vitamin C",
+"Vitamin d"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-91",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Chocolates can be bad for health because of high content of",
+"options": [
+"Cobalt",
+"Nickel",
+"Zinc",
+"lead"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-92",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The human genome project was launched in the year",
+"options": [
+"1980",
+"1973",
+"1990",
+"1989"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-93",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The covalent bond which links the cell walls of gram-positive bacteria containing two modified sugars – N – acetylmuramic acid (NAM) and N-acetyl glucosamine (NAG) is",
+"options": [
+"Glycosidic bond",
+"1,4-glycosidic bond",
+"1,6-glycosidic bond",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-94",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The term biotechnology was coined by",
+"options": [
+"Hargobind Khurana",
+"Saran Narang",
+"Karl Ereky",
+"William Hays"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-95",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "HIV parasitizes",
+"options": [
+"y-helper cells",
+"T-helper cells",
+"K-helper cells",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-96",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "‘Black stinging catfish’ (‘ Karee ’, ‘ Kadu ’ in malayalam) is not an uncommon freshwater fish in Kerala, especially in central Travancore; but it obtained its scientific name only recently in 2021. Its scientific name is",
+"options": [
+"Clarias dussumieri",
+"Heteropneustes fossilis",
+"Clarias batrachus",
+"Heteropneustes fuscus"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-137-2023-97",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Human protein Alpha-I antitrypsin is used for which of the following disease ?",
+"options": [
+"Cholera",
+"Emphysema",
+"Small pox",
+"Gout"
+],
+"answer": 1,
+"explanation": ""
+}
+]

@@ -1,0 +1,1262 @@
+[
+{
+"id": "psc-job1815-2022-1",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which one is a contribution by F. W. Taylor ?",
+"options": [
+"Fair days task",
+"Method study",
+"Therbligs",
+"Micro motion study"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-2",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Optimistic and pessimistic times of doing an activity are 1 hour and 5 hours respectively. Variance of the activity is",
+"options": [
+"2/3",
+"4/9",
+"4/3",
+"16/9"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-3",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Moving average forecasting is a ________ method of forecasting.",
+"options": [
+"Trend projection",
+"Judgmental method",
+"Time series",
+"Chain ratio"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-4",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "If the fixed cost is Rs. 4,000, variable cost per unit item is Rs. 16 and selling price is Rs. 21, then break even sales is",
+"options": [
+"Rs. 800",
+"Rs. 16,800",
+"Rs. 4,000",
+"Rs. 12,800"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-5",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which one is an attribute ?",
+"options": [
+"Height in cm",
+"Weight in Kg",
+"Both",
+"None"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-6",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Surface hardness and fatigue life of steel alloys can be improved by",
+"options": [
+"Annealing",
+"Normalizing",
+"Quenching",
+"Carburizing"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-7",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Transient creep is also known as",
+"options": [
+"Primary creep",
+"Secondary creep",
+"Tertiary creep",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-8",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "For a small number of very large castings, which pattern is best suitable ?",
+"options": [
+"Solid pattern",
+"Match plate pattern",
+"Skeleton pattern",
+"Gated pattern"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-9",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "While machining a brittle material, which of the following chips is most probable to form ?",
+"options": [
+"Continuous chip",
+"Discontinuous chip",
+"Built-up chip",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-10",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following factors does not affect machinability ?",
+"options": [
+"Geometry of the cutting tool",
+"Feed",
+"Type of machining operation",
+"None of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-13",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In an open u-tube containing mercury, oil of specific gravity 0.9 is poured into one of its limbs so that the length of the column of oil is about 50 cm. Then level of mercury\ncolumn in that limb is lowered approximately by how much ?",
+"options": [
+"2.4 cm",
+"1.6 cm",
+"3.2 cm",
+"0.5 cm"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-14",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The volute casing of a centrifugal pump has which of the following functions ?\n1. Eliminating loss of head due to change in velocity after exit from impeller\n2. Directs the flow towards the delivery pipe\n3. Converts a part of the velocity head to pressure head\n4. Gives a constant velocity of flow Select the correct answer using the codes given below :",
+"options": [
+"1, 2 and 4",
+"2 and 3 only",
+"1 and 4 only",
+"2 and 4 only"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-18",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "At the point of contraflexure, the value of bending moment is",
+"options": [
+"Maximum",
+"Zero",
+"Can’t be determined",
+"Minimum"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-19",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The radius of gyration for a circular column is",
+"options": [
+"D",
+"D/2",
+"D/4",
+"None"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-20",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The tearing resistance of a plate in single riveted butt joint is 45 kN. The shearing and the crushing resistances of the rivet are 20 kN and 35 kN respectively. If the strength of the unriveted plate is 25 kN, the efficiency of the rivet joint could be",
+"options": [
+"0.7",
+"0.6",
+"0.8",
+"0.5"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-21",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Decreasing the evaporator pressure in a vapour compression refrigeration system has the following effect :\ni. Decreases refrigeration effect\nii. Increases refrigeration effect\niii. Decreases C.O.P.\niv. Increases C.O.P. Which of these statements is/are correct ?",
+"options": [
+"Only i and iii",
+"Only ii and iv",
+"Only i and iv",
+"Only ii and iii"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-22",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The air standard efficiency of Otto cycle is greater than that of Diesel cycle when both cycles have the same",
+"options": [
+"Maximum cycle pressure and heat addition",
+"Compression ratio and heat addition",
+"Maximum cycle pressure and heat rejection",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-23",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "For a fixed suction pressure and clearance volume, as the delivery pressure of a reciprocating compressor increases, its volumetric efficiency",
+"options": [
+"Remains unaffected",
+"First increases and then decreases",
+"Increases",
+"Decreases"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-24",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "For a 4-cylinder diesel engine, the following results were obtained when a Morse test was conducted : Brake Power with all cylinders firing = 30 kW Brake Power with the 1st cylinder cut-off = 19.1 kW Brake Power with the 2nd cylinder cut-off = 19.5 kW Brake Power with the 3rd cylinder cut-off = 20 kW Brake Power with the 4th cylinder cut-off = 19.8 kW What is the mechanical efficiency of the engine ?",
+"options": [
+"44%",
+"52%",
+"62%",
+"72%"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-26",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The first tractor demonstration was held at",
+"options": [
+"Nebaraska",
+"Birmingham",
+"New York",
+"Paris"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-27",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Thermal efficiency of diesel engine varies between",
+"options": [
+"70 to 75%",
+"20 to 60%",
+"32 to 38%",
+"80 to 85%"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-28",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A tractor pulls a draft load of 1000 kg while travelling at a speed of 60 m/min. Find the horse power (hp) developed by the tractor.",
+"options": [
+"13.33 hp",
+"15.38 hp",
+"18.45 hp",
+"14.67 hp"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-29",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The function of differential lock is to develop full traction on",
+"options": [
+"Single drive wheel",
+"Both drive wheels unevenly",
+"Both drive wheels equally",
+"Right side drive wheel"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-30",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The alignment of centre line of knife section with the centre line of guard",
+"options": [
+"Alignment",
+"Casting",
+"Registration",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-31",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The rear bottom of the landside is called as",
+"options": [
+"Heel",
+"Wing",
+"Share",
+"Shin"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-32",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "___________ process converts vegetable oils to biodiesel.",
+"options": [
+"Combustion",
+"Transterification",
+"Evapo transporation",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-33",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Plant protection operation (Spraying) in which total volume of liquid applied amounts to less than 51/ha",
+"options": [
+"High volume",
+"Low volume",
+"Ultra low volume",
+"Foaming"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-34",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The removal of soil from the land surface by the concentrated runoff to form small channels",
+"options": [
+"Gully erosion",
+"Sheet erosion",
+"Stream bank erosion",
+"Rill erosion"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-35",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The potential maximum retention is used in this empirical equation for finding peak discharge from a watershed area",
+"options": [
+"Curve number method",
+"Rational formula",
+"Chezy’s formula",
+"Dicken’s formula"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-36",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The imaginary line joining points of equal rainfall is called as",
+"options": [
+"Isobaths",
+"Isohyets",
+"Isobars",
+"Isotherms"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-37",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Void fraction of soil is termed as",
+"options": [
+"Bulk density",
+"Porosity",
+"Volume",
+"Dry density"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-38",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The time needed by water to flow from most remotest point of a watershed to the outlet",
+"options": [
+"Form factor",
+"Stream frequency",
+"Time of concentration",
+"Recurrence interval"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-39",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "How many classes are there in land capability classification ?",
+"options": [
+"6",
+"4",
+"7",
+"8"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-40",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A structure used to measure overland flow and soil loss under controlled condition in the field",
+"options": [
+"Multiple slot divisor",
+"Runoff plot",
+"H flume",
+"Coshocton wheel sampler"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-41",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Maximum suction lift of a centrifugal pump in sea level is",
+"options": [
+"7.6 m",
+"9 m",
+"3 m",
+"None of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-42",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "___________ refers to the sensitivity of a remote sensor to variations in the reflectance levels.",
+"options": [
+"Temporal resolution",
+"Radiometric resolution",
+"Spectral resolution",
+"Spatial resolution"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-43",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "One ton of refrigeration is equivalent to",
+"options": [
+"50 kJ/min",
+"2100 kJ/min",
+"210 kJ/min",
+"50 kJ/h"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-44",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A sample of food material has moisture content of 7.5% (w.b.). The moisture content on dry basis is",
+"options": [
+"8.1%",
+"8.5%",
+"6.9%",
+"7.1%"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-45",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "D-value is the time required to reduce the number of microorganism to",
+"options": [
+"10%",
+"90%",
+"100%",
+"0%"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-46",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following equipment does not separate material on the basis of size ?",
+"options": [
+"Spiral separator",
+"Intended cylinder separator",
+"Screen separator",
+"Diverging belts"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-47",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "According to which law, the energy required for size reduction is proportional to change in surface area ?",
+"options": [
+"Kicks law",
+"Rittingers law",
+"Bonds law",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-48",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Falling rate drying occurs if",
+"options": [
+"Initial moisture content is less than critical moisture content",
+"Final moisture content is greater than critical moisture content",
+"Equilibrium moisture content is greater than critical moisture content",
+"Moisture content is continuously falling during drying"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-49",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The dimensionless number in mass transfer operations which is analogous to Nusselt number in heat transfer is known as",
+"options": [
+"Schmidt number",
+"Sherwood number",
+"Peclet number",
+"Lewis number"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-50",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Freezing time is directly proportional to the __________ of the material being dried.",
+"options": [
+"Thickness",
+"Cube of the thickness",
+"Square of the thickness",
+"Fourth power of the thickness"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-51",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Use of tubular or box section of the frame improves the",
+"options": [
+"Shear force acting on the frame",
+"Moment of inertia of the vehicle",
+"Bending moment of the vehicle",
+"Torsional strength of the frame"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-52",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Rubber springs have good combination of shear and compression, then what is the\nreason for not utilizing rubber springs in most of the passenger cars.",
+"options": [
+"It is worst in tension since there is a tendency for the cracks to open out",
+"They are free of maintenance",
+"They have very high torsional stability",
+"Comfortability can be easily achieved"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-53",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In a recirculating ball steering, the use of small bearings between the worm and the nut is",
+"options": [
+"To reduce the damping force",
+"To reduce friction and steering effort",
+"To reduce the shearing force",
+"To reduce the stability of the vehicle"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-54",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In an engine exhaust brake system coupled with service brake, what is the reason for butter valve seizure ?",
+"options": [
+"Appling the brakes at low speed",
+"Lubrication would get burnt in the exhaust manifold and the carbon deposit",
+"Quality of fuel and presence of sulphur content in the fuel",
+"Influence of increased combustion chamber temperature"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-55",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the approximate amount of force generated by system of levers for release of clutch in the mechanism of a clutch ?",
+"options": [
+"250 N",
+"120 N",
+"180 N",
+"725 N"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-56",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is true when a gear box is mounted in a vehicle ?\ni. Gear box is fitted between the clutch and the rear axle\nii. To permit the engine to revolve at a relatively high speed while the wheels turn at slower speeds",
+"options": [
+"i is true",
+"ii is true",
+"Both i and ii are true",
+"None of them is true"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-57",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Excessive wear pattern at the tread shoulders or the outer edges of a tyre is due to",
+"options": [
+"Under inflation, lack of rotation and high speed cornering",
+"Incorrect toe in",
+"Unbalanced wheel and tyre assembly",
+"All of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-58",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The lines, patterns, words except road signs which are applied or attached to the carriageway or kerbs or to objects within or adjacent to the carriageway for controlling, warning, guiding and informing the road users are called as",
+"options": [
+"Road marking",
+"Road user",
+"State highways",
+"Stopping"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-59",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Engineering in bus transport management involves the following",
+"options": [
+"Breakdowns, Replacements, Docking, Overhauls and Stores",
+"Fare Policy, Training Public Relations, Publicity and Secretariat",
+"Costing, Budgeting, Traffic, Accounts and Stores Accounts",
+"Bus schedule, Crew schedule, Tickets and Inspection"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-60",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Influence of parking facility or lack of parking have its major effect on which of the following ?\ni. Parking impacts land use, specially institutional and commercial activities in the zone.\nii. It influences prevailing landscape, environment and architectural experiences over time in the area.\niii. It influences urban development and redevelopment in business districts .\niv. Parking, especially on-street parking, adds to traffic congestion and consequential accidents and pollution in the area.",
+"options": [
+"i and ii",
+"ii and iii",
+"iii and i",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-61",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Ignition delay quality of the diesel fuels generally measured in terms of",
+"options": [
+"Auto ignition temperature",
+"Cetane number",
+"Viscosity",
+"Rate of evaporation"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-62",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The specific gravity of the electrolyte in a battery can be checked with",
+"options": [
+"Hygro meter",
+"Volt meter",
+"Multi meter",
+"Hydro meter"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-63",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The optimal spark timing of petrol engine is on",
+"options": [
+"23°BTDC",
+"27°BTDC",
+"39°BTDC",
+"35°BTDC"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-64",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The combined current and voltage vibrating regulator consist of",
+"options": [
+"Cut out relay",
+"Current regulator",
+"Voltage regulator",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-65",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The wattage (Power) of the indicator bulb is normally",
+"options": [
+"20 W",
+"21 W",
+"22 W",
+"23 W"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-66",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is not affecting the SI engine knocking or detonation ?",
+"options": [
+"Compression ratio",
+"Humidity of air",
+"Turbulence",
+"Calorific value of the fuel"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-67",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In the compression ignition engine, the ignition delay is increased by",
+"options": [
+"Advancing the injection angle",
+"Increasing the cetane number",
+"Increasing the compression ratio",
+"Increasing the fuel temperature"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-69",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In roots blower type supercharger, the blower is runs at ________ times of the engine speed.",
+"options": [
+"1.19",
+"1.50",
+"2.00",
+"1.89"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-70",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The temperature of the 70 kg rigid body is identified as 392°F. Find the temperature of the body in degree Celsius (°C).",
+"options": [
+"100°C",
+"200°C",
+"300°C",
+"400°C"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-71",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Lateral deflection of vehicle body damage often results from",
+"options": [
+"A hit from an angle",
+"A hit from front",
+"A hit from rear",
+"All of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-72",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Drum brakes are more affected by wet and heat than disc brakes because",
+"options": [
+"Water is trapped inside the drum",
+"Heat is trapped outside the drum",
+"Both water and heat are trapped inside the drum",
+"Both water and heat are trapped outside the drum"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-73",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "When vehicle is moving off from rest, a torque converter",
+"options": [
+"Can double the applied torque",
+"Can triple the applied torque",
+"Can’t double the applied torque",
+"Can’t triple the applied torque"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-74",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "If the vehicle is misfiring as well, this may indicate that",
+"options": [
+"An ignition timing faults",
+"An injection timing faults",
+"Both injection and ignition timing faults",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-75",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Big end bearings are lubricated",
+"options": [
+"By oil mist that rises from agitation of oil in the sump",
+"By splash lubrication piston",
+"By oil that is fed to them through oil ways in the crankshaft",
+"By oil that is fed to them through holes drilled in the connecting rod"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-76",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A single phase transformer when supplied from 240 V, 50 Hz has an eddy current loss of 100 W. If supply is changed to 360 V, 50 Hz, the new eddy current loss in the transformer would be",
+"options": [
+"100 W",
+"150 W",
+"200 W",
+"225 W"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-77",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The per unit impedance of a circuit element is j0.12. If the base MVA and base kV are halved, then the new value of the per unit impedance of the circuit element will be",
+"options": [
+"j0.03",
+"j0.06",
+"j0.24",
+"j0.48"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-79",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A single phase load draws 6A at 230 V for 5 hours. The watt meter connected in the circuit makes 2000 revolutions in this time. The watt meter constant is 500 rev/kWh. The power factor of load is",
+"options": [
+"0.8667",
+"0.6910",
+"0.5797",
+"0.2588"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-80",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The octal equivalent of the HEX number DC.BA is",
+"options": [
+"334.564",
+"570.564",
+"334.272",
+"570.272"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-82",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "When single conductors are replaced with bundled conductors, the effective inductance and capacitance of transmission line will respectively",
+"options": [
+"increase and decrease",
+"decrease and remain unaffected",
+"decrease and increase",
+"remain unaffected and increase"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-83",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In a common emitter amplifier circuit, the un-bypassed emitter resistance provides",
+"options": [
+"positive voltage feedback",
+"negative voltage feedback",
+"positive current feedback",
+"negative current feedback"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-86",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "If the speed of a DC machine increases with increase in load torque, then it is a",
+"options": [
+"shunt motor",
+"series motor",
+"differentially compounded motor",
+"cumulatively compounded motor"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-87",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The insulation of modern EHV lines is designed based on",
+"options": [
+"the lightning voltages",
+"the switching surges",
+"corona",
+"radio interference with communication networks – –"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-91",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "If a three phase slip ring induction motor is fed from the rotor side with stator winding short circuited, then frequency of the current flowing in the stator winding will be",
+"options": [
+"Supply frequency",
+"Zero",
+"Frequency corresponding to rotor speed",
+"Slip frequency"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-92",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The main criterion for selection of the size of a distribution feeder on a radial distribution system is",
+"options": [
+"Temperature rise of the conductor",
+"Corona loss in the conductor",
+"Capital cost",
+"Voltage drop in the conductor"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-93",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "If a differential amplifier has a CMRR of 80 dB and common mode gain 4, then its differential gain will be",
+"options": [
+"10,000",
+"20,000",
+"40,000",
+"80,000"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-94",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A CRO screen has 10 divisions on the horizontal scale. If a voltage of 10 sin(314 t + 60°) is observed on the CRO with a line base setting of 5 ms / div., the no. of cycles of the voltage signal displayed on the screen will be",
+"options": [
+"2.5 cycles",
+"5 cycles",
+"7.5 cycles",
+"10 cycles"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-95",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A single phase voltage source square wave inverter feeds a purely inductive load. The wave form of the load current will be",
+"options": [
+"Square",
+"Triangular",
+"Sinusoidal",
+"Trapezoidal"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-96",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A cylindrical rotor synchronous motor is energized with its field winding shorted, then it will",
+"options": [
+"Not start",
+"Start and run as a synchronous motor",
+"Start as an induction motor and then will run as a synchronous motor",
+"Start and run as an induction motor"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-97",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Two identical alternators each rated for 100 MVA, 11 kV, having sub-transient reactance of 10% are working in parallel. The short circuit level at the bus bars is",
+"options": [
+"2000 MVA",
+"1000 MVA",
+"200 MVA",
+"100 MVA"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1815-2022-98",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A counter made up of 10 flip flops is initially at ‘0’. What will be the count after 2050 pulses.",
+"options": [
+"011 101 1101",
+"000 000 0010",
+"000 001 0011",
+"100 101 0101"
+],
+"answer": 1,
+"explanation": ""
+}
+]

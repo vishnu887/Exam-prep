@@ -1,0 +1,1292 @@
+[
+{
+"id": "psc-79-2026-2",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which type of lines are drawn as continuous thin lines, extending slightly beyond the respective dimension lines and perpendicular to the feature being dimensioned?",
+"options": [
+"Leader line",
+"Projection lines",
+"Dimension lines",
+"Oblique line"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-3",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the length of scale required to construct a plain scale of R.F of 1:30 to read metres and decimetres, capable of measuring up to 6m?",
+"options": [
+"18 centimetre",
+"20 centimetre",
+"30 centimetre",
+"60 centimetre"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-4",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In conic sections, the tangent plane and the section plane meet along a line known as the",
+"options": [
+"Axis of conic",
+"Latus rectum",
+"Directrix of conic",
+"Double ordinate"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-5",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following condition does the top view of a line appear as a point while its true length is seen in the vertical plane?",
+"options": [
+"Line perpendicular to HP",
+"Line parallel to VP",
+"Line inclined to HP",
+"Line in HP"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-6",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A polyhedron having a polygon as its base and isosceles triangular faces equal in number to the sides of the polygon as its lateral faces is called",
+"options": [
+"Frustum",
+"Cylinder",
+"Prism",
+"Pyramid"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-10",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "How many millimeters are equal to one inch?",
+"options": [
+"2.54 mm",
+"25.4 mm",
+"12.5 mm",
+"24.5 mm"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-13",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which unit is used to measure the intensity of light in the SI system?",
+"options": [
+"Ampere",
+"Kelvin",
+"Candela",
+"Second"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-14",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "When was Auto CAD originally introduced?",
+"options": [
+"March 1986",
+"November 1982",
+"January 1980",
+"July 1990"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-15",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "STRECH command is helpful for :",
+"options": [
+"Creating new drawing",
+"Making quick alterations to drawings",
+"Printing drawings",
+"Saving drawings"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-16",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the highest dots per inch (DPI) one can print a drawing?",
+"options": [
+"800 dpi",
+"1000 dpi",
+"1400 dpi",
+"1200 dpi"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-18",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the use of shortcut key ‘M Text’ ?",
+"options": [
+"Modify Text",
+"Move Text",
+"Multi Text",
+"Menu Text"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-19",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which shortcut key does the work of Ortho?",
+"options": [
+"F6",
+"F7",
+"F8",
+"F9"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-20",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which commands are used for modifying the existing drawing?",
+"options": [
+"Properties toolbar",
+"Drawing commands",
+"Extend commands",
+"Modifying commands"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-21",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Statement I : The Smith’s Test is performed on a stone sample to determine its resistance to frost action and freeze-thaw degradation cycles.\nStatement II : An acid test is performed to check for the presence of soluble calcium carbonate in stones; a stone that crumbles or shows muddy water in this test is unsuitable for polluted urban environments.\nWhich of the following is correct?",
+"options": [
+"Both Statement I and Statement II are false",
+"Statement I is true, but Statement II is false",
+"Statement I is false, but Statement II is true",
+"Both Statement I and Statement II are true"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-22",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Statement I : \"Dry Rot\" is a form of fungal decay that thrives in poorly ventilated, damp spaces, converting dry wood into a friable, powdery mass.\nStatement II : Creosoting is a highly effective timber preservation method that uses coal-tar distillates to protect wood, but it leaves an unpleasant odor and a dark surface that cannot be easily painted.\nWhich of the following is correct?",
+"options": [
+"Both Statement I and Statement II are true",
+"Statement I is true, but Statement II is false",
+"Statement I is false, but Statement II is true",
+"Both Statement I and Statement II are false"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-23",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Statement I : A strap footing is used to connect an eccentrically loaded column footing to an adjacent interior footing using a rigid structural beam, ensuring uniform soil pressure distribution.\nStatement II : Grillage foundations utilize tiers of steel I-beams encased in concrete to distribute loads over weak soils where deep piling is not feasible.\nWhich of the following is correct?",
+"options": [
+"Statement I is true, but Statement II is false",
+"Statement I is false, but Statement II is true",
+"Both Statement I and Statement II are true",
+"Both Statement I and Statement II are false"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-24",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Statement I : “Peeling” is a plaster defect characterized by the formation of small, localized cone-shaped swellings on the plastered surface, caused by the slaking of unslaked lime particles.\nStatement II : Blistering in paints occurs when moisture or solvent vapor gets trapped beneath the paint film, expanding to form bubbles when exposed to heat.\nWhich of the following is correct?",
+"options": [
+"Statement I is true, but Statement II is false.",
+"Statement I is false, but Statement II is true.",
+"Both Statement I and Statement II are true.",
+"Both Statement I and Statement II are false"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-25",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Statement I : Flying shores are used to provide temporary horizontal structural support between two parallel, closely spaced masonry walls when an intermediate building is being demolished.\nStatement II : Needle beams are inclined structural steel rakers driven at a 45 degree angle into the ground to provide heavy vertical uplift to settling building corners.\nWhich of the following is correct?",
+"options": [
+"Statement I is true, but Statement II is false.",
+"Statement I is false, but Statement II is true.",
+"Both Statement I and Statement II are false.",
+"Both Statement I and Statement II are true"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-26",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Statement I : Distemper is a water-based paint variation utilizing chalk or whiting as a base and casein or glue as a binder, suitable primarily for exterior surfaces.\nStatement II : “Efflorescence” on a plastered wall is caused by the presence of soluble salts in the bricks that migrate to the surface, leaving a white crystalline crust.\nWhich of the following is correct?",
+"options": [
+"Statement I is true, but Statement II is false.",
+"Statement I is false, but Statement II is true.",
+"Both Statement I and Statement II are true.",
+"Both Statement I and Statement II are false"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-27",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Statement I : The Vicat Apparatus is used to determine the standard consistency, initial setting time, and final setting time of a cement paste matrix.\nStatement II : The Le-Chatelier test measures the soundness of cement against long- term volumetric expansion caused specifically by excess quantities of free lime and magnesia.\nWhich of the following is correct?",
+"options": [
+"Statement I is true, but Statement II is false.",
+"Statement I is false, but Statement II is true.",
+"Both Statement I and Statement II are false.",
+"Both Statement I and Statement II are true"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-28",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Dormitories are classified under which residential subdivision?",
+"options": [
+"A–1",
+"A–2",
+"A–3",
+"A–4"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-29",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Minimum distance from building line of a major district road :",
+"options": [
+"9 m",
+"12 m",
+"15 m",
+"18 m"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-30",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is a full scheme consisting of a technical report, design, drawings, and rates called?",
+"options": [
+"Project",
+"Subwork",
+"Layout Plan",
+"Index Plan"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-31",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What scale range is typically adopted for a Site Plan?",
+"options": [
+"1 cm = 50 m to 100 m",
+"1 cm = 5 m to 10 m",
+"1 cm = 0.5 km",
+"1 cm = 5 km"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-32",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the unit of measurement of threading in iron?",
+"options": [
+"mm",
+"cm",
+"m",
+"none"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-33",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the life of rolled steel joist for iron works?",
+"options": [
+"60 Years",
+"65 Years",
+"70 Years",
+"75 Years"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-34",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the fixed percentage of depreciation, if the life of structure is 75 years?",
+"options": [
+"1.1",
+"1.2",
+"1.3",
+"1.4"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-36",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Example for kharif crops :",
+"options": [
+"Cotton",
+"Wheat",
+"Barley",
+"Potatoes"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-37",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The extended part of core taken upto the impervious strata to control the seepage flow through the pervious foundation of earth dam :",
+"options": [
+"Shell",
+"Filter",
+"Core",
+"Cut off"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-38",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A small regulating reservoir located immediately before the water enters the penstock or turbine :",
+"options": [
+"Forebay",
+"Turbain",
+"Inlet",
+"Impoundment"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-39",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The width of berm for canal in embankment should be :",
+"options": [
+"1.5 D",
+"2 D",
+"3 D",
+"2.5 D"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-40",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "When the drain is carried over the irrigation canal, the CD work is called :",
+"options": [
+"Aquiduct",
+"Super passage",
+"Level crossing",
+"Outlet"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-41",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the method of development of a cube?",
+"options": [
+"Parallel line method",
+"Radial line method",
+"Triangulation method",
+"Approximate method"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-42",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Name the curve of intersection of a vertical cone cut by an auxillary vertical plane?",
+"options": [
+"Straight line",
+"Parabola",
+"Hyperbola",
+"Ellipse"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-43",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the inner most part of screw thread?",
+"options": [
+"Lead",
+"Pitch",
+"Crest",
+"Root"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-44",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Where eye bolts are used?",
+"options": [
+"Transmission of Power",
+"Locking devices",
+"Lifting and transporting heavy machines",
+"Absorbing shocks and vibrations"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-46",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "How are ISO metric thread designated on working drawing?",
+"options": [
+"With the letters ISO",
+"With the letter L",
+"With the letter M",
+"With the letter N"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-47",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the plates thickness of double v and double u butt welds?",
+"options": [
+"1 to 5 mm",
+"5 to 10 mm",
+"10 to 15 mm",
+"More than 15 mm"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-48",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which one of these fastener is used to prevent rotation between two Parts?",
+"options": [
+"Bolt",
+"Set screw",
+"Stud",
+"Cap screw"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-49",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is not a part of a rivet?",
+"options": [
+"Head",
+"Shank",
+"Tail",
+"Thread"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-51",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the main object of caulking in riveted joints?",
+"options": [
+"Free from corrosion",
+"Stronger in tension",
+"Free from stresses",
+"Leak proof"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-52",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which one of the following terms is the actual difference between the surface speed of the belt and the pulley?",
+"options": [
+"Creep",
+"Slip",
+"Wrapping",
+"Dressing"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-53",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which one of the following belt fasteners is used for industrial purposes?",
+"options": [
+"Wire type belt fastener",
+"Jackson-type belt fastener",
+"Crescent plate belt fastener",
+"Alligator type belt fastener"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-54",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which one of the following is a positive belt drive?",
+"options": [
+"Flat belt drive",
+"‘V’ belt drive",
+"Ribbed belt drive",
+"Toothed belt drive"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-55",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In spur gear, which one of the following term is the radial distance between the pitch circle and the root circle?",
+"options": [
+"Dedendum",
+"Addendum",
+"Working depth",
+"Module"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-56",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which one of the following gear drive is used for heavy speed reduction purpose?",
+"options": [
+"Herring-bone gear drive",
+"Mitre gear Drive",
+"Worm shaft and worm gear drive",
+"Bevel gear drive"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-57",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which one of the following valve is used for obtaining flow in one direction only?",
+"options": [
+"Globe valve",
+"Gate valve",
+"Needle valve",
+"Check valve"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-58",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which one of the following is not an antifriction bearing?",
+"options": [
+"Split bearing",
+"Needle bearing",
+"Ball Bearing",
+"Taper roller bearing"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-59",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which one of the following is the power source of a pneumatic system?",
+"options": [
+"Air receiver",
+"Pressure valve",
+"Compressor",
+"Fluid pump"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-60",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statement is not correct about FRL unit?",
+"options": [
+"FRL unit maintains constant output pressure of fluid",
+"FRL unit add oil into the compressed air",
+"FRL unit act as a filter",
+"FRL unit increase the efficiency of compressor"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-61",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which one of the following plain bearing is not required regular lubrication?",
+"options": [
+"Sintered alloy bearing",
+"Cast iron bearing",
+"Copper lead alloy bearing",
+"Aluminium alloy bearing"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-62",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which one of the following bearing has provision for wear adjustment?",
+"options": [
+"Taper roller bearing",
+"Adjustable slide bearing",
+"Needle bearing",
+"Split bearing"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-63",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In BIS system of limit and fits, which one of following term is the difference between maximum limit of size to its basic size?",
+"options": [
+"Tolerance",
+"Allowance",
+"Upper deviation",
+"Maximum limit of size"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-65",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which one of the following statements is correct about clearance fit?",
+"options": [
+"The tolerance zone of the hole will be below the tolerance zone of the shaft",
+"The difference between the minimum hole and the maximum shaft gives minimum clearance",
+"It is a fit which not always provides clearance",
+"In bearing assembly, clearance fit is provided between hub and bearing"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-66",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The index glass of optical square is set at an angle of __________ degree to the index sight.",
+"options": [
+"45",
+"105",
+"120",
+"90"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-67",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "True meridian through various stations are :",
+"options": [
+"Parallel to each other",
+"converges to equator",
+"Converges to the poles",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-68",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which method is not used for solving three-point problem in plane table surveying?",
+"options": [
+"Tracing paper method",
+"Graphical method",
+"Triangle of error method",
+"Triangulation method"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-69",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The bench mark established by a local government department on any permanent structure is known as :",
+"options": [
+"G.T.S bench mark",
+"Temporary benchmark",
+"Permanent benchmark",
+"Arbitrary benchmark"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-70",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The horizontal equivalent being zero in the case __________.",
+"options": [
+"Overhanging cliff",
+"Valley",
+"Hill",
+"Vertical Cliff"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-71",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The error due to inclination of line of collimation can be eliminated by:",
+"options": [
+"Equalising BS and FS distance",
+"Taking the readings twice",
+"Check levelling",
+"Fly levelling"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-72",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The axis about which the telescope can be rotated in vertical plane is called :",
+"options": [
+"Axis of telescope",
+"Horizontal axis",
+"Vertical axis",
+"Axis of level tube"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-73",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which tape is used to measure the baseline precisely in a triangulation survey?",
+"options": [
+"Linen tape",
+"Metallic tape",
+"Invar tape",
+"Synthetic tape"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-74",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Most commonly used planimeter is :",
+"options": [
+"Rolling Planimeter",
+"Amsler Polar Planimeter",
+"Digital Planimeter",
+"Robotic Planimeter"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-75",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Tangent clinometer is also known as :",
+"options": [
+"De Lisle’s clinometer",
+"Ceylon Ghat Tracer",
+"Indian Pattern Clinometer",
+"Abney level"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-76",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The principle of tacheometry is based on the property of :",
+"options": [
+"Equilateral Triangle",
+"Right Angled Triangle",
+"Scalene Triangle",
+"Isosceles Triangle"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-77",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In Simpson's rule the boundary between the ordinates is considered as :",
+"options": [
+"Parabola",
+"Straight",
+"Triangle",
+"Trapezium"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-79",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The GPS is a world wide ratio – navigation system formed from a constellation of",
+"options": [
+"20 Satellites",
+"22 Satellites",
+"23 Satellites",
+"24 Satellites"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-80",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A vehicle used to carry the sensor is called :",
+"options": [
+"Space segment",
+"Control segment",
+"User segment",
+"Platform"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-81",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "When surface slope of a land is increased four times, the velocity of runoff water is :",
+"options": [
+"Increased two times",
+"Increased four times",
+"Decreased to half",
+"Remain unchanged"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-82",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The spur constructed at right angles to the flow on either side of a stream is known as :",
+"options": [
+"Aggradation spur",
+"Deflection spur",
+"Protection spur",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-83",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "V shaped gullies are formed where the subsoil is :",
+"options": [
+"More susceptible to erosion than top soil",
+"More resistant to erosion than top soil",
+"Less resistant to erosion than top soil",
+"Both top soil and subsoil are equally susceptible to erosion"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-84",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Bench terraces suitable for areas receiving medium rainfall and highly permeable deep soil are :",
+"options": [
+"Inward sloping terraces",
+"Outward slopping terraces",
+"Table-top terraces",
+"All of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-85",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Permissible flow velocities in grassed waterways after establishing a good quality grass cover :",
+"options": [
+"1 to 1.5 m/s",
+"1.5 to 1.8 m/s",
+"1.8 to 2 m/s",
+"2 to 2.5 m/s"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-86",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which statement is/are correct in the case of a flood jet nozzle?\n(i) Help to reduce the chemical drift\n(ii) The spray angle is adjustable between 30° and 60°\n(iii) It is also called a deflector nozzle\n(iv) The nozzle operates at a pressure range of 40 to 100 psi",
+"options": [
+"(i) Only",
+"(ii) & (iii)",
+"(i) & (iii)",
+"(iv) Only"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-87",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "How is the seed rate adjusted in the fluted roller-type seed metering unit?\n(i) Varying exposure length of flutes\n(ii) Reducing or increasing the number of flutes\n(iii) Increase or decrease the size of the opening from the seed storage to the metering unit\n(iv) Increase the capacity of the storage tank",
+"options": [
+"(i) & (ii)",
+"(ii) & (iii)",
+"(iii) & (iv)",
+"All the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-89",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The difference in distance between the centre line of the back end and the front end of the front wheels of the tractor is called :",
+"options": [
+"Camber angle",
+"Toe-in",
+"Wheelbase",
+"Turning space"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-90",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which process involves the mechanical manipulation of soil in standing water to create a least-pervious layer and prevent water loss?",
+"options": [
+"Subsoiling",
+"Mulching",
+"Puddling",
+"Tilling"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-91",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The angle at which the plane of the cutting edge of a disc is inclined to the direction of travel is known as the :",
+"options": [
+"Tilt angle",
+"Disc angle",
+"Gang angle",
+"Rake angle"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-92",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The percentage of unthreshed grains from all outlets with respect to the total grain input to a thresher by weight is known as :",
+"options": [
+"Blower loss",
+"Sieve loss",
+"Rack loss",
+"Cylinder loss"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-93",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In a mower or reaper, keeping the outer end of the cutter bar slightly ahead of the inner end to compensate for backward deflection during operation is known as :",
+"options": [
+"Registration",
+"Alignment",
+"Pitch",
+"Lead"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-94",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What type of mouldboard bottom is specially designed for ploughing in sticky or poorly scouring soils",
+"options": [
+"Stubble type",
+"Sod or breaker type",
+"Slotted or slat type",
+"General-purpose type"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-95",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which type of blade is most commonly used in a rotary tiller (rotavator) for general soil working conditions?",
+"options": [
+"C-type blade",
+"L-type blade",
+"Hook-type blade",
+"Straight blade"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-96",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which factor has the greatest influence on the equilibrium moisture content (EMC) of food grains?",
+"options": [
+"Respiration rate of grain",
+"Dockage percentage",
+"Relative humidity of air",
+"Mass per bulk volume"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-97",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "During screw press oil extraction, increasing the moisture content of oilseeds beyond the optimum level generally :",
+"options": [
+"Increases filtration rate",
+"Reduces extraction efficiency",
+"Improves oil recovery",
+"Has no effect"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-98",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which unit operation primarily improves the keeping quality of milk before distribution?",
+"options": [
+"Cream separation",
+"Standardisation",
+"Pasteurisation",
+"Homogenisation"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-79-2026-99",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "During hot-air drying, air is heated from 30°C to 50°C without adding moisture. Which of the following properties of the air decreases primarily?",
+"options": [
+"Dry bulb temperature",
+"Relative humidity",
+"Humidity ratio",
+"Atmospheric pressure"
+],
+"answer": 1,
+"explanation": ""
+}
+]

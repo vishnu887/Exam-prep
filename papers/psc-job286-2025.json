@@ -1,0 +1,1082 @@
+[
+{
+"id": "psc-job286-2025-2",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which analytical technique is most commonly used to determine the secondary structure content of proteins?",
+"options": [
+"MALDI-TOF",
+"IR spectroscopy",
+"Circular Dichroism",
+"X-ray crystallography"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-4",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In fluorescence microscopy, why does the light emitted by a fluorophore have a longer wavelength than the light used for excitation?",
+"options": [
+"Thermal expansion of fluorophore",
+"Stokes shift due to energy loss in the excited state",
+"Use of a dichroic mirror",
+"Photobleaching"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-7",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following amino acids is most likely to be found in the interior of a globular protein?",
+"options": [
+"Glutamate",
+"Arginine",
+"Lysine",
+"Leucine"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-8",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A patient with chronic liver disease shows elevated AST, ALT, and GGT, with AST/ALT ratio > 2. This pattern is most characteristic of :",
+"options": [
+"Viral hepatitis",
+"Alcoholic liver disease",
+"Non-alcoholic fatty liver disease (NAFLD)",
+"Biliary obstruction"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-9",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The biological value (BV) of dietary protein depends primarily on :",
+"options": [
+"Total caloric content of the protein source",
+"Total nitrogen intake irrespective of amino acid pattern",
+"Proportion of essential amino acids and their utilization",
+"Amount of saturated vs. unsaturated fat present in the protein source"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-10",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The predominant metabolic adaptation in marasmus is :",
+"options": [
+"Increased insulin secretion with fat deposition",
+"Increased gluconeogenesis from muscle proteins alone",
+"Enhanced lipolysis and ketone body production for energy",
+"Reduced dependence on fat metabolism with increased glucose oxidation"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-11",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A child presents with chronic diarrhea, steatorrhea, abdominal distension, and poor weight gain. Duodenal biopsy shows villous atrophy. Which condition is most likely?",
+"options": [
+"Lactase deficiency",
+"Cystic fibrosis",
+"Celiac disease",
+"Pancreatic cancer"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-12",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Rifampicin acts by :",
+"options": [
+"Inhibiting bacterial topoisomerase II",
+"Blocking bacterial RNA polymerase and inhibiting transcription",
+"Interfering with thymidylate synthase",
+"Inhibiting peptidoglycan precursor synthesis"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-19",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A patient presents with elevated plasma tyrosine, liver failure, and elevated succinylacetone on newborn screening. Which of the following enzyme defects is most likely responsible?",
+"options": [
+"Tyrosine aminotransferase",
+"4-Hydroxyphenylpyruvate dioxygenase",
+"Fumary lacetoacetate hydrolase",
+"Homogentisate 1,2-dioxygenase"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-20",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In Lesch – Nyhan syndrome, deficiency of hypoxanthine-guanine phosphoribosyl- transferase (HGPRTase) leads to hyperuricemia. Which of the following best explains why PRPP level rise in this condition, contributing to purine overproduction?",
+"options": [
+"HGPRTase normally degrades PRPP directly, so its absence causes PRPP accumulation.",
+"Due to HGPRTase deficiency, feedback inhibition of PRPP amidotransferase by IMP and GMP decreases, increasing PRPP production.",
+"PRPP amidotransferase is inhibited in HGPRTase deficiency, so PRPP accumulates because it cannot enter de novo synthesis.",
+"Loss of HGPRTase causes hypoxanthine and guanine to accumulate, which allosterically activate PRPP synthetase to increase PRPP synthesis."
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-21",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In the mitochondrial electron transport chain, which of the following statements is correct?",
+"options": [
+"Electrons from succinate enter the respiratory chain at Complex I and are transferred via FMN to ubiquinone (Q).",
+"Complex II (succinate-Q reductase) pumps protons across the inner mitochondrial membrane, contributing to the proton gradient.",
+"Coenzyme Q (ubiquinone) is a mobile electron carrier that accepts electrons from both Complex I and Complex II.",
+"Cytochrome c is embedded in the inner mitochondrial membrane and transfers electrons directly to ubiquinone (Q)."
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-23",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is / are CORRECT about EPIGENETICS\n(i) Currently, there are three major types of epigenetic modifications:\n(1) DNA methylation,\n(2) Histone modification and\n(3) noncoding RNAs.\n(ii) DNA methylation is as well-known epigenetic change. Methylation of Adenine occurs frequently; Cancer is the most common human disease associated with aberrant DNA modification.\n(iii) Noncoding RNAs also function in the regulation of translation. In addition to noncoding ribosomal and tRNAs, there are many forms of noncoding RNA, including long (> 200 nucleotides) and short (20-200 nucleotides) noncoding RNAs",
+"options": [
+"only (i) and (ii)",
+"only (ii) and (iii)",
+"only (i) and (iii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-24",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is / are CORRECT about Flow cytometry?\n(i) This is the fluorescence technique used to identify and enumerate cells bearing a particular antigen(s) or the surface markers by suspending them in a stream of fluid and passing them through and electronic detection apparatus.\n(ii) It allows simultaneous multiparametric analysis of the physical and / or chemical characteristics of up to thousands of particles per second.\n(iii) Different populations of molecules can be differentiated by charge using forward and right-angle light scatter.",
+"options": [
+"only (i) and (ii)",
+"only (ii) and (iii)",
+"only (i) and (iii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-25",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is / are CORRECT about artificial active immunity?\n(i) Artificial active immunity is the resistance induced by vaccines.\n(ii) Vaccines are preparations of live or killed microorganisms or their products used for immunisation.\n(iii) Live vaccines initiate infections without causing any injury or disease. The immunity caused by live vaccines lasts for several years but booster doses may be necessary.",
+"options": [
+"only (i) and (ii)",
+"only (ii) and (iii)",
+"only (i) and (iii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-26",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is / are INCORRECT Primary immunodeficiency syndrome?\n(i) The primary immunodeficiency may be due to humoral immunodeficiency {B cell defects}, cellular immunodeficiency {T cell defects} or combined immunodeficiency {B cell & T cell defects}\n(ii) DiGeorge syndrome is an example of humoral immunodeficiency.\n(iii) Ataxia Telangiectasia an example of cellular immunodeficiency",
+"options": [
+"only (i) and (ii)",
+"only (ii) and (iii)",
+"only (i) and (iii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-27",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is / are CORRECT about MICRO RNA?\n(i) The number of bases in micro RNA is 50 – 70.\n(ii) They have RNA hairpin structure and are called short hairpin RNA.\n(iii) These are transported through nuclear pores into the cytoplasm, where out of the two stands, one is broken by dicer nuclease.",
+"options": [
+"only (i) and (ii)",
+"only (ii) and (iii)",
+"only (i) and (iii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-28",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is / are INCORRECT about inhibitors of translation in Bacteria?\n(i) Tetracycline inhibits the peptidyl transferase activity of bacterial ribosomes.\n(ii) Erythromycin bind to the 30S subunit of the bacterial ribosome and so inhibit attachment of amino acyl tRNA to the A site of ribosomes.\n(iii) Chloramphenicol prevents the translocation process.",
+"options": [
+"only (i) and (ii)",
+"only (ii) and (iii)",
+"only (i) and (iii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-29",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is / are CORRECT about Repair of DNA?\n(i) In Nucleotide excision-repair mechanism is used to replace regions of damaged between two GATC sequences.\n(ii) Faulty mismatch repair has been linked to hereditary non-polyposis colon cancer {HNPCC}\n(iii) In Base excision-repair, specific enzymes recognize a depurniated site and replace the appropriate purine directly, without interruption of the phospho-diester backbone",
+"options": [
+"only (i) and (ii)",
+"only (ii) and (iii)",
+"only (i) and (iii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-30",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is / are CORRECT hypersensitivity reactions?\n(i) In Type I hypersensitivity reactions, the antigen combines with the cell-fixed antibody, leading to release of pharmacologically active substances.\n(ii) In Type II hypersensitivity reaction, the damage is caused by antigen antibody complexes. These may precipitate in and around small blood vessels, causing damage to cells secondarily, or on membranes, interfering with their function.\n(iii) In Type IV hypersensitivity reaction, is a cell-mediated response. The antigen activates specifically sensitised CD4 and CD8 T cells, leading to the secretion of lymphokines and phagocyte accumulation.",
+"options": [
+"only (i) and (ii)",
+"only (ii) and (iii)",
+"only (i) and (iii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-35",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A crystal shows strong reflections only when h, k, l are either all even or all odd. The Bravais lattice is :",
+"options": [
+"Simple cubic",
+"Body-centered cubic",
+"Face-centered cubic",
+"Hexagonal primitive"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-37",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The photoconductivity of a solid increases sharply when irradiated with photons of energy slightly above the band gap because :",
+"options": [
+"Carrier concentration increases exponentially",
+"Lattice vibrations decrease",
+"Lattice vibrations increase",
+"Fermi level shifts into conduction band"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-38",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Atropisomerism results from :",
+"options": [
+"Rapid rotation",
+"Planar chirality",
+"Restricted rotation around a single bond",
+"Hyper conjugation"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-40",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Thermal electrocyclic ring closure of (2 E , 4 Z 6 K )-octatriene gives :",
+"options": [
+"trans-5,6-dimethyl-1,3-cyclohexadiene",
+"cis-5,6-dimethyl-1,3-cyclohexadiene",
+"1,3-cyclooctadiene",
+"1,3-cyclohexadiene"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-41",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "When a photo excited ketone is treated with an alkene an oxetane is produced. This reaction is known as :",
+"options": [
+"Paterno-Buchi reaction",
+"Norrish type I reaction",
+"Norrish type II reaction",
+"Photo-Fries reaction"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-44",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the product formed when erythro dl pair of 3-bromo-2-butanol is treated with HBr?",
+"options": [
+"dl pair of 2,3-dibromobutane",
+"Meso-2,3-dibromobutane",
+"2-bromobutane",
+"2,3-dihydroxybutane"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-45",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "How many radial and angular nodes are possible for 4d orbital?",
+"options": [
+"2 radial nodes and 1 angular node",
+"1 radial nodes and 2 angular nodes",
+"3 radial nodes and 2 angular nodes",
+"4 radial nodes and 2 angular nodes"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-46",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which statistics is commonly applied for dilute systems?",
+"options": [
+"Maxwell-Boltzmann",
+"Bose-Einstein",
+"Fermi-Dirac",
+"All the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-48",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "How many ESR lines are possible for 1, 4-Benzosemiquinone radical anion?",
+"options": [
+"3",
+"5",
+"4",
+"6"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-51",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Among the following methods, which one is suitable for studying the kinetics of gas phase fast reactions in which wall effects interfere?",
+"options": [
+"Flash photolysis",
+"Shock tube method",
+"Flow method",
+"Pulse radiolysis"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-53",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In neutron activation analysis, the primary radiation detected is :",
+"options": [
+"Alpha particles",
+"Beta rays",
+"Gamma rays",
+"X-rays"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-55",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The technique in which the emission of photons from analytes are brought to an excited state by the use of high energy plasma is :",
+"options": [
+"ICP AES",
+"AAS",
+"FES",
+"SEM"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-56",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "When the number of theoretical plates is large, the column will be more?",
+"options": [
+"heavy",
+"efficient",
+"costly",
+"light"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-57",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which thermal method is used to study difference in temperature of reference and sample, measured as a function of same applied temperature?",
+"options": [
+"TG",
+"DSC",
+"DTA",
+"TT"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-58",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In analytical chemistry, a coulometer measures the :",
+"options": [
+"colour changes in a solution",
+"volume of a solution",
+"temperature of the solution",
+"quantity of electricity required for a chemical change of the analyte"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-59",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A voltammetric technique in which current is measured as a function of time at constant potential is :",
+"options": [
+"Amperometry",
+"Cyclic voltammetry",
+"Normal polarography",
+"Square wave polarography"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-60",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The most widely used signals in SEM are from :",
+"options": [
+"Auger electrons",
+"Characteristic X-rays",
+"Back scattered electrons",
+"Secondary electrons"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-61",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which historical development significantly improved the accuracy of suspect identification in the early twentieth century?",
+"options": [
+"Introduction of lie detectors",
+"Digital microscopy",
+"Discovery of fingerprint individuality",
+"Development of chromatography"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-62",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "______________ courts function as Mahila courts.",
+"options": [
+"Principal Sessions courts",
+"Additional Sessions courts",
+"District and Sessions courts",
+"Assistant Sessions courts"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-63",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In the context of Locard’s principle of exchange, which of the following scenarios most accurately demonstrates a secondary transfer that can still be considered significant evidence during reconstruction of crime scene?",
+"options": [
+"Fibres from a suspect’s jacket found directly on the victim’s torn clothing during physical contact",
+"Soil from the crime scene found embedded in the soles of the suspect’s shoes immediately after the crime",
+"Glass shards from a broken window found on the suspect’s gloves used during the burglary",
+"A victim’s hair found on the upholstery of a taxi that the suspect boarded after fleeing the crime scene"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-64",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which Forensic Laboratory in India is uniquely placed under the CBI instead of the ministry of Home Affairs?",
+"options": [
+"CFSL Pune",
+"CFSL Delhi",
+"CFSL Kolkata",
+"CFSL Guwahati"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-65",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which one of these is a search method particularly suited for complex crime scenes where fine trace evidence might be missed by visual inspection?",
+"options": [
+"Wide angle photography",
+"Sketching the scene by hand",
+"Handful soil sampling",
+"Alternate light source (ALS) examination"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-66",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "During microscopic examination of a hair sample, a forensic scientist observes pigment granules that vary in shape, size and distribution along the shaft. Which structural layer is being analyzed and why is it critical for forensic comparison?",
+"options": [
+"Cuticle: because its scale pattern determines species-specific origin",
+"Medulla: because its index indicates hair growth phase",
+"Cortex: because its pigment granules provide individualized color and pattern characteristics",
+"Hair root: because it contains mitochondrial DNA suitable for identification"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-67",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements about forensic soil evidence is false?",
+"options": [
+"All soils are chemically identical in a given region, so differentiation is impossible",
+"Soil can adhere to a suspect’s clothing and shoes, linking them to a crime scene",
+"Soil analysis includes examination of mineral content, organic matter and trace particles",
+"Soil evidence is considered class evidence but can provide probative information"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-68",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which instrumental technique is most definitive for identifying the chemical composition of individual layers in a multilayered paint sample?",
+"options": [
+"Micro Spectro Photometry (MSP)- for color comparison",
+"Fourier Transform Infrared Spectroscopy-(FTIR)-for molecular fingerprinting",
+"Polarising Light Microscopy (PLM)- for refractive index and layer thickness",
+"Scanning electron microscope with EDX (SEM-EDX)-for chemical composition"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-69",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Correct statement regarding lip prints according to Suzuki and Tsuchihashi classification:",
+"options": [
+"Type I lip prints are the most common pattern in the general population.",
+"Type II lip prints represents the branched grooves.",
+"Type III lip prints represents the reticular pattern.",
+"Type IV lip prints are commonly seen among children."
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-71",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "All are true regarding Bayard’s spots except:",
+"options": [
+"It can be seen in electrocution and coronary thrombosis.",
+"It is most commonly seen anterior and basal portions of lungs in cases of hanging.",
+"It is pathognomonic of asphyxial death.",
+"Occur due to increased venous pressure in the thorax caused compressing of the neck."
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-72",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Incorrect statement regarding new amendments of sexual offense law in the Bharatiya Nyaya Sanhita, 2023 (BNS):",
+"options": [
+"Section 79 of BNS criminalizes disclosure of identity of the victims of sexual offences.",
+"Section 77 of BNS criminalizes watching or capturing images/videos of a woman in private acts where she expects not to be seen.",
+"Section 75 of BNS defines sexual harassment is the unwelcome touching or other physical contact",
+"Section 74 of BNS criminalizes assault or use of criminal force to woman with intent to outrage her modesty."
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-73",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "All are true regarding Paraquat poisoning except:",
+"options": [
+"Delayed respiratory failure is the classical cause of death.",
+"It produces reactive oxygen-free radicals causing pulmonary fibrosis.",
+"It is rapidly but incompletely absorbed and largely eliminated unchanged in urine.",
+"It is a bipyridinium herbicide which causes miosis and cholinergic crisis."
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-74",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which among the following statement is/are false with respect to aconite poison?\n(i) Aconite species contain diterpene (C20) and norditerpene (C 19) alkaloids.\n(ii) C 20 has high toxicity and esterified C 19 has low toxicity.",
+"options": [
+"None",
+"Only (i)",
+"Only (ii)",
+"Both (i) and (ii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-75",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "True statement regarding cocaine metabolism:\n(i) Benzoylecgonine is a major metabolite produced by liver esterases and plasma cholinesterase.\n(ii) Benzoylecgonine assays may be successful in urine up to 2 to 3 days due to the long elimination half-life.\n(iii) Cocaine benzoylecgonine can be analysed in hair samples by GC-MS and RIA.",
+"options": [
+"All of these (i), (ii), (iii)",
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"Only (ii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-76",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Incorrect statement with respect to analytical methods used in toxicology:",
+"options": [
+"Enzyme mediated immunoassay technique (EMIT) works on the principle that the amount of drug present is inversely proportional to the inhibition of an enzyme-substrate reaction.",
+"High Performance Liquid Chromatography (HPLC) movement of the specimen through the columns packed with chromatographic adsorbent is facilitated by a high-pressure pump.",
+"Neutron Activation Analysis (NAA) is a method based on the principle that many substances become radioactive when exposed to bombardment by neutrons.",
+"Ultraviolet-Visible (UV-Vis) Spectrophotometry is based on the principle that many drugs when in solution will absorb UV radiation."
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-77",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are true with respect to classical signs of asphyxia?\n(i) Tardieu spots are due to increased venous pressure in small venules and arterioles.\n(ii) Engorgement of right side of heart is due to diminished suction power of left ventricle.\n(iii) Increased fluidity of blood is due to fibrinolysis triggered by a surge of catecholamines during the agonal period.",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"All of these (i), (ii) and (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-78",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Features of early post-mortem changes in the eye after death is/are:\n(i) Intraocular pressure becomes 10 mm Hg after 3 hours after clinical death.\n(ii) Outline of optic disk becomes blurred within 6 hours after clinical death.\n(iii) Tache noir formation within 30 minutes of death.",
+"options": [
+"All of these (i), (ii), (iii)",
+"Only (i) and (iii)",
+"Only (i) and (ii)",
+"Only (ii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-79",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "All are true regarding ‘Harvard criteria 1969’ to diagnose brain stem death, except:",
+"options": [
+"EEG is mandatory.",
+"Duration of testing of respiration is 6 minutes.",
+"Repetition of test after 24 hours.",
+"Spinal reflexes are important."
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-80",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which bone has highest sex determination accuracy?",
+"options": [
+"Clavicle",
+"Femur",
+"Mandible",
+"Pelvis"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-81",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Abrin, the toxin from Abrusprecatorius, causes:",
+"options": [
+"Gastrointestinal haemorrhage and bowel oedema",
+"Loss of inhibition of Renshaw cells",
+"Paralysis due to neuromuscular blockade",
+"Severe central anticholinergic syndrome"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-82",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "All are true regarding carbamates poisoning, except:",
+"options": [
+"Carbamylate serine moiety of acetyl choline esterase",
+"Irreversible binding to acetyl choline esterase",
+"Miosis occurs late in severe poisoning",
+"Shorter duration of action"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-83",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which sedative-hypnotic most commonly produces a bullous skin lesions?",
+"options": [
+"Alprazolam",
+"Phenobarbital",
+"Lorazepam",
+"Zolpidem"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-84",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Choose the incorrect statement regarding breath alcohol estimation:",
+"options": [
+"Acetone in diabetics may cause interference in infrared based breath analyzers.",
+"Classical chemical breath test for alcohol is based on oxidation of ethanol by potassium dichromate.",
+"Ratio of blood alcohol concentration to breath alcohol concentration used in breath analyzers is 2100:1.",
+"Tidal air is the most accurate portion of expired air for breath alcohol estimation."
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-85",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "After seizure, a mobile device is kept in a ––––––––––– to avoid remote wiping, data tampering, and network connectivity:",
+"options": [
+"Faraday bag",
+"Gamma-ray bag",
+"Electromagnetic bag",
+"Radioactive bag"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-86",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Dynamic Host Configuration Protocol (DHCP) was developed to provide automated IP address assignments, reducing manual work for administrators. DHCP logs can show an investigator exactly which ––––––––––– was assigned the IP address in question during the specified time.:",
+"options": [
+"conceptual network card",
+"virtual network card",
+"logical network card",
+"physical network card"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-87",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The Viola-Jones algorithm is primarily used to detect ––––––––––– in biometrics.:",
+"options": [
+"fingerprint",
+"faces",
+"gait",
+"iris"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-89",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Brain and kidney have which LDH isoenzymes?",
+"options": [
+"LDH1",
+"LDH3",
+"LDH2",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-90",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which is the most abundant and universally distributed unusual base present in t-RNA?",
+"options": [
+"Pseudouridine",
+"Ribothymidine",
+"Inosine",
+"5-methylcytosine"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-91",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Prostaglandins are present in semen; which is derived from which fatty acids?",
+"options": [
+"Arachidonic acid",
+"Prostate",
+"Butenoic Acids",
+"Linoleic acids"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-92",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Who stabilizes the helical structure of DNA and RNA, protecting genetic information and enabling proper function?",
+"options": [
+"Nucleotides",
+"Codon-anticodon interaction",
+"Base stacking",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-93",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A corpse was found in an open field. The first wave of insects from Calliphoridae family were present and were actively ovipositing. These insects are most likely to be:",
+"options": [
+"Silphid beetle",
+"Rove beetles",
+"Blow flies",
+"Muscid flies"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-94",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements are true regarding DNA barcoding of species?\n(i) DNA barcoding has been shown to be particularly effective in identifying a wide range of northern hemisphere bird species\n(ii) In DNA barcoding, cytochrome oxidase I (COI) gene works well for both plant and animal species.\n(iii) Scientists identified combination of matK and rbcL genes as barcode for plants.",
+"options": [
+"(i) and (ii)",
+"(i) and (iii)",
+"(ii) and (iii)",
+"Only (i)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-95",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Of the methods used to remove numbers punched on metals, which of the following will permanently remove all recoverable traces of original number?",
+"options": [
+"Filing and Drilling",
+"Drilling and Peening",
+"Peening and Welding",
+"Welding and Drilling"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-96",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following are the essential components of Mac Naughten’s Standard?\n(i) The presence of psychopathology: disease of the mind, resulting in\n(ii) A defect of reason, such that the person\n(iii) Lacks knowledge concerning the nature, quality and/or wrongfulness of the act\n(iv) There must be no evidence of planning or premeditation by the defendant before the criminal act was committed.",
+"options": [
+"(i), (ii) and (iii)",
+"(i) and (iv)",
+"(ii), (iii) and (iv)",
+"(i), (ii) and (iv)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-97",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following strategies are found to be common for disguised handwriting but not for disguised signatures?\n(i) Greater pen stops and pen lifts\n(ii) Unusual letter form\n(iii) Change of slope",
+"options": [
+"(i), (ii) and (iii)",
+"(i) and (ii)",
+"(ii) and (iii)",
+"Only (i)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job286-2025-99",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following problem generally arises while analyzing ink sample by Raman spectrophotometer?",
+"options": [
+"Two different samples showing similar patterns",
+"The quantity of detected compound cannot be determined",
+"Some chemicals do not readily form gases",
+"Occurrence of fluorescence signal"
+],
+"answer": 3,
+"explanation": ""
+}
+]

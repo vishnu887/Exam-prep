@@ -1,0 +1,1247 @@
+[
+{
+"id": "psc-71-2025-1",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Gunter's chain is also known as",
+"options": [
+"Revenue chain",
+"Metric chain",
+"Surveyor's chain",
+"Engineer's chain"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-2",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In chain surveying, the compensating error is caused by _________.",
+"options": [
+"Bad ranging",
+"Careless holding & marking",
+"Sag in chain",
+"Temperature variation"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-3",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In ranging, if the surveyor raises both the hands above his head and then brings them down as a signal to his assistant, what does it indicate?",
+"options": [
+"To move the ranging rod forward along the same line.",
+"Lift the ranging rod",
+"The ranging rod is at correct position.",
+"To move the ranging rod backward along the same line."
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-4",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In plane table surveying, ________ instrument is used to sight an object.",
+"options": [
+"Alidade",
+"Compass",
+"Plumbing fork",
+"U-frame"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-5",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Trial and error method in plane table surveying is also known as",
+"options": [
+"Tracing paper method",
+"Lehman's method",
+"Graphical method",
+"Bessel's method"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-6",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In levelling, plus sight is also known as",
+"options": [
+"Back sight",
+"Balancing sight",
+"Fore sight",
+"Intermediate sight"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-7",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Any surface to which elevations are referred is known as",
+"options": [
+"Bench mark",
+"Turning point",
+"Level surface",
+"Datum"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-8",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a whole circle bearing system, N 18° 15' W to",
+"options": [
+"341° 45'",
+"342° 45'",
+"18° 15'",
+"161° 45'"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-9",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The instrument used for measuring an area on a contour map",
+"options": [
+"Clinometer",
+"Graphometer",
+"Planimeter",
+"Areameter"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-10",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The bearings of the lines AB & BC are 130° and 50°. The included angle ABC is",
+"options": [
+"100°",
+"110°",
+"180°",
+"80°"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-11",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is correct about measurement of vertical angle using total stations?",
+"options": [
+"It is measured relative to horizontal direction",
+"It is measured as zenith angle",
+"Electronic digital theodolite is not able to measure the vertical angle",
+"It is measured from instrument north in the horizontal plane"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-12",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Theodolite can be used for",
+"options": [
+"Ranging a line",
+"Horizontal angle measurement",
+"Calculating vertical height of an object",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-13",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The least count of a theodolite is",
+"options": [
+"20\"",
+"10\"",
+"20'",
+"5\""
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-14",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "If the latitude of a line is positive and departure is negative, then the line is in the",
+"options": [
+"First quadrant",
+"Second quadrant",
+"Third quadrant",
+"Fourth quadrant"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-18",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is an example of vertical curve?",
+"options": [
+"Reverse curve",
+"Simple circular curve",
+"Summit curve",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-19",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Modern Electronic Distance Measurement (EDM) measures distance by",
+"options": [
+"Measurement of wave travel time",
+"Measurement of velocity of infrared signal",
+"Measurement by tape",
+"Measurement of phase difference between transmitted and reflected signals"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-20",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Total station is a combination of",
+"options": [
+"Auto level and digital level",
+"Theodolite and level",
+"Tachometer and level",
+"Electronic theodolite and EDM"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-21",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "For a project, which of the following estimate is accorded sanction in a technical sanction?",
+"options": [
+"Abstract estimate",
+"Approximate estimate",
+"Detailed estimate",
+"Preliminary estimate"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-22",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A school building of 10 classrooms is to be constructed and the cost of constructions of the school in terms of per classroom is 1,50,000. Calculate the approximate cost of building.",
+"options": [
+"42,50,000",
+"15,00,000",
+"10,00,000",
+"25,00,000"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-24",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the following statements with respect to cubical content method.\nI. This is an approximate estimate.\nII. This is a preliminary estimate. Which of the following options is true?",
+"options": [
+"Both the statements are true",
+"Only statement I is true",
+"Only statement II is true",
+"Both the statements are false"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-25",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "If the estimated cost of a project is increased due to unforeseen expenses, it is known as",
+"options": [
+"Overhead charges",
+"Departmental charges",
+"Contingencies",
+"Work charged establishment"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-26",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following estimate is done to account the costs required to keep the built structure in safe & working condition?",
+"options": [
+"Complete estimate",
+"Revised estimate",
+"Quantity estimate",
+"Repair & maintenance estimate"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-27",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is the IS code for method of measurement of building and civil engineering works?",
+"options": [
+"IS 1100",
+"IS 1200",
+"IS 1140",
+"IS 1893"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-28",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "For sanitary work, what percentage of the estimated cost is usually provided?",
+"options": [
+"5%",
+"7%",
+"8%",
+"6%"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-29",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A room is 5m × 3m with 20 cm wall all around. The estimated length of the wall by central line method will be",
+"options": [
+"16 m",
+"15 m",
+"16.8 m",
+"17.6 m"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-30",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "No deduction shall be made for openings like ventilators, flues etc., having opening up to _______ in section.",
+"options": [
+"0.001 sqm",
+"0.1 sqm",
+"0.0001 sqm",
+"1 sqm"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-31",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A good building stone should not absorb______% of water by weight when kept immersed in water for 24 hrs.",
+"options": [
+"7%",
+"10%",
+"15%",
+"5%"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-32",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Dimensions of a modular brick as per Indian Standards is",
+"options": [
+"19 × 9 × 9 cm",
+"20 × 10 × 10 cm",
+"19 × 10 × 9 cm",
+"20 × 10 × 9 cm"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-33",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Fine aggregates are those aggregates",
+"options": [
+"Which are retained in 4.75 mm IS Sieve",
+"Which are retained in 7.5 mm IS Sieve",
+"Which passes through 4.75 mm IS Sieve",
+"Which passes in 0.15 mm IS Sieve"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-34",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "For testing workability of concrete, which test among the following is used?",
+"options": [
+"Flow test",
+"Vee Bee Consistometer test",
+"Compaction factor test",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-35",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Admixtures added to increase the rate of early strength development in concrete",
+"options": [
+"Plasticizers",
+"Accelerating Admixtures",
+"Super plasticizers",
+"Retarders"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-36",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Cracks or clefts developing longitudinally in the logs after their felling, which are cutting across the annual rings of the log",
+"options": [
+"Rind Galls",
+"Checks",
+"Warps",
+"Shakes"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-37",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Thickness of 3 plies shall be",
+"options": [
+"3, 4, 5, 6 mm",
+"4, 5, 6, 7 mm",
+"5, 6, 7, 8, 9 mm",
+"9, 12, 15, 16 mm"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-38",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Apparatus used for testing soundness of cement",
+"options": [
+"Vicat Apparatus",
+"Le-Chatelier Apparatus",
+"Air Permeability apparatus",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-39",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Blast furnace is used for the manufacture of",
+"options": [
+"Pig Iron",
+"Wrought Iron",
+"Steel",
+"Cast Iron"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-40",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Chalcocite is an ore of",
+"options": [
+"Tin",
+"Aluminium",
+"Copper",
+"Lead"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-41",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Load bearing partition wall is called to be",
+"options": [
+"External wall",
+"Internal wall",
+"Divide wall",
+"Panel wall"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-42",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Incline or splayed surface on the abutment which is prepared to receive the arch and from which the arch springs are called _______",
+"options": [
+"Intrados",
+"Voussoirs",
+"Skew back",
+"Spandrel"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-43",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Triangular upper part of the wall formed at the end of a pitched roof is known as _____",
+"options": [
+"Gable",
+"Eave",
+"Valley",
+"Hipped end"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-44",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Vertical member which is placed at the ends of the flights to connect the ends of strings and handrail",
+"options": [
+"Baluster",
+"Balustrade",
+"Newel Post",
+"Going"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-45",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Wooden pieces which are placed horizontally on principal rafters to carry the common rafters are known as",
+"options": [
+"Battens",
+"Cleats",
+"Purlins",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-46",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Bearing of the lintel should be a minimum of",
+"options": [
+"10 cm",
+"Height of the lintel",
+"1/10th to 1/12th of the span of the lintel",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-47",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The minimum stripping time of soffit formwork to beams (props to be refixed immediately after removal of formwork)",
+"options": [
+"3 Days",
+"7 Days",
+"14 Days",
+"21 Days"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-48",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Vertical members of the scaffolding framework supported on the ground or embedded into the ground",
+"options": [
+"Transoms",
+"Putlogs",
+"Ledgers",
+"Standards"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-49",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Independent footings of two columns connected by a beam is called",
+"options": [
+"Combined footing",
+"Spread footing",
+"Strap footing",
+"Mat foundation"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-50",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Process of filling up hollow spaces in the solid background before applying the main body of the plaster",
+"options": [
+"Dubbing Coat",
+"Skimming Coat",
+"Setting Coat",
+"Under Coat"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-51",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "When a cylinder is subjected to an axial tensile force, the length of the cylinder increases and the diameter decreases. Then the change in diameter to original diameter is called to be _______",
+"options": [
+"Linear strain",
+"Volumetric strain",
+"Lateral strain",
+"Shear strain"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-58",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The property of a material which enables it to resist fracture due to impact loads is known as",
+"options": [
+"Strength",
+"Ductility",
+"Malleability",
+"Toughness"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-60",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Line of action of forces passes through a single point. Such forces are called to be",
+"options": [
+"Collinear forces",
+"Concurrent forces",
+"Non-concurrent forces",
+"Parallel forces"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-61",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is not an index property of soil?",
+"options": [
+"Particle size",
+"Consistency",
+"Relative density",
+"Permeability"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-62",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the lowest water content at which the soil is fully saturated?",
+"options": [
+"Liquid limit",
+"Optimum moisture content",
+"Plastic limit",
+"Shrinkage limit"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-63",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The maximum size of clay particle is",
+"options": [
+"0.2 mm",
+"0.02 mm",
+"0.002 mm",
+"0.0002 mm"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-64",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "When the hydraulic gradient value is 1, what is the velocity of flow of water through the soil?",
+"options": [
+"Coefficient of permeability",
+"Coefficient of velocity",
+"Seepage velocity",
+"Discharge velocity"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-65",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which footing is most suitable when a row of columns are very closely spaced that their spread footings are overlap or nearly touch each other?",
+"options": [
+"Strap footing",
+"Strip footing",
+"Cantilever footing",
+"Combined footing"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-66",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Piles used for foundation and other temporary works are categorised as Class B. Such piles have diameter as",
+"options": [
+"Less than 30 cm",
+"30 cm",
+"35 cm",
+"40 cm"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-67",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The pressure intensity which is considered as safe both with respect to shear failure and settlement is called _______",
+"options": [
+"Safe bearing capacity",
+"Allowable bearing capacity",
+"Ultimate bearing capacity",
+"Permissible bearing capacity"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-68",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The standard penetration test is most frequently used to measure the",
+"options": [
+"Shear strength of soft clays",
+"Shear strength of fissured clays",
+"Relative density of granular soils",
+"Consistency of clays"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-69",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "When the products of rock weathering are not transported as sediments but remain in place, the soil is known as",
+"options": [
+"Alluvial soil",
+"Glacial soil",
+"Residual soil",
+"Aeolian soil"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-71",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The runoff increases with",
+"options": [
+"Increase in infiltration capacity",
+"Increase the intensity of rain",
+"Increase in permeability of soil",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-72",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The major resisting force in a gravity dam is",
+"options": [
+"Water pressure",
+"Wave pressure",
+"Self-weight of dam",
+"Uplift pressure"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-73",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In the ratio between the area of crop irrigated and the quantity of irrigation, water required during the entire period of the growth of that crop is known as",
+"options": [
+"Delta",
+"Duty",
+"Crop period",
+"Base period"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-74",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Irrigation is needed where rainfall is",
+"options": [
+"Less rainfall",
+"Non-uniform rainfall",
+"Scanty rainfall",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-75",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Hydrology is the science which deals with",
+"options": [
+"Mechanics of movement of water",
+"Irrigation water requirement of crops",
+"All aspects of water available on the earth",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-76",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Dicken's formula for high flood discharge is useful for catchment in",
+"options": [
+"Southern India",
+"Northern India",
+"Eastern India",
+"Western India"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-77",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The gap or margin between full supply level and top of the bank is called",
+"options": [
+"Free board",
+"Dowel",
+"Road way",
+"Berm"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-78",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Earth dam could be constructed with only",
+"options": [
+"Sand",
+"Gravel",
+"Rock",
+"Clay"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-80",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Soil erosion is caused by",
+"options": [
+"Drag action of wind",
+"Abundant rainfall",
+"Unprotected soil surface",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-81",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The value of the camber recommended for thin bituminous surface roads in areas of heavy rainfall is",
+"options": [
+"1 in 25",
+"1 in 33",
+"1 in 40",
+"1 in 50"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-82",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Transition curves are provided on the approach to horizontal curves in order to",
+"options": [
+"Increase jerk to allowable levels",
+"Minimize the length of the horizontal curve",
+"Simplify the laying out and construction of the horizontal curve",
+"Reduce jerk to allowable levels"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-83",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "At highway stretches where the required overtaking sight distance cannot be provided, it is necessary to incorporate",
+"options": [
+"half the required overtaking sight distance",
+"at least twice the stopping sight distance",
+"one third the required overtaking sight distance",
+"three times the stopping sight distance"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-84",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a cement concrete pavement, dowel bars are used in",
+"options": [
+"Longitudinal joints",
+"Construction joints",
+"Expansion joints",
+"Dummy joints"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-85",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Mud pumping is commonly associated with",
+"options": [
+"Bituminous penetration macadam construction",
+"Cement concrete pavement on granular subgrade",
+"Premixed bituminous construction",
+"Cement concrete pavement on clay subgrade"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-86",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Desire lines are drawn based on",
+"options": [
+"Spot speed studies",
+"Traffic volume studies",
+"Accident studies",
+"Origin and destination studies"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-87",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "On Indian railways, the standard length of rails for broad gauge track is",
+"options": [
+"10.80 m",
+"11.89 m",
+"12.80 m",
+"13.60 m"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-88",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The longitudinal movement of rails in a track is known as",
+"options": [
+"Hogging",
+"Buckling",
+"Creep",
+"Crack"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-89",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "As far as possible, the alignment of bridge should be",
+"options": [
+"Skew alignment",
+"Square alignment",
+"V alignment",
+"Curve alignment"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-90",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A ship is berthed in a chamber and lifted by principles of buoyancy. Such a chamber is called",
+"options": [
+"Wet dock",
+"Dry dock",
+"Floating dock",
+"Refuge dock"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-92",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Excessive fluoride in drinking water causes",
+"options": [
+"Alzheimer's disease",
+"Mottling of teeth and embrittlement of bones",
+"Methemoglobinemia",
+"Skin cancer"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-94",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A combined sewer is one which transports",
+"options": [
+"Domestic sewage and storm water",
+"Domestic sewage and industrial waste",
+"Domestic sewage and overhead flow",
+"Domestic sewage, industrial wastes and storm water"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-95",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Chemical Oxygen Demand (COD) of a sample is always greater than Biochemical Oxygen Demand (BOD) since it represents",
+"options": [
+"Biodegradable organic matter only",
+"Biodegradable and non-biodegradable organic matter",
+"Non-biodegradable organic matter",
+"In organic matter"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-96",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "High COD to BOD ratio of an organic pollutant represents",
+"options": [
+"Low biodegradability of the pollutant",
+"High biodegradability of the pollutant",
+"Presence of free oxygen for aerobic decomposition",
+"Presence of toxic material in the pollutant"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-98",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The theoretical time taken by a particle of water to pass between entry and exit of a settling tank is known as",
+"options": [
+"Weir loading",
+"Detention period",
+"Velocity of flow",
+"Over flow rate"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-71-2025-99",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Zero hardness of water is achieved by",
+"options": [
+"Lime soda process",
+"Excess lime treatment",
+"Iron exchange treatment",
+"Excess alum and lime treatment"
+],
+"answer": 2,
+"explanation": ""
+}
+]

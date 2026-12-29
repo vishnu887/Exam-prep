@@ -1,0 +1,947 @@
+[
+{
+"id": "psc-job1331-2023-6",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A 100-microfarad capacitor is initially in the charged condition with a voltage of 10 V. Another 100-microfarad capacitor without any charge in it is connected in parallel with the first capacitor. What will be the voltage of the combination?",
+"options": [
+"5 V",
+"7.07 V",
+"10 V",
+"14.14 V"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-10",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An amplifier has a maximum output of 10 V. The bandwidth of this amplifier is defined as the frequency range over which the output is above:",
+"options": [
+"5 V",
+"5.77 V",
+"7.07 V",
+"9 V"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-12",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The magnitude of magnetic field strength H is independent of:",
+"options": [
+"Current",
+"Distance",
+"Permeability of the medium",
+"Both current and distance"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-14",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The conductance of electrical circuit is analogous in magnetic circuit by :",
+"options": [
+"Flux",
+"Reluctance",
+"Permeance",
+"Relative permeability"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-15",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the value of the total electric flux coming out of the closed surface?",
+"options": [
+"Zero",
+"Equal to volume charge density",
+"Equal to the total charge enclosed by the surface",
+"Equal to the surface charge density"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-16",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In parallel magnetic circuit, the total ampere turn is equal to the :",
+"options": [
+"Ampere turn of only one smallest part",
+"Ampere turn of only longest part",
+"Difference of Ampere-turn of each path",
+"Sum of Ampere-turn of each path"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-17",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "As per Faraday’s laws of electromagnetic induction, an e.m.f. is induced in a conductor whenever it:",
+"options": [
+"Lies perpendicular to the magnetic flux",
+"Lies in a magnetic field",
+"Cuts magnetic flux",
+"Moves parallel to the direction of the magnetic field"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-18",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Principle of statically induced e.m.f is used in:",
+"options": [
+"Transformer",
+"Motor",
+"Generator",
+"Battery"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-21",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is not a part of dc machines?",
+"options": [
+"Armature",
+"Commutator",
+"Field winding",
+"Damping winding"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-22",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The load current and flux of a dc motor are held constant and voltage applied across it armature is increased by 5%, the speed of motor will :",
+"options": [
+"Increase by 5%",
+"Reduce by 5%",
+"Remain unaltered",
+"Depends on the other factor"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-23",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The core flux of a particular transformer with a resistive load:",
+"options": [
+"Is strictly constant with the load changes",
+"Increases linearly with load",
+"Increases as the square root of load",
+"Decreases with increased load"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-25",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The winding used in a 3-phase shell type transformer is ______________ type:",
+"options": [
+"Circular",
+"Cylindrical",
+"Sandwich",
+"Rectangular"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-26",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a power transformer:",
+"options": [
+"The primary winding is always wound with many turn of thin wire",
+"Secondary winding is always wound with lesser number of turns of thin wire",
+"Low voltage winding is always wound with lesser number of turns of thick wire",
+"High voltage winding is always wound with large number of turns of thicker wire"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-27",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following is the primary reason for placing field on rotor in an alternator?",
+"options": [
+"Small power in the field circuit",
+"Insulation of high voltage is made easy on stator than on rotor",
+"Large power in stator",
+"Large current in stator"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-28",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following method is employed for starting a 3-phase synchronous motor?",
+"options": [
+"Star-delta starter",
+"Damper winding",
+"Resistance starter in the stator circuit",
+"Damper winding in conjunction with the star delta starter or an auto-transformer starter"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-29",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following material of slip ring in an induction machine?",
+"options": [
+"Carbon",
+"Nickel",
+"Phosphor bronze",
+"Manganese"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-30",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A 500 HP, 6 pole, 3-phase, 440 V, 50 Hz induction motor has a speed of 950 rpm on full load. The full load slip and the number of cycles the rotor voltage makes per minute will be respectively :",
+"options": [
+"10 % and 150",
+"10 % and 125",
+"5 % and 150",
+"5 % and 125"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-31",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Convert binary number 100111.11 to equivalent decimal number:",
+"options": [
+"39.30",
+"78.75",
+"78.30",
+"39.75"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-33",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The condition normally avoided in the basic SR flip flop realized using NAND gate, is:",
+"options": [
+"S = 0, R = 0",
+"S = 1, R = 1",
+"S = 0, R = 1",
+"S = 1, R = 0"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-34",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A 4 bit mod-16 ripple counter uses J-K flip flops. If the propagation delay of each flip flop is 20 ns, the maximum clock frequency that can be used is:",
+"options": [
+"200 MHz",
+"50 MHz",
+"25 MHz",
+"12.5 MHz"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-35",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is correct about STA instruction of 8085?",
+"options": [
+"Accumulator is loaded with the content of memory",
+"It is a 2-byte instruction",
+"It uses direct addressing mode",
+"It requires three machine cycles"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-36",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "On a negative edge-triggered S-R flip-flop, the outputs reflect the input condition when :",
+"options": [
+"The clock pulse is LOW",
+"The clock pulse is HIGH",
+"The clock pulse transitions from LOW to HIGH",
+"The clock pulse transitions from HIGH to LOW"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-38",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The number of T-states in INX instruction in 8085:",
+"options": [
+"1",
+"4",
+"6",
+"10"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-39",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The status flags of 8085 microprocessor that is not affected during the execution of DCR instruction.",
+"options": [
+"Carry Flag",
+"Parity Flag",
+"Auxiliary Carry Flag",
+"Sign Flag"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-40",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The incrementer/decrementer address latch register in 8085 is:",
+"options": [
+"2 bit",
+"4 bit",
+"8 bit",
+"16 bit"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-42",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A 33 kV system has string insulator having 3 discs and the earth to disc capacitance ratio of 0.10. The string efficiency will be:",
+"options": [
+"75 %",
+"89 %",
+"55 %",
+"67 %"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-43",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Voltage at which corona glow occurs is known as:",
+"options": [
+"Visual Natural voltage",
+"Visual disruptive voltage",
+"Visual critical voltage",
+"Visual high voltage"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A three phase circuit breaker is rated 2000 MVA, 33 kV. What will be the making current?",
+"options": [
+"39 kA",
+"59 kA",
+"70 kA",
+"89 kA"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The dielectric strength of SF6 circuit breaker is ______________ that of air.",
+"options": [
+"Same as",
+"2 to 3 times",
+"10 times",
+"5 to 6 times"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-46",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which relay is used in protection of long transmission lines?",
+"options": [
+"Mho relay",
+"Reactance relay",
+"Impedance relay",
+"Buchholz relay"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If for an IDMT relay with a plug setting of 50% and a CT ratio of 400/5, the current is 3000A, then the plug setting multiplier would be:",
+"options": [
+"7.5",
+"15.0",
+"18.75",
+"37.5"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For a fully transposed transmission line:",
+"options": [
+"Positive, negative and zero sequence impedances are equal",
+"Positive and negative sequence impedances are equal",
+"Zero and Positive sequence impedances are equal",
+"Negative and zero sequence impedances are equal"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-50",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In G-S method of power flow problem, the number of iterations:",
+"options": [
+"Depends on tolerance",
+"Depends on voltage control buses",
+"Depends on number of buses",
+"Remains fixed"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-53",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Consider the following statements:\n(i) If an open-loop system is unstable, applying feedback will always improve its stability\n(ii) If an open-loop system is subject to parameter variations, applying feedback will always improve robustness.\nWhich of the following is correct answer?",
+"options": [
+"None of the above statements is true",
+"Statement (i) is true but statement (ii) is false",
+"Statement (ii) is true but statement (i) is false",
+"Both Statements are true"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-59",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In control systems\n(i) Reduction in bandwidth results in sluggish response\n(ii) Reduction in bandwidth results in better signal/noise ratio Which of the following is correct answer?",
+"options": [
+"None of the above statements is true",
+"Statement (i) is true but statement (ii) is false",
+"Statement (ii) is true but statement (i) is false",
+"Both Statements are true"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-60",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Occasionally in applying the Routh stability criterion, certain difficulties arise causing the breakdown of Routh test. One of the difficulties is given as follows. “When all elements in any one row of the Routh array are zero”. This condition is indicating:",
+"options": [
+"Symmetrically located roots in the Complex plane",
+"Unsymmetrically located roots in the complex plane",
+"Roots located in the left half of the S-plane only",
+"Roots located in the right half of the S-plane only"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-61",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The holding current of an SCR is 20 mA. The latching current will be:",
+"options": [
+"20 mA",
+"200 mA",
+"22 mA",
+"18 mA"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-63",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The prominent ripple frequency at the output of a three-phase fully controlled rectifier operating at 50 Hz is:",
+"options": [
+"50 Hz",
+"100 Hz",
+"150 Hz",
+"300 Hz"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-64",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "To eliminate the 5th harmonic from the output of a single pulse PWM inverter, the width of pulse should be:",
+"options": [
+"90°",
+"32°",
+"72°",
+"30°"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For a three-phase bridge inverter operating in 180° mode of conduction, a maximum of:",
+"options": [
+"2 power switches conduct simultaneously",
+"3 power switches conduct simultaneously",
+"4 power switches conduct simultaneously",
+"No restriction"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-66",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The continuous or discontinuous mode of conduction of a chopper is influenced by :",
+"options": [
+"Switching frequency",
+"Duty ratio",
+"Inductance and resistance values",
+"All of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For an ideal op-amp, which one is not applicable:",
+"options": [
+"Infinite input resistance",
+"Infinite output resistance",
+"Infinite bandwidth",
+"Infinite CMRR"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The maximum frequency of operation of an Op-amp without distortion is decided by its:",
+"options": [
+"Bandwidth",
+"Slew rate",
+"CMRR",
+"Voltage gain"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-70",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An op - amp operating at a high electromagnetically noisy environment should have:",
+"options": [
+"High CMRR",
+"Low CMRR",
+"Not decided based on CMRR",
+"Zero CMRR"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-71",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following type of measuring instrument(s) have linear scale?\n(i) PMMC\n(ii) Moving Iron\n(iii) Thermocouple\n(iv) Rectifier type",
+"options": [
+"Only (ii)",
+"Both (i) and (ii)",
+"Both (iii) and (iv)",
+"Only (i)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-72",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Consider the following statement:\n(i) The compensating coil of a low power factor wattmeter compensates the effect of the impedance of the current coil.\n(ii) The compensating coil of a low power factor wattmeter compensates the effect of the impedance of the voltage coil circuit.",
+"options": [
+"(i) is true but (ii) is false",
+"(i) is false but (ii) is true",
+"Both (i) and (ii) are true",
+"Both (i) and (ii) are false"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A stationary closed Lissajous pattern on an oscilloscope has 5 horizontal tangencies and 1 vertical tangencies for a horizontal input with frequency 3 kHz. The frequency of the vertical input is:",
+"options": [
+"15 kHz",
+"0.6 kHz",
+"3 kHz",
+"1 kHz"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-75",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Moving Iron instruments can be used for:\n(i) AC\n(ii) DC\n(iii) Complex AC",
+"options": [
+"Only (iii)",
+"Only (i)",
+"Both (i) and (ii)",
+"Only (ii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-77",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Match the following:\nInstrument type | Quantity measured\nP. Permanent Magnet Moving Coil | 1. AC\nQ. Rectifier Type | 2. DC\nR. Electrodynamometer | 3. Both AC and DC\nS. Moving Coil connected through a current transformer",
+"options": [
+"P-2, Q-3, R-3, S-1",
+"P-1, Q-1, R-2, S-2",
+"P-2, Q-1, R-2, S-3",
+"P-3, Q-1, R-2, S-3"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-78",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "One Single phase energy meter operating on 230 V and 2 A for 5 hours makes 460 revolutions. Meter constant in revolution is 400. The power factor of the load will be:",
+"options": [
+"1",
+"0.4",
+"0.9",
+"0.5"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-79",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Two wattmeter method is used for measurement of power in a balanced three-phase load supplied from a balanced three-phase system. If one of the Wattmeter reads half of the other (both positive), then the power factor of the load is:",
+"options": [
+"0",
+"0.5",
+"0.866",
+"1.0"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-80",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A moving coil galvanometer is made into a D.C. ammeter by connecting:",
+"options": [
+"A high resistance in series with the meter",
+"A low resistance across the meter",
+"A capacitor in series with the meter",
+"A pure inductance across the meter"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-81",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A causal system is always:",
+"options": [
+"Anticipative",
+"Linear",
+"Non-anticipative",
+"Nonlinear"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-84",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following statements is not true?",
+"options": [
+"The product of two odd signals will be an even signal",
+"The product of two odd signals will be an odd signal",
+"The product of two even signals will be an even signal",
+"The product of an even and odd signal will be an odd signal"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-91",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "LVDT is an electrical transformer with –––––––––––– type of core.",
+"options": [
+"Non-contacting",
+"Contacting",
+"Fixed core",
+"Laminated core"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-92",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In domestic wiring the total lighting load in a sub-circuit should not be more than :",
+"options": [
+"2000 W",
+"1000 W",
+"800 W",
+"500 W"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-93",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which among the following wiring system has large life span?",
+"options": [
+"Wodden wiring",
+"C.T.S wiring/T.R.S wiring",
+"Cleat wiring",
+"Conduct pipe wiring"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-94",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The type of varnish used for the casing in capping wiring system :",
+"options": [
+"Asphalt varnish",
+"Turpentine varnish",
+"Spar varnish",
+"Pure shellac varnish"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-95",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "According to Law of Illumination, the illumination of the surface is –––––––––––– to the spare of the distance of the surface from the source of light.",
+"options": [
+"Proportional",
+"Directly proportional",
+"Inversely proportional",
+"Equal"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-96",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A hydrometer is used for checking the –––––––––––– of the Electrolyte.",
+"options": [
+"Moisture content",
+"Specific gravity",
+"Number of electrons",
+"Density"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-97",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The region for adding charcoal in earthing :",
+"options": [
+"Absorbs moisture",
+"Increase resistance",
+"Decrease Resistance",
+"Increase conductivity"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-98",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The current range that can cause lack of muscular control in human beings :",
+"options": [
+"50 mA to 30 mA",
+"20 mA to 60 mA",
+"10 mA to 30 mA",
+"10 mA to 60 mA"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1331-2023-99",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In control of light, absorption of rays of particular wave-length causes :",
+"options": [
+"decrease the intensity of light",
+"switch off the light",
+"increase the intensity of light",
+"change of the color of light"
+],
+"answer": 3,
+"explanation": ""
+}
+]

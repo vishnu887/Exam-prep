@@ -1,0 +1,1442 @@
+[
+{
+"id": "psc-123-2025-1",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which among the following advocates centralization and hierarchy, but also stresses that leadership should balance equity and esprit de corps?",
+"options": [
+"Fayol’s Principles",
+"Bureaucratic Theory",
+"Behavioral Theory",
+"Scientific Management"
+],
+"answer": 0,
+"explanation": "Henri Fayol's 14 principles include centralisation, scalar chain, equity and esprit de corps (team spirit). Weber's bureaucracy is impersonal and does not stress team spirit."
+},
+{
+"id": "psc-123-2025-2",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Assertion – Reason : A : Contingency theory rejects the idea of “One best way”. R : It adapts to different situations.",
+"options": [
+"Both true, R explain A",
+"Both true, R does not explain A",
+"A true, R false",
+"A false, R true"
+],
+"answer": 0,
+"explanation": "Contingency theory says the right method depends on the situation, and that is exactly why it rejects a single best way."
+},
+{
+"id": "psc-123-2025-3",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Statement – Assumptions :\nStatement : “Informal communication exists in every organization”. Assumptions :\nI. Employees form social groups.\nII. Informal system always harms efficiency.",
+"options": [
+"Only I assumed",
+"Only II assumed",
+"Both I and II assumed",
+"Neither I nor II assumed"
+],
+"answer": 0,
+"explanation": "Informal communication (the grapevine) needs social groups among employees, so I is assumed. II is too extreme because of 'always'; the statement says nothing about harm."
+},
+{
+"id": "psc-123-2025-4",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Assertion – Reason : A : Organizational culture affects performance. R : Shared values shape behavior.",
+"options": [
+"Both true, R explains A",
+"Both true, R does not explain A",
+"A true, R false",
+"A false, R true"
+],
+"answer": 0,
+"explanation": "Shared values tell employees how to behave at work, and that behaviour affects results, so R is the reason for A."
+},
+{
+"id": "psc-123-2025-5",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Statement – Assumptions :\nStatement : “Trait theory says leaders are born”. Assumptions :\nI. Leadership qualities are innate.\nII. Leadership skills cannot be developed.",
+"options": [
+"Only I assumed",
+"Only II assumed",
+"Both I and II assumed",
+"Neither I nor II assumed"
+],
+"answer": 0,
+"explanation": "'Leaders are born' directly assumes that leadership qualities are innate. II is a further claim about training that the statement does not make."
+},
+{
+"id": "psc-123-2025-6",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Assertion – Reason : A : Max Weber advocated bureaucracy for efficiency. R : Bureaucracy ensures clear rules, hierarchy and merit-based promotion.",
+"options": [
+"Both true, R explains A",
+"Both true, R does not explain A",
+"A true, R false",
+"A false, R true"
+],
+"answer": 0,
+"explanation": "Weber thought clear rules, a fixed hierarchy and selection by merit make work predictable and fair, and so efficient. R therefore explains A."
+},
+{
+"id": "psc-123-2025-8",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Computer",
+"question": "Citizens file an RTI application to know details of budget spending. Which principle of good governance is applied?",
+"options": [
+"Transparency",
+"Accountability",
+"Equity",
+"Rule of law"
+],
+"answer": 0,
+"explanation": "RTI opens government information to citizens, and this openness is transparency. Accountability is having to answer for one's actions, which may follow from it."
+},
+{
+"id": "psc-123-2025-9",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Statement : “E-governance improves service delivery.”\nConclusions :\nI. It reduces delay.\nII. It always ensures equality of access.",
+"options": [
+"Only I follows",
+"Only II follows",
+"Both I and II follow",
+"Neither I nor II follow"
+],
+"answer": 0,
+"explanation": "Better service delivery includes less delay, so I follows. II fails because of 'always': people without internet or digital skills may be left out."
+},
+{
+"id": "psc-123-2025-10",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "After joining a highly competitive organization, an employee constantly seeks praise for achievements and status symbols. Which need is most active?",
+"options": [
+"Self-actualization",
+"Esteem",
+"Belongingness",
+"None of the above"
+],
+"answer": 1,
+"explanation": "In Maslow's hierarchy, wanting praise, recognition and status is the esteem need. Belongingness is about friendship, and self-actualisation about reaching one's full potential."
+},
+{
+"id": "psc-123-2025-11",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "According to Mintzberg, which of the following is NOT a decisional role of managers?",
+"options": [
+"Entrepreneur",
+"Resource allocator",
+"Disturbance Handler",
+"Monitor"
+],
+"answer": 3,
+"explanation": "Monitor is an informational role, along with disseminator and spokesperson. The decisional roles are entrepreneur, disturbance handler, resource allocator and negotiator."
+},
+{
+"id": "psc-123-2025-12",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "The contingency approach to management emphasizes that :",
+"options": [
+"There is one best way to manage",
+"Managerial actions depend on situational factors",
+"Employees must always follow rules",
+"Scientific management principles apply universally"
+],
+"answer": 1,
+"explanation": "The contingency approach says there is no single best way; the right action depends on factors such as size, technology and environment. 'One best way' is Taylor's scientific management."
+},
+{
+"id": "psc-123-2025-13",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which among these principles is central to Total Quality Management (TQM)?",
+"options": [
+"Rigid control over employees",
+"Customer focus and continuous improvement",
+"Strict supervision",
+"Cost reduction at all levels"
+],
+"answer": 1,
+"explanation": "TQM involves everyone in improving quality continuously to satisfy the customer. Strict control and supervision are not its main idea."
+},
+{
+"id": "psc-123-2025-14",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "The utilitarian approach in ethical decision-making proposes to consider :",
+"options": [
+"the effect of each decision alternative on all parties and select one that optimises the greatest number of people",
+"an action which is intended to produce a greater ratio of good to bad for an individual",
+"standards of equity, fairness and utility",
+"decision that best maintains the rights of those affected by it"
+],
+"answer": 0,
+"explanation": "Utilitarianism judges a decision by its results: the greatest good for the greatest number. Option C is the justice approach and D the rights approach."
+},
+{
+"id": "psc-123-2025-15",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which of the following situations BEST reflects the principle of ‘‘Unity of Command’’?",
+"options": [
+"An employee receives instructions from both HR and operations heads simultaneously",
+"A team member is encouraged to follow multiple mentors",
+"An employee receives orders from a single supervisor for clarity in responsibility",
+"Employees are left to self-direct their activities"
+],
+"answer": 2,
+"explanation": "Unity of command, one of Fayol's principles, means one employee gets orders from only one boss. This avoids confusion and conflicting instructions."
+},
+{
+"id": "psc-123-2025-16",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which among the list is NOT included in the classification of technology by James Thompson?",
+"options": [
+"Intensive technology",
+"Mediating technology",
+"Long-linked technology",
+"Long-batch technology"
+],
+"answer": 3,
+"explanation": "Thompson's three types are long-linked, mediating and intensive technology. 'Long-batch' is not one of them; batch production belongs to Joan Woodward's classification."
+},
+{
+"id": "psc-123-2025-17",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which of the following is NOT a matching pair regarding leadership styles?",
+"options": [
+"Michigan studies – Middle of the Road",
+"Managerial Grid – Country Club",
+"Ohio State Studies – Initiating structure",
+"Tannenbaum and Schmidt’s Continuum – Authoritarian Leader"
+],
+"answer": 0,
+"explanation": "'Middle of the Road' is a style in Blake and Mouton's Managerial Grid. The Michigan studies spoke of employee-oriented and production-oriented leaders."
+},
+{
+"id": "psc-123-2025-18",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Scalar Chain primarily refers to :",
+"options": [
+"The vertical flow of authority and communication from top to bottom",
+"Encouraging Cross-communication in organisations",
+"Employees should only communicate through informal network chains",
+"A network of decisions made collectively by employees"
+],
+"answer": 0,
+"explanation": "The scalar chain is the line of authority from the top to the lowest level. Fayol allowed a 'gang plank' for direct contact across it when speed is needed."
+},
+{
+"id": "psc-123-2025-19",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which Indian authority is responsible for monitoring CSR compliance under the Companies Act, 2013?",
+"options": [
+"NITI Aayog",
+"Ministry of Finance",
+"Ministry of Corporate Affairs",
+"Securities and Exchange Board of India (SEBI)"
+],
+"answer": 2,
+"explanation": "The Ministry of Corporate Affairs administers the Companies Act, 2013, whose Section 135 deals with CSR. SEBI regulates the securities market."
+},
+{
+"id": "psc-123-2025-20",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Predicting various future outcomes and making plans is described as :",
+"options": [
+"Contingency Planning",
+"Scenario planning",
+"Forecasting",
+"Benchmarking"
+],
+"answer": 1,
+"explanation": "Scenario planning imagines several possible futures and plans for each. Forecasting usually predicts one likely outcome, and benchmarking compares with the best performers."
+},
+{
+"id": "psc-123-2025-21",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which of the statement(s) is/are correct about the Preamble of the Indian Constitution?\n(i) The Preamble declares India to be a Sovereign, Socialist, Secular, Democratic, Republic.\n(ii) The words ‘‘Socialist’’ and ‘‘Secular’’ were part of the original Constitution of 1950.\n(iii) The Preamble is considered an integral part of the Constitution.\n(iv) The Preamble can be amended under Article 368.",
+"options": [
+"Options (i), (ii) and (iii) are correct",
+"Options (ii) and (iii) are correct",
+"Options (i), (iii) and (iv) are correct",
+"All of the above"
+],
+"answer": 2,
+"explanation": "(ii) is wrong: 'Socialist' and 'Secular' were added by the 42nd Amendment in 1976. The Kesavananda Bharati case (1973) held that the Preamble is part of the Constitution and can be amended."
+},
+{
+"id": "psc-123-2025-22",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which of the statement(s) is/are correct about the Rajya Sabha?\n(i) Rajya Sabha is a permanent house and is never subject to dissolution.\n(ii) One-third of the members of Rajya Sabha retire every second year.\n(iii) The Vice-President of India is the ex-officio Chairman of the Rajya Sabha.\n(iv) A Money Bill can be introduced in either House of Parliament, including Rajya Sabha.",
+"options": [
+"Options (ii) and (iv) are correct",
+"Options (i), (ii) and (iii) are correct",
+"Options (i) and (iii) are correct",
+"All of the above"
+],
+"answer": 1,
+"explanation": "(iv) is wrong: a Money Bill can be introduced only in the Lok Sabha (Article 109). The Rajya Sabha can only suggest changes within 14 days."
+},
+{
+"id": "psc-123-2025-23",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which of the statement(s) is/are correct about the Governor of an Indian State?\n(i) The Governor is appointed by the President of India.\n(ii) The Governor holds office for a fixed term of five years and cannot be removed before that.\n(iii) The Governor acts as a constitutional head of the state and functions on the aid and advice of the Council of Ministers.\n(iv) A Governor may simultaneously be appointed for more than one state.",
+"options": [
+"Options (ii) and (iii) are correct",
+"Options (i), (iii) and (iv) are correct",
+"Options (i) and (ii) are correct",
+"All of the above"
+],
+"answer": 1,
+"explanation": "(ii) is wrong: the Governor holds office during the pleasure of the President (Article 156), so removal is possible before five years."
+},
+{
+"id": "psc-123-2025-24",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which of the following is the correct chronological order of Presidents of India?\n(i) Dr. S. Radhakrishnan\n(ii) Dr. Rajendra Prasad\n(iii) Dr. Zakir Husain\n(iv) V. V. Giri",
+"options": [
+"(ii), (i), (iii) and (iv)",
+"(i), (ii), (iii) and (iv)",
+"(ii), (iii), (i) and (iv)",
+"(iii), (ii), (i) and (iv)"
+],
+"answer": 0,
+"explanation": "Rajendra Prasad (1950–62), S. Radhakrishnan (1962–67), Zakir Husain (1967–69), V. V. Giri (1969–74)."
+},
+{
+"id": "psc-123-2025-25",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which of the statement(s) is/are correct about the Fundamental Duties?\n(i) Fundamental Duties were added by the 42nd Constitutional Amendment Act, 1976.\n(ii) They are listed under Part V of the Constitution.\n(iii) At present, there are 11 Fundamental Duties.\n(iv) Fundamental Duties are not enforceable by law.",
+"options": [
+"Options (i) and (ii) are correct",
+"Options (i), (iii) and (iv) are correct",
+"Options (ii) and (iii) are correct",
+"All of the above"
+],
+"answer": 1,
+"explanation": "(ii) is wrong: Fundamental Duties are in Part IVA (Article 51A). Part V deals with the Union government."
+},
+{
+"id": "psc-123-2025-26",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which of the statement(s) is/are correct about Parliamentary Privileges?\n(i) Parliamentary privileges are provided in Articles 105 of the Constitution.\n(ii) They include freedom of speech in Parliament and immunity from legal proceedings for speeches made in the House.\n(iii) These privileges are codified in detail by a specific law passed by Parliament.\n(iv) Parliamentary privileges are essential to ensure independence and effectiveness of legislative functioning.",
+"options": [
+"Options (ii) and (iii) are correct",
+"Options (i) and (iv) are correct",
+"Options (i), (ii) and (iv) are correct",
+"All of the above"
+],
+"answer": 2,
+"explanation": "(iii) is wrong: Parliament has not made a detailed law codifying its privileges. They rest on Article 105, House rules and conventions."
+},
+{
+"id": "psc-123-2025-27",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Who was the first woman to become the President of India?",
+"options": [
+"Sarojini Naidu",
+"Pratibha Patil",
+"Indira Gandhi",
+"Sonia Gandhi"
+],
+"answer": 1,
+"explanation": "Pratibha Patil was President from 2007 to 2012. Indira Gandhi was the first woman Prime Minister, and Sarojini Naidu the first woman Governor."
+},
+{
+"id": "psc-123-2025-28",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Under which Article of the Indian Constitution can Public Interest Litigation (PIL) be filed in the High Courts?",
+"options": [
+"Article 32",
+"Article 136",
+"Article 226",
+"Article 368"
+],
+"answer": 2,
+"explanation": "High Courts hear PILs under Article 226. Article 32 is for the Supreme Court, 136 is special leave to appeal and 368 is amendment."
+},
+{
+"id": "psc-123-2025-29",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which of the following Indian States does not have a State Legislative Council?",
+"options": [
+"Uttar Pradesh",
+"Maharashtra",
+"Bihar",
+"Tamil Nadu"
+],
+"answer": 3,
+"explanation": "Tamil Nadu abolished its Legislative Council in 1986. The other three states have two Houses."
+},
+{
+"id": "psc-123-2025-30",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which of the following writs is not explicitly mentioned under Article 32 of the Indian Constitution?",
+"options": [
+"Habeas Corpus",
+"Mandamus",
+"Quo Warranto",
+"Injunction"
+],
+"answer": 3,
+"explanation": "Article 32 names five writs: habeas corpus, mandamus, prohibition, quo warranto and certiorari. An injunction is an ordinary court order, not one of these writs."
+},
+{
+"id": "psc-123-2025-31",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "To whom does the President of India address his/her resignation letter?",
+"options": [
+"Prime Minister of India",
+"Vice-President of India",
+"Chief Justice of India",
+"Speaker of Lok Sabha"
+],
+"answer": 1,
+"explanation": "Under Article 56 the President resigns by writing to the Vice-President, who must inform the Lok Sabha Speaker at once."
+},
+{
+"id": "psc-123-2025-32",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Under which Article of the Indian Constitution is the office of the Prime Minister mentioned?",
+"options": [
+"Article 74",
+"Article 45",
+"Article 56",
+"Article 87"
+],
+"answer": 0,
+"explanation": "Article 74 provides for a Council of Ministers with the Prime Minister at the head to aid and advise the President. Article 56 is the President's term of office."
+},
+{
+"id": "psc-123-2025-33",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Quantitative Aptitude",
+"question": "Which provision of the Constitution of India empowers the Parliament to legislate with respect to any matter in the State list if a proclamation of emergency is in operation?",
+"options": [
+"Article 250",
+"Article 252",
+"Article 254",
+"None of the above"
+],
+"answer": 0,
+"explanation": "Article 250 gives Parliament this power during a national emergency. Article 252 is law-making at the request of two or more states, and 254 is conflict between Union and State laws."
+},
+{
+"id": "psc-123-2025-34",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Enforcement of which among the following fundamental rights cannot be suspended during proclamation of emergency?",
+"options": [
+"Article 14 and 20",
+"Article 19 and 20",
+"Article 20 and 21",
+"None of the above"
+],
+"answer": 2,
+"explanation": "Article 359, after the 44th Amendment (1978), does not allow suspension of Articles 20 (protection in respect of conviction) and 21 (life and personal liberty)."
+},
+{
+"id": "psc-123-2025-35",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Who is the 26th Chief Election Commissioner of India?",
+"options": [
+"Dr. Sukhbir Singh Sandhu",
+"Shri. Gyanesh Kumar",
+"Shri. Ajaykumar",
+"Shri. Narendra Kumar"
+],
+"answer": 1,
+"explanation": "Gyanesh Kumar became the 26th Chief Election Commissioner in February 2025, succeeding Rajiv Kumar. Sukhbir Singh Sandhu was an Election Commissioner."
+},
+{
+"id": "psc-123-2025-36",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "No person who is a member of a civil service of the Union or an all-India service or a civil service of a State or holds a civil post under the Union or a State shall be dismissed or removed by an authority subordinate to that by which he was appointed. This clause shall not apply\n(i) Where a person is dismissed or removed or reduced in rank on the ground of conduct which has led to his conviction on a criminal charge.\n(ii) Where an authority empowered to dismiss or remove a person or to reduce him in rank is satisfied that for some reason, to be recorded by that authority in writing, it is not reasonably practicable to give to that person an opportunity of showing cause.\n(iii) Where the President or the Governor, as the case may be, is satisfied that in the interest of the security of the State it is not expedient to hold such inquiry.\n(iv) All the above",
+"options": [
+"(i)",
+"(ii)",
+"(iii)",
+"(iv)"
+],
+"answer": 3,
+"explanation": "All three are the exceptions in Article 311(2), where a civil servant can be removed without the usual inquiry."
+},
+{
+"id": "psc-123-2025-37",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Article-317 deals with",
+"options": [
+"Removal and suspension of a member of a Public Service Commission",
+"Power to make regulations as to conditions of service of members and staff of the Commission",
+"Post-Retirement Employment Restrictions of PSC members",
+"Functions of Public Service Commissions"
+],
+"answer": 0,
+"explanation": "Article 317 is on removal and suspension of PSC members. Conditions of service are in Article 318, later employment in 319 and functions in 320."
+},
+{
+"id": "psc-123-2025-38",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Doctrine of occupied field is related to the interpretation of",
+"options": [
+"Article 14",
+"Article 21",
+"Article 254",
+"None of the above"
+],
+"answer": 2,
+"explanation": "If Parliament has already covered a Concurrent List subject, a conflicting State law gives way. This relates to repugnancy under Article 254."
+},
+{
+"id": "psc-123-2025-39",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Who is the Chairperson of GST Council?",
+"options": [
+"Prime Minister",
+"Union Finance Minister",
+"President of India",
+"None of the above"
+],
+"answer": 1,
+"explanation": "Under Article 279A the Union Finance Minister chairs the GST Council, and State ministers are members."
+},
+{
+"id": "psc-123-2025-40",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Judicial review by the high courts was held to be included in the basic structure of the constitution of India in",
+"options": [
+"Kesavananda Bharati v. State of Kerala",
+"Minerva Mills v. Union of India",
+"S.P. Sampath Kumar v. Union of India",
+"L. Chandra Kumar v. Union of India and Others"
+],
+"answer": 3,
+"explanation": "L. Chandra Kumar (1997) held that judicial review by High Courts (Articles 226, 227) and the Supreme Court (Article 32) is part of the basic structure, so tribunals cannot replace it."
+},
+{
+"id": "psc-123-2025-41",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Kerala faces a growth paradox because :",
+"options": [
+"Strong exports but low remittances",
+"Agriculture dominates GSDP",
+"Low literacy but high income",
+"High human development but weak industrial base"
+],
+"answer": 3,
+"explanation": "Kerala has high literacy, long life expectancy and good health, but its industry has stayed weak. High social development without matching industrial growth is the paradox."
+},
+{
+"id": "psc-123-2025-42",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Kerala government’s own-tax revenue share compared to the all-states average :",
+"options": [
+"Lower than average",
+"Higher than average",
+"Equal to average",
+"Negligible"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-123-2025-43",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which of the following statements about Kerala’s government expenditure composition are correct?\n(1) Salaries, pensions and interest payments consume a major share of expenditure.\n(2) Capital expenditure consistently dominates over revenue expenditure.\n(3) High committed expenditure constrains fiscal flexibility.",
+"options": [
+"(1) and (2) only",
+"(2) and (3) only",
+"(1) and (3) only",
+"(1), (2) and (3)"
+],
+"answer": 2,
+"explanation": "(2) is wrong: revenue expenditure is far larger than capital expenditure. Salaries, pensions and interest take a big share, leaving little money for other needs."
+},
+{
+"id": "psc-123-2025-44",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which feature BEST describes Kerala’s industrial sector historically?",
+"options": [
+"Capital-intensive and technology-driven",
+"Small-scale, resource-based and low-tech",
+"Dominated by multinational corporations",
+"Export-oriented heavy industries"
+],
+"answer": 1,
+"explanation": "Kerala's traditional industries were coir, cashew, handloom, bamboo and tiles: small units using local materials and much labour, with simple technology."
+},
+{
+"id": "psc-123-2025-45",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which of the following statements about the role of foreign remittances in Kerala are correct?\n(1) Remittances boosted industrial investment significantly.\n(2) Remittances were largely channelled into housing and consumption.\n(3) Remittances improved human capital through health and education spending.",
+"options": [
+"(1) only",
+"(1) and (2) only",
+"(2) and (3) only",
+"(1), (2) and (3)"
+],
+"answer": 2,
+"explanation": "(1) is wrong: remittance money went mostly to houses, consumption, education and health, and little into industry."
+},
+{
+"id": "psc-123-2025-46",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "What has been the MOST significant impact of remittances in Kerala?",
+"options": [
+"Reducing dependence on agriculture",
+"Strengthening state government revenues",
+"Creating large-scale manufacturing jobs",
+"Making Kerala’s economy export-led"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-123-2025-48",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Kerala’s employment data show that agriculture employs far more people than its share in GSDP. What does this mismatch imply?",
+"options": [
+"Agriculture is highly productive",
+"Labour is under-employed in agriculture",
+"Industrialisation has absorbed surplus labour",
+"Kerala’s economy is still agrarian"
+],
+"answer": 1,
+"explanation": "Many workers sharing a small output means low productivity per worker, a sign of under-employment or disguised unemployment in farming."
+},
+{
+"id": "psc-123-2025-50",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Kerala’s poverty level is the lowest in India (Multidimensional Poverty Index = 0.002). Which interpretation aligns BEST with this finding?",
+"options": [
+"Kerala has the highest per capita GSDP among all states",
+"High remittances alone explain the poverty reduction",
+"Strong social provisioning and human development outcomes sustain low poverty",
+"Kerala’s fiscal deficit is minimal compared to other states"
+],
+"answer": 2,
+"explanation": "The Multidimensional Poverty Index measures deprivation in health, education and living standards, not income alone. Kerala scores well because of long public investment in schools, health care, food distribution and social security."
+},
+{
+"id": "psc-123-2025-51",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Kerala’s net sown area has steadily declined since 1980-81. Which policy concern arises from this?",
+"options": [
+"Decline in agricultural exports",
+"Increasing employment in agriculture",
+"Decline in rainfall patterns",
+"Urbanisation and land-use change impacting food security"
+],
+"answer": 3,
+"explanation": "When farmland is converted to houses, roads and other uses, less food is grown locally. Kerala already depends on other states for most of its rice, so food security is the main concern."
+},
+{
+"id": "psc-123-2025-52",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Kerala’s irrigation statistics show wells are the largest source of irrigation. What is the critical implication of this reliance?",
+"options": [
+"Dependence on rainfall has increased",
+"Groundwater depletion risks make agriculture unsustainable",
+"Irrigation is evenly distributed across all sources",
+"Kerala no longer requires government canals"
+],
+"answer": 1,
+"explanation": "Wells draw on groundwater. If more water is pumped out than rain recharges, the water table falls, so heavy dependence on wells is not sustainable."
+},
+{
+"id": "psc-123-2025-53",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "The 2025-26 Budget of the Kerala government emphasizes reducing fiscal stress primarily through :",
+"options": [
+"Mobilising higher own-tax revenue",
+"Expanding foreign loans",
+"Reducing welfare expenditure",
+"Cutting education spending"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-123-2025-54",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Kerala’s fiscal deficit target for 2025-26 is around :",
+"options": [
+"Below 1% of GSDP",
+"1–2% of GSDP",
+"3.4% of GSDP",
+"4.1% of GSDP"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-123-2025-55",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which measure reflects Kerala’s focus on climate resilience?",
+"options": [
+"Large-scale coal-based power projects",
+"Renewable energy and green transport initiatives",
+"Deforestation to expand agriculture",
+"Reducing investment in coastal protection"
+],
+"answer": 1,
+"explanation": "Renewable energy and green transport cut greenhouse gas emissions. Coal power, deforestation and less coastal protection would all increase climate risk."
+},
+{
+"id": "psc-123-2025-56",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which among the following explains the paradox of the Kerala model?",
+"options": [
+"High unemployment despite high literacy and social development",
+"High industrialisation but low per capita income",
+"High per capita income but low inequality",
+"High birth rate and low infant mortality"
+],
+"answer": 0,
+"explanation": "The Kerala model means high literacy, long life and low infant mortality without matching industrial growth. So many educated people could not find jobs, which is the paradox."
+},
+{
+"id": "psc-123-2025-57",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which of the following are part of Kerala’s Startup Mission initiatives to promote innovation?\n(i) Innovation Grant\n(ii) R&D Grant\n(iii) Technology Commercialisation Support for Women Options :",
+"options": [
+"(i) only",
+"(i) and (ii) only",
+"(i), (ii) and (iii)",
+"(i) and (iii) only"
+],
+"answer": 2,
+"explanation": "All three are Kerala Startup Mission (KSUM) support schemes: grants for innovative ideas, grants for research and development, and help for women entrepreneurs to commercialise technology."
+},
+{
+"id": "psc-123-2025-58",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which factor most strongly distinguishes Kerala’s development experience from many other states?",
+"options": [
+"High income inequality",
+"Social development first, growth later",
+"Export-led manufacturing growth",
+"Heavy privatisation of education"
+],
+"answer": 1,
+"explanation": "Kerala achieved high literacy, health and land reform while its income was still low; faster economic growth came later, from the late 1980s. This order is the opposite of the usual path."
+},
+{
+"id": "psc-123-2025-59",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "The rise of the knowledge economy and startups in Kerala is often referred to as a move towards :",
+"options": [
+"Agricultural self-sufficiency",
+"Brain drain",
+"Brain gain and innovation-led growth",
+"Decline of remittances"
+],
+"answer": 2,
+"explanation": "\"Brain gain\" means attracting and keeping skilled people, the reverse of \"brain drain\", in which skilled people leave. Startups and knowledge industries create such jobs at home."
+},
+{
+"id": "psc-123-2025-60",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Kerala’s life expectancy, according to SRS data, 2019-21, is approximately :",
+"options": [
+"63 years",
+"69 years",
+"75 years",
+"82 years"
+],
+"answer": 2,
+"explanation": "SRS life tables put Kerala at about 75 years, among the highest in India, against a national average of about 70 years."
+},
+{
+"id": "psc-123-2025-61",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which programme is Kerala’s flagship initiative for women’s empowerment?",
+"options": [
+"Kudumbashree",
+"Beti Bachao Beti Padhao",
+"SEWA",
+"Janani Suraksha Yojana"
+],
+"answer": 0,
+"explanation": "Kudumbashree was started by the Kerala government in 1998 as a poverty eradication and women's empowerment mission. SEWA began in Gujarat; Beti Bachao Beti Padhao and Janani Suraksha Yojana are central schemes."
+},
+{
+"id": "psc-123-2025-62",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "According to NITI Aayog’s Health Index 2021–22, Kerala’s Infant Mortality Rate (IMR) is :",
+"options": [
+"Higher than the national average",
+"Lower than the national average",
+"Equal to the national average",
+"Not recorded"
+],
+"answer": 1,
+"explanation": "Kerala's IMR was about 6 per 1,000 live births in SRS 2020, while the national figure was 28."
+},
+{
+"id": "psc-123-2025-63",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which of the following was not among the four missions of the 13th Plan?",
+"options": [
+"High-quality school education",
+"Aardram–people-friendly health facilities",
+"Haritha Keralam – environment-friendly development",
+"Digital India Mission"
+],
+"answer": 3,
+"explanation": "The four Nava Kerala missions were Haritha Keralam, Aardram, LIFE (housing) and the education rejuvenation mission. Digital India is a central government programme."
+},
+{
+"id": "psc-123-2025-64",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "According to the CDS-UN (1975) study, what was the primary contribution of Kerala’s educational policies?",
+"options": [
+"Promoted industrial growth",
+"Ensured universal higher education",
+"Promoted vertical social mobility across socio-economic strata",
+"Increased private schooling opportunities"
+],
+"answer": 2,
+"explanation": "The CDS-UN study \"Poverty, Unemployment and Development Policy\" (1975) looked at how Kerala achieved social progress at low income. Mass schooling let children of poorer groups move into better occupations, which is vertical mobility."
+},
+{
+"id": "psc-123-2025-65",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "The knowledge economy in Kerala is linked to :",
+"options": [
+"IT parks and higher education expansion",
+"Agricultural reforms",
+"Remittance flows",
+"Small-scale fisheries"
+],
+"answer": 0,
+"explanation": "A knowledge economy depends on skilled people, research and information technology. IT parks such as Technopark and higher education supply these."
+},
+{
+"id": "psc-123-2025-66",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which of the following rights were emphasised in Kerala’s Transgender Persons’ Policy?\n(i) Right to equality and freedom of expression\n(ii) Right to dignity and life without violence\n(iii) Right to employment and equal access to education, training and health Options :",
+"options": [
+"(i) only",
+"(i) and (ii) only",
+"(i) and (iii) only",
+"(i), (ii) and (iii)"
+],
+"answer": 3,
+"explanation": "Kerala's policy of 2015, the first state transgender policy in India, covers all three: equality and free expression, dignity without violence, and equal access to jobs, education and health."
+},
+{
+"id": "psc-123-2025-67",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which crops in Kerala are most sensitive to fluctuations in the global economy?",
+"options": [
+"Rubber and spices",
+"Cotton and jute",
+"Ragi and coconut",
+"Sugarcane and tobacco"
+],
+"answer": 0,
+"explanation": "Rubber and spices such as pepper and cardamom are traded internationally, so their prices in Kerala rise and fall with world demand and imports."
+},
+{
+"id": "psc-123-2025-68",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Kerala provides startups with early-stage support in the form of :\n(i) Innovation grants\n(ii) Seed loans\n(iii) Patent support\n(iv) R and D grants",
+"options": [
+"(i), (ii), (iii) only",
+"(ii), (iii), (iv) only",
+"(i), (ii), (iii), (iv)",
+"(i), (iv) only"
+],
+"answer": 2,
+"explanation": "Kerala Startup Mission offers all four: innovation grants, seed loans, reimbursement of patent costs, and research and development grants."
+},
+{
+"id": "psc-123-2025-69",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which of the following was more systematically developed in the 13th Five-Year Plan in Kerala?",
+"options": [
+"Decentralised planning",
+"Kudumbashree programme",
+"Child protection schemes",
+"Gender budgeting"
+],
+"answer": 0,
+"explanation": "Kerala went ahead with its 13th Plan (2017-22) even after the Planning Commission was abolished, and relaunched the People's Plan campaign to strengthen planning by local bodies."
+},
+{
+"id": "psc-123-2025-70",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Ageing population in Kerala is considered a challenge mainly because :",
+"options": [
+"It reduces literacy levels",
+"It increases the dependency ratio",
+"It reduces life expectancy",
+"It leads to the migration of youth abroad"
+],
+"answer": 1,
+"explanation": "The dependency ratio compares non-working people (children and the elderly) with the working-age population. More elderly people means fewer workers supporting more dependants, with higher pension and health costs."
+},
+{
+"id": "psc-123-2025-71",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "According to the Environmental Protection Agency (EPA), which one of the following is the largest source of Sulphur dioxide emissions?",
+"options": [
+"Locomotives using fossil fuels",
+"Ships using fossil fuels",
+"Extraction of metals from ores",
+"Power plants using fossil fuels"
+],
+"answer": 3,
+"explanation": "Coal and oil contain sulphur, which becomes SO₂ when burned. Power plants burn the largest amounts; ships, locomotives and metal extraction are smaller sources."
+},
+{
+"id": "psc-123-2025-72",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which is considered as the first Environmental movement in India?",
+"options": [
+"Chipko movement",
+"Appiko movement",
+"Lok Satta movement",
+"Narmada Bachao Andolan"
+],
+"answer": 0,
+"explanation": "Chipko began in 1973 in the Garhwal hills (now Uttarakhand), where villagers hugged trees to stop felling. Appiko (Karnataka, 1983) was inspired by it, and Narmada Bachao Andolan came later in the 1980s."
+},
+{
+"id": "psc-123-2025-73",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Quantitative Aptitude",
+"question": "Consider the following statements :\n(1) ‘‘The Climate Group” is an international non-profit organization that drives climate action by building large networks and runs them.\n(2) The International Energy Agency in partnership with the Climate Group launched a global initiative “EP100”.\n(3) EP100 brings together leading companies committed to driving innovation in energy efficiency and increasing competitiveness while delivering on emission reduction goals.\n(4) Some Indian companies are members of EP100.\n(5) The International Energy Agency is the Secretariat to the “Under2 Coalition”. Which of the statements given above are correct?",
+"options": [
+"(1), (2), (4) and (5)",
+"(1), (3) and (4) only",
+"(2), (3) and (5) only",
+"(1), (2), (3), (4) and (5)"
+],
+"answer": 1,
+"explanation": "Statement 2 is wrong because the Climate Group launched EP100 with the Alliance to Save Energy, not the IEA. Statement 5 is wrong because the Climate Group itself is the secretariat of the Under2 Coalition."
+},
+{
+"id": "psc-123-2025-74",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "What is the primary goal of green auditing?",
+"options": [
+"To evaluate financial performance",
+"To assess environmental impact and sustainability",
+"To ensure compliance with tax laws",
+"To improve employee moral"
+],
+"answer": 1,
+"explanation": "A green audit systematically checks an organisation's use of energy and water, its waste and its emissions. A financial audit is the one that examines financial performance."
+},
+{
+"id": "psc-123-2025-75",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "What is the primary purpose of a wildlife sanctuary in India?",
+"options": [
+"To provide habitat for exotic animals",
+"To promote eco-tourism",
+"To conserve and protect wildlife and their habitats",
+"To conduct scientific research"
+],
+"answer": 2,
+"explanation": "Sanctuaries are declared under the Wildlife (Protection) Act, 1972 to protect animals and their habitat. Tourism and research may be allowed, but they are secondary."
+},
+{
+"id": "psc-123-2025-76",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Consider the following statements regarding Air Pollution and related initiatives :\n(1) The “National Clean Air Programme (NCAP)” launched by the Government of India aims to reduce particulate matter (PM 2.5 and PM 10) concentrations by 20-30% in 131 non-attainment cities by 2024 (with 2017 as the base year)\n(2) The ‘‘Aerosol Optical Depth (AOD)” data from ISRO’s satellites is used to monitor air pollution levels over India\n(3) The “System of Air Quality and Weather Forecasting and Research (SAFAR)” is developed by the Ministry of Environment, Forest and Climate Change (MoEFCC).\n(4) The ‘‘Polluter Pays Principle’’ is enshrined in the Environment Protection Act, 1986.\nWhich of the statements given above are correct?",
+"options": [
+"(1) and (2) only",
+"(1) and (4) only",
+"(2) and (3) only",
+"(1), (2), (3) and (4)"
+],
+"answer": 0,
+"explanation": "Statement 3 is wrong: SAFAR was developed by IITM Pune under the Ministry of Earth Sciences. Statement 4 is wrong: the 1986 Act does not state the Polluter Pays Principle; the courts read it into Indian law."
+},
+{
+"id": "psc-123-2025-77",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "What are the key stages of the EIA process?",
+"options": [
+"Screening, scoping, impact prediction, mitigation and monitoring",
+"Impact prediction, mitigation and monitoring",
+"Screening, scoping and impact prediction",
+"Mitigation and monitoring"
+],
+"answer": 0,
+"explanation": "Screening decides whether an EIA is needed, scoping fixes what to study, then impacts are predicted, mitigation is planned and results are monitored. The other options leave out some stages."
+},
+{
+"id": "psc-123-2025-78",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which Act is considered as umbrella legislation for environmental protection in India?",
+"options": [
+"Wildlife Protection Act, 1972",
+"Environment Protection Act, 1986",
+"Forest Conservation Act, 1980",
+"Water (Prevention and Control of Pollution) Act, 1974"
+],
+"answer": 1,
+"explanation": "The Environment (Protection) Act, 1986, passed after the Bhopal gas tragedy, covers air, water and land together. The other Acts each deal with one subject."
+},
+{
+"id": "psc-123-2025-79",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "What are the primary sources of Particulate Matter (PM) pollution in urban areas and what are the potential health effects of exposure to PM?",
+"options": [
+"Industrial emissions and vehicular emissions, with potential health effects including respiratory problems and cardiovascular disease",
+"Agricultural activities and natural disasters, with potential health effects including respiratory problems and cancer",
+"Domestic waste and construction activities, with potential health effects including respiratory problems and neurological damage",
+"All of the above"
+],
+"answer": 0,
+"explanation": "Vehicles and industries are the main urban sources of particulate matter. Fine PM2.5 goes deep into the lungs and can enter the blood, causing respiratory and heart disease."
+},
+{
+"id": "psc-123-2025-80",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "What are the key considerations for sustainable infrastructure development?",
+"options": [
+"Environmental sustainability and social responsibility",
+"Economic viability and technical feasibility",
+"Institutional capacity and governance",
+"All of the above"
+],
+"answer": 3,
+"explanation": "Sustainable infrastructure must be good for the environment and society, affordable and technically sound, and supported by capable institutions. So all the listed points apply."
+},
+{
+"id": "psc-123-2025-81",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which of the following distinguishes structural mitigation from non-structural mitigation in disaster management?",
+"options": [
+"Structural mitigation reduces human vulnerability through awareness, while non-structural focuses on engineering solutions",
+"Structural mitigation involves physical infrastructure measures, while non- structural involves policies, planning and capacity building",
+"Structural mitigation deals only with earthquakes, while non-structural deals with floods and cyclones",
+"Both structural and non-structural mitigation involve only post-disaster reconstruction"
+],
+"answer": 1,
+"explanation": "Structural mitigation means physical works such as dams, embankments and earthquake-resistant buildings. Non-structural mitigation means laws, land-use planning, training and awareness. Option A has the two reversed."
+},
+{
+"id": "psc-123-2025-82",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "In the disaster Management Cycle, which stage primarily focuses on building resilience before a disaster occurs?",
+"options": [
+"Preparedness",
+"Response",
+"Mitigation",
+"Recovery"
+],
+"answer": 2,
+"explanation": "Mitigation reduces the risk itself before a disaster, for example through safe buildings and land-use rules. Preparedness, the tempting option, means getting ready to respond, through drills, warnings and stocks."
+},
+{
+"id": "psc-123-2025-83",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which among the following is NOT a primary function of the National Institute of Disaster Management (NIDM)?",
+"options": [
+"Capacity, building and training programs",
+"Research and documentation on disasters",
+"Commanding and deploying the NDRF",
+"Developing national-level guidelines for disaster management"
+],
+"answer": 2,
+"explanation": "NIDM is a training, research and documentation institute. The NDRF is commanded by its own Director General under the Ministry of Home Affairs."
+},
+{
+"id": "psc-123-2025-84",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "During the response phase, the Incident Command System (ICS) is crucial because :",
+"options": [
+"It centralizes all decision-making under the Prime Minister’s authority",
+"It provides a standardized flexible structure for coordinating multiple agencies at different disaster sites",
+"It replaces local governance systems with military-led disaster response",
+"It is primarily concerned with long-term rehabilitation after a disaster"
+],
+"answer": 1,
+"explanation": "ICS gives all agencies common roles, terms and a chain of command, and it can be expanded or reduced to suit the size of the incident."
+},
+{
+"id": "psc-123-2025-85",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which of the following scenarios best demonstrates the difference between response and recovery phases of disaster management?",
+"options": [
+"Building cyclone shelters vs. issuing evacuation orders",
+"Conducting mock drills vs. enforcing land-use zoning",
+"Providing temporary shelters after floods vs. rebuilding permanent housing",
+"Installing warning systems vs. distributing relief materials"
+],
+"answer": 2,
+"explanation": "Response meets immediate needs, such as temporary shelter. Recovery restores normal life over the long term, such as building permanent houses."
+},
+{
+"id": "psc-123-2025-86",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which key principle differentiates the National Disaster Response Force (NDRF) from the State Disaster Response Force (SDRF)?",
+"options": [
+"NDRF is under Ministry of Defence, SDRF is under State Police",
+"NDRF is centrally controlled and specialized, while SDRF is state-level and adapted to local hazards",
+"NDRF deals only with natural disasters, SDRF deals with man-made disasters",
+"NDRF is temporary, SDRF is permanent"
+],
+"answer": 1,
+"explanation": "NDRF is a central specialised force under the Ministry of Home Affairs, not Defence. Each SDRF is raised by its state for local hazards."
+},
+{
+"id": "psc-123-2025-87",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "The Sendai Framework for Disaster Risk Reduction (2015-2030) emphasizes which of the following as its primary shift in approach compared to the Hyogo Framework?",
+"options": [
+"More focus on post-disaster humanitarian relief",
+"Stronger emphasis on proactive risk reduction and resilience building",
+"Exclusive concentration on climate change adaptation",
+"Prioritization of technological disasters over natural disasters"
+],
+"answer": 1,
+"explanation": "The Sendai Framework shifted the focus from managing disasters to managing disaster risk. It followed the Hyogo Framework (2005-2015)."
+},
+{
+"id": "psc-123-2025-88",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which provision of the Disaster Management Act, 2005 legally establishes the State Disaster Management Authority (SDMA)?",
+"options": [
+"Section 6",
+"Section 14",
+"Section 42",
+"Section 51"
+],
+"answer": 1,
+"explanation": "Section 14 of the Act requires every state to establish an SDMA, with the Chief Minister as chairperson. Section 6 gives the powers of the NDMA, and Section 42 deals with the NIDM."
+},
+{
+"id": "psc-123-2025-89",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "A city invests in building green infrastructure such as urban wetlands to absorb floodwaters. In the disaster management framework, this is best classified under :",
+"options": [
+"Preparedness",
+"Recovery",
+"Non-structural mitigation",
+"Structural mitigation"
+],
+"answer": 3,
+"explanation": "Built wetlands are a physical measure that reduces flood impact, so they count as structural mitigation. Non-structural measures are laws, plans and awareness."
+},
+{
+"id": "psc-123-2025-90",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Under International Disaster Response Laws (IDRL), what is the key challenge faced by humanitarian relief organizations when entering a disaster-affected country?",
+"options": [
+"Difficulty in procuring international volunteers",
+"Non-availability of funds for local operations",
+"Lack of clear legal framework for customs clearance, visas and recognition of aid providers",
+"Absence of modern technology in disaster-prone regions"
+],
+"answer": 2,
+"explanation": "IDRL deals with the legal side of foreign aid. Without clear rules, relief goods are held up at customs, staff wait for visas, and aid agencies may not be legally recognised."
+},
+{
+"id": "psc-123-2025-91",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "One of the key objectives of good governance is :",
+"options": [
+"Maximizing state control over citizens",
+"Enhancing transparency and accountability",
+"Restricting access to information",
+"Encouraging monopolistic practices"
+],
+"answer": 1,
+"explanation": "Transparency and accountability are among the accepted features of good governance, along with participation, rule of law, responsiveness and equity. The other options work against it."
+},
+{
+"id": "psc-123-2025-92",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which among the following is NOT a challenge for e-governance in India?",
+"options": [
+"Digital divide",
+"Lack of awareness and literacy",
+"Abundant multilingual digital resources",
+"Infrastructure limitations"
+],
+"answer": 2,
+"explanation": "Plenty of digital content in many languages would help e-governance. The real problem in India is the shortage of local-language content."
+},
+{
+"id": "psc-123-2025-93",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Incentivizing e-Governance is expected to reduce corruption mainly by :",
+"options": [
+"Reducing human interface in service delivery",
+"Increasing paperwork and manual checks",
+"Strengthening middlemen’s role",
+"Limiting access to grievance redressal"
+],
+"answer": 0,
+"explanation": "When services are given online, citizens need not meet officials or middlemen, so there are fewer chances to demand bribes."
+},
+{
+"id": "psc-123-2025-94",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Match the following e–Governance initiatives with their objectives :\n(i) e-Seva | (a) Case information access\n(ii) MCA21 | (b) System Land records digitization\n(iii) Bhoomi | (c) Corporate filing\n(iv) e-Court | (d) Online utility bill payments",
+"options": [
+"(i-a), (ii-c), (iii-d), (iv-b)",
+"(i-d), (ii-c), (iii-b), (iv-a)",
+"(i-b), (ii-a), (iii-c), (iv-d)",
+"(i-d), (ii-b), (iii-a), (iv-c)"
+],
+"answer": 1,
+"explanation": "e-Seva: online utility bill payments; MCA21: corporate filing; Bhoomi: land records digitisation (Karnataka); e-Court: case information access."
+},
+{
+"id": "psc-123-2025-95",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Decision Support System (DSS) differs from an Expert System in that :",
+"options": [
+"DSS always produces the final solution without human input",
+"DSS assists managers in semi-structured decision making, whereas Expert Systems mimic domain expert reasoning",
+"DSS is rule-based while Expert Systems are purely statistical",
+"DSS stores only qualitative data, Expert Systems store only quantitative data"
+],
+"answer": 1,
+"explanation": "A DSS gives data and models, but the manager decides. An expert system uses a knowledge base and rules to reason like a human expert and suggest a solution."
+},
+{
+"id": "psc-123-2025-96",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which of the following is NOT a provision of the IT Act 2000?",
+"options": [
+"Legal recognition of electronic records",
+"Provisions for digital signatures",
+"Regulation of cybercrime and penalties",
+"Guidelines for biometric Aadhaar authentication"
+],
+"answer": 3,
+"explanation": "Aadhaar authentication is governed by the Aadhaar Act, 2016. The IT Act 2000 covers electronic records, digital signatures and cyber offences."
+},
+{
+"id": "psc-123-2025-98",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Kerala’s Akshaya Project is primarily associated with:",
+"options": [
+"Rural banking",
+"Citizen-centric e-literacy and service delivery",
+"Defense procurement",
+"Agricultural mechanization"
+],
+"answer": 1,
+"explanation": "Akshaya began in 2002 in Malappuram district to make at least one person in every family computer literate. Its centres now deliver government services to citizens."
+},
+{
+"id": "psc-123-2025-99",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which of the following best explains the role of encryption in information security?",
+"options": [
+"It prevents physical theft of data centers",
+"It ensures only authorized parties can access the data",
+"It guarantees data will never be lost",
+"It eliminates the need for authentication"
+],
+"answer": 1,
+"explanation": "Encryption turns data into unreadable ciphertext that only someone with the right key can read. It protects confidentiality, but does not prevent data loss or replace authentication."
+},
+{
+"id": "psc-123-2025-100",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Consider this case : A state government implements a new e-Tendering platform. Within a year, bidding transparency improves, participation from small firms rises and cost savings are achieved. Which governance principles are directly demonstrated here?",
+"options": [
+"Equity, Transparency, Efficiency",
+"Monopoly, Accountability, Accessibility",
+"Restriction, Control, Compliance",
+"Secrecy, Uniformity, Bureaucracy"
+],
+"answer": 0,
+"explanation": "More small firms taking part shows equity, open bidding shows transparency, and cost savings show efficiency."
+}
+]

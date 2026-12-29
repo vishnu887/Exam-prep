@@ -1,0 +1,977 @@
+[
+{
+"id": "psc-58-2023-1",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An Ideal operational amplifier does not have",
+"options": [
+"Infinite voltage gain",
+"Infinite input impedance",
+"Infinite output impedance",
+"Infinite bandwidth"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-4",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is not related to the specifications of a Capacitor ?",
+"options": [
+"Value",
+"Power rating",
+"Tolerance",
+"Temperature coefficient"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-8",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The number of D flipflops required to implement a mod 6 Johnson counter is",
+"options": [
+"6",
+"3",
+"12",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-9",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is a polarized capacitor ?",
+"options": [
+"mica",
+"Ceramic",
+"Electrolytic",
+"Paper"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-12",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "One of the applications of a Transformer is for",
+"options": [
+"Impedance matching",
+"Frequency shifting",
+"Power amplification",
+"Energy storage"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-14",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The SFR address of B register in 8051 is",
+"options": [
+"080H",
+"0F0H",
+"0E0H",
+"0d0H"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-15",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The IC 7476 is",
+"options": [
+"decoder",
+"Shift register",
+"JK flipflop",
+"D flipflop"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-16",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The transistor configuration which has both voltage and current gain is",
+"options": [
+"Common Emitter",
+"Common Base",
+"Common Collector",
+"All the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-17",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In the instruction mOV A, @Ri. the register Ri may be",
+"options": [
+"Any register from R0 to R7",
+"Registers R0 and R1 only",
+"Register R0 only",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-19",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following lC is a general purpose opto coupler ?",
+"options": [
+"NE 566",
+"4N35",
+"NE565",
+"NE 555"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-20",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "ln a series resonant circuit, at resonant frequency the current through the capacitor is _________ the current through the inductor.",
+"options": [
+"greater than",
+"less than",
+"greater than or equal to",
+"equal to"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-21",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A component which opposes sudden change in voltage is",
+"options": [
+"Capacitor",
+"Inductor",
+"diode",
+"Resistor"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-22",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The SmPS work on the principle of",
+"options": [
+"Integral control",
+"Chopper",
+"Phase control",
+"Frequency control"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-24",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The maximum input voltage and output voltage of lC regulator 7812 is",
+"options": [
+"35V, 6V",
+"30V, – 6V",
+"– 35V, – 12V",
+"35V, 12V"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-25",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is an active component ?",
+"options": [
+"Resistor",
+"Transistor",
+"Inductor",
+"Capacitor"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-26",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The Gray code corresponding to the binary number 1111 is",
+"options": [
+"1010",
+"1111",
+"1000",
+"1100"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-28",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "ln a series resonant circuit with quality factor of 10 has a 3dB bandwidth of 100 KHz. Its resonant frequency in KHz is",
+"options": [
+"1000",
+"10",
+"100",
+"50"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-31",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The CMRR of an operational amplifier should be",
+"options": [
+"As small as possible",
+"Close to zero",
+"As large as possible",
+"Close to unity"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-34",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How many select lines are contained in a multiplexer with 2048 inputs and one output ?",
+"options": [
+"2048",
+"1024",
+"11",
+"10"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In an AVR, to set all the bits in a register R2 to 1, we must OR the register R2 with",
+"options": [
+"00H",
+"11H",
+"FFH",
+"0FH"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-38",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "ln a Pll, when the input is applied and the Voltage Controlled Oscillator (VCO) starts to change the frequency it is said to be in",
+"options": [
+"Free running mode",
+"Capture mode",
+"Phase locked state",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-39",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is not an assembler directive in an AVR ?",
+"options": [
+"ORG",
+"EQU",
+"INClUdE",
+"ddR"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-40",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The minimum number of two- input NANd gates required to realize a half subtractor is",
+"options": [
+"6",
+"5",
+"4",
+"3"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-42",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A 2-bit parallel counter and a 3-bit Johnson counter are cascaded. The modulus of the cascaded configuration is",
+"options": [
+"16",
+"6",
+"12",
+"24"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-43",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The speed control of dC motor through the interfacing with 8051 can be accomplished with",
+"options": [
+"PPm",
+"PWm",
+"PAm",
+"All the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The Pll can be used for",
+"options": [
+"Frequency multiplication",
+"Frequency division",
+"Fm demodulation",
+"All the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following have large code size and less execution time ?",
+"options": [
+"Subroutine",
+"macro",
+"Subroutine and macro",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The CmRR of 741OP-AmP is approximately equal to",
+"options": [
+"90 dB",
+"10 dB",
+"100 dB",
+"50 dB"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-48",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Two amplifiers with voltage gains of 20 dB and 30 dB are cascaded. The overall voltage gain of the cascaded configuration will be",
+"options": [
+"600 dB",
+"10 dB",
+"50 dB",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How many inputs and outputs does a full adder circuit have ?",
+"options": [
+"Two inputs, two outputs",
+"Three inputs, two outputs",
+"Three inputs, one output",
+"Two inputs, one output"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-52",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following uses a split tank capacitor ?",
+"options": [
+"Hartley Oscillator",
+"Colpitts Oscillator",
+"RC Phase Shift Oscillator",
+"Wien Bridge Oscillator"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-53",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "No. of RC network required to be cascaded in RC phase shift oscillator",
+"options": [
+"One",
+"Two",
+"Three",
+"Four"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-56",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If a signal passes through an integrator, the amplitude of noise signal",
+"options": [
+"Enhanced",
+"Stabilized",
+"Reduced",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-57",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A Hartley oscillator is commonly used in",
+"options": [
+"Radio receivers",
+"Radio transmitters",
+"TV receivers",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-59",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "________ is a square wave generator.",
+"options": [
+"monostable multivibrator",
+"Astable multivibrator",
+"Bistable multivibrator",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-60",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "most suitable circuit to generate 1 KHz signal is",
+"options": [
+"Hartley Oscillator",
+"Colpitts Oscillator",
+"RC Phase Shift Oscillator",
+"Wien Bridge Oscillator"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-62",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The modulation index of an Am wave is changed from 0 to 1. The transmitted power is",
+"options": [
+"Unchanged",
+"Halved",
+"doubled",
+"Increased by 50 percent"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-63",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Vestigial Sideband modulation is used for",
+"options": [
+"HF point to point communication",
+"TV broadcasting",
+"Stereo broadcasting",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-64",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In an Am wave useful power is carried by",
+"options": [
+"Carrier",
+"Sidebands",
+"Both sidebands and carrier",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Overmodulation occurs in Am, when signal amplitude is ______ carrier amplitude.",
+"options": [
+"Equal to",
+"Greater than",
+"less than",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-66",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The amount of frequency deviation in Fm signal depends on",
+"options": [
+"Amplitude of the modulating signal",
+"Carrier frequency",
+"Modulating frequency",
+"Transmitter amplifier"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which modulator is used for generating DSB-SC signal ?",
+"options": [
+"Square law modulator",
+"Balanced modulator",
+"Envelope detector",
+"Armstrong modulator"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-69",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following modulation technique is having lowest bandwidth ?",
+"options": [
+"Am",
+"Fm",
+"dSB SC",
+"SSB SC"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-70",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is not an advantage of FM over AM ?",
+"options": [
+"Better noise immunity is provided",
+"lower bandwidth is required",
+"The transmitted power is more useful",
+"less modulating power is used"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-71",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following blocks is not common in both AM and FM receivers ?",
+"options": [
+"RF amplifier",
+"Mixer",
+"Slope detector",
+"IF amplifier"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-72",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following statement is correct ? Noise has the greatest effect in a communication system when it interferes with the signal",
+"options": [
+"In the transmitter",
+"In the channel",
+"In the receiver",
+"In the transducer"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following are the advantages of FM broadcasting over AM broadcasting ?\n1. Better S/N ratio.\n2. Not subject to signal fading.\n3. Power efficiency is superior.\n4. demodulation is simpler. Select the correct answer from the code given below :",
+"options": [
+"1 and 2",
+"1, 2 and 4",
+"2, 3 and 4",
+"1 and 3"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-76",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Fm receivers using the standard 88 to 108 mHz band use IF of",
+"options": [
+"8 mHz",
+"9.9 mHz",
+"10.7 mHz",
+"12.2 mHz"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-77",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "________ of a receiver is its ability to reproduce the exact replica of the transmitted signals at the receiver output.",
+"options": [
+"Sensitivity",
+"Fidelity",
+"Selectivity",
+"Noise figure"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-78",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Pre-emphasis in Fm system involves",
+"options": [
+"Compression of the modulating signal",
+"Expansion of the modulating signal",
+"Amplification of lower frequency components of the modulating signal",
+"Amplification of higher frequency components of the modulating signal"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-79",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which oscillator is used as a local oscillator in radio receiver ?",
+"options": [
+"Phase shift",
+"Wien bridge",
+"Hartley",
+"Crystal"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-81",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The smallest change in a measured variable to which an instrument will respond is",
+"options": [
+"Accuracy",
+"Resolution",
+"Precision",
+"Sensitivity"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-83",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A multimeter is used for the measurement of the following.\n1. Both ac and dc voltage.\n2. Both ac and dc current.\n3. Resistance.\n4. Frequency.\n5. Power.",
+"options": [
+"1, 2 and 4",
+"1, 2 and 5",
+"1, 3 and 5",
+"1, 2 and 3"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-85",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a CRT the highest positive potential is given to",
+"options": [
+"focusing electrodes",
+"cathode",
+"vertical deflection plates",
+"post deflection acceleration anode"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-86",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "dual trace CRO uses",
+"options": [
+"one beam",
+"two beams",
+"three beams",
+"four beams"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-87",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a digital oscilloscope, the A/d converters are usually",
+"options": [
+"ramp type",
+"integrating type",
+"flash type",
+"successive approximate type"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-88",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which amplifier is used in an electronic multimeter ?",
+"options": [
+"Power amplifier",
+"Buffer amplifier",
+"Differential amplifier",
+"Wideband amplifier"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-90",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A moving iron instrument can be used for",
+"options": [
+"dC only",
+"AC only",
+"Both dC and AC",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-91",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A message signal made of multiple frequency components has a maximum frequency value of 10 kHz. What should be the minimum sampling frequency to sense the information present in this signal ?",
+"options": [
+"10 kHz",
+"5 kHz",
+"15 kHz",
+"20 kHz"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-92",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following pulse modulation system is analog ?",
+"options": [
+"PAm",
+"dm",
+"dPCm",
+"PCm"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-94",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Companding is the process of",
+"options": [
+"Compression",
+"Compression and Expansion",
+"Expansion",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-95",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Name the modulation technique which requires synchronization between transmitter and receiver.",
+"options": [
+"PAm",
+"PWm",
+"PPm",
+"PCm"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-96",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The binary waveform used to generate BPSK signal is encoded in",
+"options": [
+"Bipolar NRZ format",
+"manchester coding",
+"differential coding",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-98",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The technique used to reduce the sideband power is",
+"options": [
+"mSK",
+"BPSK",
+"Gaussian minimum shift keying",
+"BFSK"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-58-2023-99",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In BFSK, mark and space respectively represent",
+"options": [
+"1 and 0",
+"0 and 1",
+"00 and 11",
+"11 and 00"
+],
+"answer": 0,
+"explanation": ""
+}
+]

@@ -1,0 +1,1397 @@
+[
+{
+"id": "psc-job1183-2024-6",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which among the following is power available in the engine flywheel?",
+"options": [
+"Indicated Horse Power",
+"Frictional Horse Power",
+"Torque",
+"Brake Horse power"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-7",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the stroke length of an engine if the crankshaft throw is 55 mm?",
+"options": [
+"220 mm",
+"330 mm",
+"110 mm",
+"27.5 mm"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-8",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "An instrument that indicate distance travelled by a vehicle?",
+"options": [
+"Odometer",
+"Tachometer",
+"Speedometer",
+"Spiro meter"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-9",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which indicator is used to display the accelerator opening level to maintain the set speed?",
+"options": [
+"Traction control indicator",
+"Cruise control indicator",
+"Bulb indicator",
+"Stability control indicator"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-10",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which among the following is the non-electric type fuel gauge?",
+"options": [
+"Bourdon tube type",
+"Coils with magnet",
+"Balancing coil type",
+"Coil with resistance unit"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-11",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Where is the pre-combustion chamber located?",
+"options": [
+"Cylinder head",
+"Oil sump",
+"Cylinder block",
+"Crank case"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-12",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which type of pistons is used in modern engines to increase the area of contact at thrust faces?",
+"options": [
+"Domed head",
+"Flat head",
+"Slipper piston",
+"Concave piston"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-13",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is correct about roller bearings?",
+"options": [
+"It can take axial load",
+"It can take both axial and radial load",
+"It can take radial load",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-14",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which type of drive is used when the crankshaft and the camshaft are very close to each other?",
+"options": [
+"Chain drive",
+"Belt drive",
+"Gear drive",
+"Sprocket drive"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-15",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which type of oil scraper rings is used specially for re-ringing jobs, where the cylinder has worn out excessively?",
+"options": [
+"Solid rings",
+"Keystone rings",
+"T-flex rings",
+"Dura flex rings"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-16",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which component prevents arcs at the CB points and helps the ignition coil to release its energy in the form of high voltage surge through the secondary winding?",
+"options": [
+"Distributor",
+"Contact breaker",
+"Condenser",
+"Ignition switch"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-17",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "When a steel shutter is placed or moved in the air gap between the two poles of a magnet the magnetism in the air gap is cutoff. The sensor which used this principle is called?",
+"options": [
+"Hall effect sensor",
+"MAP sensor",
+"Throttle position sensor",
+"ECT sensor"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-18",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In which type of ignition system two spark plugs are ignited at the same time?",
+"options": [
+"Distributor less ignition system",
+"Distributor type ignition system",
+"CDI ignition system",
+"Magneto ignition system"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-19",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which component in distributor connects and disconnects primary circuit of the ignition coil?",
+"options": [
+"CB points",
+"Condenser",
+"Ignition switch",
+"Spark plug"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-20",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In which way a Condenser is connected to CB points?",
+"options": [
+"Series",
+"Parallel",
+"Series parallel combination",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-21",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which type nozzle having an auxiliary spray hole with main hole?",
+"options": [
+"Multi hole nozzle",
+"Delay nozzle",
+"Pintaux nozzle",
+"Pintle type nozzle"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-22",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The measurement of fuel delivered by each plunger with the control rod in a fixed position and its comparison is called :",
+"options": [
+"Metering",
+"Calibration",
+"Phasing",
+"Governing"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-24",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In a diesel engine the duration between the time of injection and time of ignition is called :",
+"options": [
+"Injection lag",
+"Ignition lag",
+"Delay period",
+"Period of injection"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-25",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "How many fuel chambers are in HEUI?",
+"options": [
+"One",
+"Two",
+"Three",
+"Four"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-26",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which sensor is used to monitor the amount of oxygen in the exhaust gas?",
+"options": [
+"MAP Sensor",
+"Hall effect sensor",
+"Mass air flow sensor",
+"Lambda Sensor"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-27",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "How the CRDI injector’s pressure control valve operated?",
+"options": [
+"Mechanically",
+"Electronically",
+"Hydraulically",
+"Manually"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-28",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which type of pump ensures in built and uniform delivery to all injectors in diesel engine?",
+"options": [
+"Inline pump",
+"Jerk type pump",
+"Rotary pump",
+"Servo type pump"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-29",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the expansion of HEUI?",
+"options": [
+"Hydraulically actuated electrically controlled unit injector",
+"Hydraulically actuated electronically controlled unit injector",
+"Hydro-electric controlled unit injector",
+"Hydraulic effective controlled unit injector"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-30",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In CRDI engine fuel system, where the excessive fuel returns?",
+"options": [
+"Return to high pressure pump",
+"Return to fuel filter",
+"Return to the fuel tank",
+"Reside in the rail itself"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-31",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the purpose of glow plug in pre-combustion chamber in diesel engine?",
+"options": [
+"Completing combustion",
+"Delaying combustion",
+"Advancing combustion",
+"Initiating combustion"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-32",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "How much time taken to give signals to ECM after ignition switch on?",
+"options": [
+"One second",
+"Two second",
+"Three second",
+"Four second"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-33",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Where is the thermostat valve fitted in pressurized cooling system?",
+"options": [
+"Water outlet of water pump",
+"Water outlet of water jacket",
+"Water outlet of radiator",
+"Water outlet of cylinder head"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-34",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is NOT an example of anti freeze agent used in engine coolant?",
+"options": [
+"Ethylene glycol",
+"Chloromethane",
+"Ethyl alcohol",
+"Calcium chloride"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-35",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In which type of engine, Keel cooling system is generally used?",
+"options": [
+"Two stroke engines",
+"Heavy duty engines",
+"Air craft engines",
+"Marine engines"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-36",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is a commonly used corrosion inhibitor in engine coolant?",
+"options": [
+"Ethylene glycol",
+"Chromates",
+"Glycerine",
+"Calcium chloride"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-37",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "While engine working, the oil warning light provided on the dash board comes on, it means :",
+"options": [
+"High oil pressure",
+"High oil level",
+"Low oil pressure",
+"Leakage of oil"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-38",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The minimum temperature at which oil gives off sufficient vapour to form combustible mixture with air is known as :",
+"options": [
+"Flash point",
+"Fire point",
+"Combustion point",
+"Pour point"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-39",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which type of lubrication system used a scavenge pump?",
+"options": [
+"Wet sump lubrication",
+"Splash lubrication",
+"Petroil lubrication",
+"Dry sump lubrication"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-40",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following chemical substance are added to lubricating oil as anti-forming additives?",
+"options": [
+"Polyisobutane",
+"Polyalyenyl succinimides",
+"Polyorganosiloxanes",
+"Thiophosphoric acid"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-41",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is correct about maintenance-free battery?\n(i) 0.1% calcium used\n(ii) less corrosion of battery cables and terminals\n(iii) the percentage of antimony is usually up to 5",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-42",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What are the causes for battery sulphation?\n(i) battery kept in discharged condition\n(ii) very high specific gravity of electrolyte\n(iii) insufficient electrolyte in the battery",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above",
+"Only (i) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-43",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is correct about battery?\n(i) as the gravity increases, the freezing point is lowered\n(ii) specific gravity of fully charged battery above 32°C is 1.230\n(iii) specific gravity of electrolyte is increased during charging",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above",
+"Only (i) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-44",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is correct about alternator?\n(i) stator is a stationary part\n(ii) current is generated in the stator windings\n(iii) magnetic field produced in rotor",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above",
+"Only (i) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-45",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is correct about alternator output voltage?\n(i) speed of rotation of the rotor\n(ii) number of turns in the stator windings\n(iii) strength of the rotor magnetic field",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-46",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is correct about DC dynamo?\n(i) Armature coils are lap winding\n(ii) Armature coils are wave winding\n(iii) Armature coils are shunt winding",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above",
+"Only (i) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-47",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is correct about Dyer drive starting motor?\n(i) It is a pre engaged type starter motor\n(ii) It is a inertia drive starter motor\n(iii) It is suitable for heavy duty engines",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above",
+"Only (i) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-48",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is correct about Integrated Starter Generator (ISG)?\n(i) To perform the functions of both an alternator and a starter motor.\n(ii) To provide an automatic vehicle start - stop system.\n(iii) It transfers the drive from the engine to the transmission.",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above",
+"Only (i) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-49",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is correct about starting motor?\n(i) In starting motor; series-shunt winding used\n(ii) In series-shunt winding lower internal resistance\n(iii) In series -shunt winding current consumption is low",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above",
+"Only (i) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-50",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is correct about headlight reflector?\n(i) If the bulb is placed at its focus, the reflected rays are parallel to the axis\n(ii) If the bulb is placed between focus and reflector, the reflected beam will diverge\n(iii) If the bulb placed in front of the focal point, the reflected beam will coverage",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above",
+"Only (i) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-51",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is correct about HID lamps?\n(i) HID lights do not have any filament\n(ii) It is also called as Xenon lights\n(iii) Larger in size",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above",
+"Only (i) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-52",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is correct about air bag?\n(i) air bag is made of nylon fabric.\n(ii) air bag unit contain sodium oxide and potassium nitrate.\n(iii) produces nitrogen gas.",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above",
+"Only (i) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-53",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What are the reasons for acting vertical loads on the chassis frame?\n(i) Weight of the vehicle\n(ii) Weight of the passengers\n(iii) When the vehicles comes across the bumb",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-54",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The side member, cross members and the sub sections are joined by :\n(i) Riveting\n(ii) Lap welding\n(iii) Bolted joint",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above",
+"Only (i) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-55",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is correct about leaf Spring eye bush material?\n(i) phosphor bronze bushes\n(ii) rubber bushes\n(iii) copper bushes",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above",
+"Only (i) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-56",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is correct about wishbone type suspension system, the coil spring is placed in?\n(i) Lower wishbone\n(ii) Upper wishbone\n(iii) Under side of the cross member",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"All of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-57",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is correct about coil spring, coil spring take?\n(i) Shear stress\n(ii) Torque reaction\n(iii) Bending stress",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above",
+"Only (i) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-58",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is correct about independent suspension system?\n(i) unsprung weight is reduced\n(ii) gyroscopic action is reduced\n(iii) low initial cost",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above",
+"Only (i) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-59",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What are the main advantages of lower aspect ratio?\n(i) Better load carrying capacity\n(ii) Comfortable ride\n(iii) Less wear",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above",
+"Only (i) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-60",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What are the effects of over inflation in tyre?\n(i) rapid wear of tyre tread in centre only\n(ii) tread separation and ply separation\n(iii) more tread wear on sides",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above",
+"Only (i) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-61",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are depends upon the torque transmission of clutch?",
+"options": [
+"Size of the clutch plate",
+"Coefficient of friction",
+"Number of clutch plates used",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-62",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the need of damper spring in the clutch plate?",
+"options": [
+"Dampen shocks during gear disengaging",
+"Dampen shocks during gear engaging",
+"Dampen shocks during clutch operation",
+"All of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-63",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following component is the part of single plate clutch assembly?",
+"options": [
+"Pressure plate",
+"Dog clutch",
+"Lay shaft",
+"Male cone"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-64",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about synchromesh gear box?\n(i) Synchronisers are used for easy gear shifting when a vehicle is motion\n(ii) With synchronising action, gears can be changed without using double declutching\n(iii) With synchronising action, gears can be changed with using double declutching",
+"options": [
+"Only (i) and (iii)",
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"All of the above (i) (ii) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-65",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are the correct reasons for the gear to slip in a gear shifting mechanism?\n(i) Wrong adjustment of gear lever/ selector road\n(ii) Weak lock spring\n(iii) Worn out locking ball/pin",
+"options": [
+"Only (i) and (iii)",
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"All of the above (i) (ii) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-66",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about constant mesh gear box?\n(i) Gears of the main shaft are always in mesh with the corresponding gears of the counter shaft.\n(ii) The main shaft gears are slided on the main shaft with the help of the shifter yoke mechanism.\n(iii) In between the splined main shaft and gears, bushes are provided.",
+"options": [
+"Only (i) and (iii)",
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"All of the above (i) (ii) and (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-67",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following causes is/are correct in case of gear clash during shifting?\n(i) Worn out universal joint\n(ii) Synchroniser defective\n(iii) Clutch free pedal play too much",
+"options": [
+"Only (i) and (iii)",
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"All of the above (i) (ii) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-68",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is/are the advantage of automatic transmission?",
+"options": [
+"Improved acceleration and hill climbing",
+"Reduced fuel consumption",
+"Less wear and tear due to planetary gearing",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-69",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "AMT vehicle stands for :",
+"options": [
+"Automatic Transmission",
+"Automode Transmission",
+"Automated Manual Transmission",
+"Automobile Manual Transmission"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-70",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is/are the different types of CVT?\n(i) Multiple chain with gear drive\n(ii) Toothed belt drive\n(iii) Steel belt drive step pulley",
+"options": [
+"Only (i) and (iii)",
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"All of the above (i) (ii) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-71",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which one of the following is the spring loaded plate that transmits power to the driven plate when the clutch is engaged?",
+"options": [
+"Pressure plate",
+"Flywheel",
+"Clutch plate",
+"Clutch disk"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-72",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "It is a device which is used to transfer power from the engine to the transmission input shaft, it act as an automatic clutch to engage and disengage the engine and the transmission :",
+"options": [
+"Planetary gear unit",
+"Electro hydraulic transmission control",
+"Torque converter",
+"Synchromesh unit"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-73",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which one of the following is a part of cross-type universal joint?",
+"options": [
+"Inner spherical socket",
+"Yokes",
+"Outer spherical socket",
+"Button spring"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-74",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the need of universal joint in a propeller shaft?",
+"options": [
+"To accommodate change in length",
+"To transfer torque at an angle",
+"To bend sideways",
+"To change torque"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-75",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In a front wheel drive vehicles Transmission (Gear box) and final drive (Differential assembly) are enclosed in one casing is called :",
+"options": [
+"Torque converter",
+"Transfer case",
+"Transaxle",
+"Fully floating axle"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-76",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about a fully floating axle?\n(i) Takes only the driving thrust\n(ii) Takes the vehicle load as well as the driving thrust\n(iii) Takes only a partial load of the vehicle but the full driving thrust",
+"options": [
+"Only (i)",
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"Only (ii) and (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-77",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct in case of torque tube drive?\n(i) The springs takes the weight of the body, torque reaction and driving thrust\n(ii) The springs takes only side thrust besides supporting the body weight\n(iii) The springs takes the weight of the body and driving thrust",
+"options": [
+"Only (i)",
+"Only (ii)",
+"Only (i) and (iii)",
+"All of the above (i) (ii) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-78",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The adjustment for backlash in a differential is provided between the :",
+"options": [
+"Crown wheel and drive pinion",
+"Sun gear and axle shaft",
+"Crown wheel and planet gear",
+"Crown wheel and sun gear"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-79",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about functions of final drive?\n(i) It decrease the torque by increasing the speed\n(ii) It transmit power at a right angle\n(iii) It increase the torque by reducing the speed",
+"options": [
+"Only (i) and (iii)",
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above (i) (ii) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-80",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which part of the differential is connected with the inner end of the axle shaft in a rear wheel drive vehicle?",
+"options": [
+"Planet gear",
+"Pinion gear",
+"Differential cage",
+"Sun gear"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-81",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What causes “Air Suction” in pump of hydraulic power steering system?",
+"options": [
+"Noise",
+"Low pressure",
+"High fluid level",
+"Steering wheel play"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-82",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the main cause for wear on one side of tyre?",
+"options": [
+"Over inflation",
+"Under inflation",
+"Improper camber",
+"Improper caster"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-83",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which angle helps in self centering of wheels after negotiating a turn?",
+"options": [
+"King pin inclination",
+"Castor angle",
+"Camber angle",
+"Included angle"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-84",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The angle formed by the wheel with the vertical when the top of the wheel slants outward is called :",
+"options": [
+"Negative camber",
+"Negative castor",
+"Positive camber",
+"Positive castor"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-85",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Technician A says at low speed four-wheel steering causes the rear wheels to pivot in the same direction as the front wheels. Technician B says at high speed the rear wheels pivot in the opposite direction of the front wheels. Who is right?",
+"options": [
+"Both A and B",
+"A only",
+"B only",
+"Neither A nor B"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-86",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The Electronic Power Steering (EPS) system control unit control the assist motor based on signals of :",
+"options": [
+"road resistance, steering turning direction and engine speed",
+"road resistance, steering turning speed and vehicle speed",
+"road resistance, steering turning speed and engine speed",
+"road resistance, steering turning speed and direction and vehicle speed"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-87",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "One purpose of a recirculating ball type steering gear is to reduce the :",
+"options": [
+"number of parts",
+"operating friction",
+"operating cost",
+"toe-out during turns"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-88",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Too much toe-in will be noticed by :",
+"options": [
+"excessive tyre wear because of taking corners",
+"light steering",
+"steering wander",
+"feathering of tyres"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-89",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which is the heart of integral power steering system?",
+"options": [
+"Flow control valve",
+"Pressure relief valve",
+"Rotary control valve",
+"Unloading valves"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-90",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What will be the effect of negative scrub radious?",
+"options": [
+"Wheel is caused to toe - out",
+"Wheel is kept in straight position",
+"The tyre centre portion wear out",
+"Wheel is caused to toe - in"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-91",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The efficiency of hydraulic braking system is :",
+"options": [
+"40 – 50%",
+"50 – 60%",
+"60 – 70%",
+"About 90%"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-92",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Disc brakes self-adjust when the lining wear allows the piston to :",
+"options": [
+"Contact the disc",
+"Slide outward through the seal",
+"Cause seal deflection",
+"Reposition the seal groove in the caliper"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-93",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The fading of brakes occur :",
+"options": [
+"at high speed",
+"at low speed",
+"when brake lining is worn out",
+"during continuous brake application"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-94",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In vacuum booster servo assisted brakes, the brakes are applied when :",
+"options": [
+"vacuum is applied to both sides of the vacuum piston",
+"atmospheric pressure is applied to one side of the vacuum piston",
+"atmospheric pressure is applied to both sides of the vacuum piston",
+"atmospheric pressure is removed from both sides of the vacuum piston"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-95",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which principle is applicable for hydraulic brakes?",
+"options": [
+"Pascals law",
+"Boyls law",
+"Hooks law",
+"Newton’s law of motion"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-96",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the precautionary measures to be adapted while removing secondary piston from a master cylinder to prevent damage?",
+"options": [
+"Remove the retaining spring before",
+"Remove the circlip before",
+"Remove the stopper bolt before",
+"Remove the return spring before"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-97",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Releasing and reapplying the brakes succession is what an antilock system does and this process is called :",
+"options": [
+"Pressure multiplication",
+"Pressure modulation",
+"Pressure reduction",
+"Pressure balancing"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-98",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which type of brake system save the vehicle from skidding?",
+"options": [
+"ABS Brakes",
+"Air Brakes",
+"Fail safe brake",
+"Hydraulic brake"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1183-2024-99",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In a master cylinder, the primary piston is the piston that is :",
+"options": [
+"nearest the front end of the car",
+"hydraulically operated by the secondary piston",
+"directly operated by the push rod from brake pedal",
+"needed only on vehicles with drum brakes"
+],
+"answer": 2,
+"explanation": ""
+}
+]

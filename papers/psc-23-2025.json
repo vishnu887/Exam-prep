@@ -1,0 +1,737 @@
+[
+{
+"id": "psc-23-2025-6",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "How much energy is stored by a 100 mH inductance with a current of 1A?",
+"options": [
+"0.01 J",
+"1 J",
+"0.05 J",
+"5 J"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-9",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "If form factor of a sinusoidal wave is 1.11, then the form factor of triangular wave will :",
+"options": [
+"also be 1.11",
+"be less than 1.11",
+"be more than 1.11",
+"be equal to 1"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-10",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Dot convention in coupled circuits is used to :",
+"options": [
+"Determine the polarity of the mutually induced voltage in coils",
+"Determine the polarity of the self induced voltage in coils",
+"Measure the self inductance",
+"Measure the voltage drop in coils due to self induction"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-11",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Assertion [A] : Magnetic field lines can never cross each other\nReason [R] : Magnetic field lines can never form closed loop around empty space",
+"options": [
+"Both [A] and [R] are individually true but [R] is not the correct explanation of [A]",
+"Both [A] and [R] are true and [R] is the correct explanation of [A]",
+"[A] is true, [R] is false",
+"[A] is false, [R] is true"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-13",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A circular loop is moving out of a uniform magnetic field region to a field free region with a constant velocity v. The field is normal to the loop then :",
+"options": [
+"The induced electromotive force (emf) in the loop is constant",
+"The induced electromotive force (emf) in the loop is varying",
+"The induced electromotive force (emf) is zero",
+"The induced electromotive force (emf) cannot be determined"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-14",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A current carrying infinitely long wire is kept along the diameter of a circular wire loop without touching it. Then correct statements are :\n(I) The emf induced in the loop is zero if the current is constant\n(II) The emf induced in the loop is finite if the current is constant\n(III) The emf induced in the loop is zero if the current decreases at a steady state\n(IV) The emf induced in the loop is finite if the current is decreasing at a steady state",
+"options": [
+"(I), (II)",
+"(I), (IV)",
+"(I), (III)",
+"(II), (IV)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-15",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The current in a 0.5mH coil increases by 200 mA in 0.1 second. The induced emf will be :",
+"options": [
+"+1 V",
+"–1 V",
+"+1 mV",
+"–1 mV"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-17",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A constant current is maintained in a solenoid. Which of the following quantities will increase if an iron rod is inserted in the solenoid along its axis?\n(i) Magnetic field at the centre\n(ii) Magnetic field linked with the Solenoid\n(iii) Heating effect of Current\n(iv) Rate of joule heating",
+"options": [
+"(i), (ii)",
+"(i), (iii)",
+"(i), (iv)",
+"(ii), (iv)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-18",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The radius of a circular coil having 50 turns is 2cm. Its plane is normal to the magnetic field. The magnetic field changes from 2 T to 4T in 3.14 sec. The induced emf in the coil will be:",
+"options": [
+"4 mV",
+"0.4 V",
+"0.12 V",
+"0.04 V"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-19",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a composite series magnetic circuit, magnetic lines of force tend to bulge out when crossing an air gap. This effect is known as :",
+"options": [
+"Magnetic leakage",
+"Fringing",
+"M.M.F drop",
+"Leakage drop"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-21",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The magnetic field produced by the armature of a DC generator has the following effect on the main field flux :",
+"options": [
+"Demagnetisation",
+"Cross magnetisation",
+"Field enhancement",
+"Both demagnetisation and cross magnetisation"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-22",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a DC shunt motor, what happens to the speed when the load is increased from no-load to full load?",
+"options": [
+"Remains constant",
+"Reduces slightly",
+"Reduces drastically",
+"Increases slightly"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-23",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A 220V dc series motor produces 40 Nm torque at an armature current of 10 A. When the armature current is 20A, the developed torque will be :",
+"options": [
+"56.6 Nm",
+"80 Nm",
+"120 Nm",
+"160 Nm"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-24",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "When the load on a single-phase transformer is increased from no-load to full load, the core loss in the transformer will :",
+"options": [
+"Slightly reduce",
+"Slightly increase",
+"Considerably increase",
+"Remain constant"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-26",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A 4000V/400V delta-star transformer has 10A third harmonic current in all the three secondary phases. What is the magnitude of the third harmonic line current on the primary side?",
+"options": [
+"Zero",
+"1 A",
+"0.577 A",
+"1.73 A"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-27",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "An alternator generates 400V, 50 Hz when excited with 4A field current. Assuming the magnetic circuit is unsaturated, the generated voltage when operating at 40 Hz and 6A field current is :",
+"options": [
+"320 V",
+"480 V",
+"600 V",
+"720 V"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-28",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Two alternators are connected in parallel and equally share the load of an inductive load connected across the pair. The excitation of one of the alternators is increased, then :",
+"options": [
+"Its power factor will increase",
+"Its load share will increase",
+"Its load share will decrease",
+"Both alternators will stop generating"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-29",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What happens when a set of equal low resistances is inserted in each phase of the rotor circuit of a slip ring induction motor?",
+"options": [
+"The speed increases",
+"The power factor decreases",
+"The starting torque decreases",
+"The starting torque increases"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-30",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The input power of a three-phase, 50 Hz, 1440 rpm induction motor is 22 kW. The stator copper loss and core loss are 1 kW each. Then the rotor copper loss will be :",
+"options": [
+"800 Watts",
+"840 W",
+"880 W",
+"Cannot be found with given data"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-31",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "How many bits are required to represent a decimal number in the range from 0 to 999 using binary code? Using BCD code",
+"options": [
+"10, 16",
+"12, 10",
+"10, 12",
+"16, 10"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-35",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The minimum number of flip flops needed for counting upto 300 is :",
+"options": [
+"7",
+"8",
+"9",
+"10"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-36",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "How long will it take to shift an 8-bit number into an 8-bit serial input-parallel output shift register if the clock is set at 10 MHz?",
+"options": [
+"100 ns",
+"800 ns",
+"400 ns",
+"200 ns"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-37",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "An 8085 microprocessor accesses two memory locations (2501 H) and (2502 H), that contain 8-bits numbers 27 H and B1 H, respectively. The following program is executed : LXI H, 2501 H MVI A, 21 H INX H ADD M INX H MOV M, A HLT At the end of this program, the memory location 2503 H contains the number in decimal (base 10) form",
+"options": [
+"210",
+"216",
+"72",
+"78"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-38",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The instruction RET executes with the following series of machine cycle :",
+"options": [
+"Fetch, read, write",
+"Fetch, write, write",
+"Fetch, read, read",
+"Fetch, read"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-39",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which stack is used in 8085 microprocessors?",
+"options": [
+"FIFO",
+"LIFO",
+"FILO",
+"LILO"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-42",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Alternator is rated as 150 MVA, 11 kV, X = 1.2 Pu. What will be the PU reactance at 250 MVA and 13.2kV :",
+"options": [
+"1.08 Pu",
+"0.08 Pu",
+"3.08 Pu",
+"2.08 Pu"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-47",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a five-unit insulator string, voltage across the lowest unit is 17.5 kV and string efficiency is 85.24%. The total voltage across the string will be equal to :",
+"options": [
+"44.25 kV",
+"52.34 kV",
+"33.85 kV",
+"74.58 kV"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-56",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "For a critically damped system the nature of roots is :",
+"options": [
+"Complex conjugate with real parts negative",
+"Complex conjugate lying on imaginary axis",
+"Real and distinct",
+"Real and repeated"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-62",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Displacement angle of third harmonic in a single phase full converter for an firing angle of 15° will be :",
+"options": [
+"0°",
+"30°",
+"45°",
+"90°"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-63",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Ripple frequency of three phase full converter operating at 60 Hz will be :",
+"options": [
+"Zero",
+"12 Hz",
+"20 Hz",
+"360 Hz"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-65",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which PWM will have better DC bus utilisation?",
+"options": [
+"Fixed",
+"Sine PWM",
+"SVPWM",
+"Multiple"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-66",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Drives used for pressing operation can be classified as :",
+"options": [
+"Intermittent periodic duty",
+"Short time duty",
+"Continuous duty",
+"Continuous duty with starting"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-67",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A DC shunt motor drives a constant load whose torque is constant. When the applied voltage is reduced to half of the rated voltage, new armature current will be :",
+"options": [
+"Half of the rated current",
+"10% of the rated current",
+"Twice the rated current",
+"Current will remain constant"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-69",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Effective input impedance of an ideal Op-Amp will be (measured directly at the inverting terminal) :",
+"options": [
+"Zero",
+"Unity",
+"Infinity",
+"– 1"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-70",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Mechanism which sets an upper limit to the rate at which the output voltage of an op-amp can change is :",
+"options": [
+"CMRR",
+"Gain",
+"Slew rate",
+"Gain margin"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-71",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A practical voltmeter has a finite resistance. What is the impact of this on the measurement?",
+"options": [
+"It results in the voltmeter displaying a voltage that is higher than the actual voltage",
+"It results in the voltmeter displaying a voltage that is less than the actual voltage",
+"It exerts no influence on the measured voltage",
+"The variation is dependent upon the internal resistance of the voltage source"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-73",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The current flowing through a moving iron ammeter is reversed without changing its magnitude. Then :",
+"options": [
+"The ammeter will read zero Ampere",
+"The ammeter pointer deflects in the opposite direction",
+"The ammeter pointer deflects in the same direction and reads the same current",
+"The pointer will oscillate"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-75",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following types of instrument(s) is (are) used exclusively for DC measurements?\n(i) PMMC type\n(ii) Electrolytic type\n(iii) Dynamo type\n(iv) Moving iron type",
+"options": [
+"Options (i) and (ii)",
+"Options (i) and (iii)",
+"Option (i) only",
+"Options (iii) and (iv)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-76",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In an unbalanced three-wire system, the minimum number of wattmeters that are necessary to measure power is :",
+"options": [
+"One",
+"Two",
+"Three",
+"Four"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-78",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "An induction type energy meter with a meter constant of 500 revolutions per kilowatt-hour, working at 250 volts and 10 amperes for 4 hours, completes 2000 revolutions. The load power factor is :",
+"options": [
+"Unity",
+"0.866",
+"0.5",
+"0.4"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-79",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "To calculate power factor using a digital energy meter, the meter constantly samples the instantaneous voltage and currents and then requires :\n(i) Calculation of average value of product of instantaneous voltage and currents over a period of time T where T is the time period of the a.c. waveform\n(ii) Calculation of time at which maximum and minimum voltages occur\n(iii) Calculation of maximum voltage and maximum current",
+"options": [
+"Option (i) only",
+"Options (i) and (ii)",
+"Options (i) and (iii)",
+"All the three options"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-80",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A CRO is used to monitor the output of a circuit. The display exhibits a sustained sine wave characterized by a peak-to-peak amplitude of 6 divisions. What is the peak voltage of the signal if the vertical sensitivity is adjusted to 5V/div and the horizontal time base is set to 10 ms/div?",
+"options": [
+"30 mV",
+"15 V",
+"30 V",
+"0.6 V"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-91",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "An LVDT transducer is used to measure displacement in a robotic arm. If the primary winding voltage decreases by 10%, how does it affect the sensitivity of the output voltage in the presence of external electromagnetic interference?",
+"options": [
+"Sensitivity increases, and the output is stable",
+"Sensitivity decreases, but the output remains linear",
+"Sensitivity decreases, and output becomes nonlinear",
+"Sensitivity is unaffected, but the output noise increases"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-92",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A Hall-effect sensor is calibrated for a magnetic field of 0.5 T, producing an output voltage of 25 mV with a supply current of 2 A . If the magnetic field increases to 0.8 T and the current decreases to 1.5 A, what is the new output voltage?",
+"options": [
+"30 mV",
+"35 mV",
+"40 mV",
+"50 mV"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-93",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A battery pack consists of 4 cells, each rated at 3.7 V , 2500 mAh , connected in a 2S2P configuration. What is the total voltage and capacity of the pack?",
+"options": [
+"3.7 V, 5000 mAh",
+"7.4 V, 2500 mAh",
+"7.4 V, 5000 mAh",
+"14.8 V, 2500 mAh"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-94",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What happens to the capacity and voltage of a battery system when connected in parallel?",
+"options": [
+"Voltage increases, capacity remains constant",
+"Voltage remains constant, capacity increases",
+"Voltage and capacity both increases",
+"Voltage decreases, capacity increases"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-95",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a high-rise building, the earthing system is connected to multiple points on the building’s metal framework. Why is this practice followed?",
+"options": [
+"To reduce earthing resistance to zero",
+"To ensure equipotential bonding throughout the structure",
+"To eliminate the need for an external earth pit",
+"To prevent overloading a single earth conductor"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-98",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A rotary angular displacement transducer has a total angular range of 360° and a linear output characteristic. It is supplied with a voltage of 12 V . If the output voltage is measured as 8 V , what is the corresponding angular displacement of the shaft?",
+"options": [
+"120°",
+"180°",
+"240°",
+"300°"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-23-2025-99",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "An incandescent lamp operates at 60 W and has a luminous efficacy of 15 lm / W , while an LED lamp operates at 15 W and has a luminous efficacy of 60 lm / W . What is the ratio of the total luminous flux emitted by the LED to that of the incandescent lamp?",
+"options": [
+"1:1",
+"2:1",
+"3:2",
+"4:1"
+],
+"answer": 0,
+"explanation": ""
+}
+]

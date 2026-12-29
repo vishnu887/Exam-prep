@@ -1,0 +1,992 @@
+[
+{
+"id": "psc-76-2025-8",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The key property of Fourier series that makes it useful for representing periodic functions :",
+"options": [
+"converges uniformly for all functions",
+"represent any periodic function with a finite number of terms",
+"can be easily extended to all functions",
+"absolute convergence for all non-periodic functions"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-13",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Laguerre polynomials are commonly used in quantum mechanics to describe :",
+"options": [
+"Angular momentum states of particles",
+"The spatial part of wavefunctions",
+"The radial part of wavefunctions",
+"The probability distributions of particles in one-dimensional systems"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-14",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The Dirac delta function is defined as a distribution with the property :",
+"options": [
+"It is continuous everywhere",
+"It is bounded",
+"It is periodic",
+"It is localized at a single point"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-15",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In which region does an FET operate when used as a Voltage Variable Resistor (VVR)?",
+"options": [
+"Cutoff region",
+"Breakdown region",
+"Saturation region",
+"Ohmic region"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-16",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the role of the depletion region in a p - n junction solar cell?",
+"options": [
+"It stores energy from sunlight for later use",
+"It creates an internal electric field that separates photo-generated electron-hole pairs",
+"It acts as a region of recombination of electrons and holes",
+"It generates electric current by thermal excitation"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-18",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What will be the quality factor of a band-pass filter with a lower cutoff frequency, 1 kHz and an upper cutoff frequency, 9 kHz?",
+"options": [
+"0.111",
+"0.267",
+"0.375",
+"Infinity"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-19",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Identify the key difference between an astable and a monostable multivibrator :",
+"options": [
+"Astable requires an external trigger, monostable does not",
+"Monostable requires an external trigger, astable does not",
+"Astable generates a single pulse, monostable generates a continuous wave",
+"Monostable is used for amplification, astable is not"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-20",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following circuits is used to recover the original message signal from an AM (Amplitude Modulated) wave?",
+"options": [
+"Frequency multiplier",
+"Oscillator",
+"Envelope detector",
+"Mixer"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-21",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about FM transmitters?\n(i) FM transmitters vary the amplitude of the carrier signal in proportion to the input signal.\n(ii) FM transmitters vary the frequency of the carrier signal based on the amplitude of the modulating signal.\n(iii) FM transmitters produce signals that are more susceptible to noise than AM transmitters.",
+"options": [
+"Only (ii)",
+"Only (ii) and (iii)",
+"Only (iii)",
+"All of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-22",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a microcomputer, the system bus is made up of which of the following?",
+"options": [
+"Data bus only",
+"Address bus only",
+"Address bus and Control bus",
+"Data bus, Address bus and Control bus"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-23",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "During 16-bit addition by using two 8-bit registers, how is the carry from the lower byte handled?",
+"options": [
+"Ignored",
+"Added to the higher byte addition",
+"Stored in the zero flag",
+"Reset automatically"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-24",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the duration of a single T-state in an 8085 microprocessor with a clock frequency of 5 MHz?",
+"options": [
+"200 nanoseconds",
+"500 nanoseconds",
+"5 microseconds",
+"50 nanoseconds"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-25",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What will be the contents of the top two stack locations following the execution of PUSH B if the contents of registers B and C are 45H and 3AH, respectively?",
+"options": [
+"3AH at SP, 45H at SP-1",
+"3AH at SP-1, 45H at SP-2",
+"45H at SP-1, 3 AH at SP-2",
+"45H at SP, 3 AH at SP-1"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-26",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "When interfacing an ADC to a microprocessor, the EOC signal indicates :",
+"options": [
+"The ADC is ready to start conversion",
+"The ADC conversion is complete and data is available",
+"The clock to the ADC is enabled",
+"The analog input has been sampled"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-27",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "If an analog multiplexer has 8 input channels (i.e., an 8-to-1 MUX), how many select lines are required to choose one input at a time?",
+"options": [
+"2",
+"4",
+"3",
+"8"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-32",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "For Klein Gordon equation, which of the following statements are correct :",
+"options": [
+"Klein Gordon equation describes particle with spin zero both charged and neutral",
+"Klein Gordon equation with a real wave function represents a neutral particle",
+"Energy and probability density can be both positive and negative",
+"All the above statements are correct"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-36",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider a first order phase transition, which of the following statements are true at transition temperature :",
+"options": [
+"Molar Gibbs function is discontinuous but molar heat capacity is continuous",
+"Both molar Gibbs function and molar heat capacity are discontinuous",
+"Both molar Gibbs function and molar heat capacity are continuous",
+"Molar Gibbs function is continuous but molar heat capacity is discontinuous"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-43",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The semi empirical mass formula used to estimate the binding energy of the nucleus include the following terms except :",
+"options": [
+"Surface energy term",
+"Coulomb energy term",
+"Shell correction term",
+"Density term"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-44",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The spin-orbit interaction in nuclei arises due to the coupling between the spin of the particle and :",
+"options": [
+"Magnetic Momentum",
+"Linear Moment",
+"Orbital angular momentum",
+"Electric Charge"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-45",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In which of the following element, the parity violation in beta decay was first observed?",
+"options": [
+"Cobalt 60",
+"Radium 90",
+"Uranium",
+"Carbon 14"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-46",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The eight fold classification scheme is applied for :",
+"options": [
+"Leptons",
+"Bosons",
+"Fermions",
+"Hadrons"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-47",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "According to Debye-Scherrer Formula, the broadening of X-ray diffraction pattern implies :",
+"options": [
+"Crystal Lattice imperfection",
+"High X-ray source intensity",
+"Low Detector resolution",
+"Low Sample temperature"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-48",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The number of quark types in standard model of particle physics :",
+"options": [
+"2",
+"8",
+"4",
+"6"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-49",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The reciprocal lattice of a bcc structure is :",
+"options": [
+"BCC structure",
+"FCC structure",
+"Simple cubic",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-50",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The Miller indices of a plane parallel to z axis and cut intercepts of 2 and 3/2 along the x and y axes respectively, is",
+"options": [
+"(2 3 2)",
+"(3 2 0)",
+"(2 3/2 0)",
+"(3 4 0)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-52",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "According to Weiss theory of ferromagnetism, the spontaneous magnetization arises because of :",
+"options": [
+"External magnetic field",
+"Symmetry breaking",
+"Thermal functions",
+"Spin orbit coupling"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-54",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "High dielectric constant of a material is an indication of :",
+"options": [
+"High capacitance",
+"Low polarizibility",
+"High resistance",
+"High electric conductivity"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-55",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In ferro electric materials, the domain walls separate regions with :",
+"options": [
+"No electric polarization",
+"High conductivity",
+"Opposite electric polarization",
+"Uniform electric polarization"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-56",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In Superconductors, the energy gap is responsible for :",
+"options": [
+"High magnetic susceptibility",
+"Zero resistance",
+"Magnetic flux quantization",
+"Conductivity at low temperature"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-59",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Some statements may not associate with isomer shift. Find out :\n(i) The nucleus of an atom is a point charge\n(ii) Environments of emitting and absorbing nuclei are different\n(iii) A direct function of s-electron density at the nucleus\n(iv) Change in the oxidation state does not affect",
+"options": [
+"(i) only",
+"(iv) only",
+"both (i) and (iv)",
+"all statements are connected to isomer shift"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-60",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A few statements regarding Raman Effect are given. Choose the best option :\n(i) Raman Scattering is elastic\n(ii) The wave number pattern and angular dependence of the stimulated Raman scattering is different from normal Raman effect\n(iii) A strong continuum covering the Stoke’s and anti-Stoke’s regions in which absorption are expected for observing inverse Raman effect.\n(iv) The Symmetric stretching mode of vibration of water is Raman active, but IR inactive",
+"options": [
+"All statements are true",
+"(i) False (ii) True (iii) True (iv) False",
+"(i) False (ii) True (iii) True (iv) True",
+"(i) False (ii) False (iii) True (iv) True"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-61",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which among the following are the features of Deslandres table?\n(i) A useful method to assign vibronic transitions in electronic spectroscopy.\n(ii) The wave number separation of two successive vibrational levels is called sequence\n(iii) The intensity of the lines is governed by Franck Condon principle\n(iv) The bands in a particular column are called progressions.\n(v) The bands in a particular row are called progressions.",
+"options": [
+"All",
+"All except (ii)",
+"(iii), (iv) and (v)",
+"(i), (ii) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-63",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a vibrating diatomic rotator :\n(i) The rotational lines are more close together on R branch\n(ii) P branch lines are more widely spaced\n(iii) P branch lines are closer\n(iv) R branch lines are widely separated Choose the right option :",
+"options": [
+"(i) and (ii) are correct",
+"(iii) and (iv) are correct",
+"(i) and (iii) are correct",
+"(ii) and (iv) are correct"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-64",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Choose the statements which are NOT suitable for KDP crystal :\n(i) it is used for second harmonic generation\n(ii) It is tetragonal\n(iii) Negative uniaxial\n(iv) Anisotropic\n(v) Biaxial\n(vi) Isotropic",
+"options": [
+"Both (v) and (vi)",
+"(ii), (iii), (iv)",
+"Both (iii) and (vi)",
+"Both (ii) and (vi)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-65",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Match the following :\n(i) Collision broadening | (a) Gaussian lineshape\n(ii) Doppler broadening | (b) Femtosecond\n(iii) Q switching | (c) Nanosecond\n(iv) Mode locking | (d) Second\n(v) Inverse of Einstein’s A coefficient (e) Lorentzian lineshape",
+"options": [
+"(i)-(e), (ii)-(a), (iii)-(c), (iv)-(b), (v)-(d)",
+"(i)-(a), (ii)-(e), (iii)-(b), (iv)-(c), (v)-(d)",
+"(i)-(e), (ii)-(a), (iii)-(b), (iv)-(c), (v)-(d)",
+"(i)-(a), (ii)-(e), (iii)-(b), (iv)-(d), (v)-(c)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-66",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Choose the reasons for using heterojunction semiconductor laser :\n(i) large threshold current density\n(ii) better optical confinement\n(iii) less carrier confinement\n(iv) active region has lower bandgap\n(v) active region has higher refractive Index\n(vi) active region is very thin",
+"options": [
+"all except (iii)",
+"all except (i) and (iii)",
+"(iv), (v) and (vi)",
+"all except (i)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-67",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The main optical phenomenon used for preparing holograms :",
+"options": [
+"diffraction",
+"refraction",
+"polarisation",
+"interference"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-71",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which type is most useful for setting personalised learning goals?",
+"options": [
+"Formative",
+"Summative",
+"Diagnostic",
+"Ipsative"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-72",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which pair of aids would be effective in a mixed-ability classroom?",
+"options": [
+"Audiobooks and Radio",
+"Educational Videos and Models",
+"Animated Videos and Simulated Videos",
+"YouTube and Edpuzzle"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-73",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The primary objective of Reflective Teaching is to :",
+"options": [
+"Maximise syllabus coverage",
+"Ensure discipline in the classroom",
+"Encourage self-assessment and pedagogical improvement",
+"Finish the curriculum on time"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-74",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which learner characteristics is most crucial in applying Vygotsky’s concept of the Zone of Proximal Development (ZPD)?",
+"options": [
+"Learning Styles",
+"Memory Span",
+"Readiness to learn",
+"Level of Prior Knowledge"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-75",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Match the following methods of teaching with their key features.:\n(i) Lecture method | (a) Self-paced linear learning\n(ii) Project method | (b) Student-centered critical thinking\n(iii) Discussion method | (c) Passive reception of knowledge\n(iv) Programmed instruction | (d) Encourages active learning",
+"options": [
+"(i)-(c), (ii)-(d), (iii)-(a), (iv)-(b)",
+"(i)-(c), (ii)-(d), (iii)-(b), (iv)-(a)",
+"(i)-(d), (ii)-(c), (iii)-(b), (iv)-(a)",
+"(i)-(c), (ii)-(a), (iii)-(d), (iv)-(b)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-76",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which ethical principle requires that participants are fully informed about the research and voluntarily agree to participate?",
+"options": [
+"Confidentiality",
+"Magnanimity",
+"Anonymity",
+"Informed Consent"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-77",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is a key characteristic of research?",
+"options": [
+"It follows a systematic and organized procedure",
+"It is based on personal opinions and assumptions",
+"It avoids empirical evidence to maintain flexibility",
+"It is conducted without a specific problem in mind"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-78",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the primary purpose of conducting a literature review in the research process?",
+"options": [
+"To collect primary data from participants",
+"To identify gaps in existing knowledge and relevant theories",
+"To formulate hypotheses for qualitative research",
+"To present the final findings of the study"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-79",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a quasi-experimental design examining educational interventions, what is the primary limitation compared to true experimental research?",
+"options": [
+"Smaller sample size",
+"Lack of random assignment",
+"Subjective data collection",
+"Longer duration"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-80",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the primary advantage of mixed methods research in studying complex social phenomena?",
+"options": [
+"Faster data collection",
+"Higher statistical power",
+"Triangulation of evidence",
+"Lower resource requirements"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-81",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the following statement(s) in respect of Anti-defection Law in India :\n(i) The 10th schedule of the Constitution of India is about Anti -Defection Law.\n(ii) The decision on disqualification questions on the ground of defection is referred to the President who will take a decision on the advice of Election Commission.\n(iii) All proceedings in relation to the disqualification under this Schedule are considered to be proceedings in Parliament or the Legislature of a state as is the case.\nWhich of the statement(s) given below is/are correct?",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (i) and (iii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-82",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement(s) is/are correct about GST Council?\n(i) The Union Finance Minister is the Chairperson of the GST Council\n(ii) The Prime Minister of India is not a member of the GST Council\n(iii) The Finance Secretary of the Government of India is a member of the GST Council",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"Only (ii) and (iii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-83",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement(s) is /are true with reference to the Joint sitting of the Parliament?\n(i) According to Article 108, the President can make rules for the procedure of the joint sitting after due consultation with the Chairman of the Council of States and the Speaker of the House of the People.\n(ii) The President of India has the power to call a joint sitting\n(iii) In the absence of the Speaker and the Deputy speaker of the Lok Sabha, the joint sitting of the Parliament is presided by the Chairman of the Rajya Sabha",
+"options": [
+"Only (i) and (iii)",
+"Only (ii) and (iii)",
+"Only (ii)",
+"Only (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-84",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which statement(s) regarding the Estimates Committee is/ are True?\n(i) The Estimates Committee is the Largest Committee of the Parliament\n(ii) The term of the committee is Two years\n(iii) Estimates committee consisting of members from both Houses of Parliament",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (i)",
+"Only (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-85",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements about Emergency provisions under the Constitution of India is/are not correct?\n(i) Proclamation of Emergency must be approved by the two houses of Parliament with special majority within two months\n(ii) Every resolution approving the Proclamation of Emergency or its continuance must be passed by either house of Parliament by a special majority\n(iii) The 44th Amendment Act made the Declaration of National Emergency immune to Judicial review.",
+"options": [
+"Only (i)",
+"Only (ii) and (iii)",
+"Only (ii)",
+"Only (i) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-86",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the statements given below :\n(i) 42nd Amendment Act of 1976 moved Four subjects from the State List to the Concurrent List.\n(ii) Article 248 empowers the Parliament to legislate with respect to a matter in the State List in the national interest.\n(iii) Establishment of standards of weight and measure is included in the Union List. Which of the following statement(s) is/are correct regarding the 7th Schedule of the Constitution of India?",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (ii)",
+"Only (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-87",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement(s) is/are correct about Domestic Violence Act of 2005?\n(i) Section 16 deals with Proceedings to be held in Camera\n(ii) Section 3 deals with Definition of Domestic violence\n(iii) Section 22 deals with the Duties and Functions of the Protection Officers",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (i) and (iii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-88",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement(s) regarding Central Information Commission is /are correct?\n(i) The Central Information Commission is a statutory body, set up under Section 18 of the Right to Information Act in 2005\n(ii) It consists of a Chief Information Commissioner and not more than Eight Information Commissioners\n(iii) Section 14 of the Right to Information Act 2005 deals with Removal of the Chief Information Commissioner or Information Commissioners",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"Only (iii)",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-89",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "With reference to the sections of The Wildlife Protection Act 1972, consider the following\nstatements :\n(i) National Board for Wildlife was constituted under Section 5A.\n(ii) National Tiger Conservation Authority was constituted under section 38L.\n(iii) Section 6 of the Act deals with Prohibition of hunting. Which of the above statement(s) is/are not correct about Wildlife Protection Act 1972?",
+"options": [
+"Only (i) and (iii)",
+"Only (iii)",
+"Only (ii)",
+"Only (ii) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-90",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the following statements regarding 8th Schedule of the Constitution of India :\n(i) The 71st Amendment to the Indian Constitution included Konkani, Manipuri and Nepali languages in the 8th Schedule.\n(ii) The Sindhi language was added in the 8th Schedule by the 31st Amendment Act.\n(iii) Bodo, Dongri, Maithili and Santhali were added by the 92nd Amendment Act. Which of the above statement(s) is/are correct?",
+"options": [
+"Only (i)",
+"Only (ii)",
+"Only (i) and (ii)",
+"Only (i) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-91",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "‘Devagita’ is a well-known Malayalam translation of Jayadev's “Geeta Govinda’’. Name the poet who translated it into Malayalam :",
+"options": [
+"Pala Narayanan Nair",
+"Vyloppilli Sreedhara Menon",
+"ONV Kurup",
+"Changampuzha Krishna Pillai"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-92",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The author of the book entitled ‘Wonder that was India’ :",
+"options": [
+"A.L. Basham",
+"Jawaharlal Nehru",
+"Karl Marx",
+"Vincent Smith"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-93",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Three Language formula for education was proposed by :",
+"options": [
+"Kothari commission",
+"Muhammad committee",
+"Sachar committee",
+"Radha Krishnan committee"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-94",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The Peasant uprising of Malabar was known as :",
+"options": [
+"Kuricha Rebellion",
+"Mappila Rebellion",
+"Freedom Struggle",
+"Channar Revolt"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-95",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The Gayathri Mantra is the most reversed Vedic Mantra in Hinduism. Which Vedic Sage is considered as the author of Gayathri Mantra?",
+"options": [
+"Sage Viswamitra",
+"Sage Agasthya",
+"Sage Angiras",
+"Sage Kashyapa"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-96",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Tinkathia system is associated with which one of the following movement?",
+"options": [
+"Champaran Satyagraha",
+"Kheda Satyagraha",
+"Non-Cooperation Movement",
+"Mappila Rebellion"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-97",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Who was Saradamani?",
+"options": [
+"Wife of Ram Mohan Roy",
+"Wife of Rama Krishna Paramahamsa",
+"Mother of Vivekanand",
+"Daughter of Kesab Chandra Sen"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-98",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Community development programme is implemented at the :",
+"options": [
+"Village level",
+"Block level",
+"District level",
+"Regional level"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-76-2025-99",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which one of the following is wrongly listed with regard to Kanpur conspiracy case?",
+"options": [
+"S.A. Dange",
+"Muzaffar Ahmed",
+"Nalini Gupta",
+"M.N. Roy"
+],
+"answer": 3,
+"explanation": ""
+}
+]

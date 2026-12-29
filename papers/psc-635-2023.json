@@ -1,0 +1,407 @@
+[
+{
+"id": "psc-635-2023-1",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "As far as the simple pendulum is considered in a two-dimensional oscillator the degree of freedom and number of constrains respectively are",
+"options": [
+"1, 2",
+"1, 1",
+"2, 1",
+"2, 2"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-635-2023-5",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The commonly used sequence of rotations in the ZyX convention for the Euler Angle is",
+"options": [
+"Roll, yaw, Pitch",
+"Roll, Pitch, yaw",
+"Pitch, Roll, yaw",
+"yaw, Pitch, Roll"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-635-2023-6",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A point at which a function f(z) ceases to be analytic is called",
+"options": [
+"Zero",
+"Singularity",
+"Pole",
+"limit point"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-635-2023-13",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The output voltage of an open loop differential amplifier with input dc voltages at inverting and non inverting terminals 6 microvolts and –8 microvolts respectively is (Given amplifier gain is 100000 and input resistance is 2 megaohms)",
+"options": [
+"1.4 V",
+"14 V",
+"0.7 V",
+"2.8 V"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-635-2023-14",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "For an Am BSBFC modulator with a carrier frequency of 100 kHz and a maximum modulating signal frequency of 5 kHz the bandwidth is",
+"options": [
+"95 kHz",
+"105 kHz",
+"10 kHz",
+"200 kHz"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-635-2023-24",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What happens to the internal energy of an ideal Fermi gas as the temperature increases from absolute zero ?",
+"options": [
+"The internal energy remains constant because all states are filled at zero temperature",
+"The internal energy decreases due to the increase in kinetic energy of particles",
+"The internal energy becomes negative as the temperature increases, due to the repulsion between fermions",
+"The internal energy increases, reflecting the thermal excitation of particles into higher energy states"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-635-2023-27",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Parity violation was first experimentally confirmed in the beta decay of",
+"options": [
+"Neutrons",
+"Pions",
+"Cobalt-60",
+"Uranium-238"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-635-2023-33",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The atomic radius of potassium is 0.235 nm. What is its Fermi energy at absolute zero ?",
+"options": [
+"0.5 eV",
+"1 eV",
+"1.5 eV",
+"2 eV"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-635-2023-37",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Boron trichloride is a",
+"options": [
+"Prolate symmetric top",
+"Oblate symmetric top",
+"Spherical top",
+"Asymmetric top"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-635-2023-42",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "To interface the AdC 0808/0809 with 8085 microprocessor which one of the following chip is essential ?",
+"options": [
+"8353",
+"8279",
+"8255",
+"8251"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-635-2023-45",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In an 8085 microprocessor dmA facility increase the data transfer speed between",
+"options": [
+"microprocessor and memory",
+"microprocessor and the I/O devices",
+"memory and Register",
+"memory and I/O devices"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-635-2023-46",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The interaction of atoms in the excited state caused a decrease in the decay time resulting in the collisional broadening of laser beams. What is the shape of such a laser spectrum ?",
+"options": [
+"Gaussian",
+"Exponential",
+"lorentzian",
+"laplacian"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-635-2023-47",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following methods is used for producing extremely short pulses of laser output on a repetitive basis in semiconductor lasers ?",
+"options": [
+"Q-Switching",
+"Gain Switching",
+"Mode Locking",
+"Spatial frequency filtering"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-635-2023-48",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the external power efficiency of LASER with GaAs active region with a band gap of 1.43 eV, when the total injection efficiency is 19% and a voltage of 3.2 volt is applied to the device.",
+"options": [
+"8.49%",
+"10.02%",
+"9.28%",
+"42.51%"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-635-2023-49",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not true ?",
+"options": [
+"endoscopes use coherent bundles of fibers",
+"a photocell converts light into electric current",
+"plastic fiber is normally used for long distance communications and has low loss",
+"silica glass fiber can support both single mode and multimode communication"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-635-2023-50",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A 6 mW laser beam passes through a 32 km fiber of loss 0.2 dB/km. What is the power at the output end ?",
+"options": [
+"1.09 mW",
+"1.76 mW",
+"2.12 mW",
+"1.37 mW"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-635-2023-51",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Where are the world’s largest deposits of bastnasite found ?",
+"options": [
+"Brazil",
+"India",
+"China",
+"mexico"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-635-2023-54",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of these is not a metalloid ?",
+"options": [
+"Germanium",
+"Tin",
+"Antimony",
+"Tellurium"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-635-2023-64",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements are correct ?\ni. A piezoelectric material generates a voltage when deformed.\nii. Piezoelectric effect is a reversible process.\niii. Piezoelectric effect is an irreversible process.\niv. Piezoelectricity means electricity results from pressure.",
+"options": [
+"i, ii and iii",
+"ii, iii and iv",
+"i, ii and iv",
+"i, iii and iv"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-635-2023-65",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Pick up the characteristics of SOFC.\ni. Oxidation of a fuel produces electricity.\nii. They operate at very low temperatures.\niii. Solid electrolyte conducts negative oxygen ions from the cathode to the anode.\niv. Solid electrolyte conducts negative oxygen ions from the anode to the cathode.",
+"options": [
+"i and ii",
+"ii and iii",
+"i and iv",
+"i and iii"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-635-2023-75",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The catalytic oxidation of cyclohexene to adipic acid 1,6-hexanedioic acid is carried out by",
+"options": [
+"Jones Reagent",
+"Tebbe Reagent",
+"Starks Catalyst",
+"Grubbs’ Catalyst"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-635-2023-80",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Natural product abietic acid is a",
+"options": [
+"monoterpene",
+"Sesquiterpene",
+"diterpene",
+"Triterpene"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-635-2023-82",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following represents the ratio among the average, most probable and root mean square velocities of a gas ?",
+"options": [
+"1:00 : 0.92 : 0.82",
+"0.92 : 1:00 : 0.82",
+"0.82 : 0.92 : 1:00",
+"0.92 : 0.82 : 1:00"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-635-2023-91",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The number of radial nodes associated with 3s and 3p orbitals are respectively",
+"options": [
+"3 and 2",
+"3 and 3",
+"0 and 1",
+"2 and 1"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-635-2023-96",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following synthetic method is a top-down approach for the synthesis of nanomaterials ?",
+"options": [
+"laser ablation",
+"Sol-gel synthesis",
+"Chemical precipitation",
+"microwave-assisted synthesis"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-635-2023-97",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "An example for magnetostrictive material is",
+"options": [
+"Barium titanate",
+"Iron-Nickel alloy",
+"Gallium nitride",
+"lead telluride"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-635-2023-99",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Craig’s method is an example for",
+"options": [
+"Chromatography",
+"Thermal analysis",
+"Viscometry",
+"Solvent extraction"
+],
+"answer": 3,
+"explanation": ""
+}
+]

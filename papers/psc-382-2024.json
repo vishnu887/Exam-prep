@@ -1,0 +1,722 @@
+[
+{
+"id": "psc-382-2024-1",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements about financial accounting principles are correct ?\n1. The Accrual Concept requires that revenue and expenses be recorded when they are incurred, not when cash is received or paid.\n2. The matching Principle ensures that expenses related to revenue are recognized in the same accounting period as the revenue.\n3. The Prudence Concept states that revenue should be recognized as soon as it is reasonably possible, but expenses should be deferred.\n4. The Going Concern Concept assumes that a business will not continue its operations indefinitely.",
+"options": [
+"Only 1 and 2 are correct",
+"Only 2 and 3 are correct",
+"Only 3 and 4 are correct",
+"Only 1, 2 and 4 are correct"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-2",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Ravi, a sole trader, prepared his Trading and Profit and Loss Account for the year but forgot to adjust for outstanding salaries of ₹ 10,000 and depreciation on machinery of ₹ 5,000. What will be the impact on his net profit if these adjustments are not made ?",
+"options": [
+"The net profit will be overstated by ₹ 15,000",
+"The net profit will be understated by ₹ 15,000",
+"The net profit will be overstated by ₹ 10,000",
+"The net profit will be understated ₹ 5,000"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-3",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A company, XyZ ltd., purchased machinery on January 1, 2023, for ₹ 10,00,000. The accountant expensed the entire amount in the Profit and Loss account for 2023 instead of capitalizing it. Which accounting concept has been violated ?",
+"options": [
+"Going Concern Concept",
+"matching Concept",
+"materiality Concept",
+"Cost Concept"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-5",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements about Consignment Accounting are correct ?\n1. The Consignor records the goods at cost or invoice price in the books.\n2. Abnormal loss is credited to the Consignment Account and debited to the Abnormal loss Account.\n3. The Consignee records purchases as inventory in their books.\n4. del Credere Commission is given to the consignee for bearing credit risk.",
+"options": [
+"1, 2 and 3 only",
+"1, 2 and 4 only",
+"2, 3 and 4 only",
+"1, 3 and 4 only"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-6",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "As per the Companies Act, 2013, which of the following is not a part of the company’s final accounts ?",
+"options": [
+"Balance Sheet",
+"Profit and Loss Account",
+"Cash Flow Statement",
+"Appropriation Account"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-9",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which inventory valuation method is not allowed under IFRS ?",
+"options": [
+"FIFO",
+"Weighted Average Cost",
+"LIFO",
+"Specific Identification"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-10",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A company announces a 2-for-1 stock split. What will be the effect on its market capitalization, assuming no other external factors influence the stock price ?",
+"options": [
+"It increases",
+"It decreases",
+"It remains unchanged",
+"It depends on investor perception"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-11",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "match the inventory management techniques with their purpose.\nTechnique | Purpose\nA. Just-in-Time (JIT) | 1. Reduces inventory holding cost\nB. Economic Order Quantity (EOQ) 2. Optimizes order size\nC. ABC Analysis | 3. Classifies inventory by importance\nd. Safety Stock | 4. Prevents stockouts",
+"options": [
+"A-2, B-1, C-3, d-4",
+"A-1, B-2, C-3, d-4",
+"A-3, B-4, C-1, d-2",
+"A-4, B-3, C-2, d-1"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-12",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements about financing decisions are correct ?\n1. The financing decision determines the sources of funds used to finance assets.\n2. A firm should always prefer equity financing over debt financing.\n3. The objective of financing decisions is to maximize shareholder wealth while minimizing cost.\n4. The choice between debt and equity depends on factors like cost of capital, financial risk, and control considerations.",
+"options": [
+"1, 2 and 3 only",
+"1, 3 and 4 only",
+"2 and 4 only",
+"1, 2, 3 and 4"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-13",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements regarding costing techniques is correct ?\ni. The technique aspect of costing refers to principles and rules used to determine costs.\nii. The process aspect of costing includes routine cost determination in job or process costing.\niii. Costing does not involve standard costing or marginal costing.",
+"options": [
+"Only i and ii are correct",
+"Only ii and iii are correct",
+"Only i and iii are correct",
+"All i, ii, and iii are correct"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-14",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following are objectives of material control ?\ni. To minimize the total cost, including ordering and carrying costs.\nii. To provide an unlimited stock of materials to avoid shortages.\niii. To maintain proper and up-to-date records of inventory.",
+"options": [
+"Only i and ii are correct",
+"Only ii and iii are correct",
+"Only i and iii are correct",
+"All i, ii and iii are correct"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-35",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In which of the following demand elasticity, total revenue will decrease if the prices are increased ?",
+"options": [
+"Unitary",
+"Perfectly Inelastic",
+"Inelastic",
+"Elastic"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-37",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "As per the Income Tax Act, 1961, the residential status of a person is determined on the basis of",
+"options": [
+"Place of birth in India",
+"Time of birth in India",
+"Period of stay in India",
+"Citizenship in India"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-40",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In case of an Individual, the exempted limit of income for the assessment year 2025-26 is",
+"options": [
+"2,50,000",
+"3,00,000",
+"4,00,000",
+"75,000"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-42",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which among the following is legally allowed under Income Tax Act, 1961 ?",
+"options": [
+"Tax Evasion",
+"Tax Avoidance",
+"Tax Planning",
+"All are allowed"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-43",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The process of inclusion of the name of a share in the list of shares traded in a stock exchange is called",
+"options": [
+"delisting",
+"listing",
+"Placement",
+"Suspension of trading"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-44",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The process used during an Initial Public Offering (IPO) to determine the price at which shares will be offered to investors is called",
+"options": [
+"Book Building",
+"Price discovery",
+"Price determination",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-45",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "___________ is the process by which companies convert the physical share certificates into electronic format.",
+"options": [
+"Conversion",
+"e-certification",
+"materialisation",
+"dematerialisation"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-46",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The financial process in which illiquid assets, such as loans or receivable, are bundled together and converted into tradeable securities is called",
+"options": [
+"Pooling of assets",
+"Securitisation",
+"Bundling",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-47",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The direct sale of shares to investors is called",
+"options": [
+"Private Placement",
+"Rights Issue",
+"Public Offer",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-54",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is false ?\ni. line depth refers to the number of product variants in a product line.\nii. length of Product mix refers to the number of products sold in all product lines.\niii. In Growth stage of the Product life Cycle, the demand for the product reaches its saturation point.",
+"options": [
+"Statement i alone is false",
+"Statement ii alone is false",
+"Statement iii alone is false",
+"Statements ii and iii are false"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-61",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which option from Company Info menu is selected to create a new Company in Tally ?",
+"options": [
+"Company Create",
+"Create Company",
+"Create",
+"New Company"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-62",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which option is used to open Company created in Tally ?",
+"options": [
+"Create Company",
+"Alter",
+"Select Company",
+"Start Company"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-63",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In general, the financial year shall be from",
+"options": [
+"1st April of every year",
+"31st march of every year",
+"All of them are true",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-64",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "ERP stands for",
+"options": [
+"Enterprise Resource Planning",
+"Economic Resource Planning",
+"Efficient Resource Planning",
+"Easy Resource Planning"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-65",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The home screen of tally is known as",
+"options": [
+"menu bar",
+"Gateway of Tally",
+"Accounts Info",
+"Button Tool Bar"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-66",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which option is used to exit Tally ?",
+"options": [
+"Exit",
+"Close",
+"Quit",
+"Shut Company"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-69",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which report in Tally Prime provides detailed information about the movement of inventory items ?",
+"options": [
+"Balance Sheet",
+"Profit and loss Account",
+"Stock Summary Report",
+"Sales Register"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-71",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which type of inventory voucher is used in Tally Prime to record the Receipt of goods into the inventory ?",
+"options": [
+"delivery Note",
+"Receipt Note",
+"Stock Journal",
+"Physical Stock"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-75",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Under normal circumstances, what is the minimum consignment value above which generating an E-Way Bill becomes mandatory, except for certain exempted cases ?",
+"options": [
+"₹ 10,000",
+"₹ 25,000",
+"₹ 50,000",
+"₹ 1,00,000"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-77",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements is/are correct regarding recent GST updates ?\nStatement I : The QRmP (Quarterly Return, monthly Payment) scheme applies to businesses with a turnover of upto ₹ 5 crore.\nStatement II : From August 2023, e-invoicing became mandatory for all businesses, regardless of turnover.",
+"options": [
+"Only Statement I is correct",
+"Only Statement II is correct",
+"Both Statements are correct",
+"Both Statements are incorrect"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-79",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A company’s Trial Balance showed the following balances. • Sales Revenue : ₹ 5,00,000 • Cost of Goods Sold : ₹ 2,50,000 • Operating Expenses : ₹ 1,00,000 • Interest Expenses : ₹ 20,000 What is the Net Profit of the company ?",
+"options": [
+"₹ 2,30,000",
+"₹ 1,50,000",
+"₹ 1,30,000",
+"₹ 1,00,000"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-81",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A company’s Balance Sheet shows a high Accounts Receivable balance but a low Cash Balance. What does this indicate ?",
+"options": [
+"The company has strong liquidity",
+"The company may face cash flow issues",
+"The company has excessive liabilities",
+"The company does not need external financing"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-83",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A company’s Cash Book shows a balance of ₹ 2,00,000, but the Bank Book shows a balance of ₹ 1,80,000. Upon checking, the following discrepancies are found. • Uncleared cheque deposits : ₹ 30,000 • Bank charges deducted but not recorded in cash book : ₹ 5,000 What should be the adjusted bank balance after reconciliation ?",
+"options": [
+"₹ 2,05,000",
+"₹ 1,75,000",
+"₹ 2,25,000",
+"₹ 1,80,000"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-85",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Tally Audit allows the ________ to track changes in accounting information.",
+"options": [
+"Administrator or an auditor profile user",
+"Floor Manager",
+"Inventory/Store manager",
+"All of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-86",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "_________ is an enhanced security system, which allows for encryption of the company data.",
+"options": [
+"Tally language",
+"Tally Vault",
+"Tally license",
+"Tally Bronze"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-87",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Tally has _______ formats for export of data from E-mail, Export and Upload options.",
+"options": [
+"One",
+"Two",
+"Three",
+"Four"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-88",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "__________ in Tally display the tax amount of the concerned party/supplier.",
+"options": [
+"TdS Reports",
+"Export Reports",
+"OBdC Reports",
+"Inventory Reports"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-89",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "OdBC in Tally stands for",
+"options": [
+"Open dual Bond Connectivity",
+"Open double Band Connectivity",
+"Open database Connectivity",
+"Open disc Bearing Connectivity"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-90",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Who developed GNUKhata ?",
+"options": [
+"digital Freedom Foundation",
+"digital India Foundation",
+"Accounting for digi India Foundation",
+"Indian Accounting Foundation"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-91",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "GNUKhata has _________ predetermined account groups.",
+"options": [
+"13",
+"23",
+"33",
+"43"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-92",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Menu from which we get ‘Edit Account’ option in GNUKhata ?",
+"options": [
+"Voucher",
+"Report",
+"Administration",
+"master"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-93",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Among the following which is not a predefined voucher type offered by GNUKhata ?",
+"options": [
+"Contra",
+"Journal",
+"Receipts",
+"Inventory"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-94",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In GNUKhata, Bank Reconciliation Statement is available from _______ menu.",
+"options": [
+"Voucher",
+"master",
+"Report",
+"Administration"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-95",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which is the Shortcut Keys for Credit note Voucher in GNUKhata ?",
+"options": [
+"Ctrl + 1",
+"Ctrl + 2",
+"Ctrl + 3",
+"Ctrl + 4"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-96",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a spreadsheet, letters are used to represent",
+"options": [
+"Cells",
+"Rows",
+"Columns",
+"Blocks"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-97",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a computer spreadsheet, a pre-programmed formula is basically a",
+"options": [
+"Function",
+"Cell",
+"Graph",
+"Range"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-382-2024-99",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a computer spreadsheet, a workbook is a group of",
+"options": [
+"many rows",
+"many columns",
+"Worksheet",
+"Cells"
+],
+"answer": 2,
+"explanation": ""
+}
+]

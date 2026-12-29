@@ -1,0 +1,1262 @@
+[
+{
+"id": "psc-50-2026-3",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In a proposition statement the phrase “for every” represents which of the following?",
+"options": [
+"Existential quantifier",
+"Universal quantifier",
+"Predicate",
+"Binding variable"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-6",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which among the following sets is not countable?",
+"options": [
+"Integers",
+"Rational Numbers",
+"Irrational Numbers",
+"Natural Numbers"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-10",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "To measure the overall strength of the model in regression analysis, we use :",
+"options": [
+"Factor analysis",
+"Coefficient of partial correlation",
+"Coefficient of partial regression",
+"Coefficient of determination"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-15",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statements is FALSE?",
+"options": [
+"Power dissipation in a TTL circuit is essentially constant over its range of operating frequencies. Power dissipation in CMOS, however, is frequency dependent",
+"The lower the speed-power product of a logic circuit, the better",
+"Schottky diodes in Schottky TTL prevent the transistors from going into saturation",
+"The fan-out of a logic gate is the number of gates in an IC package"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-16",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Find the physical memory address for the source operand in the instruction MOV CL, 04 H [SI] [BP] on 8086 microprocessor with the contents of the registers as the following : SS = 1131 H, DS = 2010 H, BX = 0300 H, BP = 1301 H, SI = 0032 H?",
+"options": [
+"12647 H",
+"21437 H",
+"01337 H",
+"01333 H"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-17",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In 8-bit signed number arithmetic, take the sum of -62 and -75. Which of the following represents the states of carry (C) and overflow (V) flags after the addition process?",
+"options": [
+"C=0, V=0",
+"C=0, V=1",
+"C=1, V=0",
+"C=1, V=1"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-18",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Consider a computer that has a byte-addressable memory organized in 32 bit words according to the Little Endian scheme. The integer data 12345678 is stored at memory location starting at 1000. What will be the content of memory address 1002? [ Note: Each single digit is stored in binary representation with 4 bits .] :",
+"options": [
+"12",
+"34",
+"56",
+"78"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-19",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A byte-addressable computer has a small data cache capable of holding four 32 bit words. Each cache block consists of one 32 bit word. When a given program is executed the processor reads data sequentially from the following memory addresses: 0300, 0304, 0306, 0304, 03F4, 03F0, 0300, 0304. This pattern is repeated two times. Assume that cache is initially empty. If direct mapping is used, compute the miss ratio.",
+"options": [
+"0.688",
+"0.875",
+"1",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-20",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is TRUE for DMA?\n(i) Data transfer between processor registers and memory is directly controlled by CPU for enabling the fastest transfer.\n(ii) To initiate the transfer of a block of words, the processor send the starting address, the number/count of words in the block, and the direction of the transfer to the respective DMA controller registers.\n(iii) To transfer blocks of data, the DMA controller must increment the memory address for successive words and keep track of the number of transfers.\n(iv) In cycle-stealing mode a complete block of data is transferred without interruption.",
+"options": [
+"Only (i & ii)",
+"Only (ii & iii)",
+"Only (iii & iv)",
+"Only (ii & iv)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-21",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which statement is TRUE for I/O access mechanism?",
+"options": [
+"In interrupt mechanism, a program repeatedly checks the status of an I/O device to determine if it requires any CPU service",
+"In memory-mapped I/O, different address spaces are used for main memory and I/O devices",
+"In I/O-mapped I/O dedicated I/O instructions are used to access I/O devices",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-23",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Resource A with 5 instances are associated with a computing system. n processes need resource A. Each process requires 3 instances of A. What is the maximum value of n so that there can never be a deadlock in the system?",
+"options": [
+"1",
+"2",
+"3",
+"4"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-24",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statements is false?",
+"options": [
+"Long-term scheduler selects processes from disk and loads them into memory for execution",
+"Degree of multiprogramming is controlled by short-term scheduler",
+"Medium-term scheduler is responsible for swapping to reduce the degree of multiprogramming",
+"The concept of context-switching is regarded as overhead because the system performs no useful tasks while switching"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-25",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following scenarios result in a nonpreemptive CPU scheduling?\n(i) A process switches from the running state to the ready state.\n(ii) A process switches from the running state to the waiting state.\n(iii) A process switches from the waiting state to the ready state.\n(iv) A process terminates.",
+"options": [
+"Only(i and ii)",
+"Only (iii and iv)",
+"Only (i and iii)",
+"Only (ii and iv)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-26",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Suppose that a disk drive has 500 cylinders, numbered 0 to 499. The drive is currently serving an I/O request at cylinder 299 and the previous request was at cylinder 125. The following shows a disk queue with requests for I/O to blocks on cylinders 86, 34, 213, 374, 148, 290. Starting from the current head position, which of the following disk scheduling algorithms has the least disk seek time?",
+"options": [
+"FCFS",
+"SSTF",
+"C-SCAN",
+"LOOK"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-27",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "English",
+"question": "What will be the prefix expression corresponding to Postfix expression AB+CD+*?",
+"options": [
+"+BA+CD*",
+"*++ABCD",
+"*+AB+CD",
+"+*AB+CD"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-28",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Given the preorder traversal result of a tree is ABDECFG and inorder traversal result is DBEAFCG what will be the post order traversal result?",
+"options": [
+"ABDEFCG",
+"DEBFGCA",
+"FCGBDAE",
+"DCABEFG"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-29",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Assume we have to implement recursion and scheduling in a system software. Which data structures can be used for these purposes respectively?",
+"options": [
+"Stack and Queue",
+"Queue and stack",
+"Hash table and stack",
+"Tree and Graph"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-30",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statements are true?",
+"options": [
+"Graph is a tree",
+"Queue is LIFO",
+"Tree is a graph",
+"Merge sort is the fastest sort"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-31",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Consider the following sequence of operations on an empty stack. push(64); push(52); pop(); push(55); push(67); s = pop(); Consider the following sequence of operations on an empty queue. enqueue(31); enqueue(34); dequeue(); enqueue(28); enqueue(42); q = dequeue(); The value of s + q is _____________",
+"options": [
+"46",
+"67",
+"78",
+"101"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-32",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Dynamic memory allocation is achieved by most data structures by using _________ and their binding mainly happens during _________.",
+"options": [
+"Arrays, compile time",
+"Pointers, run time",
+"Trees, compile time",
+"Indexes, compile time"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-33",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What will be the output of the following program? #include <stdio.h> void main () { int i=25; switch (i) { case 10: printf(“I am in 10\\n”);\ncase 25: printf(“I am in 25\\n”);\ncase 30: printf(“I am in 30\\n”);\nDefault: printf(“I am in default\\n”);\n} }",
+"options": [
+"I am in 25",
+"I am in default",
+"I am in 25 I am in 30",
+"I am in 25 I am in 30 I am in default"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-34",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following uses inline substitution during compilation?",
+"options": [
+"Function",
+"Macro",
+"Variable",
+"Loops"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-35",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What will be the output of the following program? main () { int num[ ]={14,34,12,74,56,27}; int i; i=0; printf(“%d %d %d”, *(num+i), i[num],num[i]); }",
+"options": [
+"14, 34, 12",
+"14, 14, 14",
+"34, 34, 34",
+"12, 34, 14"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-36",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What will be the output of the following program? main () { int a=5; int *b; int **c; b=&a; c=&b; printf(“%d %d %d”, a, *b, **c); }",
+"options": [
+"5, 5, 5",
+"5, 65524, 65522",
+"65524, 65522, 65520",
+"5, 5, 65524"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-37",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What will be the output of the following program? #include <stdio.h> #include <string.h> void main () { char string1[ ]=\"Merry\"; char string2[ ]=\"Christmas\"; char *d; int a,b,c; a=strcmp(string1, \"Merry\"); b=strcmp(string1, string 2); c=strcmp(string1, \"Merry Boy\"); d=strcat(string1, string2); printf(\"%d %d %d %s\", a,b,c,d); }",
+"options": [
+"0 10 –32 MerryChristmas",
+"1,5,20, MerryChristmas",
+"1,7,20, Christmas",
+"10,20,20, MerryChristmas"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-38",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statements are true?",
+"options": [
+"A linker creates an object program and a compiler creates an EXE file",
+"A linker creates an EXE file and a compiler creates an object program",
+"An interpreter creates an EXE file and loader creates object program",
+"An assembler links a program and an interpreter creates an EXE file"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-39",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In Java, the parameter passing method used is :",
+"options": [
+"Pass-by-Name",
+"Pass-by-Reference",
+"Pass-by-Value",
+"Pass-by-Reference and Pass-by-Value"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-40",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which among the following is false about static methods in Java?",
+"options": [
+"They cannot access instance variables directly",
+"They can access instance methods directly",
+"They don’t belong to instances of a class",
+"They cannot use 'this' keyword"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-41",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which among the following is an important contributing factor for portability of Java?",
+"options": [
+"Data Encapsulation",
+"Java bytecode",
+"Inheritance",
+"Polymorphism"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-42",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In C++, if no constructor has been defined for a class for which an object is to be created, which among the following is true?",
+"options": [
+"Compiler will implicitly declare a constructor",
+"No object can be created",
+"A copy-constructor has to be used",
+"Only class methods will be permitted"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-43",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In C++, if a file needs to be opened for output by removing its old contents, the _________ mode needs to be used.",
+"options": [
+"ios::binary",
+"ios::in",
+"ios::ate",
+"ios::trunc"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-44",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In C++, if no relevant catch block is found when an exception is thrown, _________ is invoked.",
+"options": [
+"std::cerr",
+"std::cout",
+"std::exception",
+"std::terminate"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-45",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Garbage collection occurs on a Java applet instance immediately after the _________ method finishes.",
+"options": [
+"destroy()",
+"init()",
+"start()",
+"stop()"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-46",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The ‘new’ operator in C++ attempts to allocate a block of memory from the :",
+"options": [
+"Code segment",
+"Heap",
+"Queue",
+"Stack"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-47",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A Java class can implement the _________ interface when it wants to be informed of changes in observable objects.",
+"options": [
+"Callable",
+"Runnable",
+"Observer",
+"Transferable"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-48",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "If we pass a negative number as argument to Math.sqrt() in Java, the result is :",
+"options": [
+"ArithmeticException",
+"NaN",
+"IllegalAccessException",
+"0"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-49",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Java language supports Multiple Inheritance of :",
+"options": [
+"Class",
+"Implementation",
+"State",
+"Type"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-51",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A centralised repository of metadata is referred to as a",
+"options": [
+"Data Dictionary",
+"Data Model",
+"Journal",
+"Schema"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-52",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "An attribute in the supertype entity that determines to which subtype the supertype occurrence is related is called a —————— attribute.",
+"options": [
+"Composite",
+"Derived",
+"Discriminator",
+"Multi-valued"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-53",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A relation is in —————— normal form if it is in BCNF and has no multi-valued dependencies.",
+"options": [
+"First",
+"Second",
+"Third",
+"Fourth"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-54",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The —————— constraint mandates that values in a foreign key column must either be present in the primary key that is referenced by the foreign key or they must be null.",
+"options": [
+"Domain integrity",
+"Entity integrity",
+"Referential integrity",
+"Tuple uniqueness"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-55",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "If a relation contains repeating groups among attributes, then the relation is :",
+"options": [
+"In 1NF",
+"In 2NF",
+"In 3NF",
+"Not normalized"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-56",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A —————— constraint is used to limit the range of values possible in a column.",
+"options": [
+"Check",
+"Domain",
+"Not Null",
+"Unique"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-57",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A/an —————— returns all rows that satisfy the join condition and also returns some or all of the rows from one table for which no rows from the other satisfy the join condition.",
+"options": [
+"Equijoin",
+"Inner join",
+"Natural join",
+"Outer join"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-58",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A —————— subquery uses values from the outer query, and may be re-executed for each row processed by the outer query.",
+"options": [
+"Correlated",
+"Multiple column",
+"Multiple row",
+"Single row"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-59",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "If a —————— lock is applied concurrent transactions can still access different rows of the same table.",
+"options": [
+"Column-level",
+"Row-level",
+"Page-level",
+"Table-level"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-60",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In ACID property of a transaction, what does the letter 'I' stand for?",
+"options": [
+"Idempotence",
+"Independence",
+"Integrity",
+"Isolation"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-61",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In SQL procedures, a —————— can be viewed as a pointer to one row in a set of rows.",
+"options": [
+"Buffer",
+"Cursor",
+"Result set",
+"Trigger"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-62",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which among the following operations is not permitted in a join view if it is to be modifiable?",
+"options": [
+"DELETE",
+"GROUP BY",
+"INSERT",
+"UPDATE"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-63",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "—————— enables updation of a part of the web page without disrupting what the user is doing.",
+"options": [
+"HttpRequest",
+"$_GET",
+"XMLHttpRequest",
+"$_ REQUEST"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-64",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which among the following is not a client-side script?",
+"options": [
+"CSS",
+"HTML",
+"PHP",
+"VBScript"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-65",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "ASP.NET web form inherits from —————— class by default.",
+"options": [
+"System.Web. Form",
+"System.Web.GUI.Page",
+"System.Web.UI.Form",
+"System.Web.UI.Page"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-66",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "By default, an FTP server will listen for client connections on port",
+"options": [
+"21",
+"23",
+"25",
+"27"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-67",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "__________ provides a 2-way persistent connection between the client and the server, and for the server to send content to the client without being first requested by the client.",
+"options": [
+"AJAX",
+"JavaScript",
+"RMI",
+"WebSocket"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-68",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The HTML Living Standard is published by :",
+"options": [
+"IETF",
+"NIST",
+"WHATWG",
+"W3C"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-69",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In 3-tier client-server architecture, which tier runs on the client system?",
+"options": [
+"Application",
+"Data",
+"Logic",
+"Presentation"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-70",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "__________ refers to the use of an external server to implement the dynamic cache of a web server.",
+"options": [
+"Bastion Host",
+"Firewall",
+"Proxy server",
+"Reverse Proxy"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-71",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which among the following is used to attain session persistence?",
+"options": [
+"Cache",
+"Cookies",
+"Servlets",
+"Threads"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-72",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "HTTP ___________ method requests that the target resource create / update its state with the state defined by the representation enclosed in the request, and is idempotent.",
+"options": [
+"GET",
+"POST",
+"PUT",
+"TRACE"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-73",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which MIME type is registered for use with Cascading Style Sheets?",
+"options": [
+"application/css",
+"application/text",
+"text/css",
+"text/html"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-74",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "HTTP 408 response code refers to __________.",
+"options": [
+"Forbidden",
+"Request Timeout",
+"Service Unavailable",
+"Unauthorized"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-75",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is cybersquatting?",
+"options": [
+"Gaining unauthorized access to a company's web server to steal data",
+"The practice of buying expired domain names to redirect traffic to a personal blog",
+"Sending fraudulent emails that appear to come from a reputable domain",
+"Practice of registering or using an Internet domain name with the intent to profit from the goodwill of a trademark belonging to someone else"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-76",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In an HTTP response message, the status code 404 indicates :",
+"options": [
+"Bad Request",
+"Not found",
+"Forbidden",
+"Internal Server Error"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-78",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following describes the correct order of function calls made by a TCP server before it can start communicating with a client?",
+"options": [
+"socket( ), bind( ), listen( ), accept( )",
+"socket( ), listen( ), bind( ), accept( )",
+"socket( ), bind( ), connect( ), accept( )",
+"socket( ), listen( ), connect( ), accept( )"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-79",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the primary format used by SOAP for exchanging information?",
+"options": [
+"JSON",
+"HTML",
+"XML",
+"YAML"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-80",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statement(s) is/are true regarding HTTPS?\n(i) HTTPS is HTTP used over SSL\n(ii) It uses port number 443\n(iii) It uses port number 80.",
+"options": [
+"Only (ii)",
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"All of the above (i), (ii), and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-81",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which one of the following is not a random access protocol?",
+"options": [
+"ALOHA",
+"CSMA",
+"TDM",
+"CSMA/CD"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-82",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "IEEE 802.11 tries to avoid collisions using the protocol :",
+"options": [
+"CSMA",
+"CSMA/CA",
+"CSMA/CD",
+"Slotted ALOHA"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-83",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following best describes the primary function of SMTP in the email ecosystem?",
+"options": [
+"It is used by clients to download messages from a server",
+"It operates primarily over UDP port 25",
+"It is a \"Push\" protocol used for transferring mail between servers",
+"It was designed from the start with built-in encryption for all messages"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-84",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "__________ is an XML-based, platform-independent standard for publishing and locating web services within a distributed registry.",
+"options": [
+"UDDI",
+"DNS",
+"Whois",
+"SOAP"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-85",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The port number used by SSH is :",
+"options": [
+"22",
+"25",
+"21",
+"20"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-86",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In RMI architecture, which component acts as a gateway for the client, intercepting the method call and communicating with the remote server?",
+"options": [
+"Skeleton",
+"Stub",
+"RMI Registry",
+"Remote Reference Layer"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-87",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "How many identical rounds of transformation does the IDEA algorithm perform on the plaintext?",
+"options": [
+"16 rounds",
+"12 rounds",
+"8 rounds",
+"10 rounds"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-88",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "–––––––––– is not an approach to congestion control.",
+"options": [
+"Admission control",
+"Resource provisioning",
+"RED",
+"Bufferbloat"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-89",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which model is most suitable when requirements are unclear and evolve frequently?",
+"options": [
+"Waterfall",
+"V-Model",
+"Agile",
+"Spiral (strictly linear)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-91",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which design principle reduces interdependence between modules?",
+"options": [
+"High cohesion",
+"Low coupling",
+"Encapsulation",
+"Abstraction"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-92",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A system with high cohesion and low coupling is likely to :",
+"options": [
+"Be difficult to maintain",
+"Have poor performance",
+"Be modular and maintainable",
+"Require more testing"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-93",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Validation ensures :",
+"options": [
+"Code follows syntax rules",
+"System meets user needs",
+"Design is optimal",
+"System is secure"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-94",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Software evolution is primarily driven by",
+"options": [
+"Compiler changes",
+"User requirements and environment changes",
+"Hardware failures",
+"Coding errors"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-95",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Technical feasibility evaluates :",
+"options": [
+"Cost-benefit ratio",
+"Legal compliance",
+"Availability of technology and expertise",
+"Market demand"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-96",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which technique is best for discovering tacit user needs?",
+"options": [
+"Questionnaires",
+"Observation",
+"Documentation review",
+"Prototyping only"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-97",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Requirement traceability helps in :",
+"options": [
+"Code optimization",
+"Linking requirements to design and testing",
+"Debugging runtime errors",
+"UI design"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-98",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Match the model with its purpose:\nModel Type | Purpose\n1. Data Model | (A) Interaction flow\n2. Behavior | (B) Data structure\n3. Context | (C) System boundary",
+"options": [
+"1-(B)-2-(A)-3-(C)",
+"1-(A)-2-(B)-3-(C)",
+"1-(C)-2-(A)-3-(B)",
+"1-(B)-2-(C)-3-(A)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-50-2026-99",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Refactoring is :",
+"options": [
+"Adding new features",
+"Improving code structure without changing behavior",
+"Fixing bugs only",
+"Removing requirements"
+],
+"answer": 1,
+"explanation": ""
+}
+]

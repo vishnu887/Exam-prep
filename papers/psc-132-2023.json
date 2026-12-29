@@ -1,0 +1,1097 @@
+[
+{
+"id": "psc-132-2023-11",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A projected stone which is provided to serve as a support for trusses and beams is known as :",
+"options": [
+"Lintel",
+"Sill",
+"Cornice",
+"Corbel"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-13",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The Bulking of sand caused due to :",
+"options": [
+"Air voids",
+"Surface moisture",
+"Viscosity",
+"All of above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-14",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The sensitivity of bubble tube can be increased :",
+"options": [
+"viscosity of liquid is greater",
+"increasing the diameter of tube",
+"surface tension of the liquid is greater",
+"decrease the length of tube"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-15",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The axis about which the lower and upper plates of a theodolite rotate is called :",
+"options": [
+"Trunnion axis",
+"Horizontal axis",
+"Vertical axis",
+"Level tube axis"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-16",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Gudgeon pin connects :",
+"options": [
+"Crank and connecting rod",
+"Piston and connecting rod",
+"Crank and crank shaft",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-17",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For multi cylinder engines :",
+"options": [
+"Lighter fly wheels are used",
+"Heavier fly wheels are used",
+"Number of cylinders does not affect",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-18",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following act as a sort of regulating reservoir temporarily in the event of rejection of load by the turbine in hydro electric power plant?",
+"options": [
+"Penstock",
+"Trash rack",
+"Dam",
+"Forebay"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-19",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Select correct statements about economiser used in steam power plants :\n(i) It reduces the losses of heat with the flue gases\n(ii) It is intended for heating the feed water\n(iii) It increases the consumption of fuel",
+"options": [
+"(i) only",
+"(i) and (ii) are correct",
+"(i) and (iii) are correct",
+"(i), (ii) and (iii) are correct"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-20",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Moderators used in nuclear power plant :",
+"options": [
+"Increases number of neutrons released",
+"Increases neutrons speed",
+"Reduces neutrons speed",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-22",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The board of trade unit (BOT) represents :",
+"options": [
+"kWh",
+"KW",
+"KVAR",
+"KVA"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-23",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is / are correct about a Parallel Circuit?\n(i) Different branch resistors have their individual currents.\n(ii) The branch currents and conductance are additive.\n(iii) Same voltage and current acts across all branches of the circuit.",
+"options": [
+"Only (i)",
+"Only (i) and (ii)",
+"Only (iii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-24",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If a capacitor is connected across a 100 V dc supply for 0.2 sec with a steady current of 0.3 A, then its capacity is ————— Micro farad and charge is ————— Coulomb.",
+"options": [
+"6000 and 0.006",
+"60 and 0.006",
+"0.06 and 60",
+"600 and 0.06"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-26",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Voltage across the non-conducting diode in a bridge rectifier is —————, where 6V is the peak value of the input voltage.",
+"options": [
+"0V",
+"6V",
+"12V",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-27",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Function of relay is to :",
+"options": [
+"Break the fault current",
+"Sense the fault only",
+"Sense the fault and actuate the trip signal to CB",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-28",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Statement which is not applicable to microcontroller :",
+"options": [
+"It is a general purpose digital computer",
+"It has internal RAM and ROM",
+"It has parallel and series I/O",
+"It has timer"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-29",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Pick the statement which does not satisfy for GSM :",
+"options": [
+"Is less secure",
+"Operates on spread spectrum technique",
+"Uses SIM card",
+"Uses TDMA technique"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-30",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "UPS requires :",
+"options": [
+"Only rectifier",
+"Only inverter",
+"Both inverter and rectifier",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-31",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The following are pairs of ISO-OSI layers/sub-layers and functionalities in which one of them is incorrect. Identify the incorrect pair :",
+"options": [
+"Medium Access Control, Channel sharing",
+"Data Link Layer, Bit synchronization",
+"Network Layer, Routing",
+"Transport Layer, End-to-End process communication"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-32",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "A sender, which employs Stop and Wait ARQ technique, wants to send 10 packets to a receiver. Assume that the channel is noisy and every 4th packet sent by the sender is lost. How many packets the sender will have to send in total so that the receiver receives all the 10 packets correctly?",
+"options": [
+"21",
+"12",
+"13",
+"20"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-34",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A sender A, which employs Sliding Window protocol, wants to send 64 byte packets to a receiver B. Assume that the Round Trip Time is 80 milliseconds, and the maximum bandwidth of the channel connecting A and B is 64 kbps. What is the optimal window size that A should use?",
+"options": [
+"10",
+"20",
+"40",
+"80"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-35",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A sender A sends an IPv4 packet D to a receiver B. Assume that D reached B without any error. Which of the following header fields of D would have changed during transit?\n(i) TTL\n(ii) Checksum",
+"options": [
+"(i) only",
+"(ii) only",
+"Both (i) and (ii)",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-36",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Two computers A and B have IPv4 addresses 10.14.2.115 and 10.14.2.90 respectively. Which of the following should not be used as a subnet mask for both, if both A and B should belong to the same subnet?",
+"options": [
+"255.255.255.0",
+"255.255.255.128",
+"255.255.255.192",
+"255.255.255.224"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Identify the correct sequence in which the following packets are transmitted on the network by a host when a browser requests a webpage from a remote server, assuming that the host has just been restarted :",
+"options": [
+"DNS query, HTTP GET, TCP SYN",
+"DNS query, TCP SYN, HTTP GET",
+"HTTP GET, DNS query, TCP SYN",
+"TCP SYN, DNS query, HTTP GET"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-38",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Consider the following two statements : S1 : Destination MAC address of an ARP reply message is a broadcast address. S2 : Destination MAC address of an ARP request message is a broadcast address. Which one of the following is correct?",
+"options": [
+"Both S1 and S2 are false",
+"S1 is false and S2 is true",
+"S1 is true and S2 is false",
+"Both S1 and S2 are true"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-39",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Consider the two well-known hard problems : “Factorization Problem” (FP) and “Discrete Logarithm Problem” (DLP). The Security of RSA cryptosystem is —————.",
+"options": [
+"Lost when FP has a polynomial time solution but is not affected when DLP has a polynomial time solution",
+"Lost when DLP has a polynomial time solution but is not affected when FP has a polynomial time solution",
+"Lost when either FP or DLP has a polynomial time solution",
+"Lost only when both FP and DLP have polynomial time solutions"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-40",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Alice digitally signs a message (say, using RSA digital signature scheme) and sends it to Bob. Verification of the signature by Bob requires :",
+"options": [
+"Alice’s public key",
+"Bob's public key",
+"Alice’s private key",
+"Bob’s private key"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-41",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Consider the following two statements : S1 : A MAC provides both integrity and (data origin) authentication. S2 : A digital signature provides both integrity and (data origin) authentication. Which one of the following is correct?",
+"options": [
+"Both S1 and S2 are false",
+"S1 is false and S2 is true",
+"S1 is true and S2 is false",
+"Both S1 and S2 are true"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-43",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Consider the following two statements : S1 : FDMA has less issues due to signal interference than CDMA. S2 : FDMA can accommodate more users per unit bandwidth than CDMA. Which one of the following is correct?",
+"options": [
+"Both S1 and S2 are false",
+"S1 is false and S2 is true",
+"S1 is true and S2 is false",
+"Both S1 and S2 are true"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The types of logical channels supported by the protocol L2CAP of Bluetooth are :",
+"options": [
+"Signalling and Connection-less logical channels only",
+"Signalling and Connection-Oriented logical channels only",
+"Connection-less and Connection oriented logical channels only",
+"Signalling, Connection-less and Connection oriented logical channels"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a J–K flip-flop, when J = 1 and K = 1, the output toggles continuously between 1 and 0. This oscillation between 1 and 0 leads to a :",
+"options": [
+"Reset Condition",
+"Race-around Condition",
+"Set Condition",
+"Preset Condition"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-46",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The Boolean expression (X+Y)(X+Z) can be simplified as :",
+"options": [
+"X+YZ",
+"XY+YZ",
+"(X+Y)Z",
+"(X+Z)Y"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following values is to be considered for a “Don’t Care condition\"?",
+"options": [
+"1",
+"0",
+"Either 1 or 0",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-48",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The hexadecimal equivalent of the octal number 675 is :",
+"options": [
+"1BD",
+"2A3",
+"445",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The minimum number of D flip-flops needed to construct a modulo-258 counter is :",
+"options": [
+"8",
+"9",
+"258",
+"512"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-50",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is the corresponding min term when A=1, B=0, C=0 and D=1?",
+"options": [
+"A + B’ + C’ + D",
+"A’ . B . C . D’",
+"A’ + B + C + D",
+"A . B’ . C’ . D"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-52",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A 16-bit address bus can handle a maximum of ————— different addresses.",
+"options": [
+"25622",
+"65536",
+"32766",
+"65652"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-53",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A controller that takes control of the buses and transfers data directly between source and destination bypassing the microprocessor is called :",
+"options": [
+"DMA Controller",
+"Master-Slave Controller",
+"Disk Controller",
+"Read-Write Controller"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-54",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The memory address of the next instruction executed by the microprocessor 8086, when operated in real mode with value in CS = 1000 and value in IP = E000, is :",
+"options": [
+"10E00",
+"1E000",
+"F000",
+"1000 E"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-55",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In 8086 assembly language, which of the following is not in the category of reserved words?",
+"options": [
+"directive",
+"operator",
+"label",
+"predefined symbol"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-56",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Identify the addressing mode which is used in the following instruction : MOV AX, [1562H]",
+"options": [
+"Register addressing mode",
+"Register Indirect addressing mode",
+"Direct addressing mode",
+"Immediate addressing mode"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-57",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In 8255 PPI, which of the following modes takes only port C bits for set or reset?",
+"options": [
+"BSR Mode",
+"Hand Shake I/O Mode",
+"Strobed I/O Mode",
+"Bi-directional Data Bus Mode"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-58",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For the 8279 programmable keyboard/display controller, in the ————— mode, the key matrix can be interfaced using either encoded or decoded scans.",
+"options": [
+"Interrupt Mode",
+"Polled Mode",
+"Scanned Keyboard Mode",
+"Scanned Sensor Matrix Mode"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-59",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A RAM chip has a capacity of 1024 words of 8 bits each (1K × 8). The number of 2 × 4 decoders with enable line needed to construct a 16K × 16 RAM from 1K × 8 RAM is :",
+"options": [
+"4",
+"5",
+"6",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-60",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The reason for performing Register Renaming in pipelined processors is :",
+"options": [
+"It is an alternative to register allocation at compile time",
+"It is done as part of address translation",
+"It is done for efficient access to function parameters and local variables",
+"It is done to eliminate output dependences and antidependences between instructions"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-61",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The performance of pipelined processor is badly affected if :",
+"options": [
+"The pipeline stages have different delays",
+"Consecutive instructions are dependent on each other",
+"The pipeline stages share a single hardware resource",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-62",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In an instruction execution pipeline, the earliest that the data TLB (Translation Look a side Buffer) can be accessed is :",
+"options": [
+"before effective address calculation has started",
+"during effective address calculation",
+"after effective address calculation has completed",
+"after data cache lookup has completed"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-63",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Increasing the RAM of a computer typically increases the performance because :",
+"options": [
+"Virtual Memory increases",
+"Fewer Page Faults occur",
+"Larger RAMs are faster",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-64",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Consider a direct mapped cache of size 32 KB with block size 32 bytes. The CPU generates 32 bit addresses. The number of bits needed for cache indexing and the number of tag bits are respectively, ————— and —————.",
+"options": [
+"10, 17",
+"10, 22",
+"15, 17",
+"15, 22"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Consider the following two resource allocation policies (to processes) : P1: Make a process to release all resources before requesting a new resource. P2: Make a process to request and get allocated all the required resources before execution. Which of the policies will lead to deadlock prevention?",
+"options": [
+"Both P1 and P2",
+"P1 only",
+"P2 only",
+"Neither P1 nor P2"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-66",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a uniprocessor system, three processes P1, P2, and P3 having overall execution time of 10, 20 and 30 units respectively, arrive at the zeroth instant. Each process spends the first 20% of the overall execution time doing I/O operations, the next 70% of time doing computation, and the last 10% of time doing I/O operations again. The operating system employs Shortest Remaining Time First scheduling algorithm and schedules a new process either when the running process gets blocked due to its I/O operations or when the running process finishes its computing. Assume that all I/O operations of the processes can be overlapped. For what percentage of the total time (from the zeroth instant till all processes finish) does the CPU remain idle?",
+"options": [
+"0%",
+"4.26%",
+"10.64%",
+"30.03%"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following scheduling algorithms is most suitable for a time-sharing operating system?",
+"options": [
+"First Come First Serve",
+"Shortest Job First",
+"Shortest Remaining Time First",
+"Round Robin"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-69",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The arrival time and processing time of four processes, in the pattern (Process name, Arrival time, Processing time) are as follows: (P1, 0, 6), (P2, 2, 12), (P3, 8, 8), (P4, 12, 4). Which of the following process scheduling algorithms will give the lowest average turnaround time?",
+"options": [
+"First Come First Serve",
+"Shortest Job First (Without Preemption)",
+"Shortest Remaining Time First",
+"Round Robin with slot size of four time units"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-70",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Belady's anomaly may occur if ————— page replacement policy is employed.",
+"options": [
+"FIFO",
+"LRU",
+"MRU",
+"Optimal"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-71",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "There are three processes in a system. Each requires access to four units of a non-sharable I/O device for their computation. What is the minimum number of instances of the I/O device required so that the processes will never face a deadlock?",
+"options": [
+"4",
+"10",
+"12",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-72",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Consider the following two statements regarding Magnetic Disks with concentric circular tracks : S1 : The highest share of Disk Service Time is contributed by rotational latency. S2 : All tracks have the same storage capacity. Which of the following is correct?",
+"options": [
+"Both S1 and S2 are false",
+"S1 is false and S2 is true",
+"S1 is true and S2 is false",
+"Both S1 and S2 are true"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statements is true in case of multiple catch blocks in JAVA?",
+"options": [
+"Either of the superclass or subclass can be caught first",
+"The superclass exception must be caught first",
+"The superclass exception cannot be caught first",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-75",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following contains only unimplemented methods?",
+"options": [
+"An Child Class",
+"An Interface",
+"An Abstract class",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-76",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which is/are valid constructor(s) for Thread in JAVA?\n1. Thread (Runnable r, String name)\n2. Thread ( )\n3. Thread (int priority)\n4. Thread (Runnable r, int priority)",
+"options": [
+"1 only",
+"3 and 4",
+"2 and 4",
+"1 and 2"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-77",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Consider the following code snippet in JAVA : String str1 = new String (“Kerala”) ; String str2 = new String (“Kerala”) ; String str3 = “Kerala” ; String str4 = “Kerala” ; How many objects are created?",
+"options": [
+"1",
+"2",
+"3",
+"4"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-80",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A priority queue is implemented using a binary max heap. Which of the following is a valid level order traversal of the heap and the content of the heap after two delete operations?",
+"options": [
+"[35, 22, 26, 23, 20, 18, 24] & [26, 23, 20, 18, 24]",
+"[35, 24, 23, 26, 20, 18, 22] & [24, 23, 20, 18, 22]",
+"[35, 24, 26, 23, 20, 18, 22] & [24, 23, 22, 18, 20]",
+"[35, 24, 22, 23, 20, 18, 26] & [24, 23, 22, 20, 18]"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-84",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the primary determinant of selecting activities in each iteration in the Spiral model of software development?",
+"options": [
+"Risk",
+"Iteration size",
+"Cost",
+"Adopted process"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-85",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a software project COCOMO is used to estimate :",
+"options": [
+"effort and duration based on the size of the software",
+"effort and cost based on the duration of the software",
+"size and duration based on the effort of the software",
+"size, effort and duration based on the cost of the software"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-86",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The measure of the time between observed system failures is :",
+"options": [
+"Probability of Failure on Demand (POFOD)",
+"Rate of Failure Occurrence (ROCOF)",
+"Mean Time to Failure (MTTF)",
+"Availability (AVAIL)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-87",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement are TRUE about an SQL query?\n(i) An SQL query can contain a HAVING clause even if it does not have a GROUP BY clause\n(ii) An SQL query can contain a HAVING clause only if it has GROUP BY clause\n(iii) All attributes used in the GROUP BY clause must appear in the SELECT clause\n(iv) Not all attributes used in the GROUP BY clause need to appear in the SELECT clause",
+"options": [
+"(i) and (iii)",
+"(i) and (iv)",
+"(ii) and (iii)",
+"(ii) and (iv)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-90",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is the correct way to register a jdbcOdbcDriver?",
+"options": [
+"jdbc . odbc . JdbcOdbcDriver obj = new sun . jdbc . odbc . JdbcOdbcDriver ( ) ;",
+"odbc . JdbcOdbcDriver obj = new sun . odbc . JdbcOdbcDriver ( ) ;",
+"jdbc . JdbcOdbcDriver obj = new sun . jdbc . JdbcOdbcDriver ( ) ;",
+"jdbc . odbc . JdbcOdbc obj = new sun . jdbc. odbc . JdbcOdbc ( ) ;"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-91",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Given the basic ER and relational models, which of the following is correct?",
+"options": [
+"An attribute of an entity can have only one value",
+"An attribute of an entity cannot be composite",
+"In a row of a relational table, an attribute can have more than one value",
+"In a row of a relational table, an attribute can have exactly one value or a NULL value"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-92",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If a join operation J1 preserves those tuples which might get lost in join operation J2 :",
+"options": [
+"J1 is Natural Join and J2 is Outer Join",
+"J1 is Outer Join and J2 is Natural Join",
+"J1 is Left Outer Join and J2 is Right Outer Join",
+"J1 is Left Outer Join and J2 is Natural Join"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-93",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following file organizations helps in fast retrieval of data?",
+"options": [
+"Sequential",
+"B-Tree",
+"Heap",
+"Hash"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-94",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the correct syntax to write an HTML comment?",
+"options": [
+"/*Comment */",
+"// Comment",
+"<!- - Comment - ->",
+"# Comment"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-95",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of these tags is used for embedding CSS in an HTML page?",
+"options": [
+"<css>",
+"<!DOCTYPE css>",
+"<script>",
+"<style>"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-96",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the correct output for the following JavaScript code snippet? var a=6 var b = 1 var obj = {a : 50} with (obj) { alert (b)\n}",
+"options": [
+"Error",
+"1",
+"50",
+"6"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-97",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "<?php : $var1 = 10; $var2 = 20; $var3 = 1; if ($var1 > $var2 && $var3|| $var 3) print “TRUE”;\nelse print “FALSE”\n?>",
+"options": [
+"No Output",
+"TRUE",
+"FALSE",
+"Syntax Error"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-132-2023-98",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statements is true?",
+"options": [
+"A web cookie is a small piece of data sent from the website and stored in the user’s web browser while browsing",
+"A web cookie is a small piece of data sent from the user’s browser to the server for session management",
+"A web cookie is a small piece of data shared across the servers managing the website",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+}
+]

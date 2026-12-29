@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Exam Prep</title>
+<meta name="description" content="Personal study app for Kerala PSC, SSC, RRB and Bank exams">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1d1f26" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<style>
+  /* Light and dark follow the device setting. Tailwind is used for layout only; colours live here. */
+  :root { color-scheme: light dark; --bg: #f8f7f4; --surface: #fff; --sunk: #f3f1ec; --line: #e5e1d9; --edge: #8b8880; --text: #1d2130; --sub: #5b5f6b; --accent: #2857c5; --accent-text: #2350b8; --accent-soft: #e7edfb; --track: #e2e0da; --warm: #f0ac3c; --ok: #17663f; --ok-soft: #e3f2e9; --bad: #ab2424; --bad-soft: #fbeaea; --flag: #b26a00; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #14151a; --surface: #1d1f26; --sunk: #181a20; --line: #31343d; --edge: #757a87; --text: #eceae6; --sub: #a9adb8; --accent: #3560c9; --accent-text: #9db8fa; --accent-soft: #212c49; --track: #363a45; --ok: #7fcda4; --ok-soft: #183024; --bad: #f09090; --bad-soft: #3a1e20; --flag: #e0a03c; } }
+  body { background: var(--bg); color: var(--text); font: 16px/1.5 "Segoe UI", system-ui, -apple-system, Roboto, "Noto Sans Malayalam", "Nirmala UI", sans-serif; }
+  #app h2 { font-size: 1.75rem; line-height: 1.2; font-weight: 700; letter-spacing: -.01em; }
+  #app h3 { font-size: 1.125rem; font-weight: 600; }
+  #app h4 { font-weight: 600; }
+  :focus-visible { outline: 2px solid var(--accent-text); outline-offset: 2px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
+  .list { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+  .list > * + *, .split > * + * { border-top: 1px solid var(--line); }
+  .row { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 52px; padding: 12px 16px; text-align: left; }
+  a.row:hover, button.row:hover, summary.row:hover { background: var(--sunk); }
+  summary.row { cursor: pointer; list-style: none; }
+  summary.row::-webkit-details-marker { display: none; }
+  summary.row .chev { transition: transform .15s; }
+  details[open] > summary.row .chev { transform: rotate(90deg); }
+  .btn, .btn-main { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 8px 16px; border-radius: 10px; font-weight: 500; border: 1px solid var(--edge); background: var(--surface); }
+  .btn:hover { background: var(--sunk); }
+  .btn-main { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn-main:hover { filter: brightness(1.12); }
+  .btn:disabled, .btn-main:disabled { opacity: .45; pointer-events: none; }
+  .field { width: 100%; min-height: 44px; padding: 8px 12px; border-radius: 10px; border: 1px solid var(--edge); background: var(--surface); color: var(--text); }
+  input[type=checkbox] { accent-color: var(--accent); }
+  .muted { color: var(--sub); font-size: .875rem; }
+  .seg { display: inline-flex; flex-wrap: wrap; gap: 8px; }
+  .chip, .chip-on { min-height: 36px; padding: 6px 12px; border-radius: 10px; font-size: .875rem; border: 1px solid var(--edge); background: var(--surface); }
+  .chip-on { background: var(--accent-soft); border-color: var(--accent-text); color: var(--accent-text); font-weight: 600; }
+  .back { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin: -8px 0 -8px -8px; padding: 8px 12px 8px 8px; border-radius: 10px; font-weight: 500; color: var(--accent-text); }
+  .back:hover { background: var(--accent-soft); }
+  .link { color: var(--accent-text); text-decoration: underline; text-underline-offset: 3px; }
+  .ok { color: var(--ok); } .bad { color: var(--bad); }
+  .metrics { display: grid; gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+  .metrics > div { background: var(--surface); padding: 14px 16px; }
+  .metrics dd { font-size: 1.5rem; line-height: 1.3; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .option { display: flex; gap: 12px; width: 100%; padding: 12px 14px; text-align: left; border: 1px solid var(--edge); border-radius: 10px; }
+  .option:enabled:hover { background: var(--sunk); }
+  .option b { min-width: 1.25em; }
+  .option.on { border-color: var(--accent-text); background: var(--accent-soft); box-shadow: inset 0 0 0 1px var(--accent-text); }
+  .option.right { border-color: var(--ok); background: var(--ok-soft); box-shadow: inset 0 0 0 1px var(--ok); }
+  .option.wrong { border-color: var(--bad); background: var(--bad-soft); box-shadow: inset 0 0 0 1px var(--bad); }
+  .cell { position: relative; height: 38px; border-radius: 8px; font-size: .8125rem; font-variant-numeric: tabular-nums; border: 1px solid var(--line); background: var(--surface); }
+  .cell.on { background: var(--accent-soft); border-color: var(--accent-text); color: var(--accent-text); }
+  .cell.right { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+  .cell.wrong { background: var(--bad-soft); border-color: var(--bad); color: var(--bad); }
+  .cell.flag::after { content: ''; position: absolute; top: 3px; right: 3px; width: 7px; height: 7px; border-radius: 50%; background: var(--flag); }
+  .cell.now { outline: 2px solid var(--text); outline-offset: 1px; font-weight: 700; }
+  #app pre { background: var(--sunk); border: 1px solid var(--line); border-radius: 10px; padding: 12px; white-space: pre-wrap; font: .875rem/1.6 Consolas, "Cascadia Mono", ui-monospace, monospace; }
+  .bar { height: 8px; border-radius: 4px; background: var(--track); overflow: hidden; }
+  .bar > span { display: block; height: 100%; border-radius: 4px; background: var(--accent-text); }
+  .hero { background: var(--accent); color: #fff; border-radius: 18px; padding: 24px; }
+  .hero p { color: #dfe8ff; }
+  .hero .btn { background: #fff; border-color: #fff; color: #1d3f94; font-weight: 600; }
+  .hero .btn:hover { background: #eaf0ff; }
+  .hero .bar { background: rgb(255 255 255 / .25); }
+  .hero .bar > span { background: var(--warm); }
+  .hero :focus-visible { outline-color: #fff; }
+  @media (min-width: 640px) { .streak { border-left: 1px solid rgb(255 255 255 / .3); } .row > .btn, .row > .btn-main { flex-shrink: 0; } }
+  .streak b { color: #ffd58a; font-size: 2.5rem; line-height: 1; font-variant-numeric: tabular-nums; }
+  .tile { display: flex; align-items: flex-start; gap: 14px; padding: 18px; border-radius: 14px; text-align: left; background: var(--accent-soft); }
+  .tile.green { background: var(--ok-soft); }
+  .tile > svg:first-child { color: var(--accent-text); } .tile.green > svg:first-child { color: var(--ok); }
+  .tile:hover { box-shadow: inset 0 0 0 2px var(--accent-text); } .tile.green:hover { box-shadow: inset 0 0 0 2px var(--ok); }
+  #nav, header { background: var(--surface); border-color: var(--line); }
+  .tab { position: relative; display: flex; align-items: center; color: var(--sub); }
+  .tab[aria-current] { color: var(--accent-text); font-weight: 600; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: #d03434; }
+  @media (min-width: 1024px) { .tab { border-radius: 10px; } .tab:hover { background: var(--sunk); } .tab[aria-current] { background: var(--accent-soft); } }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<header class="flex items-center justify-between h-14 px-4 border-b lg:fixed lg:inset-y-0 lg:left-0 lg:w-60 lg:h-auto lg:items-start lg:border-b-0 lg:border-r lg:px-5 lg:pt-5">
+  <h1 class="text-base font-semibold">Exam Prep</h1>
+  <button class="btn lg:hidden" data-act="go" data-v="data">Data</button>
+</header>
+<nav id="nav" aria-label="Main" class="fixed z-10 bottom-0 inset-x-0 border-t lg:inset-x-auto lg:left-0 lg:top-16 lg:w-60 lg:border-t-0 lg:border-r lg:px-3" style="padding-bottom:env(safe-area-inset-bottom)"></nav>
+<div class="lg:pl-60"><main id="app" class="max-w-5xl mx-auto px-4 pt-5 pb-28 space-y-6 lg:px-8 lg:pt-8 lg:pb-12"></main></div>
+
+<script src="quant.js"></script>
+<script>
+'use strict';
+
+/* ============ 1. SAMPLE DATA ============
+   Written for practice, not taken from real papers, so `year` is null.
+   Real Kerala PSC papers are in papers/*.json, made by build_papers.py. */
+const SAMPLE = {
+  questions: [
+    { id: 's-gk-1', exam: 'Kerala PSC', year: null, subject: 'General Knowledge', question: 'Which is the highest peak in Kerala?', options: ['Agasthyamala', 'Anamudi', 'Meesapulimala', 'Banasura Hill'], answer: 1, explanation: 'Anamudi (2,695 m) in Idukki district is the highest peak in Kerala and in the Western Ghats.' },
+    { id: 's-gk-2', exam: 'Kerala PSC', year: null, subject: 'General Knowledge', question: 'Who was the first Chief Minister of Kerala?', options: ['C. Achutha Menon', 'R. Sankar', 'E. M. S. Namboodiripad', 'Pattom A. Thanu Pillai'], answer: 2, explanation: 'E. M. S. Namboodiripad took office on 5 April 1957 after the first Assembly election.' },
+    { id: 's-gk-3', exam: 'Kerala PSC', year: null, subject: 'General Knowledge', question: 'Which is the longest river in Kerala?', options: ['Bharathapuzha', 'Pamba', 'Chaliyar', 'Periyar'], answer: 3, explanation: 'The Periyar is 244 km long. The Bharathapuzha is second at 209 km.' },
+    { id: 's-gk-4', exam: 'Kerala PSC', year: null, subject: 'General Knowledge', question: 'In which year did the Vaikom Satyagraha begin?', options: ['1924', '1931', '1936', '1919'], answer: 0, explanation: 'It began on 30 March 1924, for the right to use the roads around the Vaikom temple. The Guruvayur Satyagraha was in 1931 and the Temple Entry Proclamation in 1936.' },
+    { id: 's-gk-5', exam: 'SSC', year: null, subject: 'General Knowledge', question: 'Which Article of the Constitution provides the Right to Constitutional Remedies?', options: ['Article 19', 'Article 21', 'Article 32', 'Article 44'], answer: 2, explanation: 'Article 32 lets a citizen move the Supreme Court directly to enforce Fundamental Rights.' },
+    { id: 's-gk-6', exam: 'RRB', year: null, subject: 'General Knowledge', question: "India's first passenger train ran in 1853 between Bombay and which place?", options: ['Pune', 'Thane', 'Surat', 'Nashik'], answer: 1, explanation: 'It ran on 16 April 1853 from Bori Bunder (Bombay) to Thane, about 34 km.' },
+    { id: 's-gk-7', exam: 'RRB', year: null, subject: 'General Knowledge', question: 'What is the SI unit of electrical resistance?', options: ['Ohm', 'Volt', 'Ampere', 'Watt'], answer: 0, explanation: "By Ohm's law R = V / I, and one volt per ampere is one ohm." },
+    { id: 's-qa-1', exam: 'Kerala PSC', year: null, subject: 'Quantitative Aptitude', question: 'A can finish a job in 12 days and B in 24 days. Working together, how many days do they take?', options: ['6', '8', '9', '18'], answer: 1, explanation: 'ab/(a+b) = (12 × 24)/36 = 8 days.' },
+    { id: 's-qa-2', exam: 'Kerala PSC', year: null, subject: 'Quantitative Aptitude', question: 'Find the simple interest on ₹5,000 at 8% per annum for 3 years.', options: ['₹1,000', '₹1,100', '₹1,200', '₹1,400'], answer: 2, explanation: 'SI = PRT/100 = 5000 × 8 × 3 / 100 = ₹1,200.' },
+    { id: 's-qa-3', exam: 'SSC', year: null, subject: 'Quantitative Aptitude', question: 'The price of sugar rises by 25%. By what percentage must consumption fall to keep spending the same?', options: ['25%', '22.5%', '20%', '16.67%'], answer: 2, explanation: 'Reduction = r/(100 + r) × 100 = 25/125 × 100 = 20%.' },
+    { id: 's-qa-4', exam: 'SSC', year: null, subject: 'Quantitative Aptitude', question: 'An article bought for ₹800 is sold for ₹920. What is the profit percentage?', options: ['12%', '13%', '15%', '20%'], answer: 2, explanation: 'Profit = 120, and 120/800 × 100 = 15%.' },
+    { id: 's-qa-5', exam: 'RRB', year: null, subject: 'Quantitative Aptitude', question: 'A train 150 m long runs at 54 km/h. How long does it take to pass a pole?', options: ['8 s', '10 s', '12 s', '15 s'], answer: 1, explanation: '54 km/h = 54 × 5/18 = 15 m/s, and 150/15 = 10 s.' },
+    { id: 's-qa-6', exam: 'Bank', year: null, subject: 'Quantitative Aptitude', question: 'Find the compound interest on ₹10,000 at 10% per annum for 2 years, compounded yearly.', options: ['₹2,000', '₹2,100', '₹2,200', '₹2,310'], answer: 1, explanation: '10000 × 1.1² = 12,100, so the interest is ₹2,100.' },
+    { id: 's-en-1', exam: 'Kerala PSC', year: null, subject: 'English', question: 'Neither of the boys ____ done his homework.', options: ['have', 'has', 'are', 'were'], answer: 1, explanation: '"Neither of" takes a singular verb.' },
+    { id: 's-en-2', exam: 'Kerala PSC', year: null, subject: 'English', question: 'A person who knows many languages is called a ____.', options: ['Polyglot', 'Linguaphile', 'Bibliophile', 'Philanthropist'], answer: 0, explanation: 'Polyglot: poly (many) + glot (tongue). A linguaphile loves languages but may not know many.' },
+    { id: 's-en-3', exam: 'SSC', year: null, subject: 'English', question: 'Choose the synonym of "Abundant".', options: ['Scarce', 'Plentiful', 'Meagre', 'Rare'], answer: 1, explanation: 'Abundant means existing in large quantities. The other three are near-opposites.' },
+    { id: 's-en-4', exam: 'Bank', year: null, subject: 'English', question: 'What does the idiom "once in a blue moon" mean?', options: ['Every month', 'At night', 'Very rarely', 'Very often'], answer: 2, explanation: 'It describes something that happens very rarely.' },
+    { id: 's-re-1', exam: 'SSC', year: null, subject: 'Reasoning', question: 'Find the next number: 2, 6, 12, 20, 30, ?', options: ['36', '40', '42', '44'], answer: 2, explanation: 'The differences are 4, 6, 8, 10, 12. Also n(n+1): 6 × 7 = 42.' },
+    { id: 's-re-2', exam: 'RRB', year: null, subject: 'Reasoning', question: 'If CAT is coded as DBU, how is DOG coded?', options: ['EPH', 'EPG', 'CNF', 'FQI'], answer: 0, explanation: 'Each letter moves one place forward: D→E, O→P, G→H.' },
+    { id: 's-re-3', exam: 'Bank', year: null, subject: 'Reasoning', question: 'Pointing to a man, Riya said, "He is the son of my grandfather\'s only son." How is the man related to Riya?', options: ['Father', 'Uncle', 'Cousin', 'Brother'], answer: 3, explanation: "Taking the paternal grandfather, his only son is Riya's father, and her father's son is her brother." },
+    { id: 's-re-4', exam: 'Kerala PSC', year: null, subject: 'Reasoning', question: 'Find the odd one out: 27, 64, 125, 144', options: ['27', '64', '125', '144'], answer: 3, explanation: '27, 64 and 125 are cubes (3³, 4³, 5³). 144 is a square but not a cube.' },
+    { id: 's-ca-1', exam: 'SSC', year: null, subject: 'Current Affairs', question: 'On which date is National Space Day observed in India?', options: ['12 April', '23 August', '15 August', '22 October'], answer: 1, explanation: "It marks Chandrayaan-3's soft landing near the lunar south pole on 23 August 2023." },
+    { id: 's-ca-2', exam: 'Kerala PSC', year: null, subject: 'Current Affairs', question: 'Which city hosted the 2024 Summer Olympics?', options: ['Tokyo', 'Los Angeles', 'Paris', 'Brisbane'], answer: 2, explanation: 'Paris hosted in 2024. Los Angeles is the 2028 host and Brisbane the 2032 host.' }
+  ],
+  formulas: [
+    { id: 'f1', topic: 'Percentages', title: 'Successive change', formula: 'Net change % = a + b + (a × b)/100\nUse a minus sign for a decrease', trick: 'If a price rises r%, cut consumption by r/(100 + r) × 100 % to spend the same.', example: 'Up 20%, then down 10%: 20 − 10 + (20 × −10)/100 = 8% increase.' },
+    { id: 'f2', topic: 'Profit & Loss', title: 'Profit and selling price', formula: 'Profit % = (SP − CP)/CP × 100\nSP = CP × (100 + Profit %)/100', trick: 'Two items sold at the same SP, one at x% gain and one at x% loss: always a loss of x²/100 %.', example: 'Two watches at the same SP, 20% gain and 20% loss: loss = 400/100 = 4%.' },
+    { id: 'f3', topic: 'SI & CI', title: 'Simple and compound interest', formula: 'SI = P × R × T / 100\nCI = P × (1 + R/100)ᵀ − P', trick: 'For 2 years, CI − SI = P × (R/100)².', example: 'P = ₹5,000, R = 10%, 2 years: CI − SI = 5000 × 0.01 = ₹50.' },
+    { id: 'f4', topic: 'Time & Work', title: 'Two people together', formula: 'Together = (a × b)/(a + b) days\na, b = days each takes alone', trick: 'Take the LCM of the days as total work, then add the units done per day.', example: 'A takes 10 days, B takes 15: 150/25 = 6 days.' },
+    { id: 'f5', topic: 'Speed & Distance', title: 'Speed and average speed', formula: 'Distance = Speed × Time\nkm/h → m/s: × 5/18\nm/s → km/h: × 18/5', trick: 'Equal distances at x and y: average speed = 2xy/(x + y), not (x + y)/2.', example: 'Go at 40 km/h, return at 60 km/h: 4800/100 = 48 km/h.' },
+    { id: 'f6', topic: 'Ratio & Proportion', title: 'Dividing in a ratio', formula: 'For a : b\nFirst share = Total × a/(a + b)\nSecond share = Total × b/(a + b)', trick: 'To join a : b and b : c, make b equal in both. 2:3 and 4:5 become 8 : 12 : 15.', example: '₹560 in 3 : 4: one part = 80, so ₹240 and ₹320.' },
+    { id: 'f7', topic: 'Mensuration', title: 'Circle', formula: 'Area = πr²\nCircumference = 2πr', trick: 'If the radius grows x%, the area grows (2x + x²/100) %.', example: 'Radius up 10%: 20 + 1 = 21% more area.' },
+    { id: 'f8', topic: 'Mensuration', title: 'Cylinder, cone and sphere', formula: 'Cylinder volume = πr²h\nCone volume = ⅓πr²h\nSphere volume = (4/3)πr³', trick: 'A cone is one-third of the cylinder with the same base and height.', example: 'Cone with r = 7, h = 12: ⅓ × 22/7 × 49 × 12 = 616.' }
+  ],
+  grammar: [
+    { id: 'g1', topic: 'Neither / Either / Each', rule: 'These take a singular verb when they are the subject.', wrong: 'Neither of the answers are correct.', right: 'Neither of the answers is correct.' },
+    { id: 'g2', topic: 'Since vs For', rule: 'Use "since" for a starting point and "for" for a length of time.', wrong: 'I have lived here since ten years.', right: 'I have lived here for ten years.' },
+    { id: 'g3', topic: 'Double comparatives', rule: 'Do not use "more" with a word that is already comparative.', wrong: 'This road is more better than that one.', right: 'This road is better than that one.' },
+    { id: 'g4', topic: 'Lest', rule: '"Lest" is already negative. Follow it with "should", never "not".', wrong: 'Run fast lest you should not miss the bus.', right: 'Run fast lest you should miss the bus.' },
+    { id: 'g5', topic: 'One of the', rule: '"One of the" takes a plural noun and a singular verb.', wrong: 'One of my friend are a teacher.', right: 'One of my friends is a teacher.' }
+  ],
+  flashcards: [
+    { id: 'c1', type: 'One-Word Substitution', front: 'A person who does not believe in God', back: 'Atheist' },
+    { id: 'c2', type: 'One-Word Substitution', front: 'Government by the people', back: 'Democracy' },
+    { id: 'c3', type: 'One-Word Substitution', front: 'A person who walks in sleep', back: 'Somnambulist' },
+    { id: 'c4', type: 'Idioms & Phrases', front: 'To burn the midnight oil', back: 'To work or study late into the night' },
+    { id: 'c5', type: 'Idioms & Phrases', front: 'A white elephant', back: 'Something costly to keep but of little use' },
+    { id: 'c6', type: 'Idioms & Phrases', front: 'To let the cat out of the bag', back: 'To reveal a secret by mistake' },
+    { id: 'c7', type: 'Synonyms/Antonyms', front: 'Synonym of "Candid"', back: 'Frank' },
+    { id: 'c8', type: 'Synonyms/Antonyms', front: 'Antonym of "Benevolent"', back: 'Malevolent' },
+    { id: 'c9', type: 'Synonyms/Antonyms', front: 'Synonym of "Diligent"', back: 'Hardworking' },
+    { id: 'c10', type: 'Synonyms/Antonyms', front: 'Antonym of "Transparent"', back: 'Opaque' }
+  ]
+};
+
+const SYLLABUS = {
+  'Kerala PSC': {
+    'General Knowledge': ['Kerala history and renaissance', 'Kerala geography', 'Indian freedom movement', 'Indian Constitution', 'Indian economy and planning', 'Current affairs'],
+    'Science': ['Physics basics', 'Chemistry basics', 'Biology and public health'],
+    'Maths & Reasoning': ['Percentages, profit and loss', 'Time, work and distance', 'Series, coding and analogy'],
+    'Languages': ['English grammar', 'English vocabulary', 'Malayalam grammar and vocabulary']
+  },
+  'SSC': {
+    'Quantitative Aptitude': ['Number system', 'Percentage, profit and loss', 'Ratio, average and mixture', 'Algebra', 'Geometry and mensuration', 'Trigonometry', 'Data interpretation'],
+    'Reasoning': ['Analogy and classification', 'Series', 'Coding-decoding', 'Blood relations and directions', 'Syllogism', 'Non-verbal reasoning'],
+    'English': ['Error spotting', 'Sentence improvement', 'Vocabulary and idioms', 'Active-passive and narration', 'Comprehension and cloze test'],
+    'General Awareness': ['History', 'Geography', 'Polity', 'Economy', 'General science', 'Current affairs']
+  },
+  'RRB': {
+    'Mathematics': ['Number system, LCM and HCF', 'Ratio and percentages', 'Time, work and distance', 'SI, CI, profit and loss', 'Geometry and mensuration', 'Elementary statistics'],
+    'Reasoning': ['Analogies and series', 'Coding-decoding', 'Syllogism and Venn diagrams', 'Puzzles and data sufficiency'],
+    'General Awareness': ['Physics, chemistry and life science (Class 10)', 'Indian history and freedom struggle', 'Indian polity and geography', 'Indian Railways and transport', 'Current affairs']
+  }
+};
+const SYLLABUS_IDS = Object.entries(SYLLABUS).flatMap(([exam, subs]) =>
+  Object.entries(subs).flatMap(([sub, topics]) => topics.map(t => `${exam}|${sub}|${t}`)));
+
+/* ============ 2. PURE LOGIC (tested by test_app.mjs) ============ */
+// <pure>
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+const dayKey = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+const dayBefore = d => new Date(d.getFullYear(), d.getMonth(), d.getDate() - 1);
+
+// Streak after studying on `now`; a missed day starts again at 1.
+function nextStreak(streak, now) {
+  if (streak.last === dayKey(now)) return streak;
+  return { count: streak.last === dayKey(dayBefore(now)) ? streak.count + 1 : 1, last: dayKey(now) };
+}
+const liveStreak = (streak, now) => [dayKey(now), dayKey(dayBefore(now))].includes(streak.last) ? streak.count : 0;
+
+function scoreTest(questions, answers, negative) {
+  let right = 0, wrong = 0;
+  questions.forEach((q, i) => { if (answers[i] != null) answers[i] === q.answer ? right++ : wrong++; });
+  return { right, wrong, skipped: questions.length - right - wrong, score: right - wrong * negative,
+    accuracy: right + wrong ? Math.round(100 * right / (right + wrong)) : 0 };
+}
+
+const text = v => typeof v === 'string' && v.trim() !== '';
+const hasId = x => x && typeof x === 'object' && (text(x.id) || Number.isFinite(x.id));
+const VALID = {
+  questions: x => hasId(x) && text(x.exam) && text(x.subject) && text(x.question) && Array.isArray(x.options) && x.options.length > 1
+    && x.options.every(o => text(o) || Number.isFinite(o)) && Number.isInteger(x.answer) && x.answer >= 0 && x.answer < x.options.length,
+  formulas: x => hasId(x) && ['topic', 'title', 'formula', 'trick', 'example'].every(k => text(x[k])),
+  grammar: x => hasId(x) && ['topic', 'rule', 'wrong', 'right'].every(k => text(x[k])),
+  flashcards: x => hasId(x) && ['type', 'front', 'back'].every(k => text(x[k]))
+};
+
+// Accepts a plain array of one kind, or {questions:[], formulas:[], grammar:[], flashcards:[]}.
+function parseContent(json) {
+  const out = { questions: [], formulas: [], grammar: [], flashcards: [], skipped: 0 };
+  const take = (kind, x) => VALID[kind](x) ? out[kind].push({ ...x, id: String(x.id) }) : out.skipped++;
+  if (Array.isArray(json)) {
+    for (const x of json) take(x?.options ? 'questions' : x?.formula ? 'formulas' : x?.front ? 'flashcards' : x?.rule ? 'grammar' : 'questions', x);
+  } else {
+    for (const kind of Object.keys(VALID)) if (Array.isArray(json?.[kind])) for (const x of json[kind]) take(kind, x);
+  }
+  return out;
+}
+// A question from a paper has the paper's language. Others count as Malayalam if they contain Malayalam letters.
+const inLanguage = (q, language) => !language || language === (q.language || (/[\u0d00-\u0d7f]/.test(q.question + q.options) ? 'Malayalam' : 'English'));
+// Same id replaces the older copy.
+const mergeById = (a, b) => [...new Map([...a, ...b].map(x => [x.id, x])).values()];
+
+// First-stage papers of the Central exams: [subject, number of questions]. Patterns change: check the latest notices.
+const GK = 'General Knowledge', QA = 'Quantitative Aptitude', RE = 'Reasoning', EN = 'English';
+const CENTRAL_EXAMS = [
+  { id: 'cgl', group: 'SSC', name: 'SSC CGL', posts: 'Graduate posts, Tier 1', wrong: 1 / 4, tests: [['Tier 1', 60, [[RE, 25], [GK, 25], [QA, 25], [EN, 25]]]] },
+  { id: 'chsl', group: 'SSC', name: 'SSC CHSL', posts: 'Plus Two posts, Tier 1', wrong: 1 / 4, tests: [['Tier 1', 60, [[EN, 25], [RE, 25], [QA, 25], [GK, 25]]]] },
+  { id: 'gd', group: 'SSC', name: 'SSC GD Constable', posts: 'Armed police forces, 10th level', wrong: 1 / 8, tests: [['Written exam', 60, [[RE, 20], [GK, 20], [QA, 20], [EN, 20]]]] },
+  { id: 'ntpc', group: 'RRB', name: 'RRB NTPC', posts: 'Station master, clerk and other posts, CBT 1', wrong: 1 / 3, tests: [['CBT 1', 90, [[GK, 40], [QA, 30], [RE, 30]]]] },
+  { id: 'groupd', group: 'RRB', name: 'RRB Group D', posts: 'Level 1 posts, CBT', wrong: 1 / 3, tests: [['CBT', 90, [[QA, 25], [RE, 30], [GK, 45]]]] },
+  { id: 'po', group: 'Bank', name: 'IBPS PO', posts: 'Probationary officer, prelims', wrong: 1 / 4, tests: [['Prelims', 60, [[EN, 30], [QA, 35], [RE, 35]]]] },
+  { id: 'clerk', group: 'Bank', name: 'IBPS and SBI Clerk', posts: 'Clerk, prelims', wrong: 1 / 4, tests: [['Prelims', 60, [[EN, 30], [QA, 35], [RE, 35]]]] },
+  { id: 'gramin', group: 'Bank', name: 'IBPS RRB Office Assistant', posts: 'Regional rural banks, prelims', wrong: 1 / 4, tests: [['Prelims', 45, [[RE, 40], [QA, 40]]]] },
+  { id: 'cse', papers: /^upsc-csp/, group: 'UPSC', name: 'UPSC Civil Services', posts: 'IAS, IPS and others, prelims paper 1', wrong: 1 / 3, tests: [['General Studies 1', 120, [[GK, 100]]]] },
+  // higher: how much of the maths is algebra, geometry and trigonometry. UPSC gives no fixed split, so this is an estimate.
+  { id: 'cds', papers: /^upsc-(cds|nda)/, higher: 0.6, group: 'UPSC', name: 'UPSC CDS', posts: 'Army, Navy and Air Force officers: three separate papers', wrong: 1 / 3, tests: [['English', 120, [[EN, 120]]], ['General Knowledge', 120, [[GK, 120]]], ['Maths', 120, [[QA, 100]]]] }
+];
+// PSC papers whose first questions are general knowledge, and how many. The rest of each paper is about the job.
+const GENERAL_PART = { '56-2025': 50, '72-2025': 50, '48-2026': 50, '69-2026': 50, '102-2026': 50, '119-2025': 50, '101-2026': 50, '114-2024': 50, '38-2024': 50, '122-2025': 50, '109-2025': 25, '106-2026': 10, '132-2025': 10, '115-2024': 10, '16-2023': 10, '38-2023': 10, '116-2024': 10 };
+const ABOUT_KERALA = /kerala|malabar|travancore|cochi|kochi|zamorin|malayal|thiruvan|idukki|wayanad|kozhikode|calicut|kannur|palakkad|thrissur|kollam|alappuzha|ernakulam|kottayam|kasar|sree |narayana guru|ayyan ?kali|ayyappan|vaikom|kadamman|padmanabh|marthanda|swathi|cherai|manipravalam|neelakkuyil|mathrubhash|karalar|panchayat|basheer|kurup|kunhi|menon|pillai|panick?er|vallathol|pazhassi|nair\b|namboo|chattampi|sangam/i;
+// shortcut: Kerala questions are found by name, so an unusual name can slip through; add it to ABOUT_KERALA.
+function suitsCentral(q) {
+  if (q.id.startsWith('upsc-')) return q.subject === EN || q.subject === GK;
+  const [, paper, number] = q.id.match(/^psc-(\d+-\d+)-(\d+)$/) || [], text = q.question + ' ' + q.options.join(' ');
+  if (!paper || ABOUT_KERALA.test(text) || /[\u0d00-\u0d7f]/.test(text)) return false;
+  return q.subject === EN ? !/legislature|minority interest/i.test(text)
+    : q.subject === GK && +number <= GENERAL_PART[paper] && !/computer|software|microsoft|VB\.NET|HTML|SQL|IT Act/i.test(text);
+}
+// General knowledge by subject, from the wording. The first match wins.
+const RECENT = /\b(recently|in (the )?news|current(ly)? (chairman|president|governor|chief)|summit|joint (military )?exercise|military exercise|nobel prize|padma|bharat ratna|booker|oscar|academy award|grammy|filmfare|film award|jnanpith|dadasaheb|khel ratna|arjuna award|award(ed)?\b.*\b20[12]\d|olympic|paralympic|asian games|commonwealth games|world cup|wimbledon|grand slam|open tennis|IPL|ranji|t20|fifa|world championship|gold medal|brand ambassador|theme of|coach of|will host|new capital|runs did)\b/i;
+const GK_TOPICS = [
+  ['History', /histor|dynast|emperor|empire|mughal|maurya|gupta|chola|pallava|chalukya|rashtrakuta|vijayanagar|bahmani|sultan|rajput|maratha|peshwa|shivaji|akbar|aurangzeb|jahangir|babur|ashoka|asoka|harsha|kushan|satavahana|harappa|indus valley|mohenjo|vedic|veda\b|upanishad|purana|buddh|jain|bodhisattva|tirthankara|stupa|sangha|bhakti|sufi|sikh guru|guru nanak|kabir|temple|viceroy|governor.general|east india company|british (rule|india|raj|government)|colonial|gandhi|nehru|tilak|ambedkar|bose\b|bhagat singh|patel\b|gokhale|naoroji|annie besant|home rule|satyagraha|non.cooperation|civil disobedience|quit india|swadeshi|khilafat|swaraj|cripps|cabinet mission|simon commission|round table|government of india act|rowlatt|jallianwala|revolt|1857|permanent settlement|ryotwari|zamindar|nationalis|freedom (movement|struggle|fighter)|indian national (congress|army)|muslim league|session of the congress|battle|treaty of|world war|cold war|french revolution|russian revolution|bolshevik|napoleon|renaissance|hitler|nazi|fascis|apartheid|ancient|medieval|century|inscription|epigraph|archaeolog|pillar|cave|sculpture|painting|classical (dance|music)|raga\b|bharatanatyam|kathak|kuchipudi|folk (dance|art|song)|reformer|samaj|\b1[0-8]\d\d\b|\b19[0-4]\d\b/i],
+  ['Polity', /constitution|article \d|articles? of the|parliament|lok sabha|rajya sabha|legislat|governor|president of india|vice.president|prime minister|council of ministers|cabinet|fundamental (right|dut)|directive principle|preamble|supreme court|high court|judicia|judge|\bwrit|habeas|amendment|schedule of|federal|panchayat|municipal|gram sabha|election|electoral|voter|political part|ordinance|money bill|speaker|attorney general|comptroller|citizenship|human rights|right to information|\bRTI\b|lokpal|democracy|sovereign|liberty|secular|union territor|emergency|commission for|public service commission|\bact, (19|20)\d\d|\bbill\b/i],
+  ['Economy', /econom|\bGDP\b|\bGNP\b|gross (domestic|national)|national income|inflation|price index|\bWPI\b|\bCPI\b|reserve bank|\bRBI\b|\bbank|repo rate|monetary|fiscal|deficit|budget|\btax|\bGST\b|five.year plan|planning commission|NITI|\bWTO\b|\bIMF\b|world bank|foreign exchange|foreign trade|foreign direct|export|import dut|currency|rupee|securities|stock|share market|\bSEBI\b|bond|insurance|poverty|unemploy|subsid|minimum support|disinvest|demand|supply|market|credit|microfinance|finance commission|industr(y|ial) policy|demographic|census|yojana|scheme|mission/i],
+  ['Geography', /river|tributar|mountain|himalaya|ghats?\b|plateau|peninsul|desert|ocean|\bsea\b|strait|gulf|island|\blake|dam\b|delta|glacier|glacial|volcan|earthquake|seismic|plate tectonic|continent|latitude|longitude|equator|tropic|monsoon|rainfall|climate|cyclone|\bwind|atmospher|troposphere|stratosphere|ozone|soil|forest|national park|sanctuar|biosphere|tiger reserve|wetland|ramsar|mangrove|biodivers|species|ecosystem|ecolog|environment|pollut|greenhouse|carbon|crop|agricultur|mineral|coal|iron ore|bauxite|rock|erosion|weather|landform|population density|capital (city )?of|border|located|country|countries|port\b|national highway|railway zone|map\b|solar system|planet|earth|moon|tide/i],
+  ['Science', /physic|chemi|biolog|cell\b|cells\b|tissue|\bDNA\b|\bRNA\b|gene\b|genes|genetic|enzyme|hormone|vitamin|protein|blood|heart|kidney|liver|lung|brain|bone|gland|digest|respirat|photosynth|plant|animal|bacteria|virus|disease|vaccine|antibiot|malaria|tubercul|atom|electron|proton|neutron|nucle|isotope|element|compound|molecul|acid|base\b|\bpH\b|salt|metal|alloy|oxid|reaction|gas\b|gases|liquid|temperature|heat|thermal|pressure|force|velocity|accelerat|momentum|energy|power|work done|mass\b|weight|gravit|lens|mirror|light|refract|reflect|wave|sound|frequency|magnet|electric|current|resist|circuit|voltage|semiconductor|laser|satellite|rocket|ISRO|DRDO|missile|space|telescope|nano|robot|artificial intelligence|blockchain|5G|soap|polymer|plastic|glass|cement|water/i]
+];
+const recentYear = q => +q.year > 2000 && [0, 1, 2].some(n => new RegExp(`\\b${q.year - n}\\b`).test(q.question)) && !/\bact\b|\bbill\b|amendment/i.test(q.question);
+function gkTopic(q) {
+  if (q.subject === 'Current Affairs') return 'Current affairs';
+  if (q.subject !== 'General Knowledge') return;
+  const text = q.question + ' ' + q.options.join(' ');
+  return RECENT.test(q.question) || recentYear(q) ? 'Current affairs' : (GK_TOPICS.find(t => t[1].test(q.question)) || GK_TOPICS.find(t => t[1].test(text)) || ['Other'])[0];
+}
+// </pure>
+
+/* ============ 3. SAVED STATE ============ */
+const KEY = 'exam-prep-v1';
+const defaults = () => ({
+  streak: { count: 0, last: '' },
+  stats: { attempted: 0, correct: 0 },
+  mistakes: {},     // question id -> { wrong, bookmarked }
+  cards: {},        // flashcard id -> { known, at }
+  syllabus: {},     // "exam|subject|topic" -> true
+  custom: { questions: [], formulas: [], grammar: [], flashcards: [] },
+  alertsSeen: [],
+  language: '',     // of mixed practice: '', 'Malayalam' or 'English'
+  test: null        // running or just-finished test, so closing the app loses nothing
+});
+let state = defaults();
+try { state = { ...state, ...JSON.parse(localStorage.getItem(KEY)) }; }
+catch (e) { alert('Saved progress could not be read: ' + e.message); }
+
+function save() {
+  try { localStorage.setItem(KEY, JSON.stringify(state)); }
+  catch (e) { alert('Could not save, phone storage may be full. Export a backup from the Data screen.\n' + e.message); }
+}
+SAMPLE.formulas.push(...QUANT_FORMULAS);
+const all = kind => mergeById(SAMPLE[kind], state.custom[kind]);
+const studiedToday = () => { state.streak = nextStreak(state.streak, new Date()); };
+
+/* ============ 4. SMALL UI HELPERS ============ */
+const $ = s => document.querySelector(s);
+const SHORT = { 'General Knowledge': 'GK' };
+const CENTRAL = ['SSC', 'RRB', 'Bank', 'UPSC'];
+const EXAMS = ['Kerala PSC', ...CENTRAL];
+const SUBJECTS = ['General Knowledge', 'Quantitative Aptitude', 'English', 'Reasoning', 'Current Affairs', 'Computer', 'Malayalam'];
+const btn = (act, label, v = '', cls = 'btn', extra = '') => `<button class="${cls}" data-act="${act}" data-v="${esc(v)}" ${extra}>${label}</button>`;
+const options = (list, selected) => list.map(([v, l]) => `<option value="${esc(v)}" ${String(v) === String(selected) ? 'selected' : ''}>${esc(l)}</option>`).join('');
+const tag = q => esc([q.exam, q.year || 'Sample', SHORT[q.subject] || q.subject].join(' · '));
+const clock = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+const pct = (n, d) => d ? Math.round(100 * n / d) : 0;
+const syllabusPct = exam => {
+  const ids = SYLLABUS_IDS.filter(id => !exam || id.startsWith(exam + '|'));
+  return pct(ids.filter(id => state.syllabus[id]).length, ids.length);
+};
+
+/* ============ 5. SCREENS ============ */
+let view = 'home';
+const ui = { exam: '', subject: '', count: 10, minutes: null, negative: 0, search: '', selfTest: false, revealed: new Set(),
+  open: new Set(), english: 'grammar', deck: '', flipped: false, newAlerts: new Set(), dataMsg: '' };
+let alerts = null, alertsError = '';
+let papers = [], papersError = '';   // papers/index.json
+const bank = new Map();              // paper id -> its questions, once loaded
+
+const allQuestions = () => [...all('questions'), ...[...bank.values()].flat()];
+const mixed = () => allQuestions().filter(q => inLanguage(q, state.language));
+const official = () => [...bank.values()].flat().filter(q => inLanguage(q, state.language));   // no samples or imports
+// Paper questions that suit a Central exam: its own papers if it has any, else all but the much harder Civil Services ones.
+const centralBank = exam => [...bank.values()].flat().filter(q => suitsCentral(q) && !topicOf(q) && (exam?.papers ? exam.papers.test(q.id) : exam ? !/^upsc-csp/.test(q.id) : true));
+const pscPapers = () => papers.filter(p => p.id.startsWith('psc-')), jobPapers = () => papers.filter(p => p.job), upscPapers = () => papers.filter(p => p.id.startsWith('upsc-'));
+const paperGroups = list => [...new Set(list.map(p => p.exam))].map(exam => { const some = list.filter(p => p.exam === exam); return `
+        <details data-open="${esc(exam)}" ${ui.open.has(exam) ? 'open' : ''}><summary class="row"><span class="font-medium">${esc(exam)}</span><span class="muted ml-auto whitespace-nowrap">${plural(some.length, 'paper')}</span>${icon('chev', 'chev w-4 h-4')}</summary>
+          <div class="split" style="background:var(--sunk);border-top:1px solid var(--line)">${some.map(p => line(esc(p.title),
+            `${esc(p.date.slice(0, 4))}${/^psc-\d/.test(p.id) ? ` · Paper ${esc(p.id.replace('psc-', '').replace('-', '/'))}` : ''} · ${p.count} questions · ${p.language ? esc(p.language) + ' · ' : ''}${esc(p.keyType)} key · <a class="link inline-block py-2" href="${esc(p.paper)}" target="_blank" rel="noopener noreferrer">Official paper (PDF)</a>`,
+            pair(btn('practise', 'Practice', p.id), btn('paper', 'Timed test', p.id, 'btn-main')))).join('')}</div></details>`; }).join('');
+// Questions for one subject of a Central exam. Maths and reasoning are made fresh; the rest come from real papers.
+function centralQuestions(exam, subject, n) {
+  const own = pick(all('questions').filter(q => q.exam === exam.group && q.subject === subject), n), left = n - own.length, higher = Math.round(left * (exam.higher || 0));
+  const more = subject === QA ? [...makeDrill('Maths', left - higher), ...makeDrill('Higher maths', higher)] : subject === RE ? makeDrill('Reasoning', left)
+    : pick(centralBank(exam).filter(q => q.subject === subject), left);
+  return pick([...own, ...more], n);
+}
+const GK_ORDER = ['Current affairs', 'History', 'Polity', 'Geography', 'Economy', 'Science', 'Other'];
+// Current affairs go out of date, so those come from the newest exams.
+function gkQuestions(topic, n) {
+  const list = centralBank().filter(q => topic ? q.gk === topic : q.gk);
+  return topic === 'Current affairs' ? pick(pick(list, list.length).sort((a, b) => b.year - a.year).slice(0, n * 3), n) : pick(list, n);
+}
+// PSC publishes answers only. Explanations of its papers were written for this app.
+const explain = q => !q.explanation || !/^psc-\d+-\d+-\d+$/.test(q.id) ? esc(q.explanation)
+  : q.explanation.startsWith('! ') ? `<b>PSC's answer looks doubtful (unofficial note):</b> ${esc(q.explanation.slice(2))}` : `<b>Why (unofficial):</b> ${esc(q.explanation)}`;
+const centralExam = id => CENTRAL_EXAMS.find(e => e.id === id);
+const languageField = () => `<label class="block">Question language<select class="field mt-1" data-field="language">${options([['', 'Both'], ['Malayalam', 'Malayalam papers'], ['English', 'English papers']], state.language)}</select></label>`;
+const pool = () => mixed().filter(q => (!ui.exam || q.exam === ui.exam) && (!ui.subject || q.subject === ui.subject));
+const defaultMinutes = n => Math.max(1, Math.ceil(n * 0.75)); // 75 minutes per 100 questions
+// Each mistake carries its own question, so the notebook works without loading its paper.
+const mistakeQuestions = () => Object.entries(state.mistakes).map(([id, m]) => m.q || all('questions').find(q => q.id === id)).filter(VALID.questions);
+const unseen = () => (alerts?.items || []).filter(a => !state.alertsSeen.includes(a.id));
+
+const ICONS = {
+  home: '<path d="M4 10.5 12 4l8 6.5V20h-5.5v-5.5h-5V20H4z"/>',
+  test: '<path d="M8 5H5v15h14V5h-3M8 3.5h8v3H8zM8.5 13l2.3 2.3 4.7-4.6"/>',
+  mistakes: '<path d="M5 4h12.5A1.5 1.5 0 0 1 19 5.5V20H6.5A1.5 1.5 0 0 1 5 18.5zM5 18a2 2 0 0 1 2-1.5h12M10 8l4 4M14 8l-4 4"/>',
+  formulas: '<path d="M17.5 7.5V4.5h-11L12.5 12l-6 7.5h11v-3"/>',
+  english: '<path d="M3.5 18 8 6l4.5 12M5 14h6M20.5 10v8M20.5 14a3 3.5 0 1 1-6 0 3 3.5 0 1 1 6 0"/>',
+  syllabus: '<path d="M4 6l1.5 1.5L8 5M4 12l1.5 1.5L8 11M4 18l1.5 1.5L8 17M11.5 6.5H20M11.5 12.5H20M11.5 18.5H20"/>',
+  alerts: '<path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 1.5h-15zM10 20.5h4"/>',
+  data: '<ellipse cx="12" cy="6" rx="7" ry="2.5"/><path d="M5 6v12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5V6M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/>',
+  state: '<path d="M12 21c4-4.5 6.5-7.7 6.5-11a6.5 6.5 0 0 0-13 0c0 3.3 2.5 6.5 6.5 11z"/><circle cx="12" cy="10" r="2.3"/>',
+  central: '<path d="M4 9.5 12 4.5l8 5zM5 20h14M6.5 9.5V17M10.2 9.5V17M13.8 9.5V17M17.5 9.5V17M5.5 17h13"/>',
+  back: '<path d="M19 12H5M11 6l-6 6 6 6"/>',
+  chev: '<path d="m9 6 6 6-6 6"/>'
+};
+const icon = (name, cls = 'w-5 h-5') => `<svg class="${cls} shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[name]}</svg>`;
+const chev = icon('chev', 'chev w-4 h-4 ml-auto');
+const plural = (n, word) => `${n.toLocaleString('en-IN')} ${word}${n === 1 ? '' : 's'}`;
+const head = (title, sub = '', action = '') => `<div class="flex flex-wrap items-start justify-between gap-3"><div class="min-w-0"><h2>${title}</h2>${sub ? `<p class="muted mt-1 max-w-2xl">${sub}</p>` : ''}</div>${action}</div>`;
+const line = (title, sub, action) => `<div class="row flex-wrap sm:flex-nowrap"><div class="min-w-0 basis-full sm:basis-auto sm:flex-1"><p class="font-medium break-words">${title}</p>${sub ? `<p class="muted">${sub}</p>` : ''}</div>${action}</div>`;
+const metrics = (items, cls) => `<dl class="metrics ${cls}">${items.map(([v, label, c = '']) => `<div class="${c} flex flex-col-reverse justify-end"><dt class="muted">${label}</dt><dd>${v}</dd></div>`).join('')}</dl>`;
+const bar = (value, attr = '') => `<div class="bar" aria-hidden="true"><span ${attr} style="width:${value}%"></span></div>`;   // the number is always written beside it
+const pair = (a, b) => `<div class="grid grid-cols-2 gap-2 w-full sm:w-auto sm:flex sm:shrink-0">${a}${b}</div>`;
+
+const VIEWS = {
+  home() {
+    const { attempted, correct } = state.stats, now = new Date(), days = liveStreak(state.streak, now), saved = mistakeQuestions().length;
+    const count = list => list.reduce((n, p) => n + p.count, 0), total = count(pscPapers()), upsc = count(upscPapers()), t = state.test && !state.test.result ? state.test : null, today = state.streak.last === dayKey(now);
+    const done = t ? t.answers.filter(a => a != null).length : 0;
+    const [title, text, action] = t ? ['Pick up where you stopped', `${esc(t.title || 'Your test')}: ${done} of ${t.questions.length} answered`, btn('go', 'Continue', 'test', 'btn w-full sm:w-auto')]
+      : [today ? 'Done for today' : days ? 'Keep your streak going' : 'Start with 10 questions', today ? 'You have studied today. Another 10 questions?' : 'A quick mixed drill, about 8 minutes.', btn('quick', today ? 'Start another drill' : "Start today's drill", 10, 'btn w-full sm:w-auto')];
+    const tile = (v, name, sub, cls) => btn('go', `${icon(v, 'w-7 h-7')}<span class="min-w-0"><span class="block text-lg font-semibold">${name}</span><span class="block muted mt-0.5">${sub}</span></span>${icon('chev', 'w-5 h-5 ml-auto self-center')}`, v, `tile ${cls}`);
+    const meter = (label, value, note) => `<div class="space-y-2"><div class="flex items-baseline justify-between gap-3"><span class="font-medium">${label}</span><span class="muted">${note}</span></div>${bar(value)}</div>`;
+    return `
+      <section class="hero flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+        <div class="space-y-4 min-w-0 flex-1"><div><h2>${title}</h2><p class="mt-1 break-words">${text}</p></div>${t ? `<div class="max-w-md">${bar(pct(done, t.questions.length))}</div>` : ''}${action}</div>
+        ${days ? `<div class="streak flex items-baseline gap-2 sm:block sm:pl-8 sm:pr-4"><b>${days}</b><p>day${days === 1 ? '' : 's'} in a row</p></div>` : ''}</section>
+      <section class="space-y-3"><h3>Choose your exam</h3><div class="grid gap-3 sm:grid-cols-2">
+        ${tile('state', 'State Govt', total ? `${plural(total, 'question')} from ${pscPapers().length} Kerala PSC papers` : 'Kerala PSC papers', 'green')}
+        ${tile('central', 'Central Govt', upsc ? `${plural(upsc, 'question')} from ${upscPapers().length} UPSC papers, plus SSC, RRB and Bank practice` : 'SSC, RRB, Bank and UPSC', '')}</div></section>
+      <div class="grid gap-6 lg:grid-cols-2 lg:items-start">
+        <section class="space-y-3"><h3>Test yourself</h3><div class="list">
+          ${line('Full mock test', '100 questions, 75 minutes, −0.33 for a wrong answer', btn('quick', 'Start test', 100, 'btn-main w-full sm:w-auto', 'aria-label="Start full mock test"'))}
+          ${line('Mistake notebook', saved ? `${plural(saved, 'question')} to go over` : 'Nothing saved yet', btn('go', 'Review', 'mistakes', 'btn w-full sm:w-auto', 'aria-label="Review mistakes"'))}
+          <div class="p-4">${languageField()}</div></div></section>
+        <section class="space-y-3"><h3>Your progress</h3><div class="card space-y-5">
+          ${meter('Accuracy', pct(correct, attempted), attempted ? `${pct(correct, attempted)}%, ${correct.toLocaleString('en-IN')} right of ${attempted.toLocaleString('en-IN')}` : 'No questions answered yet')}
+          ${Object.keys(SYLLABUS).map(exam => meter(`${exam} syllabus`, syllabusPct(exam), syllabusPct(exam) + '%')).join('')}
+          ${btn('go', 'Open syllabus', 'syllabus', 'btn w-full')}</div></section>
+      </div>`;
+  },
+
+  state() {
+    const total = pscPapers().reduce((n, p) => n + p.count, 0);
+    return `${head('State Govt: Kerala PSC', papersError ? '' : `${plural(total, 'question')} from ${pscPapers().length} official papers. Questions with figures or special symbols are left out.`)}
+      ${papersError ? `<p class="card">${esc(papersError)}</p>` : ''}
+      ${subjectCard('Kerala PSC')}
+      <section class="space-y-3"><h3>Papers by exam</h3><div class="list">${paperGroups(pscPapers().filter(p => !p.job))}</div></section>
+      <section class="space-y-3"><h3>Papers for a particular job</h3><p class="muted max-w-2xl">Mostly questions about the job itself, so they stay out of the mixed tests above.</p><div class="list">${paperGroups(jobPapers())}</div></section>`;
+  },
+
+  central() {
+    const loading = !bankTried && !papersError;
+    const real = {}, gk = {};
+    for (const q of official()) { const t = topicOf(q); if (t) real[t] = (real[t] || 0) + 1; }
+    for (const q of centralBank()) if (q.gk) gk[q.gk] = (gk[q.gk] || 0) + 1;
+    const topicRow = topic => `<details data-open="${esc(topic)}" ${ui.open.has(topic) ? 'open' : ''}><summary class="row"><span class="font-medium">${esc(topic)}</span><span class="muted ml-auto whitespace-nowrap">${loading ? 'counting…' : plural(real[topic] || 0, 'real question')}</span>${icon('chev', 'chev w-4 h-4')}</summary>
+        <div class="space-y-3 p-4" style="background:var(--sunk);border-top:1px solid var(--line)">
+          <div class="grid gap-3 md:grid-cols-2">${all('formulas').filter(f => f.topic === topic).map(f => formulaCard(f)).join('')}</div>
+          <div class="grid gap-2 sm:flex">${btn('drill', 'Practise 10 new questions', topic, 'btn-main')}
+          ${real[topic] ? btn('realTopic', real[topic] > 20 ? `Solve 20 of ${real[topic]} real questions` : `Solve ${plural(real[topic], 'real question')}`, topic) : ''}</div></div></details>`;
+    const groups = { SSC: 'SSC', RRB: 'Railway', Bank: 'Bank', UPSC: 'UPSC and Defence' };
+    return `${head('Central Govt', 'Open your exam for its pattern, a full mock test and practice by subject.')}
+      <div class="grid gap-5 md:grid-cols-2 md:items-start">${Object.entries(groups).map(([g, title]) => `<section class="space-y-3"><h3>${title}</h3><div class="list">${CENTRAL_EXAMS.filter(e => e.group === g).map(e =>
+        btn('openExam', `<span class="min-w-0"><span class="block font-medium">${e.name}</span><span class="block muted">${e.posts}</span></span>${chev}`, e.id, 'row')).join('')}</div></section>`).join('')}</div>
+      <section class="space-y-3"><div class="flex flex-wrap items-center justify-between gap-3"><h3>General knowledge by subject</h3>${pair(btn('gkPractise', 'Practise 20 mixed', ''), btn('gkTest', 'Timed test, 50', '', 'btn-main'))}</div>
+        <div class="list">${GK_ORDER.map(t => line(t, loading ? 'Loading…' : plural(gk[t] || 0, 'real question') + (t === 'Current affairs' ? ', newest exams first' : ''),
+          pair(btn('gkPractise', 'Practise 20', t, 'btn', `aria-label="Practise 20: ${t}"`), btn('gkTest', 'Timed test', t, 'btn', `aria-label="Timed test: ${t}"`)))).join('')}</div>
+        <p class="muted">Real questions from UPSC papers and the general part of Kerala PSC papers, with Kerala topics left out. Each question shows its exam year. Current affairs answers were right in that year.</p></section>
+      ${upscPapers().length ? `<section class="space-y-3"><h3>Real UPSC papers</h3><p class="muted max-w-2xl">Read from the official scans, with the official answer keys. Questions with tables, figures or unclear print are left out.</p><div class="list">${paperGroups(upscPapers())}</div></section>` : ''}
+      <div class="pt-3"><h3>Maths and reasoning by type</h3><p class="muted mt-1 max-w-2xl">SSC, Railway and Bank exams ask the same question types with new numbers. Learn the method, then practise. Algebra, geometry and trigonometry are asked in CDS and SSC. The types asked most in your Kerala PSC papers come first.</p></div>
+      <div class="sm:max-w-xs">${languageField()}</div>
+      ${Object.entries(GROUPS).map(([name, list]) => `<section class="space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-3"><h3>${name}</h3>${pair(btn('drill', 'Practise 20 mixed', name), btn('mixTest', 'Timed test, 20', name, 'btn-main'))}</div>
+        <div class="list">${[...list].sort((a, b) => (real[b.topic] || 0) - (real[a.topic] || 0)).map(t => topicRow(t.topic)).join('')}</div></section>`).join('')}
+      <section class="space-y-3"><h3>Official sites</h3><div class="list">
+        ${btn('go', `SSC notices in Alerts${chev}`, 'alerts', 'row')}
+        <a class="row" href="https://www.upsc.gov.in/examinations/previous-question-papers" target="_blank" rel="noopener noreferrer">UPSC previous question papers${chev}</a>
+        <a class="row" href="https://ssc.gov.in/" target="_blank" rel="noopener noreferrer">Staff Selection Commission${chev}</a></div></section>`;
+  },
+
+  exam() {
+    const e = centralExam(ui.central);
+    if (!e) return VIEWS.central();
+    const loading = !bankTried && !papersError, subjects = [...new Set(e.tests.flatMap(t => t[2].map(p => p[0])))], own = all('questions').filter(q => q.exam === e.group).length;
+    const suited = centralBank(e), from = e.papers ? 'real UPSC papers' : 'real UPSC and Kerala PSC papers, with Kerala topics left out';
+    const source = s => s === QA && e.higher ? 'New questions every time: algebra, geometry, trigonometry and arithmetic' : s === QA || s === RE ? 'New questions every time' : loading ? 'Loading…' : `${plural(suited.filter(q => q.subject === s).length, 'question')} from ${from}`;
+    const marks = { 0.25: '¼', 0.125: '⅛' }[e.wrong] || '⅓';
+    return `${head(e.name, e.posts)}
+      <section class="space-y-3"><h3>Mock test</h3><div class="list">${e.tests.map(([name, minutes, parts], i) =>
+        line(name, `${parts.reduce((n, p) => n + p[1], 0)} questions, ${minutes} minutes, −${marks} mark for a wrong answer${parts.length > 1 ? `<br>${parts.map(([s, n]) => `${SHORT[s] || s} ${n}`).join(' · ')}` : ''}`,
+          btn('centralMock', 'Start mock test', `${e.id}|${i}`, 'btn-main w-full sm:w-auto', `aria-label="Start mock test: ${name}"`))).join('')}</div>
+        <p class="muted">Each question counts as 1 mark here. In the real exam some sections have their own time limit, and patterns can change, so check the latest notice.</p></section>
+      <section class="space-y-3"><h3>Practise 20 by subject</h3><div class="list">${subjects.map(s =>
+        line(s, source(s), btn('centralPractise', 'Practise', `${e.id}|${s}`, 'btn w-full sm:w-auto', `aria-label="Practise ${s}"`))).join('')}</div></section>
+      <section class="space-y-3"><h3>Your ${e.group} questions</h3><div class="list">
+        ${own ? line('Samples and imports', plural(own, 'question'), pair(btn('examPractise', 'Practice', e.group), btn('examTest', 'Timed test', e.group, 'btn-main'))) : ''}
+        ${line('Add real questions', `Import questions marked ${e.group}. They are used first in these tests.`, btn('go', 'Import questions', 'data', 'btn w-full sm:w-auto'))}</div></section>`;
+  },
+
+  test() {
+    if (state.test) return state.test.result ? resultView() : questionView();
+    const qs = allQuestions(), n = Math.min(ui.count, pool().length);
+    const extra = (known, key) => [...new Set([...known, ...qs.map(q => q[key])])];
+    return `${head('New test', 'Choose what to include. The time limit adjusts to the number of questions.')}
+      <div class="card space-y-5 max-w-3xl"><div class="grid gap-4 sm:grid-cols-2">
+        ${languageField()}
+        <label class="block">Exam<select class="field mt-1" data-field="exam">${options([['', 'All'], ...extra(EXAMS, 'exam').map(x => [x, x])], ui.exam)}</select></label>
+        <label class="block">Subject<select class="field mt-1" data-field="subject">${options([['', 'All'], ...extra(SUBJECTS, 'subject').map(x => [x, SHORT[x] || x])], ui.subject)}</select></label>
+        <label class="block">Questions<select class="field mt-1" data-field="count">${options([10, 20, 50, 100].map(x => [x, x]), ui.count)}</select></label>
+        <label class="block">Time (minutes)<input class="field mt-1" type="number" min="1" max="300" data-field="minutes" value="${ui.minutes ?? defaultMinutes(n)}"></label>
+        <label class="block">Negative marking<select class="field mt-1" data-field="negative">${options([[0, 'None'], [1 / 3, '−0.33 (Kerala PSC, RRB)'], [0.25, '−0.25 (SSC, Bank)']], ui.negative)}</select></label></div>
+        <div class="flex flex-wrap items-center justify-between gap-3">
+        <p class="muted">${plural(pool().length, 'question')} match.${n < ui.count ? ` This test will have ${n}. Import more from the Data screen.` : ''}</p>
+        ${btn('start', 'Start test', '', 'btn-main w-full sm:w-auto', n ? '' : 'disabled')}</div>
+      </div>`;
+  },
+
+  mistakes() {
+    const qs = mistakeQuestions();
+    if (!qs.length) return `${head('Mistake Notebook')}<p class="card">Nothing here yet. Wrong answers and bookmarks from your tests are saved here.</p>`;
+    const subjects = [...new Set(qs.map(q => q.subject))];
+    return `${head('Mistake Notebook', plural(qs.length, 'saved question'), btn('retry', 'Re-attempt Weak Questions', '', 'btn-main w-full sm:w-auto'))}
+      ${subjects.map(s => `<section class="space-y-3"><h3>${esc(s)}</h3><div class="list">` + qs.filter(q => q.subject === s).map(q => `
+        <details><summary class="row"><span class="min-w-0"><span class="block whitespace-pre-line break-words">${esc(q.question)}</span>
+          <span class="block muted mt-1">${[state.mistakes[q.id].wrong ? '<span class="bad font-medium">Wrong</span>' : '', state.mistakes[q.id].bookmarked ? 'Bookmarked' : '', tag(q)].filter(Boolean).join(' · ')}</span></span>${chev}</summary>
+          <div class="px-4 pb-4 space-y-2"><p><b>Answer:</b> ${esc(q.options[q.answer])}</p>${q.explanation ? `<p>${explain(q)}</p>` : ''}
+          ${btn('mastered', 'Mastered, remove', q.id)}</div></details>`).join('') + '</div></section>').join('')}`;
+  },
+
+  formulas() {
+    return `${head('Formulas')}
+      <div class="flex flex-wrap items-center gap-x-6 gap-y-3"><input id="search" type="search" class="field sm:max-w-md" placeholder="Search formulas" aria-label="Search formulas" value="${esc(ui.search)}">
+      <label class="flex items-center gap-3 py-2"><input type="checkbox" class="w-5 h-5" data-field="selfTest" ${ui.selfTest ? 'checked' : ''}>Self-test: hide formulas until I tap</label></div>
+      <div id="formula-list" class="space-y-6">${formulaList()}</div>`;
+  },
+
+  english() {
+    const tabs = [['grammar', 'Grammar Rules'], ['cards', 'Flashcards']].map(([v, l]) => btn('english', l, v, ui.english === v ? 'chip-on' : 'chip', `aria-pressed="${ui.english === v}"`)).join(' ');
+    return `${head('English', '', `<div class="seg">${tabs}</div>`)}${ui.english === 'grammar' ? grammarView() : cardView()}`;
+  },
+
+  syllabus() {
+    return `${head(`Syllabus: <span id="pct-all">${syllabusPct()}%</span> done`, 'Tick a topic when you have finished it.')}
+      <div class="list">${Object.entries(SYLLABUS).map(([exam, subs]) => `<details><summary class="row"><span class="font-medium w-24 shrink-0">${exam}</span><span class="flex-1">${bar(syllabusPct(exam), `data-bar="${exam}"`)}</span><span class="muted w-10 text-right" data-pct="${exam}">${syllabusPct(exam)}%</span>${icon('chev', 'chev w-4 h-4')}</summary>
+        <div class="grid gap-x-8 px-4 pb-4 md:grid-cols-2">${Object.entries(subs).map(([sub, topics]) => `<div class="mt-3"><h4>${esc(sub)}</h4>${topics.map(t => {
+          const id = `${exam}|${sub}|${t}`;
+          return `<label class="flex items-center gap-3 py-2"><input type="checkbox" class="w-5 h-5 shrink-0" data-topic="${esc(id)}" ${state.syllabus[id] ? 'checked' : ''}>${esc(t)}</label>`;
+        }).join('')}</div>`).join('')}</div></details>`).join('')}</div>`;
+  },
+
+  alerts() {
+    const when = iso => new Date(iso).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
+    const checked = Object.entries(alerts?.checked || {}).map(([s, t]) => `${esc(s)} ${esc(new Date(t).toLocaleString('en-IN', { day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' }))}`).join(' · ');
+    const items = (alerts?.items || []).filter(a => /^https?:\/\//.test(a.link));
+    return `${head('Alerts', checked ? `Last checked: ${checked}` : '', btn('refresh', 'Refresh'))}
+      ${alertsError ? `<p class="card">${esc(alertsError)}</p>` : ''}
+      ${items.length ? `<div class="list">${items.map(a => `
+        <a class="row" href="${esc(a.link)}" target="_blank" rel="noopener noreferrer"><span class="min-w-0">
+          <span class="block break-words">${esc(a.title)}</span>
+          <span class="block muted mt-1">${ui.newAlerts.has(a.id) ? '<b class="bad">New</b> · ' : ''}${esc(a.source)} · ${esc(a.type)} · ${when(a.date)}</span></span>${chev}</a>`).join('')}</div>` : ''}`;
+  },
+
+  data() {
+    const c = state.custom;
+    return `${head('Data')}
+      ${ui.dataMsg ? `<p class="card" role="status">${esc(ui.dataMsg)}</p>` : ''}
+      <div class="grid gap-5 lg:grid-cols-5 lg:items-start">
+      <section class="card space-y-3 lg:col-span-3"><h3>Import JSON</h3>
+        <p class="muted">A list of questions, formulas, grammar rules or flashcards, or a backup file. An item with an id you already have replaces the old one.</p>
+        <input type="file" id="file" accept=".json,application/json" class="block w-full text-sm" aria-label="Choose a JSON file">
+        <textarea id="paste" rows="6" class="field font-mono text-sm" placeholder="…or paste JSON here" aria-label="Paste JSON"></textarea>
+        ${btn('import', 'Import pasted JSON', '', 'btn-main w-full sm:w-auto')}
+        <p class="muted">Imported so far: ${c.questions.length} questions, ${c.formulas.length} formulas, ${c.grammar.length} grammar rules, ${c.flashcards.length} flashcards.</p></section>
+      <section class="card space-y-3 lg:col-span-2"><h3>Backup</h3>
+        ${btn('export', 'Export Progress', '', 'btn w-full')}
+        ${btn('reset', 'Reset Progress', '', 'btn w-full bad')}
+        <p class="muted">Reset clears stats, streak, mistakes, flashcards and syllabus ticks. Imported content stays.</p></section></div>`;
+  }
+};
+
+const subjectCard = exam => `<section class="card space-y-4"><h3>Practise 20 by subject</h3>
+  <div class="sm:max-w-xs">${languageField()}</div>
+  <div class="seg">${SUBJECTS.filter(s => s !== 'Current Affairs' && (s !== 'Malayalam' || exam === 'Kerala PSC' && state.language !== 'English')).map(s => btn('subject', esc(SHORT[s] || s), `${exam}|${s}`, 'chip')).join('')}</div>
+  <p class="muted">Subjects are sorted automatically, so a few may be in the wrong group.</p></section>`;
+
+const bookmarkBtn = (q, cls) => btn('bookmark', state.mistakes[q.id]?.bookmarked ? 'Bookmarked' : 'Bookmark', q.id, cls, `aria-pressed="${!!state.mistakes[q.id]?.bookmarked}"`);
+const submitButton = (t, cls) => btn('submit', t.practice ? 'Finish practice' : 'Submit test', '', cls);
+function questionView() {
+  const t = state.test, q = t.questions[t.at], marked = t.marked[t.at];
+  const shown = t.practice && t.answers[t.at] != null;   // practice shows the answer straight away
+  const look = i => shown && i === q.answer ? 'right' : t.answers[t.at] !== i ? '' : shown ? 'wrong' : 'on';
+  const cell = i => t.answers[i] == null ? '' : !t.practice ? 'on' : t.answers[i] === t.questions[i].answer ? 'right' : 'wrong';
+  const status = i => (t.answers[i] == null ? 'unanswered' : { on: 'answered', right: 'right', wrong: 'wrong' }[cell(i)]) + (t.marked[i] ? ', marked for review' : '');
+  const key = (cls, label) => `<span class="inline-flex items-center gap-2"><span class="cell ${cls}" style="width:16px;height:16px" aria-hidden="true"></span>${label}</span>`;
+  return `<div class="flex items-start justify-between gap-4"><div class="min-w-0"><h2>Question ${t.at + 1} of ${t.questions.length}</h2>${t.title ? `<p class="muted break-words">${esc(t.title)}</p>` : ''}</div>
+      ${t.practice ? '<span class="muted pt-1">Practice</span>' : '<b id="timer" class="tabular-nums text-xl" aria-label="Time left"></b>'}</div>
+    ${bar(pct(t.answers.filter(a => a != null).length, t.questions.length))}
+    <div class="grid gap-5 lg:grid-cols-3 lg:items-start">
+      <div class="space-y-4 lg:col-span-2">
+        <div class="card space-y-3 sm:p-6"><p class="muted">${tag(q)}</p><p class="text-lg whitespace-pre-line break-words">${esc(q.question)}</p>
+          ${q.options.map((o, i) => btn('answer', `<b>${String.fromCharCode(65 + i)}</b><span class="min-w-0 break-words">${esc(o)}</span>`, i, `option ${look(i)}`, `aria-pressed="${t.answers[t.at] === i}" ${shown ? 'disabled' : ''}`)).join('')}
+          ${shown ? `<p role="status" class="pt-1">${t.answers[t.at] === q.answer ? '<b class="ok">Right.</b>' : `<b class="bad">Wrong. The answer is ${String.fromCharCode(65 + q.answer)}.</b>`} ${explain(q)}</p>` : ''}</div>
+        <div class="grid grid-cols-2 gap-2">${btn('jump', 'Previous', t.at - 1, 'btn', t.at ? '' : 'disabled')}${t.at < t.questions.length - 1 ? btn('jump', 'Next', t.at + 1, 'btn-main') : submitButton(t, 'btn-main')}</div>
+        <div class="grid grid-cols-3 gap-2 text-sm">
+          ${btn('mark', marked ? 'Marked' : 'Mark for review', '', 'btn px-2', `aria-pressed="${!!marked}"`)}
+          ${bookmarkBtn(q, 'btn px-2')}
+          ${btn('clear', 'Clear answer', '', 'btn px-2', t.answers[t.at] == null || t.practice ? 'disabled' : '')}</div></div>
+      <div class="card space-y-4"><h3>All questions</h3>
+        <div class="grid grid-cols-6 sm:grid-cols-10 lg:grid-cols-5 gap-2">${t.questions.map((_, i) => btn('jump', i + 1, i, `cell ${cell(i)} ${t.marked[i] ? 'flag' : ''} ${i === t.at ? 'now' : ''}`, `aria-label="Question ${i + 1}, ${status(i)}"${i === t.at ? ' aria-current="true"' : ''}`)).join('')}</div>
+        <p class="muted flex flex-wrap gap-x-4 gap-y-2">${t.practice ? key('right', 'Right') + key('wrong', 'Wrong') : key('on', 'Answered')}${key('', 'Unanswered')}${key('flag', 'Marked')}</p></div></div>`;
+}
+function resultView() {
+  const t = state.test, r = t.result;
+  return `${head('Scorecard', esc(t.title || ''), btn('new', 'New test', '', 'btn-main w-full sm:w-auto'))}
+    ${metrics([[`${+r.score.toFixed(2)} / ${t.questions.length}`, 'Score', 'col-span-2 lg:col-span-1'], [r.right, 'Right'], [r.wrong, 'Wrong'], [r.skipped, 'Skipped'], [r.accuracy + '%', 'Accuracy'], [clock(r.seconds), 'Time taken'], [t.negative ? '−' + t.negative.toFixed(2) : 'None', 'Negative marking']], 'grid-cols-2 lg:grid-cols-7')}
+    <section class="space-y-3"><h3>Answers</h3><div class="list">
+    ${t.questions.map((q, i) => { const a = t.answers[i], ok = a === q.answer; return `
+      <div class="p-4 space-y-2"><p class="muted">${i + 1}. ${a == null ? '<b>Skipped</b>' : ok ? '<b class="ok">Right</b>' : '<b class="bad">Wrong</b>'} · ${tag(q)}</p><p class="whitespace-pre-line break-words">${esc(q.question)}</p>
+        ${a != null && !ok ? `<p class="bad">Your answer: ${esc(q.options[a])}</p>` : ''}
+        <p class="ok">Correct answer: ${esc(q.options[q.answer])}</p>${q.explanation ? `<p class="muted">${explain(q)}</p>` : ''}
+        ${bookmarkBtn(q, 'chip')}</div>`; }).join('')}</div></section>`;
+}
+
+function formulaList() {
+  const words = ui.search.toLowerCase().trim();
+  const found = all('formulas').filter(f => [f.topic, f.title, f.formula, f.trick, f.example].join(' ').toLowerCase().includes(words));
+  if (!found.length) return '<p class="card">No formula matches that search.</p>';
+  return [...new Set(found.map(f => f.topic))].map(topic => `<section class="space-y-3"><h3>${esc(topic)}</h3><div class="grid gap-3 md:grid-cols-2">${found.filter(f => f.topic === topic).map(f => formulaCard(f)).join('')}</div></section>`).join('');
+}
+function formulaCard(f) {
+  return `
+    <article class="card space-y-3 min-w-0"><h4>${esc(f.title)}</h4>
+      ${ui.selfTest && !ui.revealed.has(f.id)
+        ? btn('reveal', 'Recall it, then tap to reveal', f.id, 'btn w-full py-6')
+        : `<pre>${esc(f.formula)}</pre>
+           <p><b>Shortcut:</b> ${esc(f.trick)}</p><p><b>Example:</b> ${esc(f.example)}</p>`}</article>`;
+}
+
+const grammarView = () => `<div class="list">${all('grammar').map(g => `<article class="p-4 space-y-1"><h3>${esc(g.topic)}</h3><p>${esc(g.rule)}</p>
+  <p class="bad"><b>Wrong:</b> ${esc(g.wrong)}</p><p class="ok"><b>Right:</b> ${esc(g.right)}</p></article>`).join('')}</div>`;
+
+// Cards you know leave the deck; "Review Again" sends a card to the back.
+const deckCards = () => all('flashcards').filter(c => !ui.deck || c.type === ui.deck);
+const dueCards = () => deckCards().filter(c => !state.cards[c.id]?.known).sort((a, b) => (state.cards[a.id]?.at || 0) - (state.cards[b.id]?.at || 0));
+function cardView() {
+  const types = ['', ...new Set(all('flashcards').map(c => c.type))], due = dueCards(), c = due[0];
+  return `<div class="flex flex-wrap items-center justify-between gap-3"><div class="seg">${types.map(t => btn('deck', esc(t || 'All'), t, ui.deck === t ? 'chip-on' : 'chip', `aria-pressed="${ui.deck === t}"`)).join('')}</div>
+    <p class="muted">${deckCards().length - due.length} of ${deckCards().length} known</p></div>
+    ${c ? `<div class="space-y-3 max-w-2xl mx-auto">${btn('flip', `<span class="block muted mb-3">${ui.flipped ? 'Answer' : esc(c.type)}</span><span class="text-xl">${esc(ui.flipped ? c.back : c.front)}</span>${ui.flipped ? '' : '<span class="block muted mt-4">Tap to see the answer</span>'}`, c.id, 'card w-full min-h-[14rem]')}
+      <div class="grid grid-cols-2 gap-2">${btn('rate', 'Review Again', 0)}${btn('rate', 'Know It', 1, 'btn-main')}</div></div>`
+      : `<div class="card space-y-3"><p>You know every card in this deck.</p>${btn('restart', 'Study this deck again', '', 'btn-main')}</div>`}`;
+}
+
+/* ============ 6. RENDERING ============ */
+const TABS = [['home', 'Home'], ['test', 'Test'], ['mistakes', 'Mistakes'], ['formulas', 'Formulas'], ['english', 'English'], ['syllabus', 'Syllabus'], ['alerts', 'Alerts'], ['data', 'Data']];
+const TAB_OF = { state: 'home', central: 'home', exam: 'home' };   // screens reached from another tab
+function renderNav() {
+  const tab = TAB_OF[view] || view;
+  const dot = unseen().length ? '<span class="dot absolute top-1.5 right-2 lg:static lg:ml-auto"></span><span class="sr-only">, new items</span>' : '';
+  $('#nav').innerHTML = `<div class="grid grid-cols-7 lg:block lg:space-y-1">${TABS.map(([v, label]) =>   // on a phone, Data is in the top bar
+    btn('go', `${icon(v)}<span>${label}</span>${v === 'alerts' ? dot : ''}`, v,
+      `tab flex-col gap-1 py-2 text-[11px] lg:flex-row lg:gap-3 lg:w-full lg:px-3 lg:py-2.5 lg:text-sm ${v === 'data' ? 'hidden lg:flex' : ''}`, tab === v ? 'aria-current="page"' : '')).join('')}</div>`;
+}
+// Every screen but Home has a way out at the top. Inside a running test it is Quit, which asks first.
+function backButton() {
+  if (view === 'home') return '';
+  const t = view === 'test' && state.test, to = t && t.from !== 'test' && VIEWS[t.from] ? t.from : view === 'exam' ? 'central' : 'home';
+  return t && !t.result ? `<div class="flex items-center justify-between gap-3">${btn('quit', `${icon('back')}${t.practice ? 'Quit practice' : 'Quit test'}`, '', 'back')}${submitButton(t, 'btn')}</div>` : btn('go', `${icon('back')}Back`, to, 'back');
+}
+function render() {
+  const f = document.activeElement?.dataset || {};   // keep keyboard focus across the redraw
+  $('#app').innerHTML = backButton() + VIEWS[view]();
+  renderNav();
+  tick();
+  if (f.act) document.querySelector(`[data-act="${f.act}"][data-v="${CSS.escape(f.v)}"]`)?.focus({ preventScroll: true });
+  else if (f.field) document.querySelector(`[data-field="${f.field}"]`)?.focus({ preventScroll: true });
+}
+function go(v) {
+  view = v;
+  ui.dataMsg = '';
+  if (v === 'alerts') openAlerts();
+  if ((v === 'test' && !state.test || v === 'central' || v === 'exam') && !papers.every(p => p.job || bank.has(p.id))) loadBank().then(() => { if (view === v && (v !== 'test' || !state.test)) render(); });
+  render();
+  scrollTo(0, 0);
+}
+
+/* ============ 7. PAPERS AND TESTS ============ */
+async function getJson(url) {
+  const r = await fetch(url, { cache: 'no-cache' });
+  if (!r.ok) throw new Error('HTTP ' + r.status);
+  return r.json();
+}
+async function loadPapers() {
+  try { papers = await getJson('papers/index.json'); }
+  catch (e) { papersError = 'Could not load the paper list: ' + e.message; }
+  if (['home', 'state', 'central', 'exam', 'test'].includes(view)) go(view);
+}
+async function loadPaper(id) {
+  if (!bank.has(id)) {
+    const language = papers.find(p => p.id === id)?.language || 'English';
+    const questions = (await getJson(`papers/${encodeURIComponent(id)}.json`)).filter(VALID.questions).map(q => ({ ...q, language, gk: gkTopic(q) }));
+    if (jobPapers().some(p => p.id === id)) return questions;   // kept out of the mixed tests
+    bank.set(id, questions);
+  }
+  return bank.get(id);
+}
+// shortcut: loads every paper (about 30 KB each), split by subject once there are a few hundred.
+let bankTried = false;   // offline, some papers may be missing, so do not wait for all of them
+const loadBank = () => Promise.allSettled(papers.filter(p => !p.job).map(p => loadPaper(p.id))).then(() => { bankTried = papers.length > 0; });
+
+async function runPaper(id, practice) {
+  const p = papers.find(x => x.id === id);
+  try { startTest(await loadPaper(id), 0, practice ? 0 : 1 / 3, { practice, title: p.title }); }
+  catch (e) { alert('Could not load this paper: ' + e.message); }
+}
+// minutes 0 means the usual 0.75 minutes a question
+function startTest(questions, minutes, negative, { practice = false, title = '' } = {}) {
+  if (state.test && !state.test.result && !confirm('A test is still running. Discard it and start a new one?')) return go('test');
+  if (!questions.length) return alert('No questions found for this choice.');
+  const now = Date.now();
+  state.test = { from: view, practice, title, questions, answers: questions.map(() => null), marked: questions.map(() => false), at: 0, negative, start: now, end: practice ? null : now + (minutes || defaultMinutes(questions.length)) * 60000, result: null };
+  save();
+  go('test');
+}
+function pick(list, n) {   // n random items (Fisher-Yates)
+  const a = [...list];
+  for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+  return a.slice(0, n);
+}
+function finishTest() {
+  const t = state.test;
+  t.result = { ...scoreTest(t.questions, t.answers, t.negative), seconds: Math.round((Math.min(Date.now(), t.end ?? Infinity) - t.start) / 1000) };
+  state.stats.attempted += t.result.right + t.result.wrong;
+  state.stats.correct += t.result.right;
+  t.questions.forEach((q, i) => { if (t.answers[i] != null && t.answers[i] !== q.answer) state.mistakes[q.id] = { ...state.mistakes[q.id], wrong: true, q }; });
+  if (t.result.right + t.result.wrong) studiedToday();
+  save();
+  go('test');
+}
+function tick() {
+  const t = state.test;
+  if (!t || t.result || t.practice) return;
+  const left = Math.ceil((t.end - Date.now()) / 1000);
+  if (left <= 0) return finishTest();
+  if ($('#timer')) { $('#timer').textContent = clock(left); $('#timer').classList.toggle('bad', left < 60); }
+}
+setInterval(tick, 1000);
+
+/* ============ 8. ALERTS ============ */
+async function loadAlerts() {
+  try {
+    const r = await fetch('alerts.json', { cache: 'no-store' });
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const data = await r.json();
+    if (!Array.isArray(data.items)) throw new Error('alerts.json has no items list');
+    alerts = data;
+    alertsError = '';
+  } catch (e) { alertsError = 'Could not load alerts: ' + e.message; }
+  if (view === 'alerts') { openAlerts(); render(); } else renderNav();
+}
+// Opening the tab clears the red dot but keeps the "New" labels on screen.
+function openAlerts() {
+  const fresh = unseen().map(a => a.id);
+  if (!fresh.length) return;
+  ui.newAlerts = new Set(fresh);
+  state.alertsSeen = alerts.items.map(a => a.id);
+  save();
+}
+
+/* ============ 9. IMPORT / EXPORT ============ */
+function importJson(raw) {
+  let json;
+  try { json = JSON.parse(raw); } catch (e) { return 'That is not valid JSON: ' + e.message; }
+  if (json?.app === KEY) {
+    if (!confirm('Restore this backup? It replaces the progress on this phone.')) return 'Restore cancelled.';
+    const fresh = defaults(), { skipped, ...custom } = parseContent(json.state?.custom);
+    for (const k of ['streak', 'stats', 'mistakes', 'cards', 'syllabus', 'alertsSeen'])
+      if (json.state?.[k] && typeof json.state[k] === 'object' && Array.isArray(json.state[k]) === Array.isArray(fresh[k])) fresh[k] = json.state[k];
+    for (const [o, k] of [['stats', 'attempted'], ['stats', 'correct'], ['streak', 'count']]) fresh[o][k] = Number(fresh[o][k]) || 0;
+    state = { ...fresh, custom, language: state.language };
+    save();
+    return 'Backup restored.';
+  }
+  const { skipped, ...found } = parseContent(json);
+  const counts = Object.entries(found).filter(([, v]) => v.length).map(([k, v]) => `${v.length} ${k}`);
+  for (const k in found) state.custom[k] = mergeById(state.custom[k], found[k]);
+  save();
+  return (counts.length ? 'Imported ' + counts.join(', ') + '.' : 'Nothing was imported.') + (skipped ? ` Skipped ${skipped} with missing or wrong fields.` : '');
+}
+function exportJson() {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([JSON.stringify({ app: KEY, state: { ...state, test: null } }, null, 1)], { type: 'application/json' }));
+  a.download = `exam-prep-backup-${dayKey(new Date())}.json`;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 10000);
+}
+
+/* ============ 10. EVENTS ============ */
+const ACTIONS = {
+  go,
+  async quick(v) { await loadBank(); startTest(pick(mixed(), +v), 0, v === '100' ? 1 / 3 : 0); },
+  start() { startTest(pick(pool(), ui.count), ui.minutes, ui.negative); },
+  retry() { startTest(pick(mistakeQuestions(), 100), 0, 0); },
+  paper(id) { runPaper(id, false); },
+  practise(id) { runPaper(id, true); },
+  examTest(exam) { startTest(pick(all('questions').filter(q => q.exam === exam), 100), 0, exam === 'RRB' || exam === 'UPSC' ? 1 / 3 : 0.25, { title: exam }); },
+  examPractise(exam) { startTest(pick(all('questions').filter(q => q.exam === exam), 100), 0, 0, { practice: true, title: exam }); },
+  async subject(v) {
+    const [exam, subject] = v.split('|');
+    await loadBank();
+    startTest(pick(mixed().filter(q => q.exam === exam && q.subject === subject), 20), 0, 0, { practice: true, title: `${exam}: ${subject}` });
+  },
+  openExam(id) { ui.central = id; go('exam'); },
+  async centralMock(v) {
+    const [id, i] = v.split('|'), e = centralExam(id), [name, minutes, parts] = e.tests[i];
+    await loadBank();
+    startTest(parts.flatMap(([subject, n]) => centralQuestions(e, subject, n)), minutes, e.wrong, { title: `${e.name}: ${name}` });
+  },
+  async centralPractise(v) {
+    const [id, subject] = v.split('|'), e = centralExam(id);
+    await loadBank();
+    startTest(centralQuestions(e, subject, 20), 0, 0, { practice: true, title: `${e.name}: ${subject}` });
+  },
+  drill(name) { startTest(makeDrill(name, GROUPS[name] ? 20 : 10), 0, 0, { practice: true, title: name }); },
+  mixTest(name) { startTest(makeDrill(name, 20), 0, 0, { title: name }); },
+  realTopic(topic) { startTest(pick(official().filter(q => topicOf(q) === topic), 20), 0, 0, { practice: true, title: `${topic}: real questions` }); },
+  gkPractise(topic) { startTest(gkQuestions(topic, 20), 0, 0, { practice: true, title: topic || 'General knowledge' }); },
+  gkTest(topic) { startTest(gkQuestions(topic, 50), 0, 1 / 3, { title: topic || 'General knowledge' }); },
+  answer(v) { state.test.answers[state.test.at] = +v; },
+  clear() { state.test.answers[state.test.at] = null; },
+  mark() { const t = state.test; t.marked[t.at] = !t.marked[t.at]; },
+  jump(v) { state.test.at = +v; },
+  submit() {
+    const left = state.test.answers.filter(a => a == null).length;
+    if (confirm(left ? `Finish with ${left} unanswered?` : 'Finish and see the scorecard?')) finishTest();
+  },
+  new() { state.test = null; },
+  quit() {
+    if (!confirm('Quit now? Your answers will be lost and you will not get a score.')) return;
+    const { from } = state.test;
+    state.test = null;
+    go(VIEWS[from] ? from : 'home');
+  },
+  bookmark(id) {
+    const m = { ...state.mistakes[id] };
+    m.bookmarked = !m.bookmarked;
+    m.q ??= state.test?.questions.find(q => q.id === id);
+    if (m.wrong || m.bookmarked) state.mistakes[id] = m; else delete state.mistakes[id];
+  },
+  mastered(id) { delete state.mistakes[id]; },
+  reveal(id) { ui.revealed.add(id); },
+  english(v) { ui.english = v; ui.flipped = false; },
+  deck(v) { ui.deck = v; ui.flipped = false; },
+  flip() { ui.flipped = !ui.flipped; },
+  rate(v) { state.cards[dueCards()[0].id] = { known: v === '1', at: Date.now() }; ui.flipped = false; studiedToday(); },
+  restart() { for (const c of deckCards()) delete state.cards[c.id]; },
+  refresh() { loadAlerts(); },
+  import() { ui.dataMsg = importJson($('#paste').value); },
+  export() { exportJson(); },
+  reset() {
+    if (!confirm('Reset all progress? This cannot be undone unless you exported a backup.')) return;
+    state = { ...defaults(), custom: state.custom, alertsSeen: state.alertsSeen, language: state.language };
+    ui.dataMsg = 'Progress reset.';
+  }
+};
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-act]');
+  if (!b) return;
+  ACTIONS[b.dataset.act](b.dataset.v);
+  if (b.dataset.act !== 'go') { save(); render(); }
+});
+document.addEventListener('change', async e => {
+  const { field, topic } = e.target.dataset;
+  if (topic) {   // update in place so the open section stays open
+    if (e.target.checked) state.syllabus[topic] = true; else delete state.syllabus[topic];
+    save();
+    $('#pct-all').textContent = syllabusPct() + '%';
+    document.querySelectorAll('[data-pct]').forEach(s => { s.textContent = syllabusPct(s.dataset.pct) + '%'; });
+    document.querySelectorAll('[data-bar]').forEach(s => { s.style.width = syllabusPct(s.dataset.bar) + '%'; });
+  } else if (field === 'selfTest') { ui.selfTest = e.target.checked; ui.revealed.clear(); render(); }
+  else if (field === 'language') { state.language = e.target.value; ui.minutes = null; save(); render(); }
+  else if (field === 'minutes') { ui.minutes = Math.min(300, Math.max(1, Math.round(+e.target.value) || 1)); render(); }
+  else if (field) { ui[field] = ['count', 'negative'].includes(field) ? +e.target.value : e.target.value; if (field !== 'negative') ui.minutes = null; render(); }
+  else if (e.target.id === 'file' && e.target.files[0]) { ui.dataMsg = importJson(await e.target.files[0].text()); render(); }
+});
+document.addEventListener('toggle', e => {   // remember open sections across redraws
+  const exam = e.target.dataset?.open;
+  if (exam) e.target.open ? ui.open.add(exam) : ui.open.delete(exam);
+}, true);
+document.addEventListener('input', e => {
+  if (e.target.id === 'search') { ui.search = e.target.value; $('#formula-list').innerHTML = formulaList(); }
+});
+// An installed app is usually resumed, not reloaded, so check again when it comes back.
+document.addEventListener('visibilitychange', () => { if (!document.hidden) loadAlerts(); });
+
+render();
+loadPapers();
+loadAlerts();
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(e => console.warn('Offline mode is off:', e));
+</script>
+</body>
+</html>

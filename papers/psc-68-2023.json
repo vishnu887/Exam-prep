@@ -1,0 +1,872 @@
+[
+{
+"id": "psc-68-2023-1",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The mobility of electrons in a semiconductor is defined as the",
+"options": [
+"Drift velocity per unit magnetic field",
+"Diffusion velocity per unit magnetic field",
+"Drift velocity per unit electric field",
+"Diffusion velocity per unit electric field"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-8",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The change in barrier potential of a silicon PN junction with temperature is",
+"options": [
+"0.0025 volts per degree C",
+"0.0250 volts per degree C",
+"0.0030 volts per degree C",
+"0.0014 volts per degree C"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-10",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Negative resistance characteristics is exhibited by a",
+"options": [
+"Zener diode",
+"Schottky diode",
+"Photo diode",
+"Tunnel diode"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-11",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The zener breakdown voltage __________ as temperature is increased.",
+"options": [
+"decreases",
+"Increases",
+"Remains constant",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-12",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Varactor diodes are used in",
+"options": [
+"Tuning of an LC circuit",
+"Special types of amplifiers",
+"Parametric amplifiers",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-14",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The ripple factor of power supply is a measure of",
+"options": [
+"lts filter efficiency",
+"Diode rating",
+"Purity of power output",
+"Its voltage regulation"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-15",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Transformer utilization factor of a full wave rectifier is",
+"options": [
+"0.482",
+"0.693",
+"1.11",
+"0.821"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-16",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Peak inverse voltage of each diode in a bridge rectifier is",
+"options": [
+"Vm",
+"2 Vm",
+"Vm/2",
+"3 Vm"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-17",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For the capacitor filter, under no load condition, the ripple is",
+"options": [
+"max",
+"0",
+"1",
+"None"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-20",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For a filter, no load output voltage is 300 V and full load output voltage is 280 V. The regulation of the circuit is",
+"options": [
+"9.6%",
+"4.2%",
+"6.75%",
+"7.1%"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-21",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A series lCR circuit is resonant at 150 kHz and has a Q of 50. The lower half power frequency is",
+"options": [
+"153 kHz",
+"148.5 kHz",
+"147.5 kHz",
+"200 kHz"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-23",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Transformers are rated in KVA, because they are working with",
+"options": [
+"Varying voltage",
+"Varying current",
+"Varying power",
+"Varying power factor"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-24",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In slip ring induction motor which type of speed control is used ?",
+"options": [
+"Rotor rheostat",
+"Stator rheostat",
+"Flux control",
+"Armature control"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-25",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Superposition theorem can be applicable only to circuits having __________ element.",
+"options": [
+"Non-linear",
+"Passive",
+"linear bilateral",
+"Resistive"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-28",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Operating frequency of an IGBT is around",
+"options": [
+"Greater than 50 kHz",
+"less than 50 kHz",
+"less than1 mHz",
+"Greater than 1 mHz"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-36",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following device is not a switched mode dC power supply ?",
+"options": [
+"Resistant converter",
+"Push pull converter",
+"Full bridge converter",
+"Fly back forward converter"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "SmPSs are widely used than linear power supply due to",
+"options": [
+"Size and efficiency",
+"Efficiency and regulations",
+"Noise and cost",
+"Regulations and noise"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-38",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An AC lVdT has ________ input and _______ output.",
+"options": [
+"AC, dC",
+"AC, AC",
+"dC, dC",
+"dC, AC"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-39",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "No contact is made between armature and core in",
+"options": [
+"Capacitive armature lVdT",
+"Spring extended armature lVdT",
+"Inductive armature lVdT",
+"Unguided armature lVdT"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-42",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The types of faults in a telephone line are",
+"options": [
+"symmetrical and unsymmetrical",
+"triple line to line or line to ground",
+"line to line or line to ground",
+"open circuit and closed circuit"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-43",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement are incorrect ?\n1. The main part of CRO is CRT\n2. A CRO can be used for direct measurement of power\n3. Time base generator is a part of CRT\n4. A CRO is used to measure phase displacement",
+"options": [
+"1, 2 and 4 only",
+"2 and 3 only",
+"3 and 4 only",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A circle is seen on the screen of a CRO when two time varying signals of same frequency and same magnitude are applied to X and y plates of CRO. The relative phase difference is :",
+"options": [
+"360°",
+"90°",
+"180°",
+"45°"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following modes of operation allows you to change the processor mode from a program/operator device and perform online program editing using programmable logic control ?",
+"options": [
+"REm mode",
+"PROG mode",
+"Test mode",
+"Run mode"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-46",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is not correct with IC741 ?",
+"options": [
+"Infinite voltage gain",
+"Zero input impedance",
+"Zero output impedance",
+"Infinite bandwidth"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An operational amplifier is labelled as LM741. The manufacturer’s designation of the given IC is",
+"options": [
+"motorola",
+"Texas instruments",
+"National semiconductor",
+"RCA"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-48",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If a capacitor is placed in the feedback path of an op-amp circuit, then the circuit act as",
+"options": [
+"differentiator",
+"Schmitt Trigger",
+"Comparator",
+"Integrator"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-50",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The common mode voltage gain of a differential amplifier is equal to RC divided by",
+"options": [
+"r’e",
+"2r’e",
+"r’e’2",
+"2RE"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-52",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In which state the Pll tracks any change in input frequency is at",
+"options": [
+"Capture Range",
+"Pull-in-time",
+"Hysteresis",
+"locked Range"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-53",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is correct for 555 IC timers ?\ni. It operates in single mode\nii. It operates in two modes\niii. It operates in three modes\niv. It operates in four modes",
+"options": [
+"Only ii and iii",
+"Only iii",
+"Only iv",
+"Only i and iv"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-54",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What instrument is used to amplify the output signal of a transducer ?",
+"options": [
+"Peak detector",
+"Differential amplifier",
+"Instrumentation amplifier",
+"Bridge amplifier"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-56",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following oscillator can be used where high stability of frequency is required ?",
+"options": [
+"Hartley Oscillator",
+"Colpitt’s Oscillator",
+"Wien Bridge Oscillator",
+"Crystal Oscillator"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-58",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The output of an oscillator oscillates between OFF and ON stages freely, it is called",
+"options": [
+"Monostable multivibrator",
+"Flip-flop",
+"Astable multivibrator",
+"Schmitt trigger"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-61",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is the hexadecimal equivalent of the binary number 10100110101111 ?",
+"options": [
+"39ACF",
+"29AF",
+"1EB4",
+"28AC"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-62",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following code is used for labelling the cells of a Karnaugh map (K-map) ?",
+"options": [
+"8421 Binary",
+"BCd Code",
+"Gray Code",
+"decimal Code"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-64",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The decimal equivalent of the octal number 6327.4051 is",
+"options": [
+"3287.5100098",
+"3872.5100088",
+"3278.5100089",
+"3287.5100089"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a half adder the carry output is high, if the inputs are :",
+"options": [
+"000",
+"001",
+"111",
+"101"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-66",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How many flip-flops are required to construct a mod-32 counter ?",
+"options": [
+"31",
+"32",
+"8",
+"5"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The minimum number of 2 input NANd Gates required implementing a 2 input XOR gate is",
+"options": [
+"5",
+"4",
+"6",
+"3"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-69",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "After reset SP register is initialized to address",
+"options": [
+"8 H",
+"9 H",
+"7 H",
+"6 H"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-72",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In TTl family high output corresponds to",
+"options": [
+"0.8V to 2V",
+"2.4V to 5V",
+"2V to 5V",
+"0.4V to 2.4V"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a J-K flip flop, when J = 1 and K =1, then it will be considered as",
+"options": [
+"Set condition",
+"Toggle condition",
+"Reset condition",
+"No change"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-76",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In the Vidicon camera tube the material which is coated on the very thin metallic film called signal plate is of _____________ nature.",
+"options": [
+"Photo resistive",
+"Photo conductive",
+"Photo acoustic",
+"Photo transitive"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-77",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An example for audio file format is",
+"options": [
+"Tiff",
+"Jpeg",
+"Gif",
+"mpeg"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-78",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The woofer system that is used only in the lower part of the audio spectrum is known as",
+"options": [
+"Console",
+"Speaker",
+"Subwoofer",
+"microphone"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-81",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The modulation process in which the carrier wave is continuous in nature is known as",
+"options": [
+"Pulse modulation",
+"Analog modulation",
+"Pulse code modulation",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-82",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In amplitude modulation radio broadcast the maximum modulating signal frequency used is",
+"options": [
+"5 Hz",
+"5 kHz",
+"5 mHz",
+"5 Tera Hz"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-83",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The circuit which is used in Fm receiver to remove noise present in the peak of received signal is",
+"options": [
+"Clamper",
+"Clipper",
+"limiter",
+"Filter"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-84",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The probability density function of thermal noise is",
+"options": [
+"Poisson",
+"Gaussian",
+"Binomial",
+"Bessel"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-85",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "UHF range frequencies normally propagates by means of",
+"options": [
+"space waves",
+"sky waves",
+"normal waves",
+"ground waves"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-90",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following is the mode of propagation used in HF antennas ?",
+"options": [
+"Ionospheric",
+"Ground wave",
+"Tropospheric",
+"Free space"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-91",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "PAm signal is detected using",
+"options": [
+"Low pass filter",
+"High pass filter",
+"Band pass filter",
+"Resistor"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-92",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The antenna parameter beam width indicates",
+"options": [
+"Intensity",
+"Gain",
+"directivity",
+"Fading"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-94",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The charge carriers random behaviour is the reason for the generation of",
+"options": [
+"Shot noise",
+"Partition noise",
+"Industrial noise",
+"Flicker noise"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-95",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In an Amplitude modulation circuit, the emitter modulator amplifier operates in",
+"options": [
+"Class A mode",
+"Class C mode",
+"Class B mode",
+"Class d mode"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-96",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The number of 16-bit timers in 8051 are",
+"options": [
+"1",
+"2",
+"3",
+"4"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-97",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An event that indicates the microcontroller that a device needs its service is",
+"options": [
+"Interrupt",
+"Paging",
+"Segmentation",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-98",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The number of special function registers in 8051 microcontrollers are",
+"options": [
+"21",
+"10",
+"35",
+"5"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-68-2023-99",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In 8051 microcontroller all the interrupts are enabled or disabled using the bit",
+"options": [
+"ET0",
+"ET1",
+"EA",
+"EX1"
+],
+"answer": 2,
+"explanation": ""
+}
+]

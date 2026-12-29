@@ -1,0 +1,242 @@
+[
+{
+"id": "psc-job2018-2022-1",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which one of the following is not a purpose of practising safety precautions in industries?",
+"options": [
+"Avoid accidents to self",
+"Avoid accidents to fellow workers",
+"Protect the equipment",
+"Improves quality of products"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2018-2022-5",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In the ABC of first aid, 'B' stands for ________.",
+"options": [
+"Baking",
+"Breaking",
+"Binding",
+"Breathing"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2018-2022-6",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Name the natural process of waste disposal, which involves breaking down the waste material into organic compounds.",
+"options": [
+"Recycling",
+"incineration",
+"Composting",
+"Burning"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2018-2022-52",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The ratio of brake power to indicated power of an I.C. engine is called _______",
+"options": [
+"mechanical efficiency",
+"thermal efficiency",
+"volumetric efficiency",
+"relative efficiency"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2018-2022-53",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which scavenging system has highest scavenging efficiency?",
+"options": [
+"Uniflow scavenging",
+"Loop scavenging",
+"Reverse scavenging",
+"Cross scavenging"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2018-2022-54",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A spark energy required to initiate combustion A/F ratio 12-13:1.",
+"options": [
+"10 millijoules",
+"Below 10 millijoules",
+"Above 10 millijoules",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2018-2022-55",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The spark plug must withstand pressures upto at least _______ bar.",
+"options": [
+"35",
+"45",
+"65",
+"55"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2018-2022-58",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The pipe that carries the prepared mixture to the engine cylinders is called as",
+"options": [
+"Intake manifold",
+"Exhaust manifold",
+"Intake valve",
+"Exhaust valve"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2018-2022-61",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the usual included angle for v belt?",
+"options": [
+"20° – 30°",
+"60° – 80°",
+"40° – 60°",
+"30° – 40°"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2018-2022-62",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The minimum number of teeth on smaller sprocket required to smooth operation of chain drive in moderate speed is ___________",
+"options": [
+"15",
+"17",
+"21",
+"25"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2018-2022-64",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A sliding bearing which can support steady loads without any relative motion between the journal and the bearing is called",
+"options": [
+"zero film bearing",
+"boundary lubricated bearing",
+"hydrodynamic lubricated bearing",
+"hydrostatic lubricated bearing"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2018-2022-66",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The helix angle for single helical gears ranges from",
+"options": [
+"10° to 15°",
+"15° to 20°",
+"20° to 35°",
+"35° to 50°"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2018-2022-68",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "According to Indian standard specifications, 100 H 6/g5 means that the",
+"options": [
+"actual size is 100 mm",
+"difference between the actual size and basic size is 100 mm",
+"basic size is 100 mm",
+"none of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2018-2022-70",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is true for a basic shaft?",
+"options": [
+"lower deviation is zero",
+"upper deviation is zero",
+"lower and upper deviations are zero",
+"none of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2018-2022-72",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The dimensional difference between the maximum material limits of the mating parts is known as",
+"options": [
+"Allowance",
+"Clearance",
+"Fit",
+"Limit"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2018-2022-75",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "When a thread is designated as M10 × 1.25, the value 10 indicates",
+"options": [
+"Nominal diameter",
+"Pitch diameter",
+"Major Diameter",
+"Minor Diameter"
+],
+"answer": 0,
+"explanation": ""
+}
+]

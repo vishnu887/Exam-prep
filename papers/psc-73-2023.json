@@ -1,0 +1,1172 @@
+[
+{
+"id": "psc-73-2023-1",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The curvature of the earth’s surface is taken into account only if the extent of survey is more than",
+"options": [
+"260 sq. km",
+"160 sq. km",
+"60 sq. km",
+"600 sq. km"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-4",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A well-conditioned triangle has angles not less than and more than respectively",
+"options": [
+"20° and 120°",
+"90° and 120°",
+"10° and 90°",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-5",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Number of links in a 30 m metric chain is",
+"options": [
+"150",
+"100",
+"200",
+"180"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-6",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If magnetic bearing of sun at noon at a place in southern hemisphere is 150°, then magnetic declination at that place is",
+"options": [
+"20° E",
+"30° E",
+"30° W",
+"20° W"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-7",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Two-point problem and three-point problem are method of",
+"options": [
+"Resection",
+"Orientation",
+"Orientation and resection",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-8",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which is an odd instrument with regards to levelling ?",
+"options": [
+"Clinometer",
+"Planimeter",
+"Altimeter",
+"Abney hand level"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-9",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The method of levelling used to carry out the reconnaissance of area is",
+"options": [
+"Profile levelling",
+"Check levelling",
+"Fly levelling",
+"Simple levelling"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-10",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A series of closely spaced contour lines represents a",
+"options": [
+"Horizontal surface",
+"Steep slope",
+"Uniform slope",
+"Gentle slope"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-11",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The theodolite is an instrument used for measuring very accurately",
+"options": [
+"Vertical angles only",
+"Horizontal angles only",
+"Horizontal and vertical angles",
+"linear measurements"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-14",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A curve of varying radius is known as",
+"options": [
+"Simple curve",
+"Compound curve",
+"Reverse curve",
+"Transition curve"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-15",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Volume of earthwork computed by the prismoidal formula, as compared to that by the trapezoidal formula is",
+"options": [
+"Small",
+"large",
+"Equal",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-16",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "mean sea level at any place is the average datum of hourly tide height observed over a period of nearly",
+"options": [
+"5 years",
+"10 years",
+"20 years",
+"50 years"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-17",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In theodolite traversing, for the calculation of independent rectangular co-ordinates from the field observations, some of the computations are indicated below :\n1. Computation of reduced bearing of each traverse leg\n2. Calculation of the closing error\n3. Balancing of consecutive co-ordinates\n4. Calculation of consecutive co-ordinates The correct sequence in which these computations are to be made is",
+"options": [
+"1, 2, 3, 4",
+"2, 4, 3, 1",
+"1, 4, 2, 3",
+"3, 1, 4, 2"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-18",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is considered as modern GPS technology ?",
+"options": [
+"Kinematic positioning technique",
+"GIS",
+"GPS mode",
+"Instantaneous mode"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-19",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which instrument is a combination of Edm, electronic theodolite and microprocessor ?",
+"options": [
+"diatomite",
+"Tellurometer",
+"Total Station",
+"Tacheometer"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-20",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the disadvantage of Total Station ?",
+"options": [
+"Full GIS creation",
+"Automation of old maps",
+"local language support",
+"The instrument is costly"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-21",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The most reliable estimate is",
+"options": [
+"detailed estimate",
+"Preliminary estimate",
+"Plinth area estimate",
+"Cube rate estimate"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-22",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In long and short wall method of estimation, the length of long wall is the centre to centre distance between the walls and",
+"options": [
+"Breadth of the wall",
+"Half breadth of wall on each side",
+"One fourth breadth of wall on each side",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-23",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The unit of payment for steel work in rolled steel sections, i.e. in R. S. joists, flats, tees, angles and channels is in",
+"options": [
+"Square meter",
+"Cubic meter",
+"Quintals",
+"Running meter"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-24",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The unit of payment for A. C. sheet roofing is in",
+"options": [
+"meter length",
+"Square meter",
+"Cubic meter",
+"Quintals"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-25",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The loss of value of a property by its becoming out of date in style, in design, in structure etc., is called as",
+"options": [
+"Scrap value",
+"Salvage value",
+"distress value",
+"Obsolescence"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-26",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The value of a property building after its working tenure without being dismantled is known as",
+"options": [
+"market value",
+"Scrap value",
+"Salvage value",
+"Book value"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-27",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The rate of payment is made for 100 cu.m. (per % cu.m.) in case of",
+"options": [
+"d.P.C. work",
+"Concrete work",
+"Brick work",
+"Earth work in excavation"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-28",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is not a method of calculating depreciation ?",
+"options": [
+"Straight line method",
+"years Purchase method",
+"Constant Percentage method",
+"Sinking Fund method"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-29",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Generally while specifying for earth work in foundation trenches, drains etc., lead is specified as",
+"options": [
+"1.5 m",
+"30 m",
+"50 m",
+"100 m"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-30",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The annual periodic payments for repayment of the capital amount invested by a party is known as",
+"options": [
+"Annuity",
+"Capital cost",
+"Capitalized value",
+"depreciation"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-34",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Quick lime is also called",
+"options": [
+"White lime",
+"Rich lime",
+"Pure lime",
+"Caustic lime"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The larger the maximum size of aggregate and coarser the grading, the amount of water required for a given workability is",
+"options": [
+"Increased",
+"decreased",
+"Same as before",
+"Not predicted"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-38",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Crushing of fibres running transversely during the growth of the tree due to strong winds is known as",
+"options": [
+"Upsets",
+"End splits",
+"Twisted fibres",
+"Rind galls"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-39",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "As per IS 14315 : 1995, maximum thickness of commercial veneers shall be",
+"options": [
+"2 mm",
+"4 mm",
+"6 mm",
+"3 mm"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-41",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "method of terminating a wall with alternate courses projecting is known as",
+"options": [
+"Brick nogging",
+"Brick laying",
+"Racking",
+"Toothing"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-42",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Piece of timber in door or window fixed in an inclined position within a frame is known as",
+"options": [
+"Jamp",
+"louvre",
+"mullion",
+"Transom"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-43",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The end bearing for lintels should be greater than\ni. 100 mm\nii. depth of lintel\niii. Breadth of brick wall\niv. 1/12th of span Out of the above, which option is correct ?",
+"options": [
+"All the above",
+"Only i, ii and iii",
+"Only i, ii and iv",
+"Only iii and iv"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "As per IS 456 : 2000, the minimum period before striking formwork for soffit formwork to beams is",
+"options": [
+"3 days",
+"5 days",
+"7 days",
+"10 days"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-46",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "list the methods of post-tensioning in prestressed concrete.\nI. Freyssinet system\nII. magnel-Blaton system\nIII. Baur-leonhardt system\nIV. lee-mcCall system",
+"options": [
+"I, II, III and IV",
+"Only I and II",
+"Only I and IV",
+"Only I, II and IV"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following are deep foundation ?\nI. Strap footing\nII. mat foundation Ill. Well foundation\nIV. Pile foundation",
+"options": [
+"Only I and III",
+"Only I and II",
+"Only II and IV",
+"Only III and IV"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-48",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is not a requirement of good stair case ?",
+"options": [
+"Width of landing should not be less than the width of stair",
+"Winders should not be avoided as far as possible",
+"The slope of stair should never exceed 40° and should not be flatter than 25°",
+"The maximum number of steps in a flight is 12"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-58",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Find the section modulus of a rectangular section of 150 mm wide and 200 mm depth.",
+"options": [
+"1,000,000",
+"100,000,000",
+"750,000",
+"56,250,000"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-60",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following statements is wrong ?",
+"options": [
+"Stiffness : It is the property of a material due to which it is not capable of resisting deflection or elastic deformation under applied loads.",
+"Plasticity : The plasticity of a material is its ability to change some degree of permanent deformation without failure.",
+"Malleability : Malleability of a material is its ability to be flattened into their sheets without creaking by hot or cold working.",
+"Ductility : Ductility is that property of a material, which enables it to draw out into thin wire. mild steel is a ductile material."
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-61",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Form of precipitation in which frozen rain drops cooled to the ice stage while falling through air at sub-freezing temperature is termed as",
+"options": [
+"Glaze",
+"Sleet",
+"Snow",
+"Hail"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-62",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Ratio of mean supply to full supply of canal is called",
+"options": [
+"Outlet factor",
+"Time factor",
+"Capacity factor",
+"Nominal duty"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-63",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A crop which requires irrigation throughout the year is called",
+"options": [
+"Wet crop",
+"dry crop",
+"Garden crop",
+"Kharif crop"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-64",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The type of irrigation in which no canals are constructed",
+"options": [
+"Storage Irrigation",
+"Combined Irrigation",
+"Inundation Irrigation",
+"direct Irrigation"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Process of covering external material like fabric, stones etc. for reducing loss of soil moisture is called",
+"options": [
+"Sewering",
+"mulching",
+"disdaining",
+"Covered irrigation"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-66",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The line in a dam section in within a dam section below which there are positive hydrostatic pressure within the dam.",
+"options": [
+"Seepage line",
+"Saturation line",
+"Phreatic line",
+"All of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statements regarding divide wall is/are correct ?\ni. Divide wall incidentally serves one of the side walls of fish ladder.\nii. This structure prevents cross current and flow parallel to the weir.\niii. It provides a still pocket in front of canal head regulator.",
+"options": [
+"i only",
+"ii and iii only",
+"i and iii only",
+"i, ii and iii"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Kordepth of Sugarcane is",
+"options": [
+"165 mm",
+"135 mm",
+"260 mm",
+"130 mm"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-69",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The shape of regime channel as per lacey’s theory is",
+"options": [
+"Semi ellipse",
+"Semi circular",
+"Trapezoidal",
+"Rectangular"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-70",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The total area which can be economically irrigated from an irrigation system without considering the limitation of the quantity of water available",
+"options": [
+"Culturable Command Area",
+"Gross Command Area",
+"Gross Cultivable Area",
+"Culturable Cultivable Area"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-71",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "_____ rollers are ideally suited for cohesive soils.",
+"options": [
+"Sheep foot roller",
+"Vibratory roller",
+"Smooth wheeled roller",
+"Pneumatic roller"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-72",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A cast in situ pile greater than ____________ diameter is generally termed as pier.",
+"options": [
+"0.3 m",
+"0.4 m",
+"0.5 m",
+"0.6 m"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-73",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The consolidation occurs after the expulsion of water from voids of soil is termed as",
+"options": [
+"Initial consolidation",
+"Primary consolidation",
+"Secondary consolidation",
+"Preliminary consolidation"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In primary classification of Unified Soil Classification system, the letter M represents",
+"options": [
+"Gravel",
+"Silt",
+"Clay",
+"Non-plastic fines"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-75",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Clayey soil shows plasticity characteristics due to",
+"options": [
+"Adsorbed water",
+"Free water",
+"Capillary water",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-76",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Capillary rise in silt is usually between ___________ m.",
+"options": [
+"0.30 to 1.00",
+"1.00 to 10.00",
+"10.00 to 30.00",
+"Greater than 30"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-77",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For Darcy’s law to be valid in soil, Reynolds number of flow through soil should be less than",
+"options": [
+"500",
+"2000",
+"100",
+"1"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-78",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For determination of plastic limit of a soil, it is air dried and sieved through sieve of size",
+"options": [
+"2 mm",
+"75 micron",
+"425 micron",
+"100 micron"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-79",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following instrument is used to determine specific gravity of liquids ?",
+"options": [
+"Pycnometer",
+"Hydrometer",
+"Hygrometer",
+"Pyrometer"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-80",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In which of the following method in determination of water content, acetylene gas is employed ?",
+"options": [
+"Radiation method",
+"Sand bath method",
+"Alcohol method",
+"Calcium carbide method"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-81",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which among the following is the material best suited for railway ballast ?",
+"options": [
+"Sand",
+"Broken stone",
+"moorum",
+"Kankar"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-82",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Railway yards in which wagons are pushed upto summit by engine and allowed to gravitate down the slope is known as",
+"options": [
+"Flat yard",
+"Hump yard",
+"Gravitational yard",
+"locomotive yard"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-83",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is not used as material for tunnel lining ?",
+"options": [
+"Stone",
+"Brick",
+"Cast iron",
+"Cement mortar"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-84",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Consider the following statements regarding flexible pavement.\ni. Strength of subgrade soil influences design thickness.\nii. Flexible pavement resists load because of its flexural strength.\niii. Flexible pavement undergoes deformation under loading.\niv. maximum intensity of stresses occurs in top layer of pavement. Which among the above statements is/are true ?",
+"options": [
+"i, ii and iii only",
+"ii, iii and iv only",
+"i, iii and iv only",
+"All are correct"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-85",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "As per IRC, minimum length of overtaking zone should be ________ (OSd stands for Overtaking Sight distance)",
+"options": [
+"2 × OSd",
+"3 × OSd",
+"4 × OSd",
+"5 × OSd"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-86",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which among the following are the reasons for extra widening of carriage way on horizontal circular curves ?\ni. To account for off tracking of vehicles at curve.\nii. Psychological reason for driver.\niii. For aesthetic appearance.\niv. For providing overtaking zone in curves.",
+"options": [
+"All the above",
+"i, ii and iii only",
+"i, ii and iv only",
+"i and ii only"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-87",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "low viscosity bitumen applied over a granular base for laying bituminous mix over it is known as",
+"options": [
+"Prime coat",
+"Tack coat",
+"Seal coat",
+"Base coat"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-88",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Space for servicing, overhauling and repairing of aircraft is called",
+"options": [
+"Taxiway",
+"Apron",
+"Hangar",
+"Gate area"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-89",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Percentage of time during which the use of runway system is not restricted because of an excessive cross wind component is known as",
+"options": [
+"Calm period",
+"Usability factor",
+"Cross wind period",
+"Usable period"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-90",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In bridges, component that transfer load from superstructure to substructure is",
+"options": [
+"Braces",
+"Bearing",
+"Pier",
+"deck slab"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-91",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Application of excess chlorine usually when there is epidemic is known as",
+"options": [
+"double chlorination",
+"Breakpoint chlorination",
+"Super chlorination",
+"Post chlorination"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-92",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Hardness due to presence of sulphates, chlorides and nitrates of calcium and magnesium in water is known as",
+"options": [
+"Temporary hardness",
+"Permanent hardness",
+"Carbonate hardness",
+"Total hardness"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-93",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement/statements is/are correct about gravity type rapid sand filters ?\ni. Cleaning is by agitation and backwashing.\nii. Period of cleaning is 2 to 3 months.\niii. Less efficient in removal of bacteria compared to slow sand filters.\niv. Schmutzdecke layer formed around the filter media plays crucial role in filtration.",
+"options": [
+"i and ii only",
+"i and iii only",
+"i and iv only",
+"i only"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-94",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Chamber constructed in sewer line for maintenance, inspection and cleaning is known as",
+"options": [
+"manhole",
+"Cleanouts",
+"Catch basin",
+"Flushing tank"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-95",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is not a biological treatment method for sewage ?",
+"options": [
+"Trickling filters",
+"Activated sludge process",
+"Grit chamber",
+"Aerated lagoons"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-96",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following pipe appurtenance is used to prevent flow of water in backward direction ?",
+"options": [
+"Sluice valve",
+"Relief valve",
+"Reflux valve",
+"Scour valve"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-97",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Sewerage system in which both sewage and storm water taken into a single sewer is known as",
+"options": [
+"Separate system",
+"Combined system",
+"Partially separate system",
+"Partially combined system"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-98",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Match the Column I and Column II :\nColumn – I | Column – II\na. dead end system | i distribution reservoirs at centers of different zones\nb. Grid iron system | ii. mains provided around the periphery of distribution area\nc. Ring system | iii. No free circulation of water\nd. Radial system | iv. longer length pipe required",
+"options": [
+"a – iii, b – ii, c – i, d – iv",
+"a – iv, b – iii, c – ii, d – iv",
+"a – iii, b – iv, c – ii, d – i",
+"a – iv, b – ii, c – iii, d – i"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-73-2023-99",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is not true about septic tank ?\nI. Sedimentation tank with provision of storage and digestion of sludge.\nII. digestion of sludge is done by aerobic bacteria inside the tank.\nIII. Periodic cleaning of septic tank is required as accumulation of sludge can decrease capacity of tank.\nIV. Effluent from septic tank can be taken to soak pit for disposal.",
+"options": [
+"I only",
+"II only",
+"III only",
+"IV only"
+],
+"answer": 1,
+"explanation": ""
+}
+]

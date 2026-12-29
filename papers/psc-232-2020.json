@@ -1,0 +1,1292 @@
+[
+{
+"id": "psc-232-2020-2",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "SYBR green bind to which grove of DNA?",
+"options": [
+"Major groove of dsDNA",
+"Minor groove of ssDNA",
+"Major groove of ssDNA",
+"Minor groove of dsDNA"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-3",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "All of these factors described are characteristics for tissue fixation except :",
+"options": [
+"Arrests autolysis",
+"Activates bacterial decomposition",
+"Minimises loss of soluble cytoplasmic components",
+"Stabilises tissue for further processing and treatment"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-4",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Name the method used for purification of antigen using specific antibody?",
+"options": [
+"Affinity chromatography",
+"Ion - exchange chromatography",
+"Gel filtration",
+"Salting out"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-5",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which ratio is measured by mass spectrometry?",
+"options": [
+"E/m",
+"m/v",
+"m/z",
+"m/e"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-7",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Chemical shift has the units of :",
+"options": [
+"Parts per million",
+"Parts per billion",
+"Tesla",
+"No units"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-8",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following analytical methods would you choose to investigate whether a compound is a monomer, dimer or trimer?",
+"options": [
+"IR spectroscopy",
+"ESI-MS",
+"NMR spectroscopy",
+"Elemental analysis"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-9",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which parameters are used while designing a primer?",
+"options": [
+"GC content",
+"Length of primer",
+"Temperature",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-10",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the role of SDS in SDS-PAGE?",
+"options": [
+"Protein denaturing, impart net negative charge",
+"Impart overall negative charge to the protein",
+"Impart equal mass to the protein",
+"Protein unfolding and impart net positive charge"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-11",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which type of microscope uses laser as a source of light?",
+"options": [
+"Confocal microscopy",
+"Phase contrast microscopy",
+"SEM",
+"Polarisation microscopy"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-12",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following dyes used in histology is an acidic dye?",
+"options": [
+"Hematein",
+"Orange G",
+"Hematoxylin",
+"Eosin"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-14",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "PCR technique designed to minimize amplification of non- specific PCR product using 2 primer sets?",
+"options": [
+"Multiplex PCR",
+"Mini primer PCR",
+"Nested PCR",
+"q PCR"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-17",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The electrophoresis technique that uses isoelectric focusing is :",
+"options": [
+"AGE",
+"PFGE",
+"SDS-PAGE",
+"2D-PAGE"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-18",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Denaturation of DNA at a PCR occurs at?",
+"options": [
+"54",
+"74",
+"94",
+"60"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-20",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Heavy metals can be analyzed by :",
+"options": [
+"HPLC",
+"Atomic absorption Spectrometry",
+"pH meter",
+"Gas Chromatography"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-21",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is /are correct about Hexokinase?\n(i) It is a group specific enzyme\n(ii) It show stereoisomeric specificity\n(iii) Can phosphorylate D - mannose\n(iv) Can phosphorylate D - glucose",
+"options": [
+"Only (i)",
+"Only (i) and (ii)",
+"Only (i), (ii) and (iii)",
+"(i), (ii), (iii) and (iv)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-22",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Among the following which enzyme has the longest half life :",
+"options": [
+"AST",
+"ALT",
+"Creatine Kinase",
+"ALP"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-23",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Enzyme assays are performed during :",
+"options": [
+"Lag phase",
+"Linear phase",
+"Zero order reaction",
+"Substrate - depletion phase"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-24",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which among the following is an example for non plasma specific enzyme?",
+"options": [
+"Acid phosphatase",
+"ALP",
+"Lipase",
+"Lipoprotein lipase"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-25",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which statement about LDH1 isoenzyme is/are correct?\n(i) Preferentially catalyses pyruvate to lactate\n(ii) Predominates in cardiac tissue and rbc\n(iii) Permits energy producing reaction",
+"options": [
+"Only (i)",
+"Only (ii)",
+"Only (i) and (ii)",
+"(i),(ii) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-26",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Among the following which organ is the principal source of 5’ Nucleotidase in blood?",
+"options": [
+"Liver",
+"Bone",
+"Pancreas",
+"Skeletal muscle"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-27",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following enzyme come is under class - 6, Ligase, in IUBMB enzyme classification?",
+"options": [
+"Synthase",
+"Synthatase",
+"Hydrolase",
+"Hydroxylase"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-28",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following enzyme has high activity in its phosphorylated stage?",
+"options": [
+"Citrate lyase",
+"Acetyl - CoA Carboxylase",
+"Pyruvate dehydrogenase",
+"HMG - CoA reductase"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-29",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following metalloenzyme has copper as cofactor?",
+"options": [
+"Tyrosinase",
+"Catalase",
+"Carbonic anhydrase",
+"Xanthine oxidase"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-30",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following enzyme has Histidine at its active site?",
+"options": [
+"ALP",
+"Hexokinase",
+"Carbonic anhydrase",
+"Aldolase"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-31",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement about cooperative binding is false?",
+"options": [
+"Does not strictly obey Michaelis Menten kinetics",
+"Saturation curve is bell shaped",
+"Determination of Km value is invalid",
+"Can explain oxygen binding to Hb"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-32",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "ATP is allosteric activator for which of the following enzyme :",
+"options": [
+"Aspartate transcarbomoylase",
+"Phosphofructokinase",
+"Citrate synthase",
+"Carbamoyl phosphate synthase II"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-33",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Anti inflammatory action of Aspirin is based on :",
+"options": [
+"Competitive inhibition",
+"Non competitive inhibition",
+"Uncompetitive inhibition",
+"Suicide inhibition"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-35",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Purity of enzyme preparation is measured by :",
+"options": [
+"Vmax/number of active site",
+"Vmax/number of enzyme molecule",
+"Vmax/protein concentration",
+"K cat/Km"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-37",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "All of the following are sub class in Oxidoreductases except :",
+"options": [
+"Oxygenase",
+"Hydroxylase",
+"Peroxidase",
+"Fumarase"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-38",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following substrate has greater affinity towards Hexokinase?",
+"options": [
+"ATP",
+"Glucose",
+"Fructose",
+"Galactose"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-39",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is /are true about K series allosteric enzyme?",
+"options": [
+"Substrate saturation kinetic is competitive",
+"Confirmational change will weaken the bond between substrate and substrate binding residue",
+"Km is raised without an effect on Vmax",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-40",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the statement/statements is true about Histone code?\n(i) Is a classical example of epigenetics\n(ii) Partial proteolysis regulating catalytic activity\n(iii) Hereditary transmission of information by genomes\n(iv) Modification by acetylation of DNA binding protein",
+"options": [
+"Only (i)",
+"Only (i) and (ii)",
+"Only (i), (iii) and (iv)",
+"All the above (i), (ii), (iii) and (iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-41",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a clinical laboratory’s Quality Assurance program, which of the following activities primarily belongs to the post-analytical phase?",
+"options": [
+"Verification of calibration curves",
+"Monitoring specimen transport conditions",
+"Review and validation of patient test reports before release",
+"Checking reagent lot-to-lot consistency"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-42",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In internal quality control, the Levey-Jennings chart is primarily used to :",
+"options": [
+"Compare laboratory results with those from other institutions",
+"Detect trends and shifts in control measurements over time",
+"Evaluate precision of reference methods only",
+"Determine the clinical validity of new assays"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-43",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "According to principles of Good Laboratory Practice (GLP), which of the following best ensures traceability of laboratory results in clinical chemistry?",
+"options": [
+"Performing duplicate analyses for each patient sample",
+"Maintaining detailed documentation linking each test result to instrument, reagent lot, and operator",
+"Verifying linearity of each assay before every analytical run",
+"Participating in external proficiency testing programs"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-44",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements best describes the selection of Quality Control (QC) materials for quantitative measurement procedures?",
+"options": [
+"QC materials should always be prepared fresh daily to ensure accuracy",
+"Only one concentration of QC material is sufficient for all analytical procedures",
+"QC materials should represent clinical decision values across the analytical measuring range",
+"QC materials should be selected solely based on their availability in the market"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-45",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following best defines quality control in a laboratory according to WHO guidelines?",
+"options": [
+"Procedures that ensure cost-effectiveness of laboratory testing",
+"The sum of all procedures undertaken to ensure the accuracy, reliability, and purity of laboratory test results",
+"Activities related only to sample labelling and storage",
+"Guidelines for reporting laboratory results to clinicians"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-46",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following document deals with Medical laboratories – Requirements for quality and competence ?",
+"options": [
+"ISO 15189:2022",
+"ISO 14001:2015",
+"ISO 9001:2015",
+"ISO 22000"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-47",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The number of true positive results divided by total number of true positives and false negative results (TP/TP +FN) is referred to :",
+"options": [
+"Sensitivity of the diagnostic test",
+"Prevalence of the disease",
+"Specificity of the diagnostic test",
+"Likelihood ratio"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-48",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the role of Quality Improvement (QI) in the five-Q framework of quality?",
+"options": [
+"establishes standard processes for the way things are done",
+"provide measures or checks on how well things are done",
+"emphasizes statistical control procedures but also includes non-statistical check procedures",
+"identify the root cause of a problem and find a remedy for that problem"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-50",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is a controllable pre - analytical variable for laboratory testing?",
+"options": [
+"Diet",
+"Sex",
+"Age",
+"Underlying disease"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-51",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "An evacuated blood collection tube with a light blue stopper contains which of the following additives :",
+"options": [
+"EDTA",
+"Sodium fluoride",
+"Sodium citrate",
+"Heparin"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-52",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "When a patient’s clinical condition is generally stable and differences between repeated test results are small, the difference between successive results of patient may be used as a form of quality assurance. This is known as :",
+"options": [
+"Proficiency testing",
+"Delta check",
+"Internal quality control",
+"Limit check"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-53",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The process by which simulated patient specimens made from a common pool are analyzed by laboratories; the results of this procedure are evaluated to determine the “quality” of the laboratories’ performance is referred to as :",
+"options": [
+"Total quality management",
+"Internal quality control",
+"Lean six sigma metrics",
+"Proficiency testing"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-54",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is a systematic error?",
+"options": [
+"Unstable calibrating solutions",
+"Pipetting error",
+"Reagent – sample mixing error",
+"Temperature error"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-56",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is /are incorrect about specimen collection?\n(i) Lithium heparin tubes are widely used for chemistry tests and require clotting before use.\n(ii) An EDTA anticoagulated specimen can be used for calcium determination.\n(iii) A sodium fluoride tube helps to prevent glycolysis and is used for glucose measurement.",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (i) and (iii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-57",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about Cerebrospinal fluid?\n(i) CSF usually has total protein concentrations about 100-fold lower than plasma.\n(ii) Increased intrathecal synthesis of immunoglobulin, particularly IgM, occurs in demyelinating diseases of the central nervous system.\n(iii) Conditions such as viral meningitis, encephalitis, haemorrhage may all compromise the blood-brain barrier, resulting in increased CSF protein.",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (i) and (iii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-58",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is /are correct about Amniotic fluid?\n(i) Intrauterine growth restriction and anomalies of the fetal urinary tract are associated with oligohydramnios.\n(ii) Polyhydramnios occurs in anencephaly, spina bifida and maternal diabetes mellitus.\n(iii) Fetal cells shed in amniotic fluid are a source of DNA for karyotype analysis for suspected aneuploidy.",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (i) and (iii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-59",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is /are incorrect about urine collection?\n(i) Proper collection technique on an infant utilizes “bagging” with a small plastic collection bag.\n(ii) Sample should be kept at room temperature for timed collections.\n(iii) A 24-hour collection includes the first morning urine sample both at the start and the finish of collection.",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (i) and (iii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-60",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which type of specimen label has resulted in a reduction in preanalytical specimen identification errors and is used extensively in automated specimen identification?",
+"options": [
+"Label containing barcodes that are unique identifiers",
+"Social security numbers stamped on all individual specimen containers",
+"Hospital identification numbers written on tubes of blood",
+"Medical accounting numbers written on the lids of all containers"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-61",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Why should internal quality control be performed?",
+"options": [
+"To be sure that the quality control material is of good quality",
+"To be able to pass the accreditation inspection",
+"To have a high probability that correct patient results are released",
+"To examine if my measurement procedure gives results similar to other laboratories"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-62",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "One serious issue with the use of accelerating/decelerating pneumatic tube systems to deliver specimens to the laboratory is the occurrence of :",
+"options": [
+"Clot formation",
+"Specimen breakage",
+"Haemolysis",
+"Specimen volume loss"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-63",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is /are correct about Microtiter plate systems?\n(i) Microtiter plate systems are commonly used in estimation of lipid profile\n(ii) Microtiter plates are usually made of polystyrene and have 48 or 96 wells\n(iii) Measurement of absorbance and data processing are also automated in many instruments",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (i) and (iii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-64",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The transport of a quantity of analyte or reagent from one specimen reaction to subsequent one is referred to as :",
+"options": [
+"Batching",
+"Carryover",
+"Misdelivery",
+"Indiscrete handling"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-65",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which type of software would likely apply to the control of specimen routing / motion on a total laboratory automation system?",
+"options": [
+"Laboratory Automation System (LAS)",
+"Laboratory Information System (LIS)",
+"Electronic Health Record (EHR)",
+"Middleware"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-66",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The marker enzyme for organophosphorous poisoning is :",
+"options": [
+"Asparaginase",
+"Adenosine deaminase",
+"Collagenase",
+"Pseudocholineesterase"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-67",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The following enzymes exist as multienzyme complexes EXCEPT :",
+"options": [
+"Fatty acid synthase",
+"ALA synthase",
+"CAD protein",
+"Pyruvate Dehydrogenase"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-68",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In Enzyme Linked Immuno sorbent Assay, most commonly used enzyme is :",
+"options": [
+"Taq Polymerase",
+"Glucose oxidase",
+"Peptidyl transferase",
+"Horse radish peroxidase"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-69",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Non-Protein part of enzyme is known as :",
+"options": [
+"Coenzyme",
+"Apoenzyme",
+"Holoenzyme",
+"Proenzyme"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-70",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Zinc is used as co factor in :",
+"options": [
+"Carbonic anhydrase",
+"Hexokinase",
+"Gamma Glutamyl transferase",
+"Tyrosinase"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-71",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is the diagnostic feature of hepatocellular cancer?",
+"options": [
+"Reduced alpha 1 antitrypsin level",
+"HFE gene mutation",
+"Elevated alpha fetoprotein level",
+"Decreased serum ceruloplasmin"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-72",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "All of the following enzymatic markers reflect cholestasis EXCEPT :",
+"options": [
+"Alkaline phosphatase",
+"5’ Nucleotidase",
+"Gamma glutamyl transpeptidase",
+"Lactate Dehydrogenase"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-73",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is a marker of autoimmune process of type 1 Diabetes mellitus?",
+"options": [
+"Glutamic acid decarboxylase",
+"Lactate dehydrogenase",
+"Alanine amino transferase",
+"Pyruvate decarboxylase"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-74",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "All of the following are GLP-1 receptor agonists EXCEPT :",
+"options": [
+"Dulaglutide",
+"Lixisenatide",
+"Pramlintide",
+"Semaglutide"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-75",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "All of the following mutations are seen in Diabetes mellitus EXCEPT :",
+"options": [
+"Mitochondrial DNA Mutations",
+"Hepatocyte nuclear transcription factor 4 alpha mutation",
+"Glucokinase gene mutation",
+"p53 mutations"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-76",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The LH Receptor mutation causes precocious puberty in :",
+"options": [
+"Male",
+"Female",
+"Both gender",
+"Trans women"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-77",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "MEN 1 is characterised by mutations in:",
+"options": [
+"12q12",
+"11q13",
+"12q14",
+"11q14"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-78",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The MEN 2 syndrome is caused by :",
+"options": [
+"Activating mutation of RET protooncogene",
+"Inactivating mutation of RET protooncogene",
+"Second hit to 11p15",
+"Silencing mutation of RET protooncogene"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-79",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The G alpha activating mutation in somatotrophs causes :",
+"options": [
+"Short stature",
+"Tall stature",
+"Normal height",
+"Hypothyroidism"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-80",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The Testosterone levels in XY androgen resistance males are :",
+"options": [
+"Very high",
+"Low",
+"Undetectable",
+"Normal"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-81",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements regarding the regulation, metabolic fate, and diagnostic detection of hypothalamic-pituitary-thyroid axis hormones is correct?",
+"options": [
+"TRH (thyrotropin-releasing hormone) is primarily metabolized by hepatic glucuronidation, and its secretion follows a strict circadian pattern that peaks at midnight, with serum levels best measured by an ultrasensitive ELISA for routine thyroid function assessment",
+"TSH (thyroid-stimulating hormone) secretion is regulated by both negative feedback from free thyroxine (FT4) and direct dopaminergic inhibition, and TSH half-life is sufficiently long to allow accurate diagnosis of subclinical hypothyroidism in random serum samples, with bioactivity constant across glycoforms",
+"TSH glycosylation pattern alters its bioactivity and serum half-life; ultra- sensitive TSH immunoassays may show falsely normal results in central hypothyroidism, as TRH-stimulated TSH secretion is blunted and most TSH released is biologically inactive",
+"TSH is under GHRH regulation"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-83",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements best describes the mechanism and clinical relevance of the prozone phenomenon in immunoassays, as discussed in contemporary sources and echoed in recent endocrinology literature?",
+"options": [
+"The prozone phenomenon causes a false positive result in immunoassays, attributed to antigen excess saturating all available antibody binding sites, most commonly seen in early primary syphilis and hypothyroidism",
+"Prozone phenomenon results from overwhelming antibody titers in a sample, leading to failure of antigen-antibody lattice formation and thus a falsely negative test result; this effect is especially seen in nontreponemal syphilis serology and can be corrected by serial dilution of serum",
+"The prozone phenomenon occurs only in the context of T-cell mediated responses, never in humoral antibody testing or endocrine hormone immunoassays",
+"Modern two-site “sandwich” immunoassays are immune to the prozone phenomenon and reliably detect all hormone and antibody excess states irrespective of concentration, making routine dilutions obsolete"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-84",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "English",
+"question": "Which of the following correctly describes a major pathway of estrogen biosynthesis in humans?",
+"options": [
+"Estrone (E1) is synthesized primarily in the adrenal cortex from pregnenolone and is the most potent estrogen acting directly on estrogen receptors in target tissues",
+"Aromatase catalyzes the irreversible conversion of androstenedione and testosterone into estrone and estradiol respectively, primarily in ovarian granulosa cells and adipose tissue, constituting the key step in estrogen biosynthesis",
+"Estrogen formation bypasses androgen precursors in postmenopausal women and occurs mainly via de novo synthesis from cholesterol in the liver",
+"Estradiol (E2) synthesis predominates exclusively in adipose tissue and is independent of enzyme activity in ovarian tissues or the placenta"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-85",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following best describes a key feature of IGF-1 physiology and its regulation?",
+"options": [
+"IGF-1 is synthesized exclusively in the liver and secretion is independent of growth hormone (GH) stimulation or nutritional status",
+"IGF-1 mediates many of the anabolic and growth-promoting effects of GH by binding to a specific receptor that shares structural similarity with the insulin receptor and activating intracellular signaling cascades",
+"IGF-1 circulates freely in plasma without binding proteins, allowing rapid clearance and limiting its biological half-life below 10 minutes",
+"IGF-1 production is inhibited by insulin and sex steroids, which downregulate gene expression in target tissues during puberty"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-86",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following genes is most commonly mutated in hereditary pheochromocytoma and represents a key component of the pseudohypoxia pathway?",
+"options": [
+"RET proto-oncogene, associated with multiple endocrine neoplasia type 2 (MEN2) syndrome and kinase-signaling pathway activation",
+"SDHB (succinate dehydrogenase subunit , involved in mitochondrial complex II dysfunction leading to accumulation of succinate and hypoxia- inducible factor (HIF) activation in the pseudohypoxia cluster",
+"NF1 gene, encoding neurofibromin, a tumor suppressor regulating RAS signaling, primarily associated with neurofibromatosis type 1",
+"TMEM127, a gene implicated exclusively in sporadic pheochromocytomas without familial inheritance"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-88",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following best explains the clinical significance of measuring serum TSH and free T4 in thyroid function testing?",
+"options": [
+"Elevated serum TSH with decreased free T4 levels definitively indicates primary hypothyroidism due to thyroid gland failure, with TSH being the most sensitive single marker for thyroid dysfunction",
+"Normal serum TSH and elevated free T3 levels are the hallmark of central hypothyroidism, necessitating further imaging of the hypothalamic-pituitary axis",
+"Serum TSH alone is sufficient to diagnose all forms of thyroid dysfunction, including secondary (central) hypothyroidism, irrespective of free T4 or T3 levels",
+"In cases of non-thyroidal illness syndrome (NTIS), serum TSH is typically markedly elevated, correlating directly with the severity of illness"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-89",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "English",
+"question": "Which of the following statements correctly describes a key regulatory mechanism in lipid metabolism?",
+"options": [
+"Lipoprotein lipase (LPL) hydrolyzes triglycerides in circulating chylomicrons and very-low-density lipoproteins (VLDL) primarily in skeletal muscle and adipose tissue, and its activity is upregulated by insulin during the fed state",
+"Hepatic lipase (HL) is responsible for the initial assembly of chylomicrons in enterocytes and is mainly regulated by glucagon to increase postprandial lipid clearance",
+"Apolipoprotein B 100 is synthesized exclusively in the intestine and serves as a ligand for the LDL receptor on peripheral tissues",
+"Cholesteryl ester transfer protein (CETP) primarily facilitates the transfer of triglycerides from HDL to VLDL and LDL, and its inhibition is associated with increased atherosclerosis risk"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-91",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Fraction of administered drug that reaches the systemic circulation in the unchanged form is:",
+"options": [
+"First pass metabolism",
+"Bioavailability",
+"Distribution",
+"Clearance"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-92",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Number of half lives required to attain steady state plasma concentration is:",
+"options": [
+"1-2",
+"2-3",
+"3-4",
+"4-5"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-93",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Drug antagonist has:",
+"options": [
+"Intrinsic activity and No Affinity",
+"Only Intrinsic activity",
+"No Intrinsic activity and No Affinity",
+"Affinity same as Agonist and devoid of Intrinsic activity"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-94",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A highly ionized drug:",
+"options": [
+"Is excreted mainly by the kidney",
+"Can cross the placental barrier easily",
+"Is well absorbed from the intestine",
+"Accumulates in the cellular lipids"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-95",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Preferred route of administration for highly irritant drugs:",
+"options": [
+"Intramuscular",
+"Oral",
+"Intravenous",
+"Subcutaneous"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-96",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In metabolism of xenobiotics, all of the following reactions occur in phase one EXCEPT?",
+"options": [
+"Oxidation",
+"Reduction",
+"Conjugation",
+"Hydrolysis"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-97",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following cytochrome P450 isoenzymes is involved in the metabolism of largest number of drugs in human beings and has been implicated in some dangerous drug interactions:",
+"options": [
+"CYP 3A4",
+"CYP 2C9",
+"CYP 2E1",
+"CYP 1A2"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-98",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which among the following is chlorinated hydrocarbon insecticide:",
+"options": [
+"Malathion",
+"Lindane",
+"Propoxur",
+"Carbaryl"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-232-2020-99",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is a synthetic hallucinogen derived from a fungus:",
+"options": [
+"Heroin",
+"Lysergic acid diethylamide",
+"Cocaine",
+"Nicotine"
+],
+"answer": 1,
+"explanation": ""
+}
+]

@@ -1,0 +1,962 @@
+[
+{
+"id": "psc-job304-2025-2",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A constant force of 20 N acts on a body of mass 4 kg moving in a straight line. The body moves 5 m. The work done by the force is :",
+"options": [
+"4 J",
+"25 J",
+"50 J",
+"100 J"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-3",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A bullet of mass 0.01 kg is fired into a block of 2 kg resting on a smooth surface. If the bullet embeds in the block and the velocity of the bullet before impact is 300 m/s, find their common velocity :",
+"options": [
+"1.5 m/s",
+"2.5 m/s",
+"5 m/s",
+"1 m/s"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-4",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A solid sphere and a solid cylinder, each of same mass and radius, roll down an incline. Which one reaches the bottom first?",
+"options": [
+"Sphere",
+"Cylinder",
+"Both together",
+"Depends on inclination"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-5",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The amplitude of a damped oscillator decreases to half its initial value in 10 s. The logarithmic decrement is :",
+"options": [
+"0.069",
+"0.035",
+"0.693",
+"1"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-7",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A car horn emits sound of frequency 500 Hz. If the car moves towards a stationary observer with a speed of 30 m/s (speed of sound = 330 m/s), observed frequency is approximately :",
+"options": [
+"550 Hz",
+"630 Hz",
+"470 Hz",
+"450 Hz"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-8",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "According to Einstein’s postulates, the speed of light in vacuum :",
+"options": [
+"Depends on observer",
+"Depends on motion of source",
+"Is constant in all inertial frames",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-9",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A moving clock appears to tick once every 2.5 s for a stationary observer. If the clock’s proper period is 2 s, find the speed of the clock :",
+"options": [
+"0.2 c",
+"0.4 c",
+"0.6 c",
+"0.8 c"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-12",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A body undergoes forced oscillations. The amplitude of oscillation will be maximum when the driving frequency equals :",
+"options": [
+"Zero",
+"Natural frequency",
+"Damping constant",
+"Twice the natural frequency"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-14",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A capacitor is often referred to as a blocking capacitor because it :",
+"options": [
+"allows AC current to pass",
+"blocks DC current",
+"blocks both AC and DC current",
+"blocks AC current"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-15",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The primary characteristics of the common collector configuration of transistor is :",
+"options": [
+"current gain is nearly unity",
+"low input impedance and medium output impedance",
+"voltage gain nearly unity",
+"high bandwidth"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-17",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which specific, new physical phenomenon was uniquely predicted as a consequence of Maxwell’s addition of the displacement current term to Ampere’s Circuital Law?",
+"options": [
+"Propagation of self-sustaining electromagnetic waves in vaccum",
+"The existence of magnetic monopoles",
+"Changing magnetic fields produce electric fields",
+"Light is a form of transverse wave"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-18",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which statement accurately describes the key advantage of a piezoelectric oscillator over standard LC or RC oscillators?",
+"options": [
+"They provide exceptionally high frequency stability and a superior quality factor",
+"They offer a highly adjustable frequency range, easily tuned by external voltage",
+"They consume significantly less power",
+"They require no external amplification circuits"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-19",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The core material with a very narrow hysteresis loop is desirable for which of the following applications?",
+"options": [
+"Permanent bar magnets",
+"Magnetic data storage devices",
+"Electromagnets and transformers",
+"Magnetic refrigerator seals"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-21",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The energy stored in an inductor of 2 H carrying 1 A current is :",
+"options": [
+"1 J",
+"2 J",
+"0.5 J",
+"4 J"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-23",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The capacitor in an RC discharging circuit loses 80% of its initial charge in a certain time t . Find time in terms of RC :",
+"options": [
+"1.609 RC",
+"0.693 RC",
+"1.386 RC",
+"5 RC"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-25",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In the context of polarization by reflection, what defined the Brewster angle?",
+"options": [
+"The angle of incidence where the reflected and refracted rays are perpendicular to each other",
+"The angle where total internal reflection first occurs",
+"The angle at which no light is reflected from the interface",
+"The angle of incidence where the reflected light is completely unpolarized"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-26",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following factors primarily determines the resolving power of a diffraction grating?",
+"options": [
+"The distance between the grating and the screen",
+"The intensity of the incident light",
+"The refractive index of the grating material",
+"The total number of ruled lines on the grating"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-27",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Why is a metastable state essential for laser action?",
+"options": [
+"It enables the achievement of population inversion",
+"It ensures that only spontaneous emission occurs",
+"It allows for rapid decay to the ground state",
+"It increased the energy of the emitted photons"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-29",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The Clausius statement of the Second Law of Thermodynamics essentially asserts that :",
+"options": [
+"You cannot build an engine that is 100% efficient",
+"Heat cannot spontaneously flow from a cold body to a hot body without an external work",
+"Absolute zero cannot be reached in a finite number of steps",
+"Energy flow from hot body to cold body"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-30",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In statistical mechanics, what is the dimension of the phase space for a system containing N independent particles (with no internal structure)?",
+"options": [
+"N",
+"2 N",
+"6 N",
+"3 N"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-31",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In the Maxwell-Boltzmann distribution, what physical quantity is most likely for a particle to have near the peak of the curve?",
+"options": [
+"The average speed",
+"The root mean square speed",
+"The maximum speed",
+"The most probable speed"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-32",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A Carnot engine operates between two reservoirs at temperature of 500 K and 300 K. What is the maximum possible efficiency of this engine?",
+"options": [
+"20%",
+"60%",
+"40%",
+"80%"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-35",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A plano convex lens is made up of a glass of refractive index 1.50. If the radius of the curved surface is 40 cm, the focal length of the lens will be :",
+"options": [
+"50 cm",
+"80 cm",
+"60 cm",
+"40 cm"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-37",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is not true?\n(i) Bohr’s theory helped in calculating the energy of the electron in a particular orbit of hydrogen atom.\n(ii) Bohr atomic model couldn’t explain the stability of an atom.\n(iii) Bohr’s theory provided explanation about the shapes of molecules.",
+"options": [
+"All the above (i), (ii) and (iii)",
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-38",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which series of lines in the hydrogen spectrum appears in the visible region?\n(i) Lyman\n(ii) Paschen\n(iii) Pfund",
+"options": [
+"All the above (i), (ii) and (iii)",
+"Only (ii)",
+"Only (iii)",
+"None of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-39",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which processes is responsible for the production of hydrogen bomb?",
+"options": [
+"Uncontrolled release of fission energy",
+"Threshold energy",
+"Controlled release of fission energy",
+"Nuclear Fusion"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-40",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Calculate the number of atoms contained within a face-cantered cubic unit cell :",
+"options": [
+"3",
+"4",
+"1",
+"8"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-41",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Name the defect in crystals which is caused by the shifting of an ion from its normal position to an interstitial position :\n(i) Metal excess defect\n(ii) Schottky defect\n(iii) Frenkel defect",
+"options": [
+"All the above (i), (ii) and (iii)",
+"None of the above",
+"Only (iii)",
+"Only (ii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-42",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Elementary particles of non-integral spin are called :",
+"options": [
+"Fermions",
+"Photon",
+"K-meson",
+"Neutrino"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-43",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is not true?\n(i) Superconductivity is the property of certain materials to conduct direct current electricity without energy loss when they are cooled above a critical temperature.\n(ii) The main advantage of the superconductive magnet, in contrast to the electromagnet, is that it does not dissipate energy to maintain the magnetic field.\n(iii) Superconductors prevent external magnetic field from penetrating the interior of the superconductor.",
+"options": [
+"All the above (i), (ii) and (iii)",
+"Only (i)",
+"None of the above",
+"Only (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-45",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Calculate the Miller indices of the crystal plane whose intercepts are 3 a , 6 b and 3 c :",
+"options": [
+"(2 2 1)",
+"(1 3 1)",
+"(2 1 2)",
+"(3 1 3)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-47",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is true?\n(i) Packing fraction can have only positive value\n(ii) A positive value of packing fraction implies the instability of nuclei.\n(iii) A positive value of packing fraction implies the stability of nuclei.",
+"options": [
+"Only (iii)",
+"Only (ii)",
+"Only (i) and (iii)",
+"None of the above (i), (ii) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-49",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements are true considering Uncertainty principle?\n(i) If the object is microscopic its position or velocity will not be altered with by the impact of light photons.\n(ii) If the object is extremely minute it will suffer a change in its position or velocity by the impact of light photons.\n(iii) If the object is of reasonable size, its position or velocity will not be altered with by the impact of light photons.",
+"options": [
+"Only (ii) and (iii)",
+"Only (i)",
+"Only (ii)",
+"Only (i) and (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-51",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The oxidizer commonly used in solid rocket propellants is :",
+"options": [
+"Liquid hydrogen",
+"Helium",
+"Carbon",
+"Potassium nitrate"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-52",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a 1D particle in a box, boundary conditions require the wave function to be :",
+"options": [
+"Infinite",
+"Zero at the walls",
+"Maximum at the walls",
+"Constant"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-53",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A 2p orbital corresponds to :",
+"options": [
+"n = 1, l = 0",
+"n = 2, l = 0",
+"n = 2, l = 1",
+"n = 1, l = 1"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-54",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The Born–Oppenheimer approximation allows separation of :",
+"options": [
+"Spin and nuclear motions",
+"Rotational and electronic motions",
+"Electronic and nuclear motions",
+"Vibrational and rotational motions"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-55",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The rotational constant B is proportional to :",
+"options": [
+"Moment of inertia",
+"Nuclear spin",
+"Square of radius",
+"1/(moment of inertia)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-56",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A molecule is centrosymmetric if it has :",
+"options": [
+"center of symmetry",
+"plane of symmetry",
+"axis of symmetry",
+"rotation reflection axis"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-57",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Schottky defect involves :",
+"options": [
+"Only cation vacancy",
+"Only anion vacancy",
+"Equal number of cation and anion vacancies",
+"Interstitial defects"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-58",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which one of the following is a colligative property?",
+"options": [
+"Refractive index",
+"Osmotic pressure",
+"Melting point",
+"Colour"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-61",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Zeolites are chemically :",
+"options": [
+"Hydrated aluminosilicates",
+"Metallic oxides",
+"Carbonates of alkali metals",
+"Sulfides of transition metals"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-62",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The most effective method for removing particulate matter from industrial emissions is :",
+"options": [
+"Electrostatic precipitator",
+"Filtration through cloth",
+"Burning again at high temperature",
+"Adding more water vapor"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-63",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements about De Broglie’s hypothesis is incorrect?",
+"options": [
+"All moving particles have a wavelength associated with them",
+"The De Broglie wavelength increases with increasing mass of the particle",
+"The De Broglie wavelength decreases with increasing velocity",
+"The concept unites the wave and particle nature of matter"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-66",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Identify the incorrect statement regarding Hund’s Rule of Maximum Multiplicity :",
+"options": [
+"Electrons occupy degenerate orbitals singly before pairing",
+"All unpaired electrons in degenerate orbitals have parallel spins",
+"Pairing starts only after all degenerate orbitals are half-filled",
+"Electrons in degenerate orbitals may have opposite spins before half-filling"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-67",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Among the following compounds, intramolecular hydrogen bonding is observed in:\n(i) Water\n(ii) Ethanol\n(iii) o -Nitrophenol\n(iv) Salicylaldehyde",
+"options": [
+"(i) and (ii) only",
+"(iii) and (iv) only",
+"(ii) and (iii) only",
+"(i), (ii) and (iv) only"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-71",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Match the following ores with the metals obtained from them:\nColumn I (Ore) | Column II (Metal)\n(a) Cinnabar | (i) Lead\n(b) Galena | (ii) Mercury\n(c) Bauxite | (iii) Uranium\n(d) Pitchblende (iv) Aluminium",
+"options": [
+"(a)–(ii), (b)–(i), (c)–(iv), (d)–(iii)",
+"(a)–(iv), (b)–(ii), (c)–(iii), (d)–(i)",
+"(a)–(i), (b)–(ii), (c)–(iv), (d)–(iii)",
+"(a)–(iii), (b)–(iv), (c)–(ii), (d)–(i)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-72",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The half-life of a radioactive isotope is 10 days. The fraction of the isotope remaining after 50 days will be :",
+"options": [
+"1/4",
+"1/8",
+"1/16",
+"1/32"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-73",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In the uranium radioactive disintegration series, the stable end product formed is:",
+"options": [
+"Lead–206",
+"Lead–207",
+"Lead–208",
+"Bismuth–209"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-75",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Match the following refining methods with the metals purified by them :\nColumn I (Refining Process) Column II (Metal Refined)\n(a) Mond’s Process | (i) Zirconium, Titanium\n(b) Van Arkel method | (ii) Nickel\n(c) Zone refining | (iii) Silicon, Germanium\n(d) Electrolytic refining | (iv) Copper, Silver",
+"options": [
+"(a)–(ii), (b)–(i), (c)–(iii), (d)–(iv)",
+"(a)–(i), (b)–(ii), (c)–(iv), (d)–(iii)",
+"(a)–(iv), (b)–(iii), (c)–(ii), (d)–(i)",
+"(a)–(iii), (b)–(iv), (c)–(i), (d)–(ii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-77",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Rate of diffusion of a gas is :",
+"options": [
+"Directly proportional to square root of pressure and inversely proportional to density",
+"Directly proportional to pressure and inversely proportional to square root of density",
+"Directly proportional to square root of pressure and inversely proportional to square root of density",
+"Directly proportional to pressure and inversely proportional to density"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-78",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which among the following is a path dependant thermodynamic function?",
+"options": [
+"H",
+"S",
+"T",
+"W"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-82",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a reaction between A and B, doubling [A] quadruples the reaction rate and tripling [B] makes the rate one-third of its original value. What will be the overall order of the reaction?",
+"options": [
+"1",
+"2",
+"3",
+"–1"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-83",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements about fluorescence and phosphorescence is incorrect?",
+"options": [
+"Fluorescence is prompt emission from an excited singlet state returning directly to the ground state",
+"Phosphorescence is a delayed radiative transition between two states of same multiplicity",
+"Both involve photon emission after excitation, differing only in the spin multiplicity of the emitting state",
+"Phosphorescence arises when a triplet state, formed via intersystem crossing, relaxes slowly to the singlet ground state"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-86",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "English",
+"question": "Which of the following statements correctly defines the Gold Number?",
+"options": [
+"It is the minimum volume of gold sol (in mL) required to prevent the coagulation of 10 mL of a protective colloid when 1 mL of 10% NaCl is added.",
+"It is the minimum mass of NaCl (in mg) required to coagulate 10 mL of gold sol in presence of 1 mg of a protective colloid.",
+"It is the minimum amount of a protective colloid (in mg) required to prevent the coagulation of 10 mL of a gold sol when 10 mL of 1% NaCl is added.",
+"It is the minimum amount of a protective colloid (in mg) required to prevent the coagulation of 10 mL of gold sol in the presence of 1 mL of 10% NaCl"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-87",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In the decomposition of calcium carbonate at constant temperature, maximum number of phases which can coexist in equilibrium is :",
+"options": [
+"1",
+"2",
+"3",
+"4"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-89",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The extraordinary stability of carbon-carbon bonds in organic compounds is primarily due to :",
+"options": [
+"High bond enthalpy resulting from effective p-p overlap",
+"Presence of hydrogen atoms nearby",
+"Resonance stabilization in all carbon bonds",
+"High polarity of C–C bond"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-92",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Match the following :\nList I | List II\n(i) propanamine and N-methylethanamine (a) metamers\n(ii) hexan-2-one and hexan-3-one | (b) positional isomers\n(iii) ethanamide and hydroxyethanamide | (c) functional isomers\n(iv) o-nitrophenol and p-nitrophenol | (d) tautomers",
+"options": [
+"(i)-(b), (ii)-(c), (iii)-(a), (iv)-(d)",
+"(i)-(c), (ii)-(d), (iii)-(a), (iv)-(b)",
+"(i)-(d), (ii)-(c), (iii)-(a), (iv)-(b)",
+"none of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-93",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Resonance structure of the molecule does not have :",
+"options": [
+"identical arrangement of atoms",
+"nearly the same energy content",
+"the same number of paired electrons",
+"identical bonding"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-95",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The most reactive towards electrophilic substitution :",
+"options": [
+"nitrobenzene",
+"aniline",
+"anilinehydrochloride",
+"N-acetylaniline"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-96",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following ions is aromatic?",
+"options": [
+"Cyclopentadienyl anion",
+"Cyclopentadienyl cation",
+"Cyclobutadienyl anion",
+"Cycloheptatrienyl anion"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-97",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The catalyst used for polymerisation of olefins is :",
+"options": [
+"Ziegler-Natta catalyst",
+"Wilkinsons catalyst",
+"pd-catalyst",
+"Zeise’s complex"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-98",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The sequence in structure of nucleic acid is :",
+"options": [
+"base + phosphate + pentose",
+"phosphate + pentose + base",
+"base + pentose + phosphate",
+"All are correct"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job304-2025-99",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The Vitamin that contains both nitrogen and sulphur is",
+"options": [
+"Vitamin A",
+"Vitamin B1",
+"Vitamin B12",
+"Vitamin C"
+],
+"answer": 1,
+"explanation": ""
+}
+]

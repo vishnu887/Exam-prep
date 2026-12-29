@@ -1,0 +1,1307 @@
+[
+{
+"id": "psc-658-2023-8",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The least count of an engineer’s steel rule is :",
+"options": [
+"1 mm",
+"2 mm",
+"0.5 mm",
+"5 mm"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-9",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In combination set which head is used to mark and check 45 degree and 90 degree angle?",
+"options": [
+"Protractor head",
+"Centre head",
+"Rule head",
+"Square head"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-10",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "When using universal surface gauge which part is used to draw line parallel to the datum edge?",
+"options": [
+"Rocker arm",
+"Guide pin",
+"Spindle",
+"Scriber"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-11",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is / are correct about with a metric outside micrometer?\n(i) Fixed measuring face is known as Anvil.\n(ii) Fixed measuring face is known as spindle.\n(iii) 0.01 mm accuracy can be got while measuring.",
+"options": [
+"Only (i) and (iii)",
+"Only (i)",
+"Only (ii) and (iii)",
+"Only (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-12",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which type of instrument mentioned below is used to measure the height of the projection?",
+"options": [
+"Outside micrometer",
+"Inside micrometer",
+"Telescopic gauge",
+"Depth micrometer"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-13",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "On a Vernier Calliper, where are the main scale graduations marked?",
+"options": [
+"Beam",
+"Movable jaw",
+"Depth blade",
+"Fixed jaw"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-14",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which instrument is used to check the endplay of a shaft?",
+"options": [
+"Telescopic gauge",
+"Dial test indicator",
+"Bore dial gauge",
+"Slip gauge"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-15",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which part ensures uniform pressure on the measuring faces in the outside micrometer?",
+"options": [
+"Ratchet Stop",
+"Barrel",
+"Spindle",
+"Thimble"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-16",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is / are correct about with a standard metric outside micrometer?\n(i) One complete revolution of the thimble, spindle moves a distance of 0.5 mm.\n(ii) Thimble portion is knurled to provide good grip for holding and rotating the spindle.\n(iii) Spindle lock is provided on the thimble.",
+"options": [
+"Only (i) and (iii)",
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-17",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following engine cylinder dimensions may be measured with a cylinder bore gauge?",
+"options": [
+"Inside diameter",
+"Taper inside the cylinder",
+"Out of roundness",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-18",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is / are correct for taking accurate measurements with a Telescopic gauge?\n(i) No other instrument is needed for taking measurements.\n(ii) Suitable outside micrometer is needed for measurements.\n(iii) Telescopic gauge is an indirect measuring instrument.",
+"options": [
+"Only (i)",
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-19",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which one of the instruments mentioned below is used to check the concentricity of the outside dimensions of a shaft?",
+"options": [
+"Vernier height gauge",
+"Vernier caliper",
+"Dial test indicator",
+"Thread pitch gauge"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-20",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which can be measured by a feeler gauge?",
+"options": [
+"Gap between mating parts",
+"Radius",
+"Screw pitch",
+"Surface roughness"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-21",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The distance through which a screw thread advances axially in one complete turn is called :",
+"options": [
+"Lag of thread",
+"Depth of thread",
+"Diameter of thread",
+"Lead of thread"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-22",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which is the tool to check the pitch diameter of an external screw thread?",
+"options": [
+"Screw pitch gauge",
+"Ring gauge",
+"Screw thread Micrometer",
+"Vernier caliper"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-23",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A rivet is specified by the diameter of its :",
+"options": [
+"Head",
+"Shank",
+"Tail",
+"Cover plate"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-24",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which one of the following threads, is used on mechanical jack?",
+"options": [
+"Square",
+"ACME",
+"BSW",
+"BSF"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-25",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A split pin is used for locking purposes in :",
+"options": [
+"Flanged nut",
+"Square nut",
+"Castle nut",
+"Check nut"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-26",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the shape of head of a thumb screw?",
+"options": [
+"Hexagonal",
+"Square",
+"Triangular",
+"Circular"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-27",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The surface joining crest and the root of an external ‘V’ thread is known as :",
+"options": [
+"Depth of thread",
+"Flank",
+"Thread angle",
+"Lead"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-28",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the name of arrangement made in a fastening system which is used to prevent loosening of nuts due to vibration?",
+"options": [
+"Plain washer",
+"Spring washer",
+"Split washer",
+"Double washer"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-29",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which stress is acting on a key that is used in the fastening system on a shaft during transmission of torque?",
+"options": [
+"Compressive stress",
+"Tensile stress",
+"Bending stress",
+"Shear stress"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-30",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which nut provided with Nylon ring in the groove?",
+"options": [
+"T-nut",
+"Castle nut",
+"Self-locking nut",
+"Slotted nut"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-31",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The tool for holding and turning the threading die is called :",
+"options": [
+"Die-stoke",
+"Die-stroke",
+"Die-core",
+"Die-stake"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-32",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is / are correct regarding thread rolling process?\n(i) It is a cold forming process.\n(ii) In which tapered threads are formed on round roads by passing them between dies.\n(iii) It is a hot forming process.\n(iv) It improves the strength of the thread.",
+"options": [
+"All the above (i), (ii), (iii) and (iv)",
+"Only (i), (ii) and (iii)",
+"Only (i), (ii) and (iv)",
+"Only (iii) and (iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-33",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is /are correct about thread rolling machines make use of flat dies?\n(i) Thread is formed by a single pass of the moving dies.\n(ii) Thread is formed by a multiple pass of the moving dies.\n(iii) The grove of one die will slope in the opposite direction.\n(iv) Both dies have slope in the same direction.",
+"options": [
+"Only (i) and (iii)",
+"Only (ii) and (iv)",
+"All the above (i), (ii), (iii) and (iv)",
+"None of the above (i), (ii), (iii) and (iv)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-34",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Dies are used to cut thread :",
+"options": [
+"Externally on a round bar of metal",
+"Inside of a hole",
+"Both internally and externally",
+"Neither internally nor externally"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-35",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is / are correct about die head fitted on Capston and Turrent lathes for forming threads on the ends of workpiece?\n(i) It has self-opening characteristics.\n(ii) Blades to be carried in the body of the die head.\n(iii) Blade is not a part of the die head.",
+"options": [
+"Neither (i) nor (ii)",
+"Both (i) and (ii)",
+"Only (iii)",
+"Only (i)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-36",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Tap is usually made of :\n(i) High speed steel\n(ii) Carbon steel\n(iii) Galvanised steel\n(iv) Beryllium",
+"options": [
+"Only (i)",
+"Both (iii) and (iv)",
+"Only (ii)",
+"Both (i) and (ii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-37",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Chipless tapping is a process of –––––––––––– using a forming tap.",
+"options": [
+"External threading",
+"Spreading",
+"Internal thread rolling",
+"Cluster threading"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-38",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The second tap used after taper to cut threads on the inside of a hole is also called :",
+"options": [
+"Die tap",
+"Rougher tap",
+"Finisher tap",
+"Plug tap"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-39",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The combination of drilling and tapping in a single tool is termed as :",
+"options": [
+"Popping",
+"Drapping",
+"Doping",
+"Capping"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-40",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following formula being used to calculate the diameter of tap drill size? Where D – is the diameter of the tap drill size, T – is the diameter of the tap and d – is the depth of thread?",
+"options": [
+"D = T – d",
+"D = T – 3d",
+"D = T – 2d",
+"D = T – 0.5d"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-41",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is/are pressure control valves used in the fluid power system?\n(i) Sequence valves\n(ii) Unloading valves\n(iii) Sliding spool valves\n(iv) Rotary valves",
+"options": [
+"Only (iii)",
+"Both (iii) and (iv)",
+"Only (iv)",
+"Both (i) and (ii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-42",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The plug valves are mainly suitable for low pressure and low temperature application, it is also called :",
+"options": [
+"Butterfly valves",
+"Cocks",
+"Check valves",
+"Pilot valves"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-43",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "–––––––––––– is a device used for storing the energy of a liquid in the form of pressure energy.\n(i) Hydraulic accumulator\n(ii) Hydraulic intensifier\n(iii) Hydraulic toggle",
+"options": [
+"Only (ii)",
+"Only (i)",
+"Only (iii)",
+"All the above (i), (ii) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-44",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a hydraulic jack the load on the ram can be lowered with the help of a :",
+"options": [
+"Lowering screw",
+"Delivery valve",
+"Suction valve",
+"Plunger"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-45",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are true about pressure regulator used in pneumatic circuit?",
+"options": [
+"Maintain a constant pressure irrespective of the fluctuation in supplying the compressed air",
+"Maintain a constant velocity irrespective of the fluctuation in supplying the compressed air",
+"Maintain a varying pressure irrespective of the fluctuation in supplying the compressed air",
+"Maintain a varying velocity irrespective of the fluctuation in supplying the compressed air"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-46",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is/are not a component of a hydraulic barking system?\n(i) Master cylinder\n(ii) Proportioning valve\n(iii) Expansion valve\n(iv) Metering valve",
+"options": [
+"Only (ii)",
+"Only (iv)",
+"Only (iii)",
+"Both (ii) and (iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-47",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The primary function of the fluid coupling is to :\n(i) Provide torque subtraction.\n(ii) Provide torque multiplication.\n(iii) Transmit power with same torque on the driving and driven shaft.",
+"options": [
+"Only (i)",
+"Only (ii)",
+"Both (i) and (ii)",
+"Only (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-48",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is/are as rotary air compressor?\n(i) Axial flow compressor\n(ii) Radial flow compressor\n(iii) Reciprocating compressor\n(iv) Roots blower",
+"options": [
+"Only (i)",
+"Only (ii) and (iii)",
+"All the above (i), (ii), (iii) and (iv)",
+"Only (i), (ii) and (iv)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-49",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "–––––––––––– is a device which converts pneumatic power into required mechanical power by reducing the pressure of compressed air to atmospheric.",
+"options": [
+"Brake valve",
+"Air cylinder",
+"Draft",
+"Scroller"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-50",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following below is / are pneumatic check valve?\n(i) Flap valve\n(ii) Pressure limiting valve\n(iii) Ball valve\n(iv) Disc valve",
+"options": [
+"Only (ii)",
+"Both (ii) and (iv)",
+"Both (i) and (iii)",
+"All of the above (i), (ii), (iii) and (iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-51",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Engines with stroke/bore ratio less than 1 are called :",
+"options": [
+"Square engine",
+"Oversquare engine",
+"Undersquare engine",
+"Wankel engine"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-52",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which part of the Automobile engine is used Variable Resonance Induction System technology?",
+"options": [
+"Air Filter",
+"Inlet Manifold",
+"Piston",
+"Cylinder head"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-53",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "By increasing 10 KPa pressure, inside the radiator with the help of a pressure cap, the boiling point of coolant will increase :",
+"options": [
+"1°C",
+"2.5°C",
+"10°C",
+"5°C"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-54",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which theory states that the “detonation is caused due to the presence of peroxide substance formed in nuclear drops of unvaporised fuel, which acts as foci for the sudden ignition of the unburnt charge”?",
+"options": [
+"Ricardo’s Theory",
+"Callender’s Theory",
+"Lewi’s Theory",
+"Otto Theory"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-55",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In Automobile Engine lubrication system, Bypass valve is fitted on :",
+"options": [
+"Oil Pump",
+"Oil Filter",
+"Oil gallery",
+"Oil Strainer"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-56",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Vibration damper is a small flywheel which is fixed to :",
+"options": [
+"Front end of camshaft",
+"Front end of crankshaft",
+"Rear end of camshaft",
+"Rear end of crankshaft"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-57",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Disadvantage of an Air cooling system is :",
+"options": [
+"The volumetric efficiency is less",
+"Due to higher working temperature, fuel consumption is more",
+"Due to higher working temperature, deposit of carbon is more",
+"Engine attains operating temperature slowly"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-58",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which side of the piston is maximum thrust side, when the engine is running in clockwise direction and seen from the front of the engine?",
+"options": [
+"Right side of the piston",
+"Left side of the piston",
+"Front of the piston",
+"Back of the piston"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-59",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a Four stroke Diesel engine, when the diesel fuel is injected into the engine cylinder?",
+"options": [
+"At the end of suction stroke",
+"At the end of power stroke",
+"At the end of compression stroke",
+"At the starting of compression stroke"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-60",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which type of Fuel injector gives, atomized fuel in cone spray form?",
+"options": [
+"Single hole type",
+"Multi hole type",
+"Plunger type",
+"Pintle type"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-61",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which type of cold starting device is used in Stationary single cylinder diesel engines?",
+"options": [
+"Decompression device",
+"Heater plug",
+"Inlet manifold heater",
+"Chemical spray"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-62",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which part of the engine stores the energy received in power stroke and keeps the crankshaft rotating in idle stroke?",
+"options": [
+"Piston",
+"Connecting rod",
+"Flywheel",
+"Crankshaft"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-63",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the speed of slow speed marine engines?",
+"options": [
+"More than 750 rpm",
+"Between 500 rpm and 750 rpm",
+"Between 350 rpm and 500 rpm",
+"Below 350 rpm"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-67",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In –––––––––––– type combustion chamber, the fuel is injected into an auxiliary chamber, which houses almost full charge at the end of compression stroke and is nearly spherical in shape.",
+"options": [
+"Open combustion chamber",
+"Precombustion chamber",
+"Turbulance chamber",
+"Direct injection chamber"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-68",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which engine part have most difficult sealing problem?",
+"options": [
+"Inlet manifold",
+"Timing Cover",
+"Oil sump",
+"Cylinder head"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-69",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which one of the following statement is not true about the Fuel Feed Pump?",
+"options": [
+"It is driven by F.I.P. Camshaft",
+"It is mounted on Fuel Tank",
+"It sucks fuel from the fuel tank",
+"It is mounted on F.I.P."
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-70",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which one of the following is not a part of CRDI engine?",
+"options": [
+"Fuel Injection Pump",
+"Fuel Injector",
+"Electric Fuel pump",
+"Fuel Tank"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-71",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Camshafts are driven by :",
+"options": [
+"Timing gears",
+"Sprockets and timing chain",
+"Sprockets and toothed timing belts",
+"All of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-72",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The purpose of harmonic balancer in crank shaft is :",
+"options": [
+"For balancing the crank shaft",
+"For controlling torsional vibrations",
+"To limit forward and backward movement of crank shaft",
+"All of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-73",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which among the following methods is used to control expansion of piston?\n(i) Increasing the thickness of the metal in the head\n(ii) Using cam-ground pistons\n(iii) Using steel struts cast into the piston",
+"options": [
+"Only (i)",
+"Both (i) and (ii)",
+"Both (i) and (iii)",
+"All of them"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-74",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which among the following statement/statements is true regarding shape of combustion chamber?\n(i) The wedge shaped combustion chamber increases the turbulence of the burning mixture, but has high exhaust emissions.\n(ii) The hemispherical combustion chamber provides fast burning.\n(iii) The cup or bowl-in-piston combustion chamber reduces turbulence.",
+"options": [
+"Only (i)",
+"Only (ii)",
+"Only (iii)",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-75",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which among the following statement/ statements is true in the case of pre combustion chamber?\n(i) Spark plugs are provided in both main combustion chamber and pre combustion chamber.\n(ii) The auxiliary intake valve admits a lean mixture\n(iii) The primary intake valve admits a lean mixture",
+"options": [
+"Only (i)",
+"Only (ii)",
+"Only (iii)",
+"All of them"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-76",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The forward and rearward movement of the crankshaft is limited by:",
+"options": [
+"Shaft journal",
+"Thrust bearing",
+"Sleeve Bearing",
+"Vibration Damper"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-77",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In order to reduce scuff wear, the upper most compression ring is plated with :",
+"options": [
+"Chromium",
+"Aluminium",
+"Vanadium",
+"Molybdenum"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-78",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "To avoid slapping tendency, piston pin in some engines are placed :",
+"options": [
+"Centrally in the piston",
+"Offset to minor thrust side",
+"Offset to major thrust side",
+"At the bottom of the piston"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-79",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The engine valves are closed by :",
+"options": [
+"Valve springs",
+"Cam shaft",
+"Tappet",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-80",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The material used for inlet valve is usually :",
+"options": [
+"Cast iron",
+"Silicon Chromium steel",
+"Aluminum Alloy",
+"Austinitic steel"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-83",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which among the following favours knocking in SI engines?",
+"options": [
+"Increases compression ratio",
+"Supercharging",
+"Advancing the spark timing",
+"All the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-84",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In which of the following petrol engine fuel supply system, a hermetically sealed fuel tank is used?",
+"options": [
+"Pressure system",
+"Gravity system",
+"Pump system",
+"Vacuum system"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-85",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which among the following is a constant venturi type carburetor?",
+"options": [
+"S. U. Carburettor",
+"Solex Carburettor",
+"Zenith Carburettor",
+"All of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-86",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The reducing agent used in Selective Catalytic Reduction is :",
+"options": [
+"Rhodium",
+"Ammonia",
+"Platinum",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-87",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a three way catalytic converter, the second converter controls :",
+"options": [
+"Only HC",
+"Only CO",
+"Only NOx",
+"Both HC and CO"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-88",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In CI engines, ignition lag increases with :",
+"options": [
+"Decrease in injection advance angle",
+"Increase in intake temperature",
+"Decrease in compression ratio",
+"All of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-89",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In SI engines, the initiation of a flame front by a hot surface other than spark plug is called :",
+"options": [
+"Surface ignition",
+"Pre ignition",
+"Auto ignition",
+"All of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-90",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which among the following methods can be employed for controlling diesel knock?",
+"options": [
+"Increasing compression ratio",
+"Reducing delay period",
+"Increasing delay period",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-91",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In an electric circuit, the common point is the place where :",
+"options": [
+"voltage divides",
+"feed current divides",
+"insulation thickens",
+"heat is a problem"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-92",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The capacity of a battery is determined by the number of plates per cell and :",
+"options": [
+"number of cells",
+"number of separators",
+"size of plates",
+"shape of plates"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-93",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The minimum cranking speed in petrol engine usually is :",
+"options": [
+"equal to the normal operating speed",
+"one-fourth of operating speed",
+"half of operating speed",
+"60-80 rpm"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-94",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A voltage that is fluctuating or pulsating should be measured with :",
+"options": [
+"a test light",
+"a digital voltmeter",
+"a digital multimeter",
+"an analog voltmeter"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-95",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Current will pass through a Diode when it is connected :",
+"options": [
+"in reversed bias",
+"in forward bias",
+"to any suitable battery in any manner",
+"in opposed bias"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-96",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In an Alternator the magnetic field is produced in the:",
+"options": [
+"Rotor",
+"Frame",
+"Stator",
+"Regulator"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-97",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A fuse in an electrical circuit ‘blows’ as the result of a high :",
+"options": [
+"Voltage caused by a short circuit",
+"Current flow caused by a short circuit",
+"Current flow caused by an open circuit",
+"Voltage caused by an open circuit"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-98",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which type of winding is best suitable to produce a high starting torque in starter motor?",
+"options": [
+"Shunt winding",
+"Compound winding",
+"Series winding",
+"Parallel winding"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-658-2023-99",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A thermistor is used in an Alternator regulator to :",
+"options": [
+"control maximum current",
+"compensate for temperature change",
+"control maximum voltage",
+"to convert AC to DC"
+],
+"answer": 1,
+"explanation": ""
+}
+]

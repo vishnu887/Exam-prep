@@ -1,0 +1,797 @@
+[
+{
+"id": "psc-650-2023-3",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What does SlR stand for ?",
+"options": [
+"Super low Resolution",
+"Standard light Refraction",
+"Special Lever Rebound",
+"Single Lens Reflex"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-5",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What did Henry Fox Talbot call his perfected paper-negative process in 1841 ?",
+"options": [
+"Calotype",
+"daguerreotype",
+"Tintype",
+"Heliotype"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-6",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is a good practice for lens maintenance ?",
+"options": [
+"Use tissue paper to clean the lens",
+"Use a microfiber cloth and blower",
+"Wash the lens with soap and water",
+"Clean with your shirt sleeve"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-7",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What advancement significantly reduced shutter lag in modern cameras ?",
+"options": [
+"Built-in flash systems",
+"Enhanced digital zoom",
+"Touchscreen controls",
+"mirrorless technology"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-8",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What does a higher ASA number indicate ?",
+"options": [
+"longer exposures",
+"Sharper images",
+"Faster film",
+"Better color accuracy"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-11",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which camera setting manages how long light hits the sensor ?",
+"options": [
+"Shutter Speed",
+"Aperture",
+"White Balance",
+"Focal length"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-12",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What does the term “Prime lens” mean ?",
+"options": [
+"The lens that you use most often",
+"The most expensive lens",
+"Any lens with a fixed aperture",
+"Any lens with a fixed focal length"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-14",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is a primary factor affecting depth of Field (dOF) ?",
+"options": [
+"Shutter Speed",
+"White Balance",
+"ISO Setting",
+"Aperture Size"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-15",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the minimum resolution required for a display to be considered “FHd” ?",
+"options": [
+"3840 × 2160p",
+"1920 × 1080p",
+"1280 × 720p",
+"1020 × 720p"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-16",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which lighting setup involves the use of key light, fill light, and rim light ?",
+"options": [
+"Three-Point Lighting",
+"Butterfly Lighting",
+"Split lighting",
+"Rembrandt lighting"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-17",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the primary purpose of a lens hood ?",
+"options": [
+"Enhance color",
+"Increase zoom",
+"Prevent lens flare",
+"Improve autofocus"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-18",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which lens type is best for capturing landscapes ?",
+"options": [
+"Telephoto",
+"Wide-angle",
+"Fisheye",
+"macro"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-19",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What type of lens aberration causes color fringing in photos ?",
+"options": [
+"distortion",
+"Spherical aberration",
+"Chromatic aberration",
+"Vignetting"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-20",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which part of the human eye functions similarly to a camera lens in terms of focusing ?",
+"options": [
+"Cornea",
+"Retina",
+"Iris",
+"Optic nerve"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-22",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following disk scheduling algorithms is likely to result in the lowest average response time ?",
+"options": [
+"First Come First Served",
+"SCAN",
+"Shortest Seek Time First",
+"Circular SCAN"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-23",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is a valid IPv4 address ?",
+"options": [
+"192.168.1.256",
+"10.0.0.1",
+"255.255.255.256",
+"192.168.500.1"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-24",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement/s is/are true ?\n1. dNS encrypts queries to secure communication and prevent eavesdropping.\n2. dNS translates domain names into IP addresses for easier web access.\n3. dNS supports load balancing by linking one domain to multiple IPs.\n4. dNS caching speeds up lookups by storing recent queries locally.",
+"options": [
+"1, 3",
+"2, 4",
+"2, 3, 4",
+"1, 2, 3, 4"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-25",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is the main disadvantage of contiguous file allocation ?",
+"options": [
+"It increases the time taken to read the file",
+"It can lead to internal fragmentation within the files",
+"It makes file deletion very complex",
+"It requires knowing the file size in advance, leading to external fragmentation"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-26",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the protocol is used to retrieve emails from a mail server ?",
+"options": [
+"POP3",
+"SmTP",
+"FTP",
+"HTTP"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-27",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Given an IP address 192.168.1.0/24, what is the maximum number of usable IP addresses in the subnet ?",
+"options": [
+"254",
+"256",
+"512",
+"1024"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-28",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following tool in Photoshop allows you to make a selection by drawing freehand shapes ?",
+"options": [
+"magic wand",
+"Polygonal lasso tool",
+"magnetic lasso tool",
+"Quick selection tool"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-31",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Tilt-shift lenses are often associated with",
+"options": [
+"macro photography",
+"Architecture photography",
+"Storm photography",
+"Astrophotography"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-35",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is Richard Avedon famous for ?",
+"options": [
+"Architecture photography",
+"Street photography",
+"landscape photography",
+"Fashion and portrait photography"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-40",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following shutter speed range are more appropriate to capture lightning from the start to end ?",
+"options": [
+"1/500-1/1000",
+"30s-60s",
+"1/250-1/500",
+"3s-8s"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-43",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "______________ is a focusable spotlight used in film, television, and theater lighting.",
+"options": [
+"HmI",
+"Rim light",
+"Fresnel light",
+"Ring light"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-44",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the camera movement called, it involves the camera moving horizontally from side to side, usually following a subject or character ?",
+"options": [
+"Crabbing movement",
+"dollying movement",
+"Pedestal movement",
+"Truck movement"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-49",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Who is the first person to provide conclusive proof of the existence of electromagnetic waves ?",
+"options": [
+"Heinrich Rudolf Hertz",
+"Gustav Hertz",
+"Wilhelm Friedrich Hertz",
+"Berthold Hertz"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-50",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which one of the followings is a Condenser microphone ?",
+"options": [
+"Telefunken m80",
+"Sennheiser E935",
+"Neumann U87 Ai",
+"Shure Sm58"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-53",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following helps a subject appear to be larger, wider and taller ?",
+"options": [
+"Eye level shots",
+"High angle shots",
+"low angle shots",
+"Bird’s eye view shots"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-55",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Identify the wrong statement/s among the following :\ni. Red and green are complementary colours.\nii. Violet is a mix of red and orange.\niii. Complementary colours sit across from each other on the colour wheel.",
+"options": [
+"Only i",
+"Only ii",
+"Only i and iii",
+"Only ii and iii"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-56",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements are correct about rule of thirds ?\ni. It is a rule of thumb in darkroom followed while processing a black and white film.\nii. It recommends placing the subject along the lines and their intersection points in an imaginary grid.\niii. It divides the grid into nine equal parts.",
+"options": [
+"Only i and ii",
+"Only i and iii",
+"Only ii and iii",
+"All of the above (i, ii, iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-58",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "If your camera sensor is 36 mm wide and 24 mm high, what would be its aspect ratio ?",
+"options": [
+"16:9",
+"1:1",
+"4:5",
+"3:2"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-60",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following lens has widest angle of view ?",
+"options": [
+"Normal lens",
+"Telephoto lens",
+"Fish eye lens",
+"Wide angle lens"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-61",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A small-source lighting instrument that produces a narrow, hard edged light pattern",
+"options": [
+"Octa box",
+"Strip box",
+"Soft box",
+"Spot light"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-62",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The exposure meter built into your camera is an example of",
+"options": [
+"Incident light meter",
+"Reflective light meter",
+"Intervalometer",
+"Spectro photometer"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-63",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What will happen to the light, when the size of the light source is increased ?",
+"options": [
+"It becomes softer",
+"It becomes harder",
+"Its Intensity increases",
+"Nothing change"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-64",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A lighting pattern where the main light source is placed slightly above and center on the face of the subject is called",
+"options": [
+"Rembrandt lighting",
+"Vermeer lighting",
+"Three-point lighting",
+"Butterfly lighting"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-65",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the primary light source that illuminates the subject or scene is called ?",
+"options": [
+"Front light",
+"Hard light",
+"Key light",
+"Ambient light"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-66",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements about soft lights are correct ?\ni. It creates strong, defined shadows and highlights.\nii. It is diffused and scattered and results even illumination.\niii. It creates less contrast and a relatively shadowless effect.",
+"options": [
+"Only i",
+"Only ii",
+"Only i and iii",
+"Only ii and iii"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-72",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is not a video editing software ?",
+"options": [
+"Adobe Indesign",
+"Adobe Premiere Pro",
+"Final Cut Pro",
+"Edius"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-73",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is not an intended application of storyboarding ?",
+"options": [
+"Visualisation of a script",
+"Planning camera angles and shots",
+"Facilitating team communication",
+"Script writing"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-74",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Who hosts the IFFK on behalf of the department of Cultural Affairs in Kerala ?",
+"options": [
+"Kerala lalithakala Academy",
+"Kerala Sahitya Academy",
+"Kerala Sangeetha Nataka Academy",
+"Kerala State Chalachithra Academy"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-75",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is the standard frame rate (fps) used for digital videos ?",
+"options": [
+"24",
+"46",
+"16:9",
+"48"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-76",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is not a transition technique used to connect scenes ?",
+"options": [
+"Cut away",
+"dolly",
+"Fade",
+"dissolve"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-77",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Changing the lens’ focus while capturing a continuous shot is called",
+"options": [
+"Rack Focus",
+"Soft Focus",
+"Shift Focus",
+"depth of Field"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-78",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A sequence of frames that are recorded without interruption is called",
+"options": [
+"Compositing",
+"Shot",
+"Panning",
+"Tracking"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-79",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Choose the correct expansion for the abbreviation VFX",
+"options": [
+"Virtual Reality",
+"Visual Effects",
+"Video Frame Rate",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-80",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which movement in Indian cinema is known for its focus on rural realism and rural life ?",
+"options": [
+"21st Century Indian Cinema",
+"Free Cinema",
+"Avant-garde Film movement",
+"Parallel Cinema"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-89",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "An Edit decision list is used for",
+"options": [
+"Taking a timeline from an offline editing system to an online system",
+"Color grading the clips on a timeline",
+"Exporting a video from a timeline",
+"Using effect filters on clips"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-94",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In a situation where the clapper board is shown at the end of the shot, the slate is called a/an",
+"options": [
+"Stop slate",
+"End/tail slate",
+"Late/finishing slate",
+"Old slate"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-95",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A Clapper Board is used in shootings to",
+"options": [
+"Record scene/shot information and sync sound in post production",
+"Record the scene/shot information only",
+"Add a header length before the action starts",
+"Bring the floor to order"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-96",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The transfer of a non film work or story in full or parts to a feature film is called a/an",
+"options": [
+"Film Adaptation",
+"Copy",
+"Inspiration",
+"merger"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-650-2023-98",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A ‘sequence’ is a combination of",
+"options": [
+"Scenes",
+"Chapters",
+"Shots",
+"All shot material"
+],
+"answer": 0,
+"explanation": ""
+}
+]

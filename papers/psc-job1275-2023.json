@@ -1,0 +1,1202 @@
+[
+{
+"id": "psc-job1275-2023-9",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Fibre used for manufacturing Bullet proof fabric:",
+"options": [
+"Polyester",
+"Jute",
+"Hemp",
+"Kevlar"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-10",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The fibre used as a substitute for wool:",
+"options": [
+"Acrylic",
+"Nylon",
+"Flax",
+"Asbestos"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-11",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Process to make yarn package in hank form:",
+"options": [
+"Warping",
+"Winding",
+"Yarn Reeling",
+"Beaming"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-12",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Purpose of sectional warping:",
+"options": [
+"Warping singlecolour warp",
+"Warping multicolour weft",
+"Warping multicolour warp",
+"Warping singlecolour weft"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-13",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Motion not present in Handlooms:",
+"options": [
+"Auxillary warp stop motions",
+"Primary motion",
+"Secondary motion",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-14",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Loom not come under handloom category:",
+"options": [
+"Pit loom",
+"Underpick loom",
+"Frame loom",
+"Chitranjan loom"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-15",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Fly shuttle is invented by:",
+"options": [
+"John Kay",
+"John Mercer",
+"Johann Jacob Rietr",
+"Von Zedlitz"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-16",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Take upmotion used in chitranjan loom:",
+"options": [
+"7-wheel",
+"5-wheel",
+"Chain and ruffle",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-17",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Number of cylinders used in DLSC Jaquard:",
+"options": [
+"4",
+"2",
+"3",
+"1"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-18",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Lease rods are used to:",
+"options": [
+"Support take-up motion",
+"Separate the warp ends",
+"Hold the healds",
+"Hold the reed"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-19",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A tool used to hold the woven goods out to reed width during weaving",
+"options": [
+"Tappet",
+"Front rest",
+"Temple",
+"Back rest"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-20",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which loom provides individual warp control?",
+"options": [
+"Power loom",
+"Jacquard loom",
+"Projectile loom",
+"Jet loom"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-21",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The design is constructed on point paper by using cross (×) and blank, cross means:",
+"options": [
+"End is passing below the pick",
+"Pick is passing below the end",
+"End is passing over the pick",
+"Pick is passing over the end"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-22",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Allocation of ends to healds:",
+"options": [
+"Drafting",
+"Design",
+"Lifting Plan",
+"Denting plan"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-23",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Repeat size of a plain weave:",
+"options": [
+"3 × 3",
+"5 × 5",
+"7 × 7",
+"2 × 2"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-24",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Not a derivative of plain weave:",
+"options": [
+"Warp rib",
+"Weft rib",
+"Matt",
+"Leno"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-25",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which weave has diagonal line in the fabric which is created by the floats of the ends or picks?",
+"options": [
+"Plain",
+"Twill",
+"Gauze",
+"Pile"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-26",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "2/1, 3/1, 3/2 twills are:",
+"options": [
+"Warp faced",
+"Weft faced",
+"Balanced twill",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-27",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which weave produces diamond shapes on the fabrics?",
+"options": [
+"Huck a Back",
+"Honey comb",
+"Matt",
+"Rib"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-28",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How many heald shafts are required for a 10 × 10 Huck-a-back design?",
+"options": [
+"4",
+"2",
+"6",
+"10"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-29",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is required for the construction of a Sateen weave?",
+"options": [
+"Warp number",
+"Weft number",
+"Move number",
+"Fabric width"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-30",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The angle made by the twill line with the horizontal weft direction is known as:",
+"options": [
+"Weft angle",
+"Warp angle",
+"Design angle",
+"Twill angle"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-31",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In 4 pick loose back pique the picks are arranged as:",
+"options": [
+"1 ground and 3 wadding",
+"3 ground and 1 wadding",
+"4 ground only",
+"2 ground and 2 wadding"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-32",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Treble cloth are with how many series of warp and weft threads?",
+"options": [
+"3 series",
+"2 series",
+"4 series",
+"5 series"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-33",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Minimum series of warp thread in a backed cloth with backed warp principle:",
+"options": [
+"5 series",
+"2 series",
+"7 series",
+"6 series"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-34",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Double cloth contain only two series of thread in both direction and occasional droping and lifting of face and back ends is named as:",
+"options": [
+"Centre stitched double cloth",
+"Double cloth stitched by thread interchange",
+"Self stitched double cloth",
+"Double cloth stitched by cloth interchange"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-35",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A weft wadded double cloth consists of:",
+"options": [
+"3 series of warp and 2 series of weft",
+"2 series of weft and 2 series of warp",
+"4 series of warp and 2 series of weft",
+"3 series of weft and 2 series of warp"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-36",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which weave is known as limitation leno weave?",
+"options": [
+"Rib weave",
+"Mock leno weave",
+"Matt weave",
+"Honey comb weave"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Weave produces longitudinal warp lines in the cloth with fine sunken lines between:",
+"options": [
+"Heringbone weave",
+"Pointed twill weave",
+"Bedford cord weave",
+"Sateen weave"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-38",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The fabric in which a proportion of the threads either warp or weft are made to project at right angles from a foundation texture:",
+"options": [
+"Pile Fabric",
+"Gauze Fabric",
+"Poplin Fabri",
+"Denim Fabric"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-39",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Weft pile structures are also termed as:",
+"options": [
+"Velvet",
+"Satin",
+"Velveteens",
+"Sateen"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-40",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Variable beat-up motions are an essential part of which weaving technique:",
+"options": [
+"Plain weaving",
+"Twill weaving",
+"Leno weaving",
+"Terry pile weaving"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-41",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one is the universal bleaching agent?",
+"options": [
+"Calcium hypochlorite",
+"Sodium hypochlorite",
+"Hydrogen peroxide",
+"Bromite"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-42",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Mercerisation of cotton improves:",
+"options": [
+"Fineness",
+"Lusture",
+"Elasticity",
+"Crimp"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-43",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Chemical used for scouring cotton:",
+"options": [
+"Calcium hydroxide",
+"Sodium chloride",
+"Sulphuric acid",
+"Sodium hydroxide"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Levelling Agent used for dyeing Cotton with direct dye:",
+"options": [
+"Sodium Carbonate",
+"Calcium Carbonate",
+"Sodium Chloride",
+"Copper Sulphate"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Molecular bond formed while dyeing cotton with reactive dye:",
+"options": [
+"Ionic bond",
+"Covalent bond",
+"Metallic bond",
+"Hydrogen bond"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-46",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Conversion of insoluble vat dye to soluble leuco compound is called:",
+"options": [
+"Diazotisation",
+"Dilution",
+"Vatting",
+"Naphtholation"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Azoic dyes comes under which category of dyes:",
+"options": [
+"Ingrain dye",
+"Metallic Dye",
+"Readymade Dye",
+"Oxidised Dye"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-48",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Defect of sulphur dyeing:",
+"options": [
+"Tendering of Fabric",
+"Staining",
+"Unevenness",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Process of removing sericin from silk:",
+"options": [
+"Scouring",
+"Carbonizing",
+"Milling",
+"Degumming"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-50",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Boiled-off liquor is used as a dyeing assistant in the dyeing of:",
+"options": [
+"Nylon",
+"Cotton",
+"Silk",
+"Polyester"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-51",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which chemical is commonly used for anti-chlorination after polyester with sodium chlorites?",
+"options": [
+"Sodium chloride",
+"Sodium chlorite",
+"Formic acid",
+"Thiosulphate"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-54",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the purpose of heat-setting the fabric before dyeing using Thermosol method?",
+"options": [
+"To stabilize fabric dimensions",
+"To increase fabric softness",
+"To enhance color vibrancy",
+"To improve moisture absorption"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-55",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which drying method is considered most suitable in Thermosol dyeing to prevent dye migration?",
+"options": [
+"Conventional drying",
+"Steam drying",
+"Infra-red drying",
+"Hot air drying"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-56",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What can be added to the bleaching as a pH adjuster during polyester bleaching with sodium chlorites?",
+"options": [
+"Thiosulphate",
+"Sodium chlorite",
+"Formic acid",
+"Sodium chloride"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-57",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In resist style printing, what happens to the resisted areas during the dyeing process?",
+"options": [
+"They accept the dye",
+"They repel the dye",
+"They change colour",
+"They dissolve in the dye"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-58",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What differentiates discharge printing from the other styles of printing?",
+"options": [
+"It involves printing with a reducing agent",
+"It uses multiple mordants",
+"It requires a resisting substance",
+"It only works on undyed fabrics"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-59",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What causes imperfections on silk fabrics printed with acid dyes?",
+"options": [
+"Guar endogenous insoluble proteins",
+"Subtilisin protease",
+"Synthetic thickeners",
+"Acidic dye residues"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-60",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How do waterproof fabrics differ from water-repellent fabrics in terms of permeability to air and water vapour?",
+"options": [
+"Water proof fabrics are more permeable",
+"Water-repellent fabrics are more permeable",
+"Both have similar permeability",
+"Both fabrics are not permeable"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-61",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How does moisture absorption affect the dimensions of fibres in fabrics?",
+"options": [
+"Causes shrinking",
+"Causes stretching",
+"Causes discolouration",
+"Causes stiffiness"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-62",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The Relative humidity in standard testing atmospheric condition is",
+"options": [
+"55%",
+"45%",
+"65%",
+"70%"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-63",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What principle does the Beesley Balance operate on?",
+"options": [
+"Variable weight and variable length",
+"Fixed weight and variable length",
+"Variable weight and fixed length",
+"Fixed weight and fixed length"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-64",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which type of fibres show an increase in strength with the absorption of moisture?",
+"options": [
+"Cotton fibres",
+"Wool fibres",
+"Silk fibres",
+"Glass fibres"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the effect of temperature on the regain of textile material?",
+"options": [
+"Temperature significantly increases regain",
+"Temperature significantly decreases regain",
+"Temperature has a negligible effect on regain",
+"Temperature causes erratic changes in regain"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-66",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How does relative humidity affect the regain of textile material?",
+"options": [
+"Regain is higher at lower relative humidity",
+"Regain is unaffected by relative humidity",
+"Relative humidity has no impact on regain",
+"Regain is higher at higher relative humidity"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How does the torsional rigidity of yarn change with increasing fibre fineness?",
+"options": [
+"Torsional rigidity increases",
+"Torsional rigidity decreases",
+"No effect on torsional rigidity",
+"Torsional rigidity becomes unpredictable"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How does the initial extension behaviour differ between CRE and CRL in the determination of yarn strength?",
+"options": [
+"CRE has a low initial extension",
+"CRL has a low initial extension",
+"Both CRE and CRL have high initial extension",
+"CRL have a high initial extension"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-69",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The formula for finding the uniformity index of fibers is",
+"options": [
+"Uniformity index = (50% span length × 2.5% span length)/100",
+"Uniformity index = (50% span length × 2.5% span length) × 100",
+"Uniformity index = (2.5% span length × 100)/ 50% span length",
+"Uniformity index = (50% span length × 100)/ 2.5% span length"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-70",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "To find the maturity of cotton fiber, it is swelled in which substance and examined under a microscope?",
+"options": [
+"Sodium hydroxide",
+"Ethanol",
+"Acetone",
+"Chloroform"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-71",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How does an increase in picks per inch affect the drape coefficient of a fabric?",
+"options": [
+"Chance of both increase or decrease",
+"It decreases",
+"It remains constant",
+"It increases"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-72",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which among the fabric testing instrument works on the Cantilever principle?",
+"options": [
+"Lea Strength Tester",
+"Elmendorf Tearing Tester",
+"Shirley Stiffness Tester",
+"Shirley Crimp Tester"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-73",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which among the following fibres is generally regarded as having the best abrasion resistance?",
+"options": [
+"Silk",
+"Nylon",
+"Cotton",
+"Wool"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How does the fabric structure impact the abrasion of warp and weft yarns?",
+"options": [
+"Even crimp distribution improves wear",
+"Uneven crimp distribution improves wear",
+"Crimp has no effect on wear",
+"Floats protect warp yarns"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-75",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Elmendorf Tear Tester operates on _____________.",
+"options": [
+"the principle of a Cantilever",
+"the principle of hydraulic pressure",
+"the principle of a swinging pendulum",
+"the principle of compression"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-76",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which among the following fabric parameter is determined from the Bundesmann test?",
+"options": [
+"Fabric elasticity",
+"Water absorption",
+"Fabric thickness",
+"To measure abrasion resistance of fabric"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-77",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is crocking fastness in the context of dyed textile materials?",
+"options": [
+"The resistance to washing",
+"The resistance of transfer of colour from one surface to another by rubbing",
+"The ability to retain colour over time",
+"The intensity of colour in wet conditions"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-78",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What chemical components are present in human perspiration that can affect colour fastness?",
+"options": [
+"Alkaline salts",
+"Acidic substances",
+"Both Alkaline salts and acidic substances",
+"No chemical components"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-79",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "When is the Heart Loop Test option recommended for fabric stiffness testing?",
+"options": [
+"For stiff fabrics",
+"For fabrics with low tensile strength",
+"For fabrics with a high degree of elasticity",
+"For fabrics that tend to curl or twist"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-80",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the primary purpose of the Martindale apparatus in fabric testing?",
+"options": [
+"To measure the intensity of fabric colour",
+"To evaluate fabric thickness",
+"To measure abrasion resistance of fabric",
+"To determine fabric elasticity"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-86",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Determine the efficiency of a Cone winding machine, if its’ calculated winding rate is 700 yards per minute and the actual rate of production per 8 hours in 360 hanks.",
+"options": [
+"80%",
+"90%",
+"60%",
+"75%"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-91",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "When did the handlooms (Reservation of Articles for production) Act, 1985 come into force?",
+"options": [
+"29th March 1985",
+"31st March 1986",
+"1st April 1985",
+"10th March 1986"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-92",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In which state of India, the Itchalkaranchi loom developed?",
+"options": [
+"Tamil Nadu",
+"Uttar Pradesh",
+"Rajasthan",
+"Maharashtra"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-93",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which category of loom is Chittaranjan loom an example of?",
+"options": [
+"Ordinary handloom",
+"Ordinary power loom",
+"Semi-automatic handloom",
+"Pit loom"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-94",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is one of the primary objectives of Silk Mark?",
+"options": [
+"Maximizing profits for silk traders",
+"Protecting the interests of the consumer",
+"Encouraging the use of synthetic fibres",
+"Enhancing competition among silk manufacturers"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-95",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "When was the Global Organic Textile Standard (GOTS) officially established?",
+"options": [
+"2002",
+"2006",
+"2008",
+"2010"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-96",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What type of take-up motion is provided in a Chittaranjan loom?",
+"options": [
+"Negative take up motion",
+"7-wheel take-up motion",
+"5-wheel take-up motion",
+"6-wheel take-up motion"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-97",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is one of the primary purposes of using drop box in handlooms?",
+"options": [
+"To reduce the breakage of warp yarns",
+"To assist the take up motion",
+"To automate the shuttle-loading mechanism",
+"To facilitate the use of multiple coloured shuttles"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-98",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The Vertical Handloom dobby generally produce",
+"options": [
+"Bottom closed shedding",
+"Centre closed shedding",
+"Open shedding",
+"Semi open shedding"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1275-2023-99",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How does the sley receive swinging motion in a semi-automatic handloom?",
+"options": [
+"Through a pulley system",
+"By manual operation",
+"Driven by an electric motor",
+"Utilizing a crankshaft mechanism"
+],
+"answer": 3,
+"explanation": ""
+}
+]

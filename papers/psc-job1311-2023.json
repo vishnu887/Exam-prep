@@ -1,0 +1,767 @@
+[
+{
+"id": "psc-job1311-2023-8",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The levelling method used, to find the difference in elevation between two points, when it is not possible to set up the level, midway between them is :",
+"options": [
+"Fly levelling",
+"Precise Levelling",
+"Differential Levelling",
+"Reciprocal Levelling"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-9",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In Chain Surveying, correction for slope to be applied in a land surveyed of length 100 m and level difference 1 m is :",
+"options": [
+"+ 1 cm",
+"–1 cm",
+"+ 0.5 cm",
+"– 0.5 cm"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-10",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Young’s Modulus of Elasticity for a perfectly rigid body is :",
+"options": [
+"Zero",
+"Infinity",
+"Unity",
+"0.5"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-14",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A simply supported Beam AB of span 6 m, acted upon by a concentrated upward force 10 kN at 2 m from A and a clockwise moment 20 kNm at 2 m from B. The reactions at the supports are :",
+"options": [
+"10 kN downward at A and zero at B",
+"10 kN upward at A and zero at B",
+"zero at A and 10 kN upward at point B",
+"zero at A and 10 kN downward at B"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-15",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A Trapezium with parallel sides 5 cm and 10 cm and height 6 cm is kept symmetrically about Y-Y Axis with its base along X-X axis. The coordinates of centroid of the trapezium in cm is :",
+"options": [
+"(0, 1.33)",
+"(0, 1.50)",
+"(0, 2.22)",
+"(0, 2.67)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-21",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If BOD – Biochemical Oxygen Demand, DO — Dissolved Oxygen, then for Safe drinking water BOD/DO is :",
+"options": [
+"equal to 1",
+"Greater than 1",
+"Greater than 0, but less than 1",
+"None of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-23",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Recommended width of Roadway for two lane traffic for National Highways in plain and rolling terrain by IRC is :",
+"options": [
+"8.8 m",
+"12 m",
+"9 m",
+"15 m"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-24",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A vehicle is travelling at a speed of 90 kmph in a Four lane two-way traffic road. If the longitudinal friction coefficient is 0.35 and reaction time is 2.5 sec, the Safe Stopping Distance (in metre) for the vehicle is :",
+"options": [
+"252 m",
+"198 m",
+"152 m",
+"298 m"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-25",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is false for PERT ?",
+"options": [
+"To manage uncertain activities of any project",
+"Network is constructed based on activities",
+"Probability model",
+"Non-repetitive nature of job"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-26",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is an inversion of single-slider-crank chain?",
+"options": [
+"Hand pump",
+"Oldham’s coupling",
+"Elliptical trammels",
+"Scotch yoke"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-29",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The ratio of friction torque with uniform wear to friction torque with uniform pressure in flat and conical pivots, is :",
+"options": [
+"2/3",
+"4/3",
+"3/4",
+"3/2"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-30",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The height of Watt governor is :",
+"options": [
+"Directly proportional to the speed",
+"Inversely proportional to the speed",
+"Directly proportional to the square of the speed",
+"Inversely proportional to the square of the speed"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-33",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If the modulus of elasticity of a material is 150 GPa and its modulus of rigidity is 60 GPa, its Poisson’s ratio is obtained as :",
+"options": [
+"1/3",
+"1/4",
+"2/3",
+"3/4"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-36",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Rankine cycle comprises of",
+"options": [
+"two isentropic processes and two reversible constant volume processes",
+"two reversible isothermal processes and two reversible constant pressure processes",
+"two isentropic processes and two reversible constant pressure processes",
+"two reversible constant pressure and two reversible constant volume processes"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Efficiency of Otto cycle is more than that of Diesel cycle for the same compression and heat input because, in Otto cycle",
+"options": [
+"combustion is at constant volume",
+"expansion and compression are isentropic",
+"maximum temperature is higher",
+"heat rejection is lower"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-38",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The velocity of steam at the outlet of a nozzle under ideal conditions, for a heat drop of 500 kJ/kg will be :",
+"options": [
+"1000 m/s",
+"75 m/s",
+"1500 m/s",
+"the same as the sonic velocity"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-39",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "As pressure increases, the enthalpy of evaporation of water :",
+"options": [
+"increases",
+"decreases",
+"remains same",
+"changes randomly"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-40",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In an office, the drinking water needs are met by cooling tap water in a refrigerated water fountain from 35 to 18°C with an average flow rate being 18 kg/h. If the COP of this refrigerator is 3.1, the required power input to this refrigerator is :",
+"options": [
+"200 W",
+"1000 W",
+"115 W",
+"40 W"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-41",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "When the barometer reads 750.0 mm of mercury, a pressure of 10 kPa suction at that location is equivalent to :",
+"options": [
+"10.2 m of water (abs)",
+"9.87 m of water (abs)",
+"4.3 kPa (abs)",
+"90 kPa (abs)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-46",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The time taken to drill a hole through a 25 mm thick plate with the drill rotating at 100 rpm and moving at a feed rate of 0.25 mm/rev is :",
+"options": [
+"30 s",
+"100 s",
+"50 s",
+"60 s"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Among the following Non-destructive testing methods, which method would be used to examine a completed weld for surface defects?",
+"options": [
+"Ultrasonics",
+"Radiography",
+"Dye-penetrant",
+"Acoustics"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-48",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following is the composition of 18-4-1 high-speed steel?",
+"options": [
+"18 percent chromium, 4 percent nickel and 1 percent vanadium",
+"18 percent tungsten, 4 percent chromium and 1 percent vanadium",
+"18 percent tungsten, 4 percent nickel and 1 percent molybdenum",
+"18 percent tungsten, 4 percent nickel and 1 percent vanadium"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following is Scab?",
+"options": [
+"Sand casting defect",
+"Welding defect",
+"Machining defect",
+"Forging defect"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-50",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Pearlite consists of :",
+"options": [
+"6.7% C and 93.3% ferrite",
+"13% Fe and 87% cementite",
+"13% C and 87 % ferrite",
+"13% cementite and 87 % ferrite"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-54",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a wattmeter, the nature of the pressure coil is :",
+"options": [
+"highly inductive",
+"highly capacitive",
+"highly resistive",
+"purely inductive"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-56",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The effect which give protection against overload in MCB is :",
+"options": [
+"Magnetic",
+"Electrical",
+"Thermal",
+"Mechanical"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-57",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A generating station supplies power to four different regions with their maximum demand are 10 MW, 20 MW, 40 MW and 50 MW. The generating station maximum demand is observed as 80 MW. Calculate the diversity factor of the generating station :",
+"options": [
+"2.5",
+"1.5",
+"2",
+"1"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-58",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A house consists of 7 light points and 5 fan points. As per the Indian standard, how many sub-circuit are needed?",
+"options": [
+"1",
+"3",
+"4",
+"2"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-60",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a cable, the thickness of insulation around the conductor depends on :",
+"options": [
+"Current",
+"Voltage",
+"Frequency",
+"Power factor"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-61",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The power device suitable for an application in which high switching frequency and lower power is :",
+"options": [
+"MOSFET",
+"BJT",
+"IGBT",
+"Thyristor"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-62",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a thyristor, the multimeter shows positive voltage at the anode terminal with respect to the cathode terminal, then the number of blocked p-n junction is:",
+"options": [
+"2",
+"3",
+"1",
+"4"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-63",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The ripple free current flow through the load at the output of a single phase full converter is 40 A. Then the average current through each thyristor is :",
+"options": [
+"13.3 A",
+"40 A",
+"10 A",
+"20 A"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-64",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The ripple peak to peak current flowing through the filter capacitor of a buck converter is found to be 2 A. The ripple free DC current flow through the output load resistance is 10 A. Then the peak current flow through the semiconductor switch is :",
+"options": [
+"9 A",
+"11 A",
+"10 A",
+"2 A"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-66",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The speed and torque of a DC motor at a particular output power are 1000 rpm and 100 Nm. Calculate the torque of the DC motor rotate at a speed of 500 rpm under the same output power is :",
+"options": [
+"100 Nm",
+"200 Nm",
+"50 Nm",
+"400 Nm"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The power factor of the possible load connected at the secondary side of a transformer for a zero voltage regulation at full load is :",
+"options": [
+"Unity",
+"Lagging",
+"Leading",
+"Zero"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "It is observed that the frequency of the stator and rotor currents of a three phase 4-pole induction motor are 50 Hz and 2 Hz respectively. Calculate the slip of the motor :",
+"options": [
+"0.5",
+"0.02",
+"0.01",
+"0.04"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-70",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The main losses responsible to damp the hunting phenomena in a synchronous machine is :",
+"options": [
+"Rotor iron losses",
+"Rotor copper losses",
+"Stator iron losses",
+"Stator copper losses"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-71",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The synchronous reactance ( Xd ) of a generator 100 MVA and 10 kV is 0.5 pu. The Xd value in pu for a base of 200 MVA and 20 kV is :",
+"options": [
+"0.5",
+"0.25",
+"2",
+"1"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-72",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An alternator of rating 10 MVA, 11 kV with 10% of reactance is connected to a busbar. Find the short circuit level at the busbar :",
+"options": [
+"10 MVA",
+"50 MVA",
+"100 MVA",
+"200 MVA"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-73",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following are provided to reduce the ferrantic effect in the transmission line?",
+"options": [
+"Series reactor",
+"Shunt capacitor",
+"Series capacitor",
+"Shunt reactor"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-76",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A mechanism for carrier motion in semiconductor which occurs when an electric field is applied :",
+"options": [
+"Carrier diffusion",
+"Recombination",
+"Carrier drift",
+"Diffusivity"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-80",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following amplifier configuration has highest input impedance?",
+"options": [
+"Cascaded amplifier",
+"Cascode amplifier",
+"Push pull amplifier",
+"Boot strap darlington amplifier"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-81",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a CE amplifier circuit, transistor is biased in such a way that the quiescent operating point is situated towards saturation on the load line. Which of the following is correct regarding the output voltage?",
+"options": [
+"Sinusoidal waveform with clipped positive half cycles",
+"Sinusoidal waveform with clipped negative half cycles",
+"Pure Sinusoidal waveform",
+"Sinusoidal waveform with clipped positive and negative half cycles"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-83",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Due to ——————, MOS logic gates do not have current hogging problem.",
+"options": [
+"High impedance of gate terminal",
+"High impedance of source terminal",
+"Low impedance of drain terminal",
+"Low impedance of source and gate terminals"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-85",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "CMOS inverter can act as amplifier, when :",
+"options": [
+"NMOS in saturation, PMOS in linear",
+"NMOS in linear, PMOS in saturation",
+"NMOS and PMOS in saturation",
+"NMOS and PMOS in linear"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-87",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statements about the field quantities at the interface two different media is not correct?",
+"options": [
+"with finite surface current, the normal component of magnetic field is discontinuous through the interface",
+"with finite surface charge, the normal component of electric field is discontinuous through the interface",
+"with finite surface current, the tangential component of magnetic field is discontinuous through the interface",
+"with finite value of magnetic flux, the tangential component of electric field is continuous through the interface"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-89",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For the far field, E , of electromagnetic wave, radiated from a current element, which of the following is not correct?",
+"options": [
+"E is inversely proportional to the square of the distance from the element",
+"E is proportional to current through the element",
+"E is inversely proportional to current through the element",
+"E is directly proportional to frequency of the wave"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-95",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is not a technique for designing FIR filters?",
+"options": [
+"Windows method",
+"Frequency sampling method",
+"Optimal design based on Chebyshev approximation",
+"Bilinear Transformation design"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-96",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A band limited message signal x ( t ) is multiplied by a high frequency sinusoidal carrier c ( t ) will result —————— types of modulation.",
+"options": [
+"Double Side Band Suppressed Carrier Modulation",
+"Standard Amplitude Modulation",
+"Single Side Band Suppressed Carrier Modulation",
+"Vestigal Side Band Modulation"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-97",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An FM broadcast station uses a message signal bandwidth of 15 KHz and a frequency deviation of 75 KHz. The transmission bandwidth as per the Carson’s rule is :",
+"options": [
+"200 KHz",
+"180 KHz",
+"220 KHz",
+"210 KHz"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1311-2023-98",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The minimum bandwidth needed for transmitting 4 KHz signal using PCM with 1024 quantising levels is :",
+"options": [
+"8 KHz",
+"16 KHz",
+"32 KHz",
+"40 KHz"
+],
+"answer": 3,
+"explanation": ""
+}
+]

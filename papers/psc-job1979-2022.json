@@ -1,0 +1,992 @@
+[
+{
+"id": "psc-job1979-2022-2",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Maximum power transferred from source to load when its Thevenin’s equivalent resistance is ________ the load resistance.",
+"options": [
+"greater than",
+"less than",
+"equal to",
+"half"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-4",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The reactive power of a RLC circuit connected to an ac source is proportional to",
+"options": [
+"Average energy stored in the electric field",
+"Average energy stored in the magnetic field",
+"Sum of energy stored in electrical field and magnetic field",
+"Difference between energy stored in electrical field and magnetic field"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-7",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Two coils A and B of same material are connected in parallel across the supply. Coil A has diameter and length double that of coil B. The heat produced by the coil A is ______ that of coil B.",
+"options": [
+"more than",
+"less than",
+"equal",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-8",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The power factor of a RLC series circuit connected across 230 V, 50 Hz supply is 0.8. If the capacitor is removed from the circuit, then the power factor becomes 0.625. What will be the power factor if inductor is also removed from the circuit ?",
+"options": [
+"0.8",
+"0.625",
+"0.45",
+"None of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-10",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The quality factor of a RC series circuit is ______ to power factor.",
+"options": [
+"directly proportional",
+"inversely proportional",
+"equal",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-11",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The magnetic susceptibility of a paramagnetic material is _______.",
+"options": [
+"less than one but positive",
+"less than one but negative",
+"more than one",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-13",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The two inductance coils A and B in series with the axis of one coil perpendicular to the axis of the other, then the mutual inductance is",
+"options": [
+"one",
+"2.5",
+"zero",
+"5"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-14",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Energy stored in an inductive coil is _______ to square of current.",
+"options": [
+"inversely proportional",
+"equal",
+"directly proportional",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-15",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A coil has a time constant of 2 second and an inductance of 4 H. If the coil is connected to 40 V source, what will be the rate of rise of current in A/sec at the instant of switching ?",
+"options": [
+"10",
+"20",
+"2.5",
+"2"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-16",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The ratio of magnetization to magnetizing force is called",
+"options": [
+"Relative permeability",
+"Magnetic flux density",
+"Magnetic field intensity",
+"Magnetic susceptibility"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-17",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The potential inside a charged hollow sphere is",
+"options": [
+"Zero",
+"Less than that on the surface",
+"Same as that on the surface",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-18",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The area of hysteresis loop is a measure of",
+"options": [
+"Energy loss per cycle",
+"Magnetic flux",
+"Permeance",
+"Mmf per cycle"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-20",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The magnetic field required to reduce the residual magnetization to zero is called",
+"options": [
+"retentivity",
+"coercivity",
+"hysteresis",
+"saturation magnetisation"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-21",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Distribution transformers are designed for lower _______",
+"options": [
+"iron losses",
+"power factor",
+"copper losses",
+"windage losses"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-22",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The mechanical characteristics of a dc motor is",
+"options": [
+"current versus torque",
+"efficiency versus speed",
+"current versus speed",
+"torque versus speed"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-23",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What will be the number of poles to get maximum speed for an alternator ?",
+"options": [
+"4",
+"6",
+"2",
+"8"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-25",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Carbon brushes are preferred over copper brushes in dc machines",
+"options": [
+"Due to self-lubricating property",
+"Lesser weight",
+"Lesser size",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-26",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What will be the change in emf induced in a dc generator if flux is reduced by 20% and speed is increased by 20% ?",
+"options": [
+"8% reduced",
+"4% increased",
+"8% increased",
+"4% reduced"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-27",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A dc motor connected to 220 V supply takes 60 A. The power developed in the armature is maximum when the back emf is ______ V.",
+"options": [
+"220",
+"110",
+"55",
+"440"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-28",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "If the primary current of transformer is twice the secondary current, then it is named ______ transformer.",
+"options": [
+"Step down",
+"One to one",
+"Ideal",
+"Step up"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-30",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The most economically used transformer connection is ______ for small current and high voltage applications.",
+"options": [
+"Star-star",
+"Delta-star",
+"Star-delta",
+"Delta-delta"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-31",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The octal number 752.222 is equivalent to which of the following ?",
+"options": [
+"[l A9.2A]16",
+"[1EA.49]16",
+"[l A8.A3]16",
+"[l B0.B0]16"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-32",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A 4 bit ripple counter and a 4 bit synchronous counter are made using flip flops having a propagation delay of 10n seconds each. If the worst case delay in the ripple counter and the synchronous counter be R and S respectively, then",
+"options": [
+"R = 10ns, S = 40ns",
+"R = 40ns, S = 10ns",
+"R = 10ns, S = 30ns",
+"R = 30ns, S = 10ns"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-33",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which combinational circuit is well-known for selecting a single input from multiple inputs & guiding the binary information to output line ?",
+"options": [
+"Data selector",
+"Data distributor",
+"Both data selector and data distributor",
+"De-multiplexer"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-34",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "How many NOT gates are required for the construction of a 4 to 1 multiplexer from the followings ?",
+"options": [
+"3",
+"4",
+"2",
+"5"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-35",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In the case of adder circuits the carry propagation can be expressed as",
+"options": [
+"Cp = A – B",
+"All but Y0 are LOW",
+"Cp = A + B",
+"All but Y0 are HIGH"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-36",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The design and architecture of an arithmetic and logic circuit is established on which scheme ?",
+"options": [
+"Sequential logic",
+"Combinational logic",
+"Multiplexing",
+"De-Multiplexing"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-38",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "When two processors 1 and 2 executing the same instruction set and under identical conditions then a same input program running on second processor takes 25% less time but incurs 20% more clock cycles per instruction as compared to the program running on first processor. If the clock frequency of first processor is 1 GHz, then the frequency of second processor is",
+"options": [
+"1.1 GHz",
+"1.03 GHz",
+"2.3 GHz",
+"1.6 GHz"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-39",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In 8085 assembly language, a sequence of two registers that multiplies the content of DE register pair by two and stores that result in HL register pair is",
+"options": [
+"XCHG & DAD B",
+"XTHL & DAD H",
+"PCHL & DAD D",
+"XCHG & DAD H"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-40",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Find the resolution of a 10-bit analog to digital converter for an input range of 10 V.",
+"options": [
+"97.7 mV",
+"9.77 mV",
+"0.977 mV",
+"977 mV"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-41",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "With available head of 1 m to develop 1 HP power output from a hydroelectric power plant, the speed at which the turbine will rotate is called",
+"options": [
+"Specific speed",
+"Synchronous speed",
+"Asynchronous speed",
+"Actual speed"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-42",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A moderator which is used in nuclear power plant to slow down the fast moving neutrons should have",
+"options": [
+"High molecular weight",
+"High fishing property",
+"High neutron weight",
+"Low molecular weight"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-43",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A conductor is composed of seven identical copper strands, each having a radius of 2 cm. Then the self GMD of the conductor will be",
+"options": [
+"2.77 cm",
+"2.177 cm",
+"4.35 cm",
+"4.12 cm"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-45",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "An over current relay of current rating 5 A and setting 150% is connected to a 200/5A CT. Then the line current required to pick up the relay is",
+"options": [
+"200 A",
+"150.5 A",
+"300 A",
+"320 A"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-46",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The most appropriate way of mitigating the problem of interference between power line and communication line is to",
+"options": [
+"Transpose the power line",
+"Transpose the communication line",
+"Use double circuit power line",
+"Use bundled conductor power line"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-47",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What will be the nature of fault if a power system is subjected to a fault which makes the zero sequence component of actual current equal to zero ?",
+"options": [
+"LG fault",
+"LL fault",
+"LLLG fault",
+"LLG fault"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-48",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following stability is increased with the use of high speed circuit breakers in power system ?",
+"options": [
+"Frequency stability",
+"Steady state stability",
+"Transient stability",
+"All of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-49",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A transmission line has 4 units of string insulators. The voltage across the bottom most unit is 45% of the total voltage, then the string efficiency of the arrangement is",
+"options": [
+"33.33%",
+"25%",
+"66.67%",
+"55.55%"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-50",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A single phase two conductor line separated at a distance 1.5 m apart with radius of 2 cm each, produce a self-inductance of",
+"options": [
+"1.83 mH/kM",
+"l.l mH/kM",
+"2.81 mH/kM",
+"0.828 mH/kM"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-51",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Class A commutation is also called ______.",
+"options": [
+"Self commutation",
+"Resonant pulse commutation",
+"Complementary commutation",
+"Line commutation"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-52",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The advantages of using freewheeling diode are",
+"options": [
+"Input power factor is improved",
+"Load current waveform is improved",
+"Better load performance",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-58",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Op-amp has differential gain of 10,000 and CMMR of 100 dB. The common mode voltage gain is",
+"options": [
+"10",
+"100",
+"1",
+"0.1"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-59",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which is not a characteristic of an ideal op-amp ?",
+"options": [
+"Infinite slew rate",
+"Infinite band width",
+"High output impedance",
+"High CMMR"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-67",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In type – 1 system, the velocity lag error is",
+"options": [
+"Inversely proportional to band width of the system.",
+"Directly proportional to the gain constant.",
+"Inversely proportional to the gain constant.",
+"Independent of gain constant."
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-68",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is true for Routh’s criterion ?\n1. It gives an idea about absolute stability.\n2. The degree of instability and means to avoid it is not indicated by Routh’s criterion.\n3. It indicates the number and values of unstable roots.",
+"options": [
+"Both 1 & 2",
+"Both 2 & 3",
+"Both 1 & 3",
+"All of 1, 2 & 3"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-69",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The effects of adding poles and zeros can be determined quickly by",
+"options": [
+"Nicholas chart",
+"Nyquist plot",
+"Root locus",
+"Bode plot"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-72",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is not an integrating instrument ?",
+"options": [
+"Electrolytic meters",
+"Motor meter",
+"Clock meter",
+"Galvanometer"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-75",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The sensitivity of an oscilloscope depends on",
+"options": [
+"gain of vertical amplifier",
+"gain of horizontal amplifier",
+"sweep generator",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-76",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Power loss can be considerably reduced while testing energy meter by",
+"options": [
+"direct lamp loading",
+"direct resistance loading",
+"phantom loading",
+"direct R-L loading"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-77",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Speed of rotation of Induction type energy meter can be controlled by",
+"options": [
+"adjusting the position of braking magnet",
+"reversing the supply terminals",
+"reversing load terminals",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-79",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The sweep generator of a CRO is used to produce",
+"options": [
+"A sawtooth voltage for the horizontal deflection of electron beam.",
+"A sinusoidal voltage for the vertical deflection of the electron beam",
+"A sinusoidal voltage for the horizontal deflection of the electron beam",
+"A sawtooth voltage for the vertical deflection of the electron beam"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-80",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A moving coil ammeter has a uniform scale with 100 divisions and gives full scale reading of 10 A. The instrument can read upto 1/5th of a scale division with a fair degree of certainity. Determine the resolution of the instrument in amperes.",
+"options": [
+"0.01 A",
+"0.04 A",
+"0.02 A",
+"0.03 A"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-81",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following system has memory ?",
+"options": [
+"y(t) = x (t)",
+"y(t) = t x (t) + 2 x (t)",
+"y(t) = a x (t) – b",
+"y(t) = x (t) + x (t – l)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-82",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A signal has a spectrum ranging from 0 to 15 kHz is to be sampled to be converted to discrete form. What is the minimum number of samples per second that must be taken to ensure recovery ?",
+"options": [
+"7,500 samples /second",
+"30,000 samples /second",
+"15,000 samples/second",
+"60,000 samples /second"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-84",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A system is described by T[ x (n)] = g(n) x (n). Which of the following is correct for the system ?",
+"options": [
+"Non-linear",
+"Time invariant",
+"Memoryless",
+"Non casual"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-87",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The system is linear if it is",
+"options": [
+"homogeneous",
+"additive",
+"additive and homogeneous",
+"time invariant"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-90",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "An anti-aliasing filter is a",
+"options": [
+"High pass filter",
+"Low pass filter",
+"Band pass filter",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-91",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is a passive transducer ?",
+"options": [
+"Linear potentiometer",
+"Thermocouple",
+"PV cell",
+"Piezoelectric crystal"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-92",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In LVDT, the secondary windings are connected in",
+"options": [
+"Parallel opposition",
+"Series aiding",
+"Parallel aiding",
+"Series opposition"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-93",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is a primary cell ?",
+"options": [
+"Zinc Carbon dry cell",
+"Lead acid cell",
+"Nickel Cadmium cell",
+"All the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-94",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In series grouping of batteries, increase in the number of cells results in",
+"options": [
+"Increase in current",
+"Constant current",
+"Decrease in current",
+"Constant voltage"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-95",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Due to moisture content in soil, the earth resistance",
+"options": [
+"increases",
+"remains constant",
+"decreases",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-96",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The purpose of earthing is to",
+"options": [
+"provide a high resistance path to ground",
+"completely block the current to earth",
+"provide a low resistance path to earth",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-97",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which is the advantage of cleat wiring system ?",
+"options": [
+"Durable",
+"Moisture proof",
+"Can be used for permanent wiring",
+"Easy to locate fault in wiring"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-98",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which wiring method provides the best mechanical protection ?",
+"options": [
+"Cleat wiring",
+"Metal conduit wiring",
+"Wooden casing and capping",
+"TRS wiring"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1979-2022-99",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Candela is the unit of",
+"options": [
+"Illuminance",
+"Luminous flux",
+"Luminous intensity of a source",
+"Fluorescence"
+],
+"answer": 2,
+"explanation": ""
+}
+]

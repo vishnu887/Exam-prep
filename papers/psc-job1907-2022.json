@@ -1,0 +1,1292 @@
+[
+{
+"id": "psc-job1907-2022-8",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "From the following which is equal to 1 Watt?",
+"options": [
+"1 Farad",
+"1 Ohm / Volt",
+"1 Joule / Second",
+"1 Volt / Ampere"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-9",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The SI unit of electric conductance is :",
+"options": [
+"Ohm",
+"Siemens",
+"Coulomb",
+"Candela"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-10",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A sine wave has a maximum value of 40 mv. The rms value of the sine wave is :",
+"options": [
+"22.48",
+"25.48",
+"28.28",
+"24.24"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-11",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "An Oscilloscope shows 20 cycles of sine wave occurring in 2 milli seconds. The time period of the sine wave is :",
+"options": [
+"0.01 milli seconds",
+"0.001 milli seconds",
+"0.1 milli seconds",
+"0.0001 milli seconds"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-12",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In a pure parallel resonance circuit, with pure inductor and pure capacitor, at resonance the impedence will be :",
+"options": [
+"Infinity",
+"Zero",
+"Maximum",
+"Minimum"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-13",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The instrument used for measuring high voltage and high current is :",
+"options": [
+"Digital Multimeter",
+"Ammeter",
+"Instrument Transformer",
+"Megger"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-14",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The effect on Current Transformer (CT) if it’s secondary is kept open is :",
+"options": [
+"CT primary burns out",
+"Volt-Ampere capacity reduces",
+"Volt-Ampere capacity increases",
+"CT secondary winding burns out"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-16",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In an AC supply system, to improve power factor :",
+"options": [
+"By connecting inductive load in series",
+"By connecting capacitors in series with the load",
+"By connecting inductive loads in parallel",
+"By connecting capacitor in parallel with load"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-17",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The following has it’s working based on electromagnetic induction :",
+"options": [
+"Voltmeter",
+"Transformer",
+"Ammeter",
+"Galvanometer"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-18",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A static device which increases or decreases AC voltage without changing the frequency of the supply is :",
+"options": [
+"Alternator",
+"Inverter",
+"DC generator",
+"Transformer"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-20",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "If one thousand watts lamp is used for one hour, it consumes an energy of :",
+"options": [
+"1 kwh",
+"10 wh",
+"0.1 kwh",
+"0.01 wh"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-21",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The working principle of single phase induction motor is :",
+"options": [
+"Joule’s law",
+"Faraday’s Laws of electromagnetic induction",
+"Lenz’s law",
+"Faraday’s laws of electrolysis"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-22",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The magnetic field produces by a single phase induction motor is :",
+"options": [
+"Rotating magnetic field",
+"Stationary magnetic field",
+"Steady magnetic field",
+"Pulsuating magnetic field"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-23",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In an induction motor a measure of the difference between the machine’s synchronous speed and it’s shaft speed is :",
+"options": [
+"Slip",
+"Synchronous speed",
+"Rotor speed",
+"Stator speed"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-24",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The important property of Fuse wire is :",
+"options": [
+"Low specific resistance and high melting point",
+"High specific resistance and high melting point",
+"High specific resistance and low melting point",
+"Low specific resistance and low melting point"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-25",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The fuse rating is expressed in terms of :",
+"options": [
+"Voltage",
+"Power",
+"Resistance",
+"Current"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-26",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The Maximum reverse Voltage that can be applied to the Diode without destruction is :",
+"options": [
+"Peak Inverse Voltage",
+"Maximum Forward Voltage",
+"Forward Voltage",
+"Maximum Average Voltage"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-27",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The PIV of Full Wave Bridge Rectifier is :",
+"options": [
+"2 Vm",
+"3 Vm",
+"Vm",
+"4 Vm"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-28",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the Ripple factor of Half wave Rectifier?",
+"options": [
+"0.482",
+"1.21",
+"0.472",
+"1.22"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-29",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Both NPN and PNP Transistors are equally useful in electronics Circuits, However NPN Transistors are :",
+"options": [
+"NPN Has High Doping Level",
+"Big Size",
+"Higher Switching Speed",
+"Easily Operated"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-30",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The Forward Voltage Across the Base-Emitter PN Junction of Transistor is referred to as :",
+"options": [
+"VEB",
+"VCB",
+"VCC",
+"VCE"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-31",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The Maximum Permissible Collector Current IC (max) of Transistor BC 548 is :",
+"options": [
+"20 mA",
+"50 mA",
+"200 mA",
+"30 mA"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-33",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the meaning of first letter indicated in the Transistor Code Number BC 107?",
+"options": [
+"Silicon Material is Used",
+"Germanium Material is Used",
+"Antimony Material is Used",
+"Bizmuth Material is Used"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-34",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The Most Widely used type of biasing in Linear Transistor Circuit is :",
+"options": [
+"Base Bias",
+"Emitter Bias",
+"Voltage divider Bias",
+"Emitter feedback Bias"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-35",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "All radios, tape recorders and Televisions invariably use Negative feedback in circuits for a function :",
+"options": [
+"Automatic frequency Control",
+"Automatic gain Control",
+"Automatic Line Control",
+"Automatic Level Control"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-36",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "How the Maximum Permissible Collector-Base Voltage that can be Applied across Collector-Base is?",
+"options": [
+"VCB(max)",
+"VCE(max)",
+"VEB(max)",
+"VCC(max)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-37",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which Type of Package is used to Transistors Utilized for medium and Power amplifications?",
+"options": [
+"Plastic Package",
+"Metal Package",
+"Ceramic Package",
+"Plastic Package with Heat Sinks"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-38",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which Coding System for Transistor type numbering system is followed by European Standard?",
+"options": [
+"JIS Standard",
+"Home code",
+"JEDEC Standard",
+"Pro-Electron Standard"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-39",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The type – Code Printed on a Zener is BZC9V1, the Letter ‘C’ indicates is :",
+"options": [
+"Silicon",
+"Zener",
+"5% Tolerance",
+"Voltage regulator"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-40",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "JFET is Commonly Used as input amplifiers in Voltmeters, Oscilloscopes and other Measuring Devices, due to :",
+"options": [
+"High Maximum Drain Source Voltage VGS",
+"Maximum Forward gate Current IG",
+"High Input Impedance",
+"Low Input Impedance"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-41",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the Package type for JFET BFW10?",
+"options": [
+"TO-72",
+"TO-92",
+"TO-82",
+"TO-102"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-42",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the term Stands for TRIAC?",
+"options": [
+"TRIode alternate Control",
+"TRIode DC",
+"TRIode AC Semiconductor",
+"TRIode Access Console"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-43",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "When a TRIAC is ON the Current flowing between MT1 and MT2 is known as?",
+"options": [
+"Holding Current",
+"Safe Current",
+"Principal Current",
+"Leakage Current"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-44",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The resistance between Anode and Cathode of SCR in Quick Test Method is :",
+"options": [
+"Very low resistance",
+"Infinite Resistance",
+"Low Resistance",
+"High Resistance"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-45",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "How many Semiconductor Layers are used in UJT Fabrication?",
+"options": [
+"3",
+"2",
+"4",
+"1"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-46",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the advantage of MOSFET?",
+"options": [
+"Slow Switching Speed",
+"Fast Switching Speed",
+"Higher Power gate Signal",
+"Low thermal Ionisation of Electron-holes"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-47",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "BJT is a Current driven device, whereas IGBT is driven by :",
+"options": [
+"Gate Current",
+"Collector current",
+"Gate Voltage",
+"Collector Voltage"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-48",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In Common Collector Amplifier Circuit the Output is taken from :",
+"options": [
+"Emitter",
+"Collector",
+"Base",
+"Both Base and Collector"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-49",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In a Cascaded Amplifier, the gain of 1st Stage A1 is 100, Second Stage A2 is 20, third stage A3 is 10. The overall gain of :",
+"options": [
+"100",
+"130",
+"20",
+"20,000"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-50",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The Theoretical Efficiency of Class B Power Amplifier is :",
+"options": [
+"50%",
+"78.5%",
+"70%",
+"80%"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-52",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The Ratio of differential Voltage gain Ad to the Common Voltage gain Acm in OP-Amp is :",
+"options": [
+"Slew rate",
+"Voltage gain",
+"CMRR",
+"SVRR"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-53",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In OP-Amp, Slew rate is Expressed in :",
+"options": [
+"Seconds",
+"Volts",
+"Microseconds",
+"Volts / Microseconds"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-54",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In IC 555, The Pin no.2 is :",
+"options": [
+"Ground",
+"Trigger",
+"Output",
+"Reset"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-56",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "———— are universal logic gates.",
+"options": [
+"OR Gate and AND Gate",
+"OR Gate and Ex-OR Gate",
+"NAND Gate and NOR Gate",
+"NOT Gate and OR Gate"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-57",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is a Quad 2 input AND Gate?",
+"options": [
+"7400",
+"7408",
+"7432",
+"7486"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-58",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The logic gate that will have HIGH or 1 at its output when any one of its input is HIGH is a/an ———— gate.",
+"options": [
+"OR",
+"AND",
+"NOT",
+"NAND"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-59",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "———— will make an AND Gate to produce a HIGH output.",
+"options": [
+"At least one input high",
+"At least one input low",
+"All inputs high",
+"All inputs low"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-60",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the use of Flip flop?",
+"options": [
+"To store current",
+"To store Binary information",
+"To store voltage",
+"To store analog signals"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-61",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The ability of a circuit to tolerate noise without causing unwanted changes in the output voltage is known as :",
+"options": [
+"noise immunity",
+"noise margin",
+"fan-in",
+"fan-out"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-62",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A full adder circuit has :",
+"options": [
+"2 inputs and 2 outputs",
+"3 inputs and 2 outputs",
+"2 inputs and 3 outputs",
+"None"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-63",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which gates are ideal for checking the parity of a binary number because they produce an output 1 when the input has an odd no. of 1s?",
+"options": [
+"OR Gate",
+"AND Gate",
+"EX-OR Gate",
+"EX-NOR Gate"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-65",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about counters?\n(i) In a synchronous counter every flip flop is triggered by the clock parallel.\n(ii) In an asynchronous counter the clock is applied serially.\n(iii) Synchronous counters are also called as ripple counters.",
+"options": [
+"(i) and (ii) only",
+"(i) and (iii) only",
+"(ii) and (iii) only",
+"(i), (ii) and (iii) only"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-66",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "How many inputs are available in the 7447 BCD to seven segment decoder used to drive the LED display?",
+"options": [
+"Eight",
+"Seven",
+"Four",
+"Two"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-67",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The logic circuits whose output at any instant of time depends not only on the present input but also on the past outputs are called :",
+"options": [
+"Multiplexer",
+"Demultiplexer",
+"Combinational logic circuit",
+"Sequential logic circuit"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-68",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In RS flip flop, if Q = 0 then the output is said to be :",
+"options": [
+"current state",
+"previous state",
+"set",
+"reset"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-69",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A shift register is defined as :",
+"options": [
+"The register capable of shifting information to the left only",
+"The register capable of shifting information to the right only",
+"The register capable of shifting information either to the left or to the right",
+"The register capable of shifting information to another register"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-70",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A decade counter has ———— states.",
+"options": [
+"2",
+"8",
+"10",
+"16"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-71",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which circuit is used to process the demodulation of Amplitude modulated signal?",
+"options": [
+"Ratio Detector",
+"Envelope Detector",
+"Slope Detector",
+"Quadrature Detector"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-72",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In which modulation the signal is superimposed over the carrier waves?",
+"options": [
+"Amplitude modulation",
+"Frequency modulation",
+"Phase modulation",
+"Pulse modulation"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-73",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which type of antenna is used for point-to-point communication of radio waves?",
+"options": [
+"Yagi antenna",
+"Omni directional antenna",
+"Dipole antenna",
+"Parabolic antenna"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-74",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Television broadcasting is done with :",
+"options": [
+"AM for video and audio signals",
+"FM for video and audio signals",
+"AM for video and FM for audio signals",
+"FM for video and AM for audio signals"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-75",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Original signal can be obtained from sampled version using :",
+"options": [
+"high pass filter",
+"band pass filter",
+"low pass filter",
+"none of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-76",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "To satisfy the sampling theorem, a 200 Hz sine wave should be sampled at :",
+"options": [
+"100 Hz",
+"200 Hz",
+"400 Hz",
+"20 Hz"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-77",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In Frequency modulation :",
+"options": [
+"amplitude of the carrier remains same",
+"frequency of the carrier varies in accordance with the modulating signal",
+"the no. of side bands are infinite",
+"all of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-78",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Optical fibers are highly immune to EMI. Which one of the following statement justifies it?\n(i) They transmit signals as light rather than electric current.\n(ii) They are shielded by outer conductors in cable.\n(iii) Magnetic fields cannot penetrate through the glass of the fiber.",
+"options": [
+"(i) only",
+"(i) and (ii) only",
+"All of the above",
+"None"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-79",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What type of joining technique is used for fiber optic cables?",
+"options": [
+"Soldering technique",
+"Fusion technique",
+"Welding technique",
+"Epoxy technique"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-80",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which light source is used for long distance and high data rate applications in fiber optic communication?",
+"options": [
+"PIN Diode",
+"Photo Diode",
+"Light Emitting Diode",
+"Laser Diode"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-81",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which device is used to convert a physical quantity into its corresponding electrical signal?",
+"options": [
+"Amplifier",
+"Transducer",
+"Modulator",
+"Oscillator"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-82",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which sensor detect the presence of objects without any physical contact?",
+"options": [
+"Strain gauge",
+"LVDT",
+"Load cell",
+"Proximity sensor"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-83",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which device is used to convert force into electrical signal?",
+"options": [
+"Load cell",
+"Thermocouple",
+"Thermister",
+"LVDT"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-84",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The smallest change which a sensor can detect is known as :",
+"options": [
+"Scale",
+"Precision",
+"Accuracy",
+"Resolution"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-85",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "RTD stands for :",
+"options": [
+"Resistive Thermal Detector",
+"Resistance Temperature Detector",
+"Resistance Temperature Device",
+"Resistive Thermal Device"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-86",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which static device converts fixed DC input voltage into variable DC output?",
+"options": [
+"Buck converter",
+"Boost converter",
+"DC chopper",
+"AC link chopper"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-87",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which power electronic device is used for switching purpose in computer SMPS?",
+"options": [
+"SCR",
+"IGBT",
+"MOSFET",
+"Transistor"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-88",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the advantage of on-line UPS over offline UPS?",
+"options": [
+"It gives constant output frequency",
+"It works on single phase or three phase supply",
+"It gives constant power output",
+"It is free from change over and transition problems"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-89",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the function of an Inverter?",
+"options": [
+"Converts AC voltage into DC voltage",
+"Converts AC voltage into lower AC voltage",
+"Converts DC voltage into AC voltage",
+"Converts AC voltage into higher AC voltage"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-90",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which type of solar photovoltaic electric system is designed to operate in parallel and interconnected with the electric utility grid?",
+"options": [
+"Grid tied system",
+"Off-grid system",
+"Specific load system",
+"Higher capacity utility system"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-91",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "How Many 16-Bit Registers are in 8051?",
+"options": [
+"2",
+"7",
+"3",
+"5"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-92",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is bit size of 8051?",
+"options": [
+"2",
+"7",
+"3",
+"5"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-93",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "How many Pin are there in 8051?",
+"options": [
+"20",
+"8",
+"40",
+"4"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-94",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "How many bytes of bit addressable memory is present in 8051?",
+"options": [
+"8",
+"16",
+"32",
+"64"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-95",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which is the reset pin in 8051?",
+"options": [
+"8",
+"20",
+"4",
+"9"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-96",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is input devices?",
+"options": [
+"Monitor",
+"Printer",
+"Keyboard",
+"Speaker"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-97",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is BIOS?",
+"options": [
+"hardware",
+"software",
+"middleware",
+"firmware"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-98",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which short cut is used to Align Selected text to center?",
+"options": [
+"Ctrl + E",
+"Ctrl + C",
+"Ctrl + A",
+"Ctrl + L"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1907-2022-99",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "How Many Layers in OSI Refences Model?",
+"options": [
+"4",
+"7",
+"3",
+"5"
+],
+"answer": 1,
+"explanation": ""
+}
+]

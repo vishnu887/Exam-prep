@@ -1,0 +1,932 @@
+[
+{
+"id": "psc-114-2023-1",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In third angle projection the object is imagined to be placed",
+"options": [
+"Below HP and in front of VP",
+"Below HP and behind of VP",
+"Above HP and in front of VP",
+"Above HP and behind of VP"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-3",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The dimension of A3 size drawing sheet is",
+"options": [
+"240 mm × 330 mm",
+"297 mm × 420 mm",
+"148 mm × 210 mm",
+"330 mm × 450 mm"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-6",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In isometric projection, true length is converted into isometric length by multiplying it with",
+"options": [
+"0.75",
+"0.92",
+"0.82",
+"0.78"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-7",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The maximum frictional force developed in a body when it just starts to slide over another surface is",
+"options": [
+"Sliding friction",
+"Rolling friction",
+"limiting friction",
+"dynamic friction"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-8",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "“If a number of coplanar forces acting on a particle are in equilibrium, then the algebraic sum of their moments about any point is equal to the moment of their resultant force about the same point” is",
+"options": [
+"lami’s theorem",
+"Cauchy’s theorem",
+"Euler’s theorem",
+"Varignon’s theorem"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-11",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "From what distance from the base, along the vertical axis, is the centre of gravity of a right circular solid cone ?",
+"options": [
+"h/2",
+"h/4",
+"h/6",
+"h/8"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-12",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If m < 2j – 3, where m is the number of members and j is the number of joints, the frame is a",
+"options": [
+"Redundant frame",
+"Prefect frame",
+"Deficient frame",
+"Rigid frame"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-13",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The diameter of a circular plate is 20 cm. What will be its radius of gyration ?",
+"options": [
+"5 cm",
+"8 cm",
+"10 cm",
+"12.5 cm"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-16",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is not a surface force ?",
+"options": [
+"Frictional force",
+"Viscous force",
+"Traction",
+"Centrifugal force"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-19",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following material does not undergo large deformation before fracture ?",
+"options": [
+"Copper",
+"Aluminum",
+"Cast iron",
+"Steel"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-21",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the angle of inclination of maximum shear stress planes and principal planes ?",
+"options": [
+"90°",
+"60°",
+"45°",
+"30°"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-22",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For a column, the ratio of least unsupported length and smallest radius of gyration of the cross-sectional area is",
+"options": [
+"Euler ratio",
+"Poisson’s ratio",
+"Column ratio",
+"Slenderness ratio"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-23",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "At the point of contraflexure",
+"options": [
+"Bending moment is maximum",
+"Bending moment changes sign",
+"Shear force changes sign",
+"Shear force is maximum"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-24",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The young’s modulus of Steel is around",
+"options": [
+"45 GPa",
+"70 GPa",
+"130 GPa",
+"200 GPa"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-27",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "As the temperature of a gas increases, its viscosity",
+"options": [
+"Increases",
+"decreases",
+"Remains constant",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-28",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For Newtonian fluid like water, the velocity gradient and shear force applied are",
+"options": [
+"Non-linearly proportional",
+"Inversely proportional",
+"linearly proportional",
+"Independent"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-29",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "With respect to pressure measurement, which is the correct correlation ?",
+"options": [
+"P(atm) = P(gauge) + P(abs)",
+"P(vacuum) = P(atm) + P(abs)",
+"P(abs) = P(atm) + P(gauge)",
+"P(gauge) = P(atm) + P(abs)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-31",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the location of center of pressure of a rectangular vertical plate with 4 m width and 6 m height measured from the free surface of water ? Note : the top edge of the plate is coinciding with the water surface.",
+"options": [
+"1 m",
+"2 m",
+"3 m",
+"4 m"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-32",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The ratio of inertia force to surface tensional force is",
+"options": [
+"Reynolds number",
+"Euler number",
+"mach number",
+"Weber number"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-33",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For a fluid flow, the Bernoulli’s equation is obtained from the conservation of",
+"options": [
+"momentum",
+"mass",
+"Energy",
+"Force"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-34",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A Pitot tube is used for the measurement of",
+"options": [
+"Fluid velocity",
+"Atmospheric pressure",
+"Fluid static pressure",
+"Flow rate"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-35",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Type of turbine through which the pressure of water is a constant",
+"options": [
+"Pelton turbine",
+"Francis turbine",
+"Kaplan turbine",
+"Gas turbine"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-36",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A Kaplan turbine is",
+"options": [
+"Radial flow reaction turbine",
+"Axial flow reaction turbine",
+"Impulse turbine",
+"Cross flow turbine"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In the following list of pumps, which is not a positive displacement pump ?",
+"options": [
+"Vane pump",
+"Gear pump",
+"Centrifugal pump",
+"lobe pump"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-41",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A draft tube is not essential for the working of a",
+"options": [
+"Propeller turbine",
+"Kaplan turbine",
+"Francis turbine",
+"Pelton turbine"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For a closed non-flow thermodynamic system, which of the following property relation is valid ?",
+"options": [
+"TdS = dH – Vdp",
+"TdS = dH + Vdp",
+"TdS = dQ + pdV",
+"TdS = – dH – Vdp"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-46",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If a four stroke cycle diesel engine running at 1000 rpm has a displacement of 20 litres and brake mean effective pressure of 6 bar, what will be its brake power ?",
+"options": [
+"200 kW",
+"100 kW",
+"1000 kW",
+"2000 kW"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a SI engine, the detonation tendency increases with which of the following ?\ni. Increase in compression ratio.\nii. decrease in air inlet temperature.\niii. Increase in load on the engine.\niv. Increase in engine speed.",
+"options": [
+"i, ii and iv",
+"ii, iii and iv",
+"i, iii and iv",
+"i, ii and iii"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-48",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An IC engine working between temperature limits of 477°C and 27°C consumes 1 kg of fuel per hour and produces an output power of 4.8 kW. If the heat value of the fuel is 43200 kJ/kg, what will be the actual efficiency and theoretical maximum efficiency of the engine ?",
+"options": [
+"40% and 94.34%",
+"60% and 40%",
+"94.34% and 40%",
+"40% and 60%"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-52",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Reciprocal levelling eliminates the effect of\n1. Error due to Earth’s curvature\n2. Error due to atmospheric refraction\n3. mistake in levelling staff reading\n4. Error due to line of collimation.",
+"options": [
+"1, 2 and 4",
+"1, 3 and 4",
+"2, 3 and 4",
+"1, 2 and 3"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-53",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The type of surveying in which the curvature of the earth is taken into account is called",
+"options": [
+"Topographical surveying",
+"Contour surveying",
+"Plane surveying",
+"Geodetic surveying"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-54",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which GPS surveying method is used to establish control points ?",
+"options": [
+"Static method",
+"Control method",
+"Kinematic method",
+"Absolute method"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-56",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Index frame of theodolite is __________ shaped.",
+"options": [
+"T",
+"A",
+"U",
+"V"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-59",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which is not a type of building as per NBC ?",
+"options": [
+"domestic",
+"mercantile",
+"Industrial",
+"Storage"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-60",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Height of habitable room measured from the surface of the floor to the lowest point of ceiling shall not be less than",
+"options": [
+"2 m",
+"2.5 m",
+"2.75 m",
+"3 m"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-61",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The covered area of the usable rooms at any floor level (excluding the area of the wall) is",
+"options": [
+"Plinth area",
+"Covered area",
+"Carpet area",
+"Building area"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-62",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which among the following step is used for changing the direction of a stair ?",
+"options": [
+"Flight",
+"Nosing",
+"landing",
+"Winder"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-63",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Horizontal construction joints in concrete walls are generally provided at",
+"options": [
+"Floor level",
+"Soffit level",
+"Window sill level",
+"All the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-64",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Rolled steel joist means",
+"options": [
+"Rolled steel I section",
+"Rolled steel angle section",
+"Rolled steel channel section",
+"Rolled steel T section"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The diameter of longitudinal bars of a column should never be less than",
+"options": [
+"16 mm",
+"12 mm",
+"10 mm",
+"20 mm"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In m20 concrete mix, numeric 20 represents the",
+"options": [
+"7 days compressive strength",
+"28 days compressive strength",
+"14 days compressive strength",
+"7 days tensile strength"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-69",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which Indian standard code is used for ductile detailing of reinforced concrete structures subjected to seismic forces ?",
+"options": [
+"IS 456",
+"IS 800",
+"IS 1893",
+"IS 13920"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-70",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "As per IS 399 (1963) : Classification of Commercial Timbers and their Zonal Distribution, X, Y and Z classification of timber is based on",
+"options": [
+"Availability",
+"durability",
+"Treatability",
+"All the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-71",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is the example of shallow foundation ?",
+"options": [
+"mat foundation",
+"Pile foundation",
+"Pier foundation",
+"All the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-72",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Iron with least carbon content is",
+"options": [
+"Wrought iron",
+"Cast iron",
+"mild steel",
+"direct reduced iron"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-73",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The preparation of surface of stone to obtain plain edges or to obtain stones of required size and shape is called",
+"options": [
+"Blasting of stones",
+"Seasoning of stones",
+"dressing of stones",
+"Quarrying of stones"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of this IS code provides specification for 53 grade OPC cement ?",
+"options": [
+"IS 8112 : 1989",
+"IS 8041 : 1990",
+"IS 12269 : 1987",
+"IS 1489"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-77",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The shape of the aggregate that is having maximum void ratio",
+"options": [
+"Rounded",
+"Flaky",
+"Irregular",
+"Angular"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-79",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The suggested range of slump value for pumpable concrete",
+"options": [
+"50 – 100",
+"75 – 100",
+"25 – 75",
+"100 – 150"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-80",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A test is done to assess the quality of concrete by ultrasonic pulse velocity method as per IS : 13311 (Part 1) – 1992. The Pulse Velocity by Cross Probing obtained is 4 km/sec. Then in which concrete quality grading is it belongs to ?",
+"options": [
+"Poor",
+"doubtful",
+"Excellent",
+"Good"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-81",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following load combination is used for limit state design of reinforced concrete structures under ultimate limit state ?",
+"options": [
+"1 dl + 1 ll",
+"1.5 dl + 1.5 ll",
+"1 dl + 1.5 ll",
+"0.9 dl + 1 ll"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-84",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The limiting values of the depth of neutral axis, based on the assumptions given in IS 456 for a grade of steel of 500 is",
+"options": [
+"0.48 d",
+"0.46 d",
+"0.53 d",
+"0.34 d"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-87",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Unit of measurement of laying wearing course including consolidation in pavement construction",
+"options": [
+"cubic metre",
+"square metre",
+"cubic metre per metre depth",
+"metre"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-89",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The property due to its size, shape, location fetches more value, it is known as",
+"options": [
+"book value",
+"potential value",
+"accommodation value",
+"monopoly value"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-90",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "depreciation of a property is equal to annual sinking plus the interest on the fund for that year is applicable in",
+"options": [
+"Straight line method",
+"Sinking fund method",
+"Quantity survey method",
+"All the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-91",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The present value of interest in a property having an annual income of Rs. 100 for a year calculated at 10% is",
+"options": [
+"379.08",
+"325.68",
+"355.38",
+"310.88"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-93",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For obtaining environmental lead for sandy track, lead is multiplied by",
+"options": [
+"1.0",
+"1.1",
+"1.3",
+"1.4"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-94",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In construction, contractor’s profit is included in",
+"options": [
+"Work charged establishments",
+"Specifications",
+"Unit rate of items",
+"All the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-96",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Security deposit submitted for a work is",
+"options": [
+"2% of contract value",
+"5% of contract value",
+"10% of contract value",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-97",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In time cost trade off, the crashing of activities along the critical path using Critical Path method of network analysis, is starting with the activity having",
+"options": [
+"shortest duration",
+"least cost slope",
+"longest duration",
+"highest cost slope"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-98",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The expected time of an activity having optimistic, pessimistic and most likely time as 1, 3, 8 days is",
+"options": [
+"6",
+"3.5",
+"18",
+"10.5"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-114-2023-99",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The type of contract which is usually followed by railway department for construction is",
+"options": [
+"lumpsum",
+"percentage rate",
+"item rate",
+"piece work"
+],
+"answer": 2,
+"explanation": ""
+}
+]

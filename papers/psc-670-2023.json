@@ -1,0 +1,1277 @@
+[
+{
+"id": "psc-670-2023-1",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the third step of the sequence order of PASS in fire extinguisher?",
+"options": [
+"Squeeze",
+"Sweep",
+"Sharp",
+"Sneeze"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-2",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which one is filled in halon fire extinguisher?",
+"options": [
+"Carbon monoxide and carbon tetrachloride",
+"Dry powder and bromochlorodifluoromethane",
+"Carbon dioxide and bromochlorodifluoromethane",
+"Bromochlorodifluoromethane and carbon tetrachloride"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-3",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "How much current is limited to in a neon tester?",
+"options": [
+"0.300 microampere",
+"30.0 microampere",
+"300 microampere",
+"3.00 microampere"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-6",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the emf of fully charged nickel iron cell?",
+"options": [
+"1.4 V",
+"1.5 V",
+"1.1 V",
+"2.1 V"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-7",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the electrochemical equivalent of Nickel?",
+"options": [
+"0.3293 mg/c",
+"0.3387 mg/c",
+"0.304 mg/c",
+"0.3294 mg/c"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-8",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which is the name called for the ratio of effective value to average value of half cycle?",
+"options": [
+"peak factor",
+"form factor",
+"effective factor",
+"average factor"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-9",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which material is used to make the spring in a spring controlled indicating instrument?",
+"options": [
+"beryllium-phosphor spiral hair spring",
+"phosphor-copper spiral hair spring",
+"beryllium-browns spiral hair spring",
+"beryllium-copper spiral hair spring"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-10",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "How much time is required by 125 Hz AC supply to complete one cycle?",
+"options": [
+"0.008",
+"0.08",
+"0.8",
+"0.0008"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-11",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "At what temperature does 60:40 solder start to melt?",
+"options": [
+"382°C",
+"183°C",
+"103°C",
+"300°C"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-14",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The mutual inductance (m) of a coil is 3H. The self-inductances of the coils are 4H and 9H respectively. What is the coefficient of coupling between the coils?",
+"options": [
+"0.3",
+"0.4",
+"0.5",
+"0.6"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-15",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the value of capacitance of a capacitor with a voltage of 3V and a charge of 15C?",
+"options": [
+"4F",
+"5F",
+"8F",
+"1F"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-16",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the band gap energy of silicon?",
+"options": [
+"0 V",
+"0.7 eV",
+"1.12 eV",
+"5 eV"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-17",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A depletion layer in a semiconductor consists of _______",
+"options": [
+"Electrons",
+"Protons",
+"Immobile ions",
+"Mobile ions"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-19",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the voltage regulation of an ideal voltage regulator?",
+"options": [
+"0",
+"5",
+"10",
+"50"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-20",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is an example of a negative adjustable voltage regulator?",
+"options": [
+"IC 7805",
+"IC 7706",
+"IC 7906",
+"LM 337"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-22",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The maximum peak-to-peak output voltage swing is achieved when the Q point of a transistor amplifier is located",
+"options": [
+"at the centre of the load line",
+"near cutoff point",
+"near saturation point",
+"at least on the load line"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-23",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Crossover distortion typically occurs in which of the following amplifier types?",
+"options": [
+"Class C amplifier",
+"Class AB amplifier",
+"Class A amplifier",
+"Class B push-pull amplifier"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-24",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a common emitter amplifier, the input and output signals are",
+"options": [
+"always negative",
+"out of phase",
+"always equal",
+"in phase"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-25",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Why is an emitter follower circuit widely used in electronic instruments?",
+"options": [
+"Its output impedance is high and input impedance is low",
+"Its voltage gain is less than unity",
+"Its voltage gain is very high",
+"Its output impedance is low and input impedance is high"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-26",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "If two stages of a cascaded amplifier have decibel gains of 30 and 60, then the overall gain is",
+"options": [
+"1800",
+"90",
+"180",
+"2"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-27",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a JFET, the drain current is maximum when VGS is",
+"options": [
+"zero",
+"negative",
+"positive",
+"equal"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-29",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "How many alternating layers are present in an IGBT?",
+"options": [
+"2 layers",
+"3 layers",
+"4 layers",
+"single layer"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-30",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which type of transistor is the BPX81?",
+"options": [
+"Unijunction transistor",
+"NPN Phototransistor",
+"PNP Phototransistor",
+"AF transistor"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-31",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Full form of SCSI",
+"options": [
+"Single Computer System Interface",
+"Small Computer System Internet",
+"Small Computer System Interface",
+"Simple Computer System Internet"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-32",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "How do you optimize the hard disk?",
+"options": [
+"Scan disk and defragmenter utilities",
+"Disk repair",
+"Disk format",
+"Disk partition"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-33",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is a commonly used electronic simulation software?",
+"options": [
+"AutoCAD",
+"Solidworks",
+"TNA-IT",
+"TINA-TI"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-34",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the email option to send a copy of the email being sent without others knowing?",
+"options": [
+"Blinded Carbon Copy",
+"Blind Carbon Copy",
+"Blind Carbonic Copy",
+"Blind Carbon Coping"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-35",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which property allows multiple line in one cell in Excel?",
+"options": [
+"Drop caps",
+"Wrap text",
+"Merge cells",
+"Thesaure"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-36",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is ISP?",
+"options": [
+"Internet Service Provider",
+"Internet Service Protocol",
+"Intranet Service Provider",
+"Internet Server Provider"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-37",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In which category does a laser printer belong?",
+"options": [
+"impact",
+"non-impact",
+"volatile",
+"non-volatile"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-38",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In Microsoft word, ctrl+j is used for",
+"options": [
+"select the text",
+"move the text",
+"justify the text",
+"delete the text"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-39",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which key is used with the line tool to draw a straight line in MS paint?",
+"options": [
+"Alt",
+"Enter",
+"Ctrl",
+"Shift"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-40",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "From which location is the first instruction available on boot-up?",
+"options": [
+"ROM BIOS",
+"POST",
+"RAM",
+"CONFIG"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-41",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "How many 2-input OR gates are required to implement a 4-bit greater than comparator circuit?",
+"options": [
+"1",
+"2",
+"3",
+"4"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-42",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Decimal equivalent of octal 115 is",
+"options": [
+"77",
+"1001101",
+"115",
+"163"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-43",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement(s) is/are correct?\n(i) CMOS logic gates have high fan-out so it drives large numbers of gates\n(ii) CMOS logic circuits have highest fan-in so it is able to handle more input gates\n(iii) Integrated Injection Logic (IIL) has the least propagation delay\n(iv) ECL has a very low noise margin",
+"options": [
+"only (i), (ii) and (iii)",
+"only (ii), (iii) and (iv)",
+"only (i), (iii) and (iv)",
+"only (i), (ii) and (iv)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-44",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "_______ is used in digital circuits for simplifying arithmetic operations, enhancing error detection and reducing complexity",
+"options": [
+"Binary Coded Decimal",
+"Excess-3 code",
+"9's complement",
+"10's complement"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-45",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "How many bits are needed to store one Excess-3 code?",
+"options": [
+"3 bits",
+"4 bits",
+"8 bits",
+"depends on the value"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-46",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "How many NAND gates are required to construct a 4:1 MUX by using 4-input NAND gate?",
+"options": [
+"6",
+"7",
+"9",
+"12"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-47",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement(s) is/are correct about the decoder IC 7447?\n(i) When the RBI pin is low and the BCD input is 0000, the display remains unlit\n(ii) When cascading decoders in multi-digit display, RBI is always connected to ground\n(iii) RBO of one decoder is often connected to the RBI of the next decoder in the chain",
+"options": [
+"only (i)",
+"only (ii)",
+"only (iii)",
+"only (i) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-48",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement(s) is/are correct about an ideal OP-AMP?\n(i) Zero input impedance and infinite bandwidth\n(ii) Infinite input impedance and infinite bandwidth\n(iii) Infinite output impedance and infinite slew rate\n(iv) Zero output impedance and zero common-mode gain",
+"options": [
+"only (i) and (iii)",
+"only (ii) and (iii)",
+"only (i) and (iv)",
+"only (ii) and (iv)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-49",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "How many OP-AMPs are required to construct an instrumentation amplifier?",
+"options": [
+"1",
+"2",
+"3",
+"4"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-50",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In the bistable mode, IC 555 acts as",
+"options": [
+"Toggle Flip Flop",
+"Delay Latch",
+"Set Reset Latch",
+"JK Flip Flop"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-51",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following devices provides better waveform visualization and does not require anti-aliasing circuits?",
+"options": [
+"Digital Storage Oscilloscope (DSO)",
+"Cathode Ray Oscilloscope (CRO)",
+"Digital Signal Analyzer (DSA)",
+"Mixed Signal Oscilloscope (MSO)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-52",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following internal components generate waveforms in IC 8038?",
+"options": [
+"Analog comparators and resistors",
+"Digital Circuits",
+"Operational amplifiers",
+"Capacitors"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-53",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "How many pins are there in an HDMI cable?",
+"options": [
+"19",
+"18",
+"24",
+"32"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-54",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is a primary advantage of using BNC connectors in professional video equipment?",
+"options": [
+"Secure data encryption",
+"Compact size and ease of use",
+"High frequency signal stability",
+"Low cost"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-55",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the total number of pins in a typical SATA connector used for data?",
+"options": [
+"4",
+"15",
+"7",
+"8"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-56",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following IC package types is the smallest in size?",
+"options": [
+"CSP (Chip Scale Package)",
+"BGA (Ball Grid Array)",
+"FCP (Flip-Chip Package)",
+"QFP (Quad Flat Package)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-57",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following IC package types provides the best thermal conduction?",
+"options": [
+"Chip scale package",
+"Ball grid array",
+"Quad flat package",
+"Dual inline package"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-58",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the primary cause of Electrostatic Discharge (ESD)?",
+"options": [
+"High humidity",
+"Presence of temperature",
+"Accumulation of static charge on a surface",
+"Electromagnetic interference"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-59",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the purpose of using flux during the soldering process?",
+"options": [
+"To clean the soldering iron tip",
+"To prevent oxidation and improve solder flow",
+"To increase the melting point of the solder",
+"To cool down the solder joint"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-60",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the primary purpose of reflow soldering?",
+"options": [
+"To use a solder wave to create joints on through-hole components",
+"To heat and melt solder paste for Surface-Mount Devices (SMDs)",
+"To clean the PCB before soldering",
+"To create a solder joint using a soldering iron"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-61",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following fibers experiences the least attenuation for a given wavelength of light?",
+"options": [
+"Single-mode fiber",
+"Multi-mode fiber",
+"Plastic optical fiber",
+"Graded-index fiber"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-62",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In ionospheric propagation, which of the following factors most significantly affects the critical frequency of the ionosphere?",
+"options": [
+"Solar cycle variations",
+"Frequency of the radiowave",
+"Geographical location",
+"Atmospheric pressure"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-64",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is the primary cause of a mismatch in an antenna's impedance and the transmission line?",
+"options": [
+"The reflection coefficient",
+"The radiation resistance",
+"The angle of radiation",
+"The reactance of the antenna"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-65",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a system using QPSK (Quadrature Phase Shift Keying), how many bits can be transmitted per symbol?",
+"options": [
+"1 bit",
+"2 bits",
+"4 bits",
+"8 bits"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-66",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which video output format is commonly used by DVRs for displaying video on monitors in a CCTV system?",
+"options": [
+"VGA (Video Graphics Array)",
+"HDMI (High Definition Multimedia Interface)",
+"DVI (Digital Visual Interface)",
+"BNC (Bayonet Neill-Concelman)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-67",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following registers in the 8051 is used to store the carry bit during arithmetic operations?",
+"options": [
+"PSW",
+"TCON",
+"SFR",
+"IE"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-68",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In the 8051 microcontroller, which instruction will cause a change in the Program Counter (PC) when executed?",
+"options": [
+"NOP",
+"JMP",
+"MOV A, #55h",
+"MOV R0, A"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-69",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following instructions uses the Program Counter (PC) to address external memory for data transfer in the 8051 microcontroller?",
+"options": [
+"MOVC",
+"MOVX",
+"MOV",
+"ANL"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-72",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The starting torque of a single-phase induction motor is typically",
+"options": [
+"High, making it suitable for direct starting",
+"Low, requiring auxiliary methods for starting",
+"Zero, because the motor cannot start on its own",
+"Constant at all speeds"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-73",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements is true about an LVDT (Linear Variable Differential Transformer)?",
+"options": [
+"It can measure angular displacement",
+"It requires an AC excitation voltage",
+"It operates based on capacitive principles",
+"It has a non-linear output for small displacements"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-75",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a capacitive transducer, if the distance between the plates is halved while the area remains constant, the capacitance will",
+"options": [
+"Increase by four times",
+"Remain the same",
+"Halve",
+"Double"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-76",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "An inductive displacement transducer measures displacement by",
+"options": [
+"Measuring changes in resistance of the coil",
+"Measuring changes in inductance due to core movement",
+"Generating eddy currents in a target material",
+"Varying dielectric constants between two plates"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-77",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a thermistor-based circuit, self-heating occurs when",
+"options": [
+"Current flowing through the thermistor is negligible",
+"The thermistor generates heat due to high current flow",
+"The ambient temperature drops suddenly",
+"The thermistor operates in a vacuum"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-78",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following mechanisms is primarily responsible for the tripping of an MCB during short-circuit conditions?",
+"options": [
+"Thermal mechanism due to heating effect",
+"Voltage sensing element",
+"Mechanical mechanism due to overload",
+"Electromagnetic mechanism due to high current flow"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-80",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A star-delta starter is used for starting a three-phase induction motor primarily to reduce which of the following?",
+"options": [
+"Motor speed during startup",
+"Motor slip during startup",
+"Starting current and torque",
+"Power factor during startup"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-81",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The tolerable line frequency range for single phase equipment is",
+"options": [
+"49 Hz to 51 Hz",
+"48.5 Hz to 51.5 Hz",
+"48 Hz to 52 Hz",
+"49.5 Hz to 50.5 Hz"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-82",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The working principle of Constant Voltage Transformer (CVT) is",
+"options": [
+"Ferroresonance",
+"Mutual inductance",
+"Self-inductance",
+"Electromagnetism"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-83",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which electrical device is used in UPS to immediately switch main power supply to its stored backup power?",
+"options": [
+"Isolator",
+"Reed relay",
+"Electromagnetic relay",
+"Static transfer switch"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-84",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Line Interactive UPS are generally available with capacity between",
+"options": [
+"1 KVA and 2 KVA",
+"2 KVA and 10 KVA",
+"750 VA and 5 KVA",
+"1 KVA and 5 KVA"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-85",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the switching frequency of SMPS?",
+"options": [
+"50Hz",
+"50Hz to 100Hz",
+"60Hz",
+"15KHz to 1MHz"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-86",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The disadvantage of Twisted Nematic LCD display is",
+"options": [
+"Low quality colour reproduction",
+"Faster battery drainage",
+"More power consumption",
+"Wide viewing angle"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-87",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is used as backlights in LCD TV?",
+"options": [
+"LEDs",
+"Fluorescent light",
+"Incandescent lamp",
+"No backlights are required"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-88",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "DVI cable means",
+"options": [
+"Digital Video Interface",
+"Digital Video Interconnect",
+"Digital Visual Interface",
+"Digital Video Interaction"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-89",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "How many bits are used for coding to generate 64 functions in the IR remote control system?",
+"options": [
+"8 bits",
+"12 bits",
+"6 bits",
+"24 bits"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-90",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Expansion of LNB",
+"options": [
+"Low noise booster",
+"Low noise block down converter",
+"Line network booster",
+"Low noise buck converter"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-91",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the advantage of IPS screen technology?",
+"options": [
+"Wide viewing angle",
+"The refresh rate is slower",
+"Faster battery drainage",
+"More expensive"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-92",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is the ratio of luminance signal?",
+"options": [
+"Y = 30% Red + 57 % Green + 11 % Blue",
+"Y = 30% Green + 59 % Red + 11 % Blue",
+"Y = 30% Blue + 59 % Green + 11 % Red",
+"Y = 30% Red + 59 % Green + 11 % Blue"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-94",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The name for DC to DC converter is ______",
+"options": [
+"Chopper",
+"Rectifier",
+"Inverter",
+"UPS"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-95",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is a buck converter IC?",
+"options": [
+"MC 34063",
+"LM 2625",
+"LM 317",
+"LM 2576"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-96",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which material is used to make heating element in cooking range?",
+"options": [
+"Aluminium",
+"Nichrome",
+"Copper",
+"Tungsten"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-97",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which type of AC single-phase motor is used in washing machine??",
+"options": [
+"Universal motor",
+"Capacitor start squirrel cage induction motor",
+"Repulsion motor",
+"Shaded pole motor"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-670-2023-98",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is an impact printer?",
+"options": [
+"Dot matrix printer",
+"Inkjet printer",
+"Laser printer",
+"Thermal printer"
+],
+"answer": 0,
+"explanation": ""
+}
+]

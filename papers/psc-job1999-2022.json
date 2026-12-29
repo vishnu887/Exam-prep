@@ -1,0 +1,1082 @@
+[
+{
+"id": "psc-job1999-2022-2",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A three span continuous beam with one end fixed and other supports on rollers, the degree of Static indeterminacy is",
+"options": [
+"6",
+"3",
+"2",
+"0"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-3",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The sum of distribution factor in moment distribution method is",
+"options": [
+"1",
+"1/2",
+"–1",
+"3/4"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-5",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A pin jointed plane truss considered as stable and determinate, if",
+"options": [
+"m + r < 2j",
+"m + r > 2",
+"m + r = 2j",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-6",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A continuous beam ABC with support A hinged, B & C are on rollers have span AB, BC are 6 m & 4 m respectively. There is an internal hinge at the middle of span BC at D. Find the value of ordinate at D corresponding to the I.L.D for the shear at A.",
+"options": [
+"1",
+"1/3",
+"–1",
+"–1/3"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-8",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A simply supported beam AB of span 8 m supports a point load of 20 kN at 2 m from support A and a uniformly distributed load of 15 kN/m for a length of 4 m from support\nB. The location of maximum bending moment in the beam is at",
+"options": [
+"4 m from left support",
+"5.5 m from left support",
+"4 m from right support",
+"3.33 m from right support"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-9",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Kanis method is a",
+"options": [
+"Displacement method",
+"Force method",
+"Virtual work method",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-13",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The velocity in m/s at a point in a two dimensional flow is given as V = 3 i + 4 j . The equation for stream line passing through the point is",
+"options": [
+"3 xdx – 4 ydy = 0",
+"4 dx – 3 dy = 0",
+"4 dx + 3 dy = 0",
+"4 ydx + 3 xdy = 0"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-14",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "On an immersed body in a flowing fluid, the drag force is due to",
+"options": [
+"force of buoyancy",
+"recirculation regions",
+"the dynamic fluid force component in the direction of flow",
+"stagnation pressure points"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-15",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The range of Froude number of a weak hydraulic jump is",
+"options": [
+"1.0 to 1.7",
+"1.7 to 2.5",
+"2.5 to 4.5",
+"4.5 to 9.0"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-18",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The available moisture content of soil with depth is 20 cm/m. The root zone depth of the crop being cultivated is 1 m. The field is to be irrigated when 50% of the available moisture content in the root zone is depleted. The daily consumptive use of water for the crop is 10 mm. The water application efficiency over the field is 50%. The frequency of irrigation and depth of water for the cultivation are",
+"options": [
+"5 days, 10 cm",
+"10 days, 10 cm",
+"10 days, 20 cm",
+"8 days, 20 cm"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-21",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A theodolite, the telescope of which can be revolved in a vertical plane about its horizontal axis, is known as a",
+"options": [
+"Transit theodolite",
+"Non-transit theodolite",
+"Vernier type theodolite",
+"Glass arc type theodolite"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-22",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A 20 m tape is found to be 0.1 m too short throughout measurement. If the distance measured is recorded as 200 m, what will be the actual distance measured ?",
+"options": [
+"202 m",
+"198 m",
+"199 m",
+"201 m"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-23",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A total station is a combination of the following set of instruments :",
+"options": [
+"theodolite and compass",
+"electronic theodolite and electronic distance measurement",
+"theodolite and level",
+"global positioning system and electronic distance measurement"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-24",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A staff reading taken on a point of known reduced level is termed as",
+"options": [
+"intermediate sight",
+"fore sight",
+"height of instrument",
+"back sight"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-25",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The standard time meridian in India is 82° 30' E. If the standard time at any instant is 15 hr 10 min, the local mean time for a place with longitude 20° E will be equal to",
+"options": [
+"4 am",
+"11 pm",
+"4 pm",
+"11 am"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-27",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A deposit taken as a guaranty from the bidder while submitting a tender is known as",
+"options": [
+"bank guarantee deposit",
+"security deposit",
+"earnest money deposit",
+"caution deposit"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-28",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Original cost of property after allowing for depreciation is known as",
+"options": [
+"book value",
+"salvage value",
+"obsolescence value",
+"rateable value"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-29",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The weight of steel reinforcement of one cubic metre is equal to",
+"options": [
+"7850 kN",
+"7850 kg",
+"785 tonne",
+"7850 N"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-30",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A fund that is gradually accumulated by periodic or annual deposit for the replacement of building or structure at the end of its useful life is termed as",
+"options": [
+"rising fund",
+"scrap fund",
+"local fund",
+"sinking fund"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-31",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Deciduous trees fall under the category of",
+"options": [
+"Exogenous trees",
+"Endogenous trees",
+"Conifers trees",
+"Evergreen trees"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-33",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "As per relevant Bureau of Indian Standard, the soundness of 43 grade Ordinary Portland Cement tested according to Le Chatelier apparatus shall not be more than",
+"options": [
+"2 mm",
+"10 mm",
+"1%",
+"0.8%"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-35",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A plastic material obtained by oxidizing linseed oil into a rubber like substance mixed with ground cork, wood flour and pigments is known as",
+"options": [
+"Thermocol",
+"Fibre glass",
+"Glass wool",
+"Linoleum"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-36",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A finely ground powder containing an admixture, forms a gas on being mixed with water and expands the mixture to 3 or 4 times, its volume is known as",
+"options": [
+"Stucco",
+"Gypsum",
+"Pyrocell",
+"Keene’s cement"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-37",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Identify the processes used in conditional assessment of existing structures\n(i) Visual inspection with or without NDT\n(ii) Filed and Laboratory testing\n(iii) Data Analysis\n(iv) Sealing existing cracks",
+"options": [
+"(i) and (iv) only",
+"(ii) and (iii) only",
+"(i) and (ii) only",
+"(i), (ii) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-38",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Plastic settlement cracks occur in concrete due to\n(i) excess bleeding\n(ii) rapid cooling\n(iii) rapid early drying conditions\n(iv) lack of cover",
+"options": [
+"(i) and (iii) only",
+"(ii) and (iii) only",
+"(i) and (iv) only",
+"(i), (ii), (iii) and (iv)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-39",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A special formwork which moves continuously without support from ground used in tall building construction is known as",
+"options": [
+"Myvan form",
+"Tunnel form",
+"Slip form",
+"Shell form"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-40",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A wall that is constructed to carry the load of the structure above it is known as",
+"options": [
+"parapet wall",
+"load bearing wall",
+"cavity wall",
+"in-fill walls"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-42",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "As per IS 456 : 2000, the pH value of water used in building construction shall be",
+"options": [
+"greater than 7",
+"equal to 7",
+"less than 10",
+"less than 6"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-43",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The purpose of underpinning is to :\n(i) strengthen an existing foundation\n(ii) to deepen an existing foundation\n(iii) to construct a new foundation\n(iv) to construct a basement in an existing building",
+"options": [
+"(i), (ii) and (iii) only",
+"(i) and (iii) only",
+"(i), (ii) and (iv) only",
+"(i), (ii), (iii) and (iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-44",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The process of scaling away patches of plaster of previous coat, due to lack of adhesion with the undercoat is called",
+"options": [
+"grinning",
+"flaking",
+"blistering",
+"crazing"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-46",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The short comings of bar charts are :\n(i) Lack of degree of details\n(ii) Inability of show progress of work\n(iii) Time uncertainties",
+"options": [
+"(i), (ii) and (iii)",
+"(i) and (ii) only",
+"(ii) and (iii) only",
+"(i) and (iii) only"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-47",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Safety Week observed every year to celebrate the foundation of the National Safety Council of India is",
+"options": [
+"4 –10 February",
+"4 – 10 January",
+"4 –10 April",
+"4 – 10 March"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-48",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The amount of time it takes to receive materials from a supplier after the initial order has been placed is known as",
+"options": [
+"replenishment time",
+"lead time",
+"cycle time",
+"idle time"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-49",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The practice among those with power or influence of favouring relatives or friends is known as",
+"options": [
+"feudalism",
+"nepotism",
+"centralism",
+"authorism"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-50",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The process of comparing any measured value with its true value is known as",
+"options": [
+"least count",
+"accuracy",
+"precision",
+"calibration"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-51",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The distribution mains are designed for",
+"options": [
+"Maximum daily demand",
+"Maximum hourly demand",
+"Average daily demand",
+"Maximum hourly demand on maximum day"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-52",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Biochemical Oxygen Demand (B.O.D.) of safe drinking water must be",
+"options": [
+"Nil",
+"5",
+"10",
+"15"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-53",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The maximum permissible limit for fluoride in drinking water is",
+"options": [
+"0.1 mg/litre",
+"1.5 mg/litre",
+"5 mg/litre",
+"10 mg/litre"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-54",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the working pH range for methyl orange ?",
+"options": [
+"6.4 – 8.0",
+"1.2 – 2.8",
+"3.1 – 4.4",
+"6.0 – 7.8"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-56",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A water sample has a pH of 9.25. The concentration of hydroxyl ions in the water sample is",
+"options": [
+"10-9.25 moles/L",
+"10-4.75 moles/L",
+"0.302 mg/L",
+"3.020 mg/L"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-57",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The process in which the chlorination is done beyond the break point is known as",
+"options": [
+"Pre-chlorination",
+"Post-chlorination",
+"Super chlorination",
+"Break point chlorination"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-59",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following cations impart(s) pseudo-hardness to water ?",
+"options": [
+"Calcium only",
+"Magnesium only",
+"Calcium and magnesium",
+"Sodium"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-60",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A single rapid test to determine the pollution status of river water is",
+"options": [
+"Biochemical oxygen demand",
+"Chemical oxygen demand",
+"Total organic solids",
+"Dissolved oxygen"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-61",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "As per IS 1893 : 2002 “A soft storey is one in which the lateral stiffness is less than what % of that in the storey above or less than 80 percent of the average lateral stiffness of the three storeys above.",
+"options": [
+"70 percent",
+"80 percent",
+"75 percent",
+"90 percent"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-62",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "As per IS 13920 : 2016, what is the minimum grade of structural concrete that should be used in buildings ?",
+"options": [
+"30",
+"25",
+"15",
+"20"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-64",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Minimum grade of concrete that has to be used for post tensioned concrete structures",
+"options": [
+"M20",
+"M30",
+"M25",
+"M40"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-65",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is not a time dependent loss in pre-stressed concrete system ?",
+"options": [
+"Creep",
+"Relaxation",
+"Shrinkage",
+"Elastic shortening"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-67",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Angle of inclination to axis of member for lacing bars shall not be less than",
+"options": [
+"30°",
+"40°",
+"60°",
+"70°"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-68",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Lacing and Battens are designed to take care of",
+"options": [
+"Bending moment",
+"Compression",
+"Bearing",
+"Shear force"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-69",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Maximum effective slenderness ratio for compression flanges of beam subjected to lateral torsional buckling is",
+"options": [
+"180",
+"250",
+"300",
+"350"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-73",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Consider the following statements :\n1. There will be no defects in select grade timbers.\n2. The codal values for strength of grade-II timber without defects may be reduced by 37.5%.\n3. For timber used as columns, the permissible stress in ungraded timbers is adopted with a multiplying factor of 0.50.\n4. In case of wind force and earthquakes, a modification factor of 1.33 is adopted. Which of the above statements are correct ?",
+"options": [
+"1 and 3 only",
+"1 and 4 only",
+"2 and 4 only",
+"2 and 3 only"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-74",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "When a spirally reinforced short column is loaded axially, the concrete inside the core is subjected to",
+"options": [
+"Bending and compression",
+"Biaxial compression",
+"Triaxial compression",
+"Uniaxial compression"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-75",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The spacing of bars in a flat slab, shall not exceed how many times, the slab thickness, except where a slab is cellular or ribbed construction",
+"options": [
+"2",
+"1.5",
+"0.5",
+"3"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-76",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The unsupported length between end restraints shall not exceed how many times the least lateral dimension of a column ?",
+"options": [
+"10 times",
+"20 times",
+"40 times",
+"60 times"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-79",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "If a column of 5 m is effectively held in position and restrained against rotation at one end and, at the other restrained against rotation but not held in position, recommended value of effective length to considered in design will be:",
+"options": [
+"6 m",
+"7.5 m",
+"5 m",
+"3.25 m"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-81",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Typical values of specific gravity of solid particles of silty sands are about",
+"options": [
+"< 2.0",
+"2.0 to 2.18",
+"2.2 to 2.62",
+"2.66 to 2.7"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-83",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Consistency index shows the nearness of the water content of the soil to its",
+"options": [
+"Natural water content",
+"Liquid limit",
+"Plastic limit",
+"Shrinkage limit"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-84",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Co-efficient of permeability of an unsaturated soil can be determined by using",
+"options": [
+"Variable head permeability test",
+"Pumping in tests",
+"Computation from the particle size",
+"Capillarity permeability test"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-85",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The critical gradient at which the specific gravity of solids as 2.67, and the void ratio of 0.67 is",
+"options": [
+"1",
+"1.5",
+"2",
+"2.5"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-86",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Primary consolidation of soils occurs due to",
+"options": [
+"Expulsion of air voids",
+"Expulsion of water from the voids",
+"Compression of solid particles",
+"Re-adjustment of soil particles"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-87",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Type of failure occur in loose sands during shearing stage of shear strength test is",
+"options": [
+"Plastic",
+"Brittle",
+"Compression",
+"Shear"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-88",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Select the incorrect statement.",
+"options": [
+"Bearing capacity of a soil depends upon the amount and direction of load.",
+"Bearing capacity of a soil depends on the type of soil.",
+"Bearing capacity of a soil depends upon shape and size of footing.",
+"Bearing capacity of a soil is independent of rate of loading."
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-89",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The minimum spacing between compaction piles in terms of their diameter d is",
+"options": [
+"1.5 d",
+"2 d",
+"2.5 d",
+"1 d"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-90",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Rise of water table in cohesionless soils upto ground surface reduces the net ultimate bearing capacity approximately by",
+"options": [
+"25%",
+"50%",
+"75%",
+"90%"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-91",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The distance between two consecutive vehicles is called",
+"options": [
+"Time headway",
+"Traffic flow",
+"Jam density",
+"Space headway"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-92",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The number of vehicles per unit length at any instant of time is called as",
+"options": [
+"Density",
+"Capacity",
+"Volume",
+"Saturation flow"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-94",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "If the spot speeds are 50, 40, 60, 54 and 45 kmph then the time mean speed is",
+"options": [
+"49.8 kmph",
+"46.8 kmph",
+"48.9 kmph",
+"48.6 kmph"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-95",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The speed distribution of vehicles at a point on the roadway is",
+"options": [
+"Spot speed",
+"Journey speed",
+"Space mean speed",
+"Time mean speed"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-96",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The vertical alignment of a highway includes",
+"options": [
+"Sight distance and traffic intersection",
+"Highway lightning",
+"Design of valley curves and gradients",
+"Widening of pavement"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-97",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The ruling gradient required for plain or rolling terrain is",
+"options": [
+"1 in 15",
+"1 in 20",
+"1 in 30",
+"1 in 40"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-98",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Bleeding in the bituminous pavement surface causes",
+"options": [
+"Loss of skid resistance",
+"Permeability of subgrade",
+"Pothole in base layer",
+"Water pumping"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1999-2022-99",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The surface depression along the wheel path is called as",
+"options": [
+"Longitudinal cracking",
+"Surface rutting",
+"Surface cracking",
+"Longitudinal gradient"
+],
+"answer": 1,
+"explanation": ""
+}
+]

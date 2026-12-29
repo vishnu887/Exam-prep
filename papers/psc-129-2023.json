@@ -1,0 +1,1202 @@
+[
+{
+"id": "psc-129-2023-11",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The alkaline salt present in the bricks, absorbs moisture from the air which on drying :",
+"options": [
+"makes the bricks brittle and weak",
+"leaves high powder deposit on the brick",
+"leaves pores and makes the bricks porous",
+"all of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-12",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "When heavy structural loads from columns are required to be transferred to a soil of low bearing capacity, the most economical foundation is :",
+"options": [
+"deep foundation",
+"shallow foundation",
+"grillage foundation",
+"raft foundation"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-13",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The error in measured length due to sag of chain or tape is known as :",
+"options": [
+"Compensating error",
+"Negative error",
+"Positive error",
+"Instrumental error"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-14",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A staff reading taken on a point whose elevation is to be determined as on a change point is called :",
+"options": [
+"Back sight reading",
+"Fore sight reading",
+"Intermediate sight reading",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-15",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The workability of cement concrete can be improved by :",
+"options": [
+"Increasing the quantity of sand",
+"Increasing the quantity of cement",
+"Increasing the quantity of coarse aggregate",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-16",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Zinc liners between the leaves of spring are sometimes used to :",
+"options": [
+"Provide damping",
+"Prevents squeaking",
+"Improve fatigue life",
+"Decrease vibration"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-17",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Consider the following statements regarding a CI engine :\n(1) CI engine knock can be reduced by increasing compression ratio.\n(2) Thermal efficiency of CI is lower relative to a SI engine.\n(3) CI engines has a higher specific output relative to SI engine\n(4) CI engines use leaner mixture relative to SI engine Which of the above statements are correct?",
+"options": [
+"1 and 3",
+"2 and 4",
+"1 and 4",
+"1, 2, 3 and 4"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-18",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For the same compression ratio and heat input, the cycles in decreasing order of thermal efficiencies are :",
+"options": [
+"Otto, dual, diesel",
+"Diesel, otto, dual",
+"Dual, diesel, otto",
+"Otto, diesel, dual"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-20",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An aircraft flying horizontally at a speed of 900 Km/hr is propelled by a jet leaving the nozzle at a speed of 500 m/s. The propulsive efficiency is :",
+"options": [
+"0.334",
+"0.426",
+"0.556",
+"0.667"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-21",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The curve representing Ohm’s law is :",
+"options": [
+"Parabola",
+"Sine function",
+"Linear",
+"Hyperbola"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-22",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A capacitor offers :",
+"options": [
+"Easy path to AC but block DC",
+"Easy path to DC but block AC",
+"Easy path to both AC and DC",
+"Block AC"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-23",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A series circuit has a resistor; capacitor combination is connected to a voltage source. If the potential difference across the capacitor is equals to the potential difference of the source, then the capacitor is :",
+"options": [
+"Discharging",
+"Charging",
+"Fully discharged",
+"Fully charged"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-24",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A magnetic field can be defined as :",
+"options": [
+"The current through the space around a permanent magnet",
+"The space through which a magnetic force acts",
+"The space around an inductor",
+"The force that drives current through a resistor"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-27",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Form factor of a full-wave bridge rectifier is :",
+"options": [
+"1.21",
+"1.11",
+"1.47",
+"2.1"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-28",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The technique that SMPS utilizes to control the average value of output voltage :",
+"options": [
+"PAM",
+"PCM",
+"PWM",
+"FM"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-29",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "State the number of data bits and number of address bits in Intel 8051 microcontroller :",
+"options": [
+"8 bits data and 16 bits address",
+"16 bits data and 8 bits address",
+"16 bits data and 32 bits address",
+"16 bits data and 16 bits address"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-30",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "CDMA is based on the technology",
+"options": [
+"FM",
+"AM",
+"TDMA",
+"Spread Spectrum"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-31",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Breakeven point can be lowered by :",
+"options": [
+"increasing fixed cost",
+"increasing variable cost",
+"decreasing slope of income line",
+"reducing variable cost"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-32",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "When ordering cost is increased to four times the EOQ will be increased to :",
+"options": [
+"Two times",
+"Four times",
+"Eight times",
+"Sixteen times"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-33",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a queuing theory the number of arrivals per unit time estimated by :",
+"options": [
+"Binomial distribution",
+"Poisson distribution",
+"Normal distribution",
+"Bath tub analogy"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-34",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Process capability explains :",
+"options": [
+"Maximum capacity of machine",
+"Mean value of the measured variable",
+"Lead time of process",
+"Maximum deviation of the measured variable of the component"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-35",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In production planning and control the document which authorizes the start of an operation in shop floor :",
+"options": [
+"Dispatch order",
+"Route plan",
+"Loading chart",
+"Schedule"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-36",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In Time study the rating factor is applied to calculate :",
+"options": [
+"Standard time of a job",
+"Merit rating of worker",
+"Fixation of incentive rates",
+"Normal time of job"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is not correct?",
+"options": [
+"Work sampling is a technique of work measurement",
+"Method study is an improved methods",
+"Synthetic data is not a technique covered under predetermined motion time system",
+"Select is the first step of motion study"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-38",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is not a technique of PMTS?",
+"options": [
+"Synthetic data",
+"Stop watch time study",
+"Work factor",
+"MTM"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-39",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The type of layout suitable for group technology concept is :",
+"options": [
+"Product layout",
+"Process layout",
+"Fixed position layout",
+"Cellular layout"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-40",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Operating Characteristic curve (OC curve) is a plot between",
+"options": [
+"Consumer risk and producer risk",
+"Probability of acceptance and probability of rejection",
+"Percentage of defective and probability of acceptance",
+"Average outgoing quality and probability of acceptance"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-41",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Value is usually a relationship between :",
+"options": [
+"Utility and Cost",
+"Profit and Cost",
+"Reliability and Psychology",
+"Appearance and Utility"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-42",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In PERT and CPM network the dummy activity :",
+"options": [
+"Consume time",
+"Consume resources",
+"Is used to preserve the logic",
+"Is a real activity"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-43",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The area under the beta distribution curve divided into two equal halves by a vertical ordinate through :",
+"options": [
+"optimistic time",
+"pessimistic time",
+"expected time",
+"most likely time"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Shadow price in linear programming refers :",
+"options": [
+"lowest sales price",
+"maximum cost per item",
+"value assigned to one-unit",
+"cost of bought-out items"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Preheating is essential in welding :",
+"options": [
+"high speed steel",
+"cast iron",
+"non ferrous metal",
+"none of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-46",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which structure has maximum hardness?",
+"options": [
+"Pearlite",
+"Martensite",
+"Sorbite",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Tempering of hardened steel is done to increase :",
+"options": [
+"grain size",
+"surface condition",
+"ductility",
+"carbon content"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-48",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Age hardening is generally applicable to :",
+"options": [
+"Cast iron",
+"medium carbon steel",
+"high alloy steel",
+"alloys of alumnium, magnesium, nickel"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the atomic packing factor for FCC crystal structure?",
+"options": [
+"0.64",
+"0.68",
+"0.74",
+"0.78"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-50",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Burgers vector in screw dislocation :",
+"options": [
+"perpendicular to the dislocation line",
+"inclined to dislocation line",
+"parallel to dislocation line",
+"opposite to dislocation line"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-51",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following material require largest size of riser for the same size of casting?",
+"options": [
+"aluminum",
+"cast iron",
+"steel",
+"copper"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-52",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "When solidification starts iron will appear in which form?",
+"options": [
+"Gamma",
+"Alpha",
+"Delta",
+"Beta"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-53",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In arc welding the arc length should be approximately equal to :",
+"options": [
+"diameter of electrode",
+"half the diameter of electrode",
+"one and half times",
+"twice the size of electrode"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-54",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Chaplets is used in moulding process :",
+"options": [
+"ensure directional solidification",
+"provide efficient venting",
+"connect moulding box",
+"support the cores"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-55",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which method is used for the manufacturing of collapsible tooth paste tubes?",
+"options": [
+"Impact extrusion",
+"Direct extrusion",
+"Piercing",
+"Indirect Extrusion"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-56",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In atomic hydrogen welding hydrogen gas acts as :",
+"options": [
+"Heating agent",
+"One of the gases to generate flame",
+"Effective shielding gas to protect weld",
+"Lubricant to increase flow characteristics of weld metal"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-57",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Helical groove in twist drill is to :\n(1) improve stiffness\n(2) save tool material\n(3) provide space for chip removal\n(4) provide rake angle for cutting edge",
+"options": [
+"(1) and (2)",
+"(2) and (3)",
+"(3) and (4)",
+"(1) and (4)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-58",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one is not a synthetic abrasive material?",
+"options": [
+"Silicon carbide",
+"Alumnium oxide",
+"Titanium Nitride",
+"Cubic boron nitride"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-59",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Stability of floating body depends upon :",
+"options": [
+"its volume",
+"its weight",
+"its metacentric height",
+"specific weight of fluid"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-60",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The value of coefficient of velocity depends upon :",
+"options": [
+"slope of orifice",
+"size of orifice",
+"head of liquid above orifice",
+"friction at the orifice surface"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-61",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a flow measurement a Venturimeter is preferred over an orifice plate :",
+"options": [
+"Pressure drop is minimum",
+"Cheaper",
+"Energy or head loss is less",
+"Space is limited"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-62",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For maximum power transmission through a pipe line the frictional head loss equals :",
+"options": [
+"H/3",
+"H/2",
+"3H/5",
+"H/4"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-63",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In flow through a pipe the transition from laminar to turbulent flow does not depend :",
+"options": [
+"velocity of the fluid",
+"density of fluid",
+"length of pipe",
+"diameter of pipe"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-64",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Flow occurring in a pipe line when a valve is opened :",
+"options": [
+"steady",
+"unsteady",
+"laminar",
+"vortex"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Hydraulic grade line for any flow system as compared to energy line is :",
+"options": [
+"Above",
+"Below",
+"Same level",
+"May be below or above depending upon the velocity of flow"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-66",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Air vessel is provided at the summit of a syphon :",
+"options": [
+"Increase velocity",
+"increase discharge",
+"maintain pressure difference",
+"avoid interruption in flow"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For a given centrifugal pump :",
+"options": [
+"head varies inversely as a square of speed",
+"discharge varies directly as speed",
+"discharge varies directly as square of speed",
+"power varies directly as speed"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The work saved by Fitting an air vessel to a single reciprocating pump is :",
+"options": [
+"28.9%",
+"32.7%",
+"68.45",
+"84.8%"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-69",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Efficiency of Pelton wheel shall be maximum if the ratio of jet velocity to tangential velocity of wheel is :",
+"options": [
+"1/2",
+"1",
+"2",
+"4"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-70",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The use of a draft tube in a reaction turbine helps to :",
+"options": [
+"prevent air entering",
+"increase the flow rate",
+"convert kinetic energy to pressure energy",
+"eliminates eddies in the downstream"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-71",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Multi- stage centrifugal pump is used :",
+"options": [
+"high discharge",
+"high speed",
+"high head",
+"high efficiency"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-72",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Impulse turbine is generally fitted :",
+"options": [
+"little above tail race",
+"same level of tail race",
+"slightly below tail race",
+"about 2.5 meters below the tail race"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-73",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following about Poisson ratio is / are correct?\n(1) Applicable with in elastic limit\n(2) Ratio of lateral stress by longitudinal strain\n(3) Ratio of lateral strain by longitudinal strain\n(4) Ratio of longitudinal strain by lateral strain",
+"options": [
+"only (1) and (2)",
+"only (1) and (3)",
+"only (2) and (3)",
+"only (3) and (4)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If Poissons ratio of material is 0.5 then elastic modulus of material is —————— the shear modulus.",
+"options": [
+"equal to",
+"two times",
+"three times",
+"four times"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-75",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Match the list : In the cone of friction\nList I | List II\n(a) Axis of cone | (1) Limiting factor of friction\n(b) Generator of cone | (2) Normal reaction\n(c) Base radius of cone | (3) Resultant force\n(a) (b) (c)",
+"options": [
+"1 2 3",
+"1 3 2",
+"2 3 1",
+"3 2 1"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-79",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The ratio of crippling load for a column of length ( l ) with both ends fixed to the crippling load of the same column with both ends hinged according to Euler’s theory of long column is equal to :",
+"options": [
+"2",
+"4",
+"0.5",
+"1.0"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-81",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which type of screw is used in lead screw of a lathe?",
+"options": [
+"Square thread",
+"Knuckle thread",
+"Buttress thread",
+"Acme thread"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-82",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Two intersecting shafts can be connected by —————— gear.",
+"options": [
+"straight spur",
+"spiral",
+"cross helical",
+"straight bevel"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-83",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is an inversion of single slider crank chain?",
+"options": [
+"Beam engine",
+"Oscillation cylinder engine",
+"Watts indicator mechanism",
+"Elliptical trammel"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-84",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The circle drawn to the cam profile with minimum radius is called the :",
+"options": [
+"Prime circle",
+"Cam circle",
+"Pitch circle",
+"Base circle"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-85",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If the axes of first and last gear of a compound gear train are coaxial the gear train is known as —————— train.",
+"options": [
+"simple",
+"complex",
+"reverted",
+"epicyclic"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-86",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The governor is said to be —————— when the speed of the engine fluctuates continuously above and below the mean speed.",
+"options": [
+"isochronous",
+"hunting",
+"insensitive",
+"stable"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-89",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is NOT a method to determine the friction power of an engine?",
+"options": [
+"Willan’s line",
+"Wilson line",
+"Motoring test",
+"Morse test"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-90",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The purpose of ignition coil in an automobile ignition system is to :",
+"options": [
+"step up the voltage in a spark plug",
+"step down the voltage in a spark plug",
+"step up the voltage in a diesel injector",
+"step down the voltage in a diesel injector"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-91",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For thermosyphon cooling, radiator should be placed :",
+"options": [
+"same level as that of the engine",
+"below the engine",
+"above the engine",
+"all of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-92",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following heat exchangers gives parallel straight line pattern of temperature distribution for both hot and cold fluid?",
+"options": [
+"parallel flow with unequal heat capacities",
+"parallel flow with equal heat capacities",
+"counter flow with unequal heat capacities",
+"counter flow with equal heat capacities"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-93",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The temperature distribution for a plane wall, for steady state heat flow and constant value of thermal conductivity is :",
+"options": [
+"logarithmic",
+"linear",
+"parabolic",
+"cubic"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-94",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Prandtl number value greater than one indicates that hydrodynamic boundary layer is :",
+"options": [
+"greater than thermal boundary layer thickness",
+"less than thermal boundary layer thickness",
+"equal to thermal boundary layer thickness",
+"independent of thermal boundary layer thickness"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-95",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The wavelength of maximum emissive power is given by :",
+"options": [
+"Kirchoff ’s law",
+"Stefan Boltzman law",
+"Wein’s law",
+"Fourier law"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-96",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For a perfectly black body :",
+"options": [
+"absorptivity = 1 reflectivity = 1 transmittivity = 1",
+"absorptivity = 1 reflectivity = 0 transmittivity = 0",
+"absorptivity = 0 reflectivity = 1 transmittivity = 0",
+"absorptivity = 0 reflectivity = 0 transmittivity = 1"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-97",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Identify the correct statement :",
+"options": [
+"reciprocating compressors are used to supply large quantities of air at a lower pressure ratio",
+"centrifugal compressors are used to supply large quantities of air at a lower pressure ratio",
+"reciprocating compressors are used to supply small quantities of air at a lower pressure ratio",
+"centrifugal compressors are used to supply small quantities of air at a higher pressure ratio"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-98",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A two stage compressor takes air at 3.6 bar and discharges at 10 bar. For maximum efficiency the intermediate pressure is :",
+"options": [
+"4 bar",
+"5.6 bar",
+"6 bar",
+"6.8 bar"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-129-2023-99",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "One ton refrigeration is equivalent to :",
+"options": [
+"3.5 kJ/s",
+"3.5 kJ/min",
+"3.5 J/s",
+"3.5 J/min"
+],
+"answer": 0,
+"explanation": ""
+}
+]

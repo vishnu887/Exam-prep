@@ -1,0 +1,962 @@
+[
+{
+"id": "psc-job258-2026-11",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Gypsum is added to cement to prevent :",
+"options": [
+"Hydration",
+"Hardening",
+"Flash Setting",
+"Delayed Setting"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-13",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Retrofitting methods used in damaged RC structures after an earthquake is :",
+"options": [
+"Jacketing",
+"Shotcreting",
+"External Prestressing",
+"All the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-14",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A bar of diameter 30 mm is subjected to a tensile load such that the measured extension on a gauge length of 200 mm is 0.09 mm and the change in diameter is 0.0045 mm. Poisson’s ratio of the material will be :",
+"options": [
+"1/40",
+"1/30",
+"1/4",
+"1/3"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-16",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A simply supported beam (A) of span 5 m and breadth 230 mm and depth 400 mm is subjected to a concentrated load of 10 kN on the midspan. Another identical beam (B) carries UDL 2 kN/m over the entire span. The ratio of the maximum deflections of beam A and B will be",
+"options": [
+"8/5",
+"5/3",
+"3/5",
+"3/8"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-17",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "When the workability of concrete is very high, the preferred test for measurement of workability is :",
+"options": [
+"Slump test",
+"Compacting factor test",
+"Flow test",
+"Vee Bee Consistometer test"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-18",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In RC design, for reinforcements bars in compression the value of bond stress for bars in tension may be increased by :",
+"options": [
+"60%",
+"30%",
+"25%",
+"10%"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-20",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The class 10 bricks, when tested after immersion in cold water for 24 hours, water absorption shall not be more than __________ percent by weight.",
+"options": [
+"12.5%",
+"15%",
+"20%",
+"22%"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-21",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In steel beams, lateral tensional buckling occurs when :",
+"options": [
+"Beams have laterally unsupported tension flange",
+"Beams have laterally unsupported compression flange",
+"Beams have laterally supported compression and tension flange",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-22",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In a built-up compression member with double laced system, the lacing bars must be designed to resist :",
+"options": [
+"25% of the axial force in the main member",
+"5% of the total compressive force in the member",
+"2.5% of the total axial force in the main member",
+"50% of the axial force in the main member"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-24",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "For an activity in a PERT network with optimistic time 4 days, most likely time 6 days and pessimistic time 10 days, the expected duration of the activity is :",
+"options": [
+"4.0 days",
+"6.33 days",
+"6.0 days",
+"10.0 days"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-26",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A sight length of 1000 m is taken in differential levelling. Calculate the combined correction for curvature and refraction :",
+"options": [
+"– 0.056 m",
+"– 0.067 m",
+"– 0.078 m",
+"– 0.089 m"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-27",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The number of satellites required for 3-D positioning in GPS :",
+"options": [
+"2",
+"3",
+"4",
+"5"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-28",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A small orifice is discharging under a constant head. If the head is quadrupled, the theoretical discharge will :",
+"options": [
+"Double",
+"Quadruple",
+"8 times",
+"Half"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-29",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The specific speed of a turbine increases with :",
+"options": [
+"Decreasing discharge",
+"Decreasing speed",
+"Increasing power",
+"Decreasing head"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-31",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Specific yield of an unconfined aquifer is always :",
+"options": [
+"Equal to porosity",
+"Less than porosity",
+"Greater than porosity",
+"Independent of porosity"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-32",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The void ratio of a soil sample is 0.8 and the specific gravity of solids is 2.7. What is the porosity of the soil?",
+"options": [
+"0.32",
+"0.44",
+"0.55",
+"0.67"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-33",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The time for a clay layer to achieve 90% consolidation is 20 years. The time required to achieve 90% consolidation in the clay layer of half thickness is :",
+"options": [
+"20 years",
+"5 years",
+"10 years",
+"7.5 years"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-34",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The most reliable field test for determining bearing capacity of soil for shallow foundations is :",
+"options": [
+"Standard Penetration Test",
+"Plate Load Test",
+"Cone Penetration Test",
+"Vane Shear test"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-35",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Vibro-compaction is most effective for :",
+"options": [
+"Clayey",
+"Peaty",
+"Clean saturated sands",
+"Expansive"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-36",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The headlight sight distance is mainly used for the design of :",
+"options": [
+"Horizontal curves",
+"Summit curves",
+"Valley curves",
+"Transition curves"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-37",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "If traffic density is 30 veh/km and space mean speed is 60 km/h, then the flow in vehicles per hour is :",
+"options": [
+"1000",
+"1200",
+"1500",
+"1800"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-38",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A train at 90 km/h requires equilibrium cant of 100 mm and an actual cant of 75 mm. Then the cant deficiency is :",
+"options": [
+"10",
+"15",
+"20",
+"25"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-39",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The best shape of a tunnel (sewer) for carrying sewage is :",
+"options": [
+"Circular",
+"Rectangular",
+"Egg-shaped",
+"Horseshoe"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-40",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Airport site is at MSL with level ground. The basic runway length is 2000 m. The airport reference temperature is 45°C, and the standard atmospheric temperature at MSL is 15°C. What is the actual runway length?",
+"options": [
+"2200",
+"2400",
+"2600",
+"2800"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-41",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Initial dissolved oxygen and the 5th day dissolved oxygen of a wastewater sample is 8 mg/L and 5 mg/L respectively (5 ml of the wastewater sample was taken in the BOD bottle). Calculate the 5th day BOD:",
+"options": [
+"120 mg/L",
+"150 mg/L",
+"180 mg/L",
+"210 mg/L"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-42",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The ratio of friction factor and coefficient of friction used in the general equation for determining head loss in a pipe is :",
+"options": [
+"0.25",
+"0.50",
+"2.0",
+"4.0"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-44",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The maximum velocity in a circular sewer is obtained :",
+"options": [
+"The sewer is running full",
+"The depth of flow is 0.81 times full depth",
+"The depth of flow is 0.95 times full depth",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-45",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The value of Biochemical Oxygen Demand (BOD) for safe drinking water is :",
+"options": [
+"Nil",
+"5",
+"10",
+"15"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-46",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The effluent coming from a septic tank are discharged into :",
+"options": [
+"Open drain",
+"Oxidation pond",
+"Sewer",
+"Soak pit"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-47",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The process of removal of oil and grease from wastewater is known as :",
+"options": [
+"Screening",
+"Sedimentation",
+"Skimming",
+"Filtration"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-48",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The value pH = 3 when compared to pH = 5 will be more acidic by :",
+"options": [
+"2 times",
+"20 times",
+"100 times",
+"200 times"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-49",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The coagulant used in water treatment process when the pH of the water sample is in the range 4 to 7 is :",
+"options": [
+"Chlorinated Copperas",
+"Copperas",
+"Lime",
+"Alum"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-50",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A 12.5 mL of treated wastewater requires 187.5 mL of odour-free distilled water to reduce the odour to a level that is just perceptible. What is the Threshold Odour Number (TON) for the wastewater sample :",
+"options": [
+"15",
+"16",
+"17",
+"18"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-52",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the theoretical oxygen demand of 300 mg/L glucose solution?",
+"options": [
+"300 mg/L",
+"320 mg/L",
+"340 mg/L",
+"360 mg/L"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-54",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The greenhouse effect primarily refers to :",
+"options": [
+"The trapping of ultraviolet radiation by the ozone layer",
+"The natural process where certain gases in the atmosphere trap heat radiated from the Earth’s surface",
+"The warming caused directly by solar radiation hitting the Earth",
+"The depletion of the stratospheric ozone shield"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-55",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The dispersion pattern (plume behaviour) of pollutants emitted from a stack is determined by the prevailing atmospheric stability. Match the plume type listed in\nColumn I with its correct atmospheric condition and characteristic as described in\nColumn II.\nColumn I | Column II\n(Plume Type) | (Atmospheric Condition and Characteristic)\nI. Lofting Plume 1. Occurs under extreme inversion; plume spreads only horizontally with minimal vertical mixing\nII. Fanning Plume 2. Results from a surface inversion with super- adiabatic conditions above the stack; excellent dispersion with no ground contact\nIII. Fumigating | 3. Caused by an inversion layer above the stack and\nPlume | unstable conditions below ; pollutants are forced downward to the ground\nIV. Trapping Plume 4. Occurs when inversion layers exist both above and below the stack, confining the plume vertically between them\nV. Looping Plume 5. Associated with super-adiabatic (highly unstable) conditions; exhibits a wavy, undulating pattern with potential for high ground-level concentrations\nChoose the correct matching sequence from the options below :",
+"options": [
+"I-2, II-1, III-3, IV-4, V-5",
+"I-5, II-3, III-1, IV-4, V-2",
+"I-3, II-1, III-5, IV-2, V-4",
+"I-1, II-2, III-4, IV-5, V-3"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-57",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the approximate per capita generation rate of municipal solid waste in India?",
+"options": [
+"2.8 kg/day",
+"0.9 kg/day",
+"0.5 kg/day",
+"0.1 kg/day"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-58",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What does the C/N ratio refer to in the context of composting, and what is its optimal range?",
+"options": [
+"Carbon/Nitrogen ratio; 30:1",
+"Calcium/Nitrogen ratio; 20:1",
+"Compost/Nutrient ratio; 50:1",
+"Chemical/Neutral ratio; 7:1"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-59",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the main objective of “source reduction” in solid waste management?",
+"options": [
+"To reduce the volume of waste after it is generated",
+"To minimize the amount of waste generated at the origin",
+"To recycle all waste materials",
+"To safely dispose of hazardous waste"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-60",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the role of the “State Advisory Body” constituted under the Solid Waste Management rules, 2016?",
+"options": [
+"Monitor compliance of local bodies",
+"Advise State Government on policy and implementation",
+"Issue authorization for waste processing plants",
+"Impose penalties"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-61",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "As per the safety guide (2021) of Atomic Energy Regulatory Board, ‘Long-lived Waste’ refers to radioactive waste that contains significant levels of radionuclides with half-life :",
+"options": [
+"Greater than 20 years",
+"Greater than 30 years",
+"Greater than 40 years",
+"Greater than 50 years"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-62",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Resin identification Code ‘5’ corresponds to which plastic resin type?",
+"options": [
+"Polystyrene",
+"Polypropylene",
+"Low Density Polyethylene",
+"Poly Vinyl Chloride"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-63",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statements is true for the ambient air quality standards in respect of noise as per the Noise Pollution Rules 2000?",
+"options": [
+"Day time refers to 8.00 am to 8.00 pm",
+"Night time refers to 9.00 pm to 6.00 am",
+"The limit for noise in silence zone for day time is 50 dB(A) Leq",
+"The limit for noise in silence zone for night time is 50 dB(A) Leq"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-64",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Identify the cause for bleaching of corals :",
+"options": [
+"Increase in ocean salinity",
+"Increase in ocean pH",
+"Expulsion of zooxanthellae",
+"All the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-65",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following Shared Socioeconomic Pathways (SSPs) of the Assessment Report 6 of IPCC represents the scenario: “Middle of the Road (Medium challenges to mitigation and adaptation)”?",
+"options": [
+"SSP1",
+"SSP2",
+"SSP3",
+"SSP4"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-68",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In COP26, the participants joining the Global Methane Pledge agreed to take voluntary actions to contribute to a collective effort to reduce global methane emissions :",
+"options": [
+"Atleast 25 percent from 2020 levels by 2030",
+"Atleast 25 percent from 2020 levels by 2050",
+"Atleast 30 percent from 2020 levels by 2030",
+"Atleast 30 percent from 2020 levels by 2050"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-69",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The broad technical correspondences of which all standards are identified in the Annex B of ISO 14001:2004 (E) ?",
+"options": [
+"ISO 14001:2004 and ISO 9000:2000",
+"ISO 14001:2004 and ISO 9001:2000",
+"ISO 14001:2004 and ISO 9000:2004",
+"ISO 14001:2004 and ISO 9001:2004"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-70",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "____________ in relation to any factory or premises, means the person who has control over the affairs of the factory or the premises and includes, in relation to any substance, the person in possession of the substance as per the Air (Prevention and Control of Pollution) Act, 1987.",
+"options": [
+"Owner",
+"Producer",
+"Occupier",
+"Investor"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-71",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "If the IGBC rating for a green home (multi-dwelling residential unit) is 68, identify its certification and recognition :",
+"options": [
+"Silver certified, National excellence",
+"Certified, National excellence",
+"Gold certified, Outstanding performance",
+"Silver certified, Outstanding performance"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-72",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Heat transfer fluids in solar energy systems in cold climate should possess which of the following properties :",
+"options": [
+"Low freezing point and low viscosity",
+"Low freezing point and high viscosity",
+"High freezing point and low viscosity",
+"High freezing point and high viscosity"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-75",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The ratio of pollutant concentration in the plant parts to that in the media is known as :",
+"options": [
+"Translocation Factor",
+"Accumulation Factor",
+"Bioconcentration Factor",
+"Phytoremediation Factor"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-77",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In refrigeration and air conditioning, large volumes of vapour and gas are pumped using :",
+"options": [
+"Blowers",
+"Steam-jet ejectors",
+"Fans",
+"Centrifugal blowers"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-78",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Match the following terms in column I with the appropriate one given in column II. :\nColumn I | Column II\nP. Joule Thomson effect I. A = E – TS\nQ. Work function | II. F = H – TS\nR. Gibb’s free energy III. H remains constant\nS. Triple point | IV. Degrees of freedom is zero",
+"options": [
+"P-IV, Q-I, R-IV, S-II",
+"P-I, Q-II, R-IV, S-III",
+"P-II, Q-IV, R-III, S-I",
+"P-III, Q-I, R-II, S-IV"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-79",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Consider the following statements regarding chemical potential :\n(i) It is an intensive property\n(ii) For a pure substance, it increases with temperature\n(iii) It is expressed in Joule/kg of the substance\n(iv) It decreases when the pressure increases Choose the correct answer from the above statements.",
+"options": [
+"(i) only",
+"(ii) only",
+"(i) and (iii)",
+"(i) and (ii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-85",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The best reactor scheme for conducting an autocatalytic reaction is :",
+"options": [
+"A single PFR",
+"PFR followed by MFR",
+"MFR followed by PFR",
+"A series of MFRs"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-89",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In a reaction, 50% of reactant A fed is converted to a desired product R and an undesired product S. 60% of A that converted gives R and the rest S. Then the yield and selectivity are",
+"options": [
+"Yield is 60% Selectivity is 1",
+"Yield is 30% Selectivity is 1.5",
+"Yield is 50% Selectivity is 1",
+"Yield is 60% Selectivity is 1.5"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-90",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The slacking index of coal is :",
+"options": [
+"a measure of the clinkering tendency of the ash",
+"an indication of its size stability when stored, exposed to weather",
+"a measure of the heating value",
+"a measure of the caking and coking characteristics of the coal"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-91",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "1000 kg of soap produced contains 40% moisture on a wet basis. Before it can be pressed into cakes for sale, the moisture should be reduced to 20%. How many 125 g cakes can be pressed from the wet soap?",
+"options": [
+"6000",
+"10000",
+"6250",
+"7500"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-92",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Calorific value of a fuel is same as :",
+"options": [
+"Heat of combustion of a fuel",
+"Heat of formation of a fuel",
+"Negative of the heat of combustion",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-93",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A binary distillation column separates 100 kmol/h a feed containing 40 mol% benzene and 60 mol% toluene at 101.3 kPa. It is desired to produce a distillate containing 90 mol% benzene. If a reflux ratio of 4 is used, the amount of residue is :",
+"options": [
+"20 kmol/h",
+"80 kmol/h",
+"40 kmol/h",
+"60 kmol/h"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-95",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "For a liquid fuel, the performance number is related to :",
+"options": [
+"the volatility",
+"the ignition delay",
+"the detonation tendency",
+"sulphur content"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-97",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In paper industry, the moisture content of paper is measured by measuring :",
+"options": [
+"temperature",
+"thermal conductivity",
+"pressure",
+"electrical conductivity"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-98",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Dead zone of an instrument is :",
+"options": [
+"a measure of the transportation lag",
+"the time required by the instrument to detect the change",
+"the largest change in variable that does not produce a change in the reading",
+"same as time constant"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job258-2026-99",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Choose the right one :",
+"options": [
+"Pitot tube has negligible pressure loss",
+"Moisture content is measured using hydrometer",
+"The losses in open channel is directly proportional to the velocity",
+"In a manometer the pressure at the bottom of the column depends on the diameter of the tube"
+],
+"answer": 0,
+"explanation": ""
+}
+]

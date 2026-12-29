@@ -1,0 +1,917 @@
+[
+{
+"id": "psc-116-2024-11",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "The maximum number of bits sufficient to represent an octal number in the binary format is :",
+"options": [
+"4",
+"3",
+"7",
+"8"
+],
+"answer": 1,
+"explanation": "The largest octal digit is 7, which is 111 in binary, so 3 bits are enough (2³ = 8). A hexadecimal digit needs 4 bits."
+},
+{
+"id": "psc-116-2024-12",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "A computer program that acts as a bridge between the hardware and the user is known as :",
+"options": [
+"System software",
+"Application software",
+"Operating system",
+"Driver"
+],
+"answer": 2,
+"explanation": "The operating system manages the hardware and gives the user a way to use it, e.g. Windows, Linux. System software is the wider group that also includes drivers and translators."
+},
+{
+"id": "psc-116-2024-14",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "–––––––––– technology is widely used in the banking industry for processing cheques.",
+"options": [
+"OMR",
+"OCR",
+"MICR",
+"All of the above"
+],
+"answer": 2,
+"explanation": "MICR (Magnetic Ink Character Recognition) reads the special magnetic-ink characters at the bottom of a cheque. OMR reads marked bubbles on answer sheets."
+},
+{
+"id": "psc-116-2024-15",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "Which one is not a function of operating system?",
+"options": [
+"Manages storage devices",
+"Execution of arithmetic operation",
+"Process input / output requests",
+"Error detecting aids"
+],
+"answer": 1,
+"explanation": "Arithmetic operations are done by the ALU, a part of the CPU. The operating system manages storage, input/output and errors."
+},
+{
+"id": "psc-116-2024-16",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "EPROM stands for :",
+"options": [
+"Electronically Programmable Read Only Memory",
+"Erasable Programmable Read Only Memory",
+"Electronically Primary Read Only Memory",
+"Erasable Primary Read Only Memory"
+],
+"answer": 1,
+"explanation": "EPROM = Erasable Programmable Read Only Memory. Its contents can be erased with ultraviolet light and programmed again."
+},
+{
+"id": "psc-116-2024-17",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "SIMM chip stands for :",
+"options": [
+"Single in-line memory module",
+"Single in-line module memory",
+"Single in-line mass module",
+"Single in-line module mass"
+],
+"answer": 0,
+"explanation": "SIMM = Single In-line Memory Module, a small circuit board holding RAM chips. It was later replaced by DIMM (Dual In-line Memory Module)."
+},
+{
+"id": "psc-116-2024-18",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "Which one of the following is not an input device?",
+"options": [
+"Trackball",
+"Microphone",
+"Touch screen",
+"Monitor"
+],
+"answer": 3,
+"explanation": "A monitor displays results, so it is an output device. Trackball, microphone and touch screen send data into the computer."
+},
+{
+"id": "psc-116-2024-19",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "–––––––––– devices are used to read PIN codes in postal services and reading of passenger tickets.",
+"options": [
+"OMR",
+"OCR",
+"Scanner",
+"Digitiser"
+],
+"answer": 1,
+"explanation": "OCR (Optical Character Recognition) reads printed or written characters, such as PIN codes and ticket details. OMR detects only marks, such as shaded bubbles."
+},
+{
+"id": "psc-116-2024-20",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "Which one is faster, Cache memory or RAM?",
+"options": [
+"RAM",
+"Both are of same speed",
+"Cache memory",
+"None"
+],
+"answer": 2,
+"explanation": "Cache is made of fast SRAM and is placed in or near the CPU. Main memory (RAM) uses slower DRAM."
+},
+{
+"id": "psc-116-2024-23",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "Which feature aligns text to both the left and right margins by adding extra space between words as necessary?",
+"options": [
+"Align text right",
+"Justify",
+"Align text left",
+"Indent"
+],
+"answer": 1,
+"explanation": "Justify adds space between words so that both edges of the paragraph are straight. Its shortcut in Word is Ctrl + J."
+},
+{
+"id": "psc-116-2024-24",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "Shortcut key for creating a new MS Word document is :",
+"options": [
+"Shift + N",
+"Ctrl + N",
+"F5",
+"F1"
+],
+"answer": 1,
+"explanation": "Ctrl + N opens a new blank document. F5 opens Find and Replace at the Go To tab, and F1 opens Help."
+},
+{
+"id": "psc-116-2024-25",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "The symbol used to lock the cell reference, in MS-Excel is :",
+"options": [
+"#",
+"&",
+"$",
+"/"
+],
+"answer": 2,
+"explanation": "The $ sign makes a reference absolute, so $A$1 does not change when the formula is copied. F4 adds the $ signs quickly."
+},
+{
+"id": "psc-116-2024-26",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "The intersection point of a horizontal row and a vertical column in a worksheet is called :",
+"options": [
+"Box",
+"Square",
+"Grid",
+"Cell"
+],
+"answer": 3,
+"explanation": "A cell is where a row and a column meet. It is named by column letter and row number, such as C4."
+},
+{
+"id": "psc-116-2024-27",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "Which function in MS EXCEL is used to count the number of cells that meet a criterion?",
+"options": [
+"COUNT",
+"IF",
+"COUNTIF",
+"SUM"
+],
+"answer": 2,
+"explanation": "COUNTIF(range, criterion) counts cells that meet a condition, e.g. =COUNTIF(A1:A10,\">50\"). COUNT counts all cells containing numbers."
+},
+{
+"id": "psc-116-2024-28",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "A formula always begins with –––––––––– sign in MS Excel.",
+"options": [
+"&",
+"/",
+"=",
+"$"
+],
+"answer": 2,
+"explanation": "The = sign tells Excel to calculate the entry, e.g. =A1+B1. Without it, the entry is treated as plain text."
+},
+{
+"id": "psc-116-2024-29",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "The visual effects that occur when you move from one slide to the next during a presentation is :",
+"options": [
+"Slide Animation",
+"Slide Transition",
+"Slide Orientation",
+"Slide Show"
+],
+"answer": 1,
+"explanation": "Slide transition is the effect between two slides. Slide animation applies to text or objects inside one slide."
+},
+{
+"id": "psc-116-2024-30",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "In MS Power Point, Which shortcut key can be used to start the presentation?",
+"options": [
+"Alt + F5",
+"Ctrl + F5",
+"F5",
+"F10"
+],
+"answer": 2,
+"explanation": "F5 starts the slide show from the first slide. Shift + F5 starts from the current slide."
+},
+{
+"id": "psc-116-2024-31",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "An object is an instance of :",
+"options": [
+"Inheritance",
+"Constructor",
+"Class",
+"Operator"
+],
+"answer": 2,
+"explanation": "A class is a blueprint, and an object is a real instance made from it. For example, \"Student\" is a class and one particular student is an object."
+},
+{
+"id": "psc-116-2024-32",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "Which of the following concepts of OOP indicates code reusability?",
+"options": [
+"Abstraction",
+"Polymorphism",
+"Encapsulation",
+"Inheritance"
+],
+"answer": 3,
+"explanation": "Inheritance lets a new class reuse the data and functions of an existing class. Encapsulation binds data and functions together, and polymorphism gives one name many forms."
+},
+{
+"id": "psc-116-2024-33",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "The preprocessor directive # include tells the compiler :",
+"options": [
+"To identify namespace in your source code",
+"To insert another file into your source file",
+"To include your source file into another file",
+"To include namespace in your source file"
+],
+"answer": 1,
+"explanation": "Before compiling, #include inserts the contents of the named file, such as a header file, at that point in your source file."
+},
+{
+"id": "psc-116-2024-34",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "Which of the following statement is/are correct about member functions in a C++ class?\n(i) A member function is defined only outside the class\n(ii) A member function with the same name as its class is called a constructor\n(iii) A member function operate on class data",
+"options": [
+"(i) only",
+"(i) and (ii) only",
+"(ii) and (iii) only",
+"(iii) only"
+],
+"answer": 2,
+"explanation": "Statement i is wrong: member functions can be defined inside the class, or outside it using the scope operator ::. Statements ii and iii are true."
+},
+{
+"id": "psc-116-2024-35",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "Which of the following statements are TRUE about the .NET CLR?\n(i) It can pass data between each other without regard to the programming language in which each component is written\n(ii) The portion of the CLR that performs the tasks of loading, running and managing .NET applications is called the virtual environment system (VES).\n(iii) The code run by the VES is called managed code.",
+"options": [
+"(i) and (iii) only",
+"(i) and (ii) only",
+"(ii) and (iii) only",
+"(iii) only"
+],
+"answer": 0,
+"explanation": "Statement ii is wrong because VES stands for Virtual Execution System, not \"virtual environment system\". The code it runs is called managed code."
+},
+{
+"id": "psc-116-2024-36",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": ".NET applications written in the high level programming language are compiled into a language-agnostic :",
+"options": [
+"JIT",
+"FCL",
+"DLL",
+"CIL"
+],
+"answer": 3,
+"explanation": ".NET compilers produce CIL (Common Intermediate Language), which is the same for all .NET languages. The JIT compiler then turns CIL into machine code at run time."
+},
+{
+"id": "psc-116-2024-37",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "What does the following variable declaration mean in VB.NET? Dim x$",
+"options": [
+"Dim x As Integer",
+"Dim x As String",
+"Dim x As Decimal",
+"Dim x As long"
+],
+"answer": 1,
+"explanation": "In VB.NET, $ is the type character for String, so Dim x$ means Dim x As String. For Integer the character is %, for Long & and for Decimal @."
+},
+{
+"id": "psc-116-2024-38",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "Which of the following statement is/are NOT correct about the access modifier in Visual Basic .NET?\n(i) Protected access modifier applies to class members only.\n(ii) Public access modifier defines a type that is accessible only from within its own class or from a derived class.",
+"options": [
+"(i) and (ii) only",
+"(i) only",
+"(ii) only",
+"None"
+],
+"answer": 2,
+"explanation": "Statement ii describes Protected, not Public. A Public member can be accessed from anywhere."
+},
+{
+"id": "psc-116-2024-39",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "Which of the following statements about primary keys in a Relational Database Management System is true?",
+"options": [
+"A primary key must always be numeric",
+"A primary key can contain NULL values",
+"A primary key can contain multiple columns",
+"A primary key is used only for joining multiple tables"
+],
+"answer": 2,
+"explanation": "A primary key made of two or more columns is called a composite key. A primary key need not be numeric, but it can never be NULL."
+},
+{
+"id": "psc-116-2024-40",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "What does the term ‘record’ refer to in SQL?",
+"options": [
+"A row in a table",
+"A column in a table",
+"A primary key constraint",
+"A collection of all data in a table"
+],
+"answer": 0,
+"explanation": "A record (tuple) is one row holding all the details of one item, such as one student. A column is called a field or attribute."
+},
+{
+"id": "psc-116-2024-41",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "What happens to the table structure when you use ‘DROP TABLE’ command in SQL?",
+"options": [
+"Table structure is truncated",
+"Table structure is deleted",
+"Table structure is modified",
+"Table structure remains intact"
+],
+"answer": 1,
+"explanation": "DROP TABLE removes both the data and the table structure. TRUNCATE removes all rows but keeps the structure."
+},
+{
+"id": "psc-116-2024-42",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "In SQL, which ‘LIKE’ pattern matches any sequence of zero or more characters?",
+"options": [
+"–",
+"^",
+"!",
+"%"
+],
+"answer": 3,
+"explanation": "In LIKE, % matches zero or more characters, and _ (underscore) matches exactly one. So 'A%' finds everything that begins with A."
+},
+{
+"id": "psc-116-2024-43",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "Which SQL aggregate function returns the total number of unique values in a column?",
+"options": [
+"COUNT( DISTINCT column)",
+"TOTAL (DISTINCT column)",
+"UNIQUE (column)",
+"DISTINCT (column)"
+],
+"answer": 0,
+"explanation": "DISTINCT removes repeated values and COUNT then counts what remains, e.g. SELECT COUNT(DISTINCT city)."
+},
+{
+"id": "psc-116-2024-44",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "Which SQL join returns only the rows where there is a match in both tables based on the join condition?",
+"options": [
+"NATURAL JOIN",
+"INNER JOIN",
+"OUTER JOIN",
+"CROSS JOIN"
+],
+"answer": 1,
+"explanation": "INNER JOIN keeps only rows that satisfy the join condition. OUTER JOIN also keeps unmatched rows, and CROSS JOIN gives every combination."
+},
+{
+"id": "psc-116-2024-45",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "Which part of a URL specifies the protocol being used?",
+"options": [
+"Path",
+"Query",
+"Host",
+"Scheme"
+],
+"answer": 3,
+"explanation": "The scheme is the first part of a URL, such as \"https\" in https://example.com. The host is \"example.com\"."
+},
+{
+"id": "psc-116-2024-46",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "What is the primary purpose of an HTML editor?",
+"options": [
+"Writing email",
+"Editing photos",
+"Creating and editing web pages",
+"Designing databases"
+],
+"answer": 2,
+"explanation": "An HTML editor is used to write and edit the HTML code of web pages. Notepad++ is an example."
+},
+{
+"id": "psc-116-2024-47",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "Which HTML tag is used to create a drop-down list?",
+"options": [
+"<menu>",
+"<dropdown>",
+"<list>",
+"<select>"
+],
+"answer": 3,
+"explanation": "<select> makes the drop-down list and each choice is given in an <option> tag. There is no <dropdown> or <list> tag in HTML."
+},
+{
+"id": "psc-116-2024-48",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "In which HTML tag is the ‘cellpadding’ attribute typically used?",
+"options": [
+"<table>",
+"<caption>",
+"<input>",
+"<style>"
+],
+"answer": 0,
+"explanation": "Cellpadding sets the space between a cell's border and its content in a <table>. Cellspacing sets the space between cells."
+},
+{
+"id": "psc-116-2024-49",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "What is the correct way to declare a variable in JavaScript?",
+"options": [
+"declare product_name;",
+"variable product_name;",
+"var product_name;",
+"char product_name;"
+],
+"answer": 2,
+"explanation": "JavaScript declares variables with var, or with let and const in newer versions. \"char\" is used in languages such as C and Java."
+},
+{
+"id": "psc-116-2024-50",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "How do you define a function in JavaScript?",
+"options": [
+"void name( ){ }",
+"function name ( ) { }",
+"def name( ) { }",
+"var = name( ) { }"
+],
+"answer": 1,
+"explanation": "JavaScript uses the keyword \"function\", then the name, brackets and a body in { }. \"def\" is used in Python, and \"void name()\" is C/C++/Java style."
+},
+{
+"id": "psc-116-2024-51",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "Which one of the following is not belong to the tensions of the Typewriter?\n(i) Carriage Tension\n(ii) Ribbon Tension\n(iii) Rack Tension\n(iv) Key Tension",
+"options": [
+"(i) only",
+"(ii) only",
+"(iv) only",
+"(iii) only"
+],
+"answer": 1,
+"explanation": "Carriage, rack and key tensions are the adjustable tensions of a typewriter. The ribbon is only wound from one spool to the other, so it has no such tension."
+},
+{
+"id": "psc-116-2024-52",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "What is the line space used while typing “Commercial Work”?\n(i) Triple\n(ii) 1.5\n(iii) Double\n(iv) Single",
+"options": [
+"(ii) only",
+"(i) only",
+"(iv) only",
+"(iii) only"
+],
+"answer": 2,
+"explanation": "Commercial (business) letters are typed in single line spacing to fit the matter neatly on one page, with extra space between paragraphs."
+},
+{
+"id": "psc-116-2024-53",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "On which part of the typewriter do the Rigid Dog and Loose Dog act?\n(i) Escapement Wheel\n(ii) Pinion Wheel\n(iii) Thumb Wheel\n(iv) None of the above",
+"options": [
+"(i) only",
+"(iv) only",
+"(iii) only",
+"(ii) only"
+],
+"answer": 0,
+"explanation": "The rigid and loose dogs engage the teeth of the escapement wheel by turns, letting it move one tooth at a time. This moves the carriage one space per stroke."
+},
+{
+"id": "psc-116-2024-54",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "Where we will type the word ‘URGENT’. On a cover?\n(i) Top Right of the Cover\n(ii) Top Left of the Cover\n(iii) Centre Portion of the Cover\n(iv) None of these",
+"options": [
+"(iii) only",
+"(iv) only",
+"(i) only",
+"(ii) only"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-116-2024-55",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "Which among the following is used to increase Keyboard tension?\n(i) Variable Line Spacer\n(ii) Detent Release Lever\n(iii) Ratchet wheel\n(iv) Touch Regulator",
+"options": [
+"(iv) only",
+"(ii) only",
+"(iii) only",
+"(i) only"
+],
+"answer": 0,
+"explanation": "The touch regulator (touch control) makes the keys harder or lighter to press. The ratchet wheel is for line spacing."
+},
+{
+"id": "psc-116-2024-56",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "Excess oil in the way rod channel causes\n(i) Jerking Movement\n(ii) Sluggish Movement\n(iii) Bad Alignment\n(iv) None of these",
+"options": [
+"(iii) only",
+"(i) only",
+"(iv) only",
+"(ii) only"
+],
+"answer": 3,
+"explanation": "Excess oil collects dust and becomes sticky, so the carriage moves slowly along the way rod. This slow motion is called sluggish movement."
+},
+{
+"id": "psc-116-2024-57",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "For typing the Symbol & in Typewriter press Shift Key and\n(i) 5\n(ii) 6\n(iii) 7\n(iv) 8",
+"options": [
+"(ii) only",
+"(iii) only",
+"(iv) only",
+"(i) only"
+],
+"answer": 1,
+"explanation": "On the standard keyboard, & is on the upper part of the 7 key, so Shift + 7 types it. Shift + 5 gives %."
+},
+{
+"id": "psc-116-2024-58",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "Demi Official letters are concluded by?\n(i) Yours Lovingly\n(ii) Yours Obediently\n(iii) Yours Sincerely\n(iv) Yours Faithfully",
+"options": [
+"(i) only",
+"(iv) only",
+"(iii) only",
+"(ii) only"
+],
+"answer": 2,
+"explanation": "A demi-official letter is written to an officer by name in a personal tone, so it ends with \"Yours sincerely\". Ordinary official letters end with \"Yours faithfully\"."
+},
+{
+"id": "psc-116-2024-59",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "The main function of Rocker Mechanism is to help\n(i) Colour Indication Ribbon\n(ii) Step by Step Movement\n(iii) Tab setting\n(iv) Thumb Wheel",
+"options": [
+"(ii) only",
+"(i) and (ii) only",
+"(iv) only",
+"(ii) and (iii) only"
+],
+"answer": 0,
+"explanation": "The rocker carries the dogs that work with the escapement wheel. As it rocks with each key stroke, the carriage moves forward step by step."
+},
+{
+"id": "psc-116-2024-60",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "Number of dead keys in a Malayalam Typewriter?\n(i) 1\n(ii) 2\n(iii) 3\n(iv) 4",
+"options": [
+"(ii) only",
+"(iii) only",
+"(iv) only",
+"(i) only"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-116-2024-61",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "Insert articles wherever necessary. He is –————— European student; he has to go to –————— hospital as he is ill.",
+"options": [
+"a European, the hospital",
+"an European, a hospital",
+"a European, a hospital",
+"the European, the hospital"
+],
+"answer": 2,
+"explanation": "\"European\" begins with a \"yu\" sound, so it takes \"a\". The official key uses \"a hospital\" for any hospital, not a particular one."
+},
+{
+"id": "psc-116-2024-62",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "Fill in the blank selecting the correct form of “be” from those given below. Either your brakes or your eye sight –————— at fault.",
+"options": [
+"is",
+"are",
+"were",
+"have"
+],
+"answer": 0,
+"explanation": "With \"either…or\", the verb agrees with the nearer subject. The nearer subject is \"your eyesight\", which is singular, so \"is\"."
+},
+{
+"id": "psc-116-2024-63",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "Add the appropriate question tag. You never say what you’re thinking, –—————",
+"options": [
+"are you?",
+"aren’t you?",
+"don’t you?",
+"do you?"
+],
+"answer": 3,
+"explanation": "\"Never\" makes the sentence negative, so the tag is positive. \"Say\" is simple present with \"you\", so the tag is \"do you?\""
+},
+{
+"id": "psc-116-2024-64",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "Identify the passive form of the given sentence. When did they build these houses?",
+"options": [
+"When they built these houses?",
+"When were these houses built?",
+"When these houses were build?",
+"When did they built these houses?"
+],
+"answer": 1,
+"explanation": "\"Did + build\" is simple past, so the passive is \"were + built\". In a question, \"were\" comes before the subject: When were these houses built?"
+},
+{
+"id": "psc-116-2024-65",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "Identify the correct sentence :",
+"options": [
+"Hardly had he stood up than the chairman asked him to sit down.",
+"Hardly he had stood up than the chairman asked him to sit down.",
+"Hardly did he stood up when the chairman asked him to sit down.",
+"Hardly had he stood up when the chairman asked him to sit down."
+],
+"answer": 3,
+"explanation": "\"Hardly\" at the start needs inversion with \"had\" + past participle, and it pairs with \"when\", not \"than\"."
+},
+{
+"id": "psc-116-2024-67",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "Which of the following statements are grammatically correct?\n(i) My spectacles is broken\n(ii) Your jeans are in the wash\n(iii) A pair of shoes cost Rs. 1000\n(iv) The stairs were steep and winding",
+"options": [
+"(i) and (ii)",
+"(ii) and (iv)",
+"(i) and (iv)",
+"(iii) and (iv)"
+],
+"answer": 1,
+"explanation": "(i) should be \"spectacles are\", because spectacles is plural. (iii) should be \"a pair of shoes costs\", because \"pair\" is singular."
+},
+{
+"id": "psc-116-2024-69",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "Identify the group consisting of the words with the correct spelling.",
+"options": [
+"(i) souvenir (ii) twelth (iii) versatility (iv) stupefy",
+"(i) souvenir (ii) twelfth (iii) versitility (iv) stupify",
+"(i) souvenir (ii) twelfth (iii) versatility (iv) stupefy",
+"(i) souvenir (ii) twelth (iii) versatality (iv) stupefy"
+],
+"answer": 2,
+"explanation": "Correct forms are souvenir, twelfth (with f), versatility and stupefy (with e). The other groups have errors such as \"twelth\" or \"stupify\"."
+},
+{
+"id": "psc-116-2024-70",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "Fill in the blank, using the correct word. In the speech, she showered –————— upon him.",
+"options": [
+"Compliments",
+"Complements",
+"Complacents",
+"Complaisants"
+],
+"answer": 0,
+"explanation": "\"Compliments\" are words of praise. \"Complements\" are things that complete something else."
+},
+{
+"id": "psc-116-2024-91",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Quantitative Aptitude",
+"question": "The cost price of a bag is Rs. 240 and gain is 20%. Find the selling price :",
+"options": [
+"252",
+"266",
+"276",
+"288"
+],
+"answer": 3,
+"explanation": "Selling price = 240 × 120/100 = Rs. 288."
+},
+{
+"id": "psc-116-2024-92",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Quantitative Aptitude",
+"question": "A sum of money becomes its double in 20 years. Find the annual rate of simple interest :",
+"options": [
+"10%",
+"7%",
+"5%",
+"4%"
+],
+"answer": 2,
+"explanation": "To double, interest must equal the principal. Rate = 100 ÷ 20 years = 5% a year."
+},
+{
+"id": "psc-116-2024-94",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Quantitative Aptitude",
+"question": "The speed of a train is 35.5 m/s. What is the distance covered by it in 40 minutes?",
+"options": [
+"78.5 km",
+"85.2 km",
+"96.7 km",
+"127.8 km"
+],
+"answer": 1,
+"explanation": "40 minutes = 2400 s. Distance = 35.5 × 2400 = 85,200 m = 85.2 km."
+},
+{
+"id": "psc-116-2024-96",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Reasoning",
+"question": "Pointing to a man Deepika said, ‘‘His son is the brother of my daughter’s mother’’ : How is Deepika related to the man?",
+"options": [
+"Niece",
+"Mother",
+"Aunt",
+"Daughter"
+],
+"answer": 3,
+"explanation": "\"My daughter's mother\" is Deepika herself. The man's son is Deepika's brother, so the man is Deepika's father and she is his daughter."
+},
+{
+"id": "psc-116-2024-97",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "What comes next? NVPS, QYSV, TBVY, –—————",
+"options": [
+"WEYB",
+"YEBW",
+"VDXA",
+"RZTW"
+],
+"answer": 0,
+"explanation": "Each letter moves 3 places forward: T→W, B→E, V→Y, Y→B, giving WEYB."
+},
+{
+"id": "psc-116-2024-98",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "If today is Tuesday, what will be the day after 68 days?",
+"options": [
+"Saturday",
+"Sunday",
+"Monday",
+"Tuesday"
+],
+"answer": 1,
+"explanation": "68 = 9 × 7 + 5, so count 5 days after Tuesday: Wednesday, Thursday, Friday, Saturday, Sunday."
+}
+]

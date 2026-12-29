@@ -1,0 +1,1172 @@
+[
+{
+"id": "psc-80-2025-2",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The ratio of critical buckling load for a column with fixed ends to that of a column with same cross-section and material, but with pinned ends is :",
+"options": [
+"0.5",
+"1.0",
+"2.0",
+"4.0"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-3",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Two beams of the same span, one with circular cross-section and other of square cross-section when subjected to a bending moment M, develops the same peak bending stress. The ratio of the weight of beam with circular section to that with square section is :",
+"options": [
+"1.117",
+"1",
+"0.794",
+"3.14"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-4",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The angle between major principal plane and minor principal plane for a strained body is :",
+"options": [
+"45°",
+"30°",
+"180°",
+"90°"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-5",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "If the depth of a simply supported beam carrying a central concentrated load, is doubled, the mid-span deflection will :",
+"options": [
+"become one-fourth",
+"become half",
+"remain unchanged",
+"become one-eighth"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-6",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The ratio of maximum shear stress to average shear stress for a circular cross-section is :",
+"options": [
+"3/2",
+"1/2",
+"4/3",
+"3/4"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-9",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Influence line for bending moment represents the :",
+"options": [
+"BMD for beam for different positions of load",
+"Bending moment at a specified section of beam for different positions of load",
+"Bending moment along the beam for fixed position of load",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-10",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Clapeyron’s three moments equation is applicable only when :",
+"options": [
+"the beam is prismatic",
+"there is no settlement of supports",
+"there is no discontinuity such as hinges within a span",
+"the spans are equal"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-14",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a boundary layer on a flat plate the laminar sublayer exists :",
+"options": [
+"Only in smooth turbulent boundary layers",
+"Only in laminar boundary layers",
+"Only in rough fully developed turbulent boundary layers",
+"In all turbulent boundary layers"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-16",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A well-drained soil’s ability to retain moisture against gravity drainage through surface tension between soil particles and water droplets is known as :",
+"options": [
+"Capillary water",
+"Hygroscopic water",
+"Field capacity water",
+"Water of adhesion"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-17",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "If the capacity factor and time factor are 0.8 and 0.5, respectively, and the discharge needed for various crops cultivated in a field is 0.8 cumecs, the design discharge for the distributary will be :",
+"options": [
+"1 cumecs",
+"2 cumecs",
+"0.5 cumecs",
+"0.8 cumecs"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-18",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "When a new dam is constructed, the river reach upstream of the dam may act as :",
+"options": [
+"Aggrading River",
+"Degrading River",
+"Virgin River",
+"Stable River"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-19",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The piezometric surface in the case of a flowing well is always :",
+"options": [
+"Above the ground level",
+"At the ground level",
+"Below the ground level",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-20",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Over time, the reservoir’s capacity decreases, and the trap efficiency :",
+"options": [
+"Decreases",
+"Remains unaffected",
+"Increases",
+"May increase or decrease, depending upon the properties of reservoir"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-21",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following cause errors in theodolite work?",
+"options": [
+"Instrumental errors",
+"Personal errors",
+"Natural errors",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-22",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The spire test is done as a permanent adjustment for theodolite surveying for :",
+"options": [
+"Adjustment of horizontal axis",
+"Adjustment of crosshairs",
+"Adjustment of plate levels",
+"Adjustment of line of sight"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-23",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The degree of precision in the measurement of areas can be increased by :",
+"options": [
+"Reducing the number of ordinates",
+"Having more complex zig zag contours",
+"Increasing the number of ordinates",
+"Increasing the area to be measured"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-24",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The first remote sensing weather satellite was :",
+"options": [
+"INSAT 3D",
+"INSAT 3DR",
+"TIROS-1",
+"SCATSAT-1"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-25",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A person needs to recoup total amount of Rs. 10 lakh at the end of 60 years life of a building at 4% rate of compound interest. How much amount should he set aside every year as sinking fund for this purpose :",
+"options": [
+"Rs. 42,000",
+"Rs. 4,200",
+"Rs. 3,652",
+"Rs. 8,333"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-26",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "How much is the CPOH percentage provisions of DSR 2021?",
+"options": [
+"10%",
+"12.5%",
+"15%",
+"17.5%"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-27",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "How much is the extra length to be provided for a reinforcement bar with one 45° bend-up (d’ is center to center distance of bend up bar):",
+"options": [
+"0.30d’",
+"0.42d’",
+"0.62d’",
+"0.75d’"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-28",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "As per IS1200 - “Method of measurement of building and Civil Engineering works”, all work shall be measured net in decimal system nearest to :",
+"options": [
+"0.01",
+"0.001",
+"0.1",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-30",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which estimate is least accurate?",
+"options": [
+"Detailed Estimate",
+"Plinth area estimate",
+"Revised estimate",
+"Supplementary estimate"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-31",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Refractory bricks can be :",
+"options": [
+"Acid bricks",
+"Basic bricks",
+"Neutral bricks",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-32",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The rate of hydration and hydrolysis of cement depends upon its :",
+"options": [
+"Setting time",
+"Fineness",
+"Soundness",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-33",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The following statements about slump loss in concrete is true :",
+"options": [
+"It occurs when the free water from a concrete mixture is removed by hydration reaction",
+"It results from gradual stiffening of hydrated cement paste",
+"It causes loss of consistency in fresh concrete with elapsed time",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-34",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The percentage of nickel in invar steel is :",
+"options": [
+"30",
+"36",
+"40",
+"46"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-35",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A stair with treads cantilevered from a central column is :",
+"options": [
+"Circular stair",
+"U shaped stair",
+"Spiral Stair",
+"Helical Stair"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-36",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The intermediate vertical member of a window frame is called a :",
+"options": [
+"Mullion",
+"Rail",
+"Style",
+"Horn"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-37",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A project network has four paths of duration 32, 34, 20 and 25 days. What is the minimum duration of project completion?",
+"options": [
+"32",
+"34",
+"20",
+"25"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-38",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The following term is associated with fire-rated doors and windows :",
+"options": [
+"Resistance rating",
+"Fire protection rating",
+"Fire prone",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-39",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The term AR used in conjunction with GFRC panels refer to :",
+"options": [
+"Acid resistant",
+"Alkali-resistant",
+"Alumina resistant",
+"Alumina reinforced"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-40",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The following is not a process related to claim management :",
+"options": [
+"Claim identification",
+"Claim notification",
+"Claim substantiation",
+"Claim conciliation"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-41",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "One of the following is not an inventory control technique :",
+"options": [
+"ABC",
+"FSN",
+"VED",
+"PQR"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-42",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Large voids are present in the following foundation :",
+"options": [
+"Strip Footing",
+"Raft Foundation",
+"Wall Footing",
+"Pile Foundation"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-43",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Structural frame of a building is subject to stresses due to settlement of foundations when :",
+"options": [
+"Settlement is caused by live loads",
+"Settlement is caused by dead loads",
+"Settlement is caused by lateral loads",
+"Settlement is non uniform over the foundation area"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-44",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The function of a stirrup in a reinforced concrete beam is to :",
+"options": [
+"Reduce the deflection of the beam",
+"Increase the durability of the beam",
+"Increase the strength of the beam in shear",
+"Increase the strength of the beam in bending"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-45",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A sound knot is one which is :",
+"options": [
+"free from decay",
+"causes sound when struck",
+"hollow in the interior",
+"none of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-46",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "An engineer of high ethical values does not exhibit this professional character trait :",
+"options": [
+"Professional pride",
+"Social awareness",
+"Environmental consciousness",
+"Desire for career growth"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-47",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The material which forms an arch is primarily under :",
+"options": [
+"Compression",
+"Tension",
+"Compression and tension",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-48",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "While calculating the cost of accidents, payment of work not performed is a :",
+"options": [
+"Direct cost for worker",
+"Direct cost for employer",
+"Indirect cost to worker",
+"Indirect cost for employer"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-49",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In quality management, non-conformance cost consists of :",
+"options": [
+"Internal and external failure costs",
+"Prevention and appraisal costs",
+"Prevention and internal failure costs",
+"Appraisal and internal failure costs"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-50",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Fatigue behaviour of materials is highly sensitive to :",
+"options": [
+"Surface effects",
+"Mean Stress",
+"Design details",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-51",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Dechlorination of water is achieved by adding :",
+"options": [
+"Sodium thiosulphate",
+"Sodium sulphate",
+"Sodium hexa meta phosphate",
+"Sodium bisulphate"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-52",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The efficiency of a sedimentation tank does not depend up on :",
+"options": [
+"detention time",
+"depth of the tank",
+"horizontal velocity of water",
+"length of the tank"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-53",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the following statements with respect to slow sand filters :\n(i) Quality wise they are more efficient than rapid sand filters\n(ii) They need periodic back washing\n(iii) Their flow rate is much smaller than that of pressure filters",
+"options": [
+"All statements are correct",
+"(i) and (ii) are correct",
+"(ii) and (iii) are correct",
+"(i) and (iii) are correct"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-55",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following method is used to remove chlorides from water?",
+"options": [
+"Reverse osmosis",
+"Lime soda process",
+"Cation exchange process",
+"Chemical coagulation"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-57",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Under natural conditions of flow, an unpolluted river would contain :",
+"options": [
+"more dissolved oxygen in summer than in winter",
+"less dissolved oxygen in summer than in winter",
+"same amount of dissolved oxygen in summer and winter",
+"the least amount of dissolved oxygen during floods"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-58",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In the design of storm sewers, time of concentration is relevant to determine the :",
+"options": [
+"rainfall intensity",
+"velocity in the sewer",
+"time of travel",
+"area served by the sewer"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-59",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The two main gases liberated from an anaerobic sludge digestion tank would include :",
+"options": [
+"Ammonia and carbon dioxide",
+"Carbon dioxide and methane",
+"Methane and hydrogen sulphide",
+"Ammonia and methane"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-60",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Carbon monoxide is hazardous to health because :",
+"options": [
+"it is carcinogenic in nature",
+"it causes loss of sense of smell",
+"it reduces oxygen carrying capacity of blood",
+"it may cause conjunctivitis"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-61",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The strength of the column with helical reinforcement shall be ––––––––––– times the strength of similar column with lateral ties.",
+"options": [
+"1.5",
+"1.05",
+"1.25",
+"2.0"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-63",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a plate girder, the web plate is connected to the flange plates by fillet welding. The size of the fillet weld is designed to safely resist :",
+"options": [
+"The horizontal shear force between the flanges and the web plate",
+"The forces causing buckling in the web",
+"The vertical shear force at the section",
+"The bending stresses in the flanges"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-64",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "For the design of a simply supported T-beam the ratio of effective span to overall depth of the beam is limited to :",
+"options": [
+"15",
+"7",
+"20",
+"26"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-65",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "As per ISI, rolled steel beam sections are classified into :",
+"options": [
+"two series",
+"three series",
+"four series",
+"five series"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-66",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "When a load is transferred through one surface to another surface in contact, the stress is known as",
+"options": [
+"Shearing stress",
+"Tensile stress",
+"Compressive stress",
+"Working stress"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-67",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "If L is the unsupported length, the effective length of a column effectively held in position and restrained against rotation in both ends, is :",
+"options": [
+"0.50 L",
+"0.65 L",
+"0.75 L",
+"0.80 L"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-68",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a singly reinforced beam, if the permissible stress in concrete reaches earlier than that in steel, the beam section is called :",
+"options": [
+"Critical section",
+"Economic section",
+"Over reinforced section",
+"Under reinforced section"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-69",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Spacing of stirrups in a simply supported rectangular beam, is :",
+"options": [
+"Kept constant throughout the length",
+"Increased at the centre of the beam",
+"Increased at ends of the beam",
+"Decreased towards the centre of the beam"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-70",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Pick up the incorrect statement from the following : Tensile reinforcement bars of a rectangular beam :",
+"options": [
+"Are bent down at suitable places to serve as shear reinforcement",
+"Are curtailed if not required to resist bending moment",
+"Are bent up at suitable places to serve as shear reinforcement",
+"Are maintained at bottom to provide at least local bond stress"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-71",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a simply supported slab, alternate bars are curtailed at :",
+"options": [
+"1/4th of the span",
+"1/5th of the span",
+"1/6th of the span",
+"1/7th of the span"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-72",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The loss of prestress due to elastic shortening of concrete is least in :",
+"options": [
+"One wire pre-tensioned beam",
+"One wire post-tensioned beam",
+"Multiple wire pre-tensioned beam with sequential cutting of wires",
+"Multiple wire post-tensioned beam subjected to sequential prestressing"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-74",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Rivet value is defined as :",
+"options": [
+"greater of the bearing strength of the rivet and the shearing strength of the rivet",
+"lesser of the bearing strength of the rivet and the tearing strength of the thinner plate",
+"lesser of the bearing strength of the rivet and the shearing strength of the rivet",
+"lesser of the shearing strength of the rivet and the tearing strength of the thinner plate"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-75",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "If the width of the foundation for two equal columns is restricted, the shape of the footing generally adopted, is :",
+"options": [
+"Square",
+"Rectangular",
+"Trapezoidal",
+"Triangular"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-76",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Total pressure on the vertical face of a retaining wall of height H acts parallel to free surface and from the base at a distance of :",
+"options": [
+"H/3",
+"H/4",
+"2H/3",
+"H/2"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-77",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A R.C.C. column is treated as long, if its slenderness ratio is greater than :",
+"options": [
+"10",
+"12",
+"15",
+"60"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-78",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Side face reinforcement shall be provided in a horizontally curved beam when the depth of web in the beam exceeds ––––––––––– mm.",
+"options": [
+"750",
+"500",
+"450",
+"350"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-79",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In doubly reinforced beam, tension reinforcement is designed for a stress of 0.87 fy and in compression reinforcement the stress is taken as :",
+"options": [
+"Equal to that of the tension reinforcement",
+"Lower than the tension reinforcement",
+"Greater than the tension reinforcement",
+"Double that of the tension reinforcement"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-85",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A soil with liquidity index < 0 indicates which of the following?",
+"options": [
+"Semi-solid state, high strength, brittle (sudden) fracture is expected",
+"Plastic state, intermediate strength, soil deforms like a plastic material",
+"Liquid state, low strength, soil deforms like viscous fluid",
+"Flowing like water, no shear strength"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-86",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "As per the Indian standard soil classification system, a sample of silty clay with liquid limit of 45% and plasticity index of 29% is classified as :",
+"options": [
+"CH",
+"CI",
+"CL",
+"CL-ML"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-87",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "For a saturated sand deposit, the void ratio and specific gravity of solids are 0.6 and 2.67 respectively. The critical (upward) hydraulic gradient for the deposit would be :",
+"options": [
+"0.98",
+"1.04",
+"0.5",
+"2.0"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-88",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A soil is composed of solid spherical grains of identical specific gravity and diameter between 0.075 mm and 0.0075 mm. If the terminal velocity of the largest particle falling through water without flocculation is 0.5 mm/s, that for the smallest particle would be :",
+"options": [
+"0.005 mm/s",
+"0.05 mm/s",
+"0.5 mm/s",
+"5 mm/s"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-92",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following factors does not affect the Flash Point of bitumen?",
+"options": [
+"Type of crude oil used",
+"Ambient temperature",
+"Heating rate during the test",
+"Volatile content of bitumen"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-93",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A CBR test is conducted on a compacted subgrade soil sample, and the following data is obtained : • Load at 2.5 mm penetration : 900 kg • Load at 5.0 mm penetration : 800 kg The standard loads are 1370 kg and 2055 kg for 2.5 mm and 5.0 mm respectively. What is the CBR value of the subgrade?",
+"options": [
+"39%",
+"57%",
+"66%",
+"70%"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-94",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following parameters is most important in determining the width of a taxiway?",
+"options": [
+"Runway orientation",
+"Aircraft weight",
+"Taxiway length",
+"Aircraft wingspan"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-95",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "For the design of a runway, the primary purpose of a blast fence is to :",
+"options": [
+"Protect the aircraft during take-off",
+"Prevent the mixing of exhaust gases with taxiing aircraft",
+"Protect nearby structures from jet blast",
+"Increase the effective length of the runway"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-96",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "If the mean of the maximum daily temperature is 55.55 °C and mean of the average daily temperature is 25.25 °C for the hottest month of the year, what is the Airport Reference Temperature?",
+"options": [
+"35.35 °C",
+"49.20 °C",
+"32.15 °C",
+"47.68 °C"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-97",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the equilibrium cant in cm required for a 4° curve Meter Gauge track, if the maximum speed permitted is 100 kmph?",
+"options": [
+"25",
+"18",
+"15",
+"12"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-80-2025-98",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following methods is commonly used to prevent flooding of a tunnel during construction?",
+"options": [
+"Grouting",
+"Ventilation",
+"Shoring",
+"Dredging"
+],
+"answer": 0,
+"explanation": ""
+}
+]

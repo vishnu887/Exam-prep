@@ -1,0 +1,887 @@
+[
+{
+"id": "psc-97-2020-1",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The range of deformation where the material undergoes irreversible dimensional change is generally known as",
+"options": [
+"Elastic",
+"Plastic",
+"Creep",
+"Fatigue"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-2",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The intersection of the plane of the neutral layer with the cross section of the beam is called",
+"options": [
+"Neutral axis",
+"Point of contraflexure",
+"Influence line",
+"Elastic curve"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-3",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The ratio of Shear modulus to young’s modulus for a material with Poisson’s ratio of 0.25 is",
+"options": [
+"2",
+"0.2",
+"4",
+"0.4"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-5",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The failure of a material below the yield point, when subjected to repeated stresses is known as",
+"options": [
+"Fatigue",
+"Collapse",
+"Resilience",
+"Rupture"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-6",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Introduction of an internal hinge in a simply supported beam makes it",
+"options": [
+"Statically determinate",
+"Statically indeterminate",
+"Stable",
+"Unstable"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-7",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A truss is analysed assuming that",
+"options": [
+"The loads are applied along the axes of members only",
+"The loads are applied at the joints only",
+"Rotation of joints is not allowed",
+"The members undergo flexural deformation"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-8",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A funicular arch resists",
+"options": [
+"Flexure only",
+"Both flexure and shear",
+"Compression only",
+"Both compression and shear"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-9",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Kinematic indeterminacy at the fixed support of a plane frame is",
+"options": [
+"6",
+"3",
+"2",
+"0"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-11",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The pressure head, in meters of mercury, equivalent to the pressure head of 272 m of water is",
+"options": [
+"20",
+"200",
+"13.6",
+"1"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-12",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A wooden rectangular block of length 1 m is made to float in water with its axis vertical. If the centre of gravity of the floating body is 0.2 m above the centre of buoyancy, find the specific gravity of the wooden block.",
+"options": [
+"0.65",
+"0.6",
+"0.7",
+"0.75"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-13",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "For a uniform flow in a rectangular channel, the depth of flow is 1 m and Froude number is 2.0. Find the specific energy.",
+"options": [
+"3 m",
+"0.33 m",
+"1 m",
+"2 m"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-18",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "If a crop requires a total depth of 0.5 m of water for a base period of 100 days, then the duty in hectares/cumecs is about",
+"options": [
+"864",
+"1728",
+"100",
+"432"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-21",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A series of closely spaced contour lines represents a",
+"options": [
+"Uniform slope",
+"Plane surface",
+"Steep slope",
+"Gentle slope"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-23",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In GPS, elevation or vertical height is measured with reference to the",
+"options": [
+"Geoid",
+"mean sea level of the country",
+"Global mean sea level",
+"Ellipsoid"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-24",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "For a total station survey, prism/reflector is essential to measure",
+"options": [
+"Horizontal distances",
+"Vertical angles",
+"Horizontal angles",
+"Both angles and distances"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-25",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In GIS, a continuously varying phenomenon like temperature, ground water levels, etc. can be easily represented in",
+"options": [
+"Vector format",
+"Raster format",
+"Polygons and polylines format",
+"multiple point data format"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-26",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The reduced level of point A which is on the floor is 100.000 m and the backsight reading on A is 2.455 m. If the foresight reading on point B which is on the ceiling is 2.745 m, the reduced level of point B will be",
+"options": [
+"94.800 m",
+"99.710 m",
+"100.290 m",
+"105. 200 m"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-27",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The original cost of an equipment is Rs. 10,000/-. Its salvage value at the end of its total useful life of 5 years is Rs. 1,000/-. Its book value at the end of 2 years of its useful life (as per straight line method of evaluation of depreciation) will be",
+"options": [
+"Rs. 8,000/-",
+"Rs. 6,000/-",
+"Rs. 6,400/-",
+"Rs. 8,200/-"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-28",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the capitalised value of a property fetching a net annual rent of Rs. 1,000/- and the rate of interest is 8% ?",
+"options": [
+"Rs. 18,500/-",
+"Rs. 16,500/-",
+"Rs. 14,500/-",
+"Rs. 12,500/-"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-29",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The measurement of d.P.C. (damp Proof Course) is made in",
+"options": [
+"meters",
+"Square meters",
+"Cubic meters",
+"decimeters"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-30",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In long and short wall method of estimation, the length of long wall is the centre to centre distance between the walls and",
+"options": [
+"Breadth of the wall",
+"One fourth breadth of wall on each side",
+"Half breadth of wall on each side",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-33",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The most common admixture which commonly accelerate the setting of cement is",
+"options": [
+"Gypsum",
+"Calcium carbonate",
+"Calcium chloride",
+"Superplasticiser"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-34",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In a concrete mix, if the maximum size of coarse aggregate is increased, the proportion of fine to coarse aggregate should be",
+"options": [
+"decreased",
+"Increased",
+"Kept the same",
+"Not dependent on size of aggregate"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-35",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "After making 1 : 2 : 4 concrete by volume batching, it was noticed that the sand used was wet with 25% bulking. Hence the true mix proportion of this concrete will be",
+"options": [
+"1 : 1.75 : 4",
+"1 : 2.25 : 4",
+"1 : 2.50 : 4",
+"1 : 1.60 : 4"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-36",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Soundness test of cement is done to determine its",
+"options": [
+"durability in sea water",
+"Iron oxide content",
+"Free-lime content",
+"Alumina content"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-37",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A window which projects outside the room of a building is known as",
+"options": [
+"dormer window",
+"Bay window",
+"lantern window",
+"Casement window"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-38",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The foundation in which a cantilever beam is provided to join two footings is known as",
+"options": [
+"Strap footing",
+"Strip footing",
+"Combined footing",
+"Raft footing"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-39",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The type of pile which is driven at an inclination to resist inclined forces is known as",
+"options": [
+"Friction pile",
+"Sheet pile",
+"Batter pile",
+"Anchor pile"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-40",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The line of intersection of the surfaces of a sloping roof, forming an external angle exceeding 180° is",
+"options": [
+"Ridge",
+"Hip",
+"Valley",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-41",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Exposed portions of vertical surface at right angles to the door or window frame are known as",
+"options": [
+"Jambs",
+"Lintels",
+"Soffits",
+"Reveals"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-43",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Type of elevators suitable to serve low rises and heavy capacity are",
+"options": [
+"Traction elevators",
+"Hydraulic elevators",
+"dumbwaiters",
+"Goods elevators"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-49",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Whenever an activity has zero total float, then",
+"options": [
+"Its free float is also zero, but its independent float need not be zero",
+"Its independent float is also zero, but its free float need not be zero",
+"Both free float and independent float need not be zero",
+"Both free float and independent float are zero"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-51",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "High test hypochlorites contains how much percentage of available chlorine ?",
+"options": [
+"90%",
+"35%",
+"70%",
+"85%"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-52",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "As per BIS, the minimum per capita domestic consumption for rural communities with population upto 20,000 where piped water supply service connection is proposed is",
+"options": [
+"Not less than 70 – 100 I/c/d",
+"Not less than 40 I/c/d",
+"Not less than 135 – 225 I/c/d",
+"Not less than 100 – 135 I/c/d"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-54",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Type of alkalinity which is present in water sources for pH of 8.3 is",
+"options": [
+"Carbonate",
+"Bicarbonate",
+"Hydroxide",
+"Total alkalinity"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-55",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Odour of a water is determined at a temperature of",
+"options": [
+"25 – 28°C",
+"24 – 25°C",
+"20 – 22°C",
+"20°C"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-56",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In India, where rain occurs for a few months, the preferred sewerage system would be",
+"options": [
+"Combined system",
+"Separate system",
+"Partially separate system",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-58",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The relative stability of a sewage sample, whose d.O. equals the total oxygen required to satisfy BOd, is",
+"options": [
+"Zero",
+"1%",
+"100%",
+"Infinity"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-59",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "One dobson Unit (dU) is equal to",
+"options": [
+"1 mm",
+"0.1 mm",
+"0.01 mm",
+"0.001 mm"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-60",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In a conventional activated sludge plant, the oxygen demand is highest near the",
+"options": [
+"Inlet end of the aeration tank",
+"Outlet end of the aeration tank",
+"Inlet end of the clarifier",
+"Outlet end of the clarifier"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-61",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The final deflection limitation for floors and roofs due to all loads, including long term effect of temperature, creep and shortage",
+"options": [
+"Span/350",
+"Span/250",
+"20 mm",
+"Span/500"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-65",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The flexural strength of M25 grade concrete as per IS 456 : 2000",
+"options": [
+"25 mPa",
+"18.40 mPa",
+"3.5 mPa",
+"31.6 mPa"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-66",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The following two statements made for a simply supported under reinforced beam :\n1. Failure takes place by crushing of concrete before the steel has yielded.\n2. The neutral axis moves up as the load is increased. With reference to the above statements, which of the following applies ?",
+"options": [
+"Both the statements are true",
+"1 is true, but 2 is false",
+"1 is false, but 2 is true",
+"Both the statements are false"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-67",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The minimum grade of concrete to be used as per IS 456 : 2000 for an RC structure constructed along sea coast",
+"options": [
+"m20",
+"m25",
+"m30",
+"m35"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-68",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "As per IS 456 : 2000, the pH value of water for concrete mix shall not be less than",
+"options": [
+"7.0",
+"6.50",
+"6",
+"5.50"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-69",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The value of design bond stress in limit state method for plain bars in tension for m30 grade of concrete",
+"options": [
+"1.2 mPa",
+"1.4 mPa",
+"1.5 mPa",
+"1.7 mPa"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-70",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The minimum area of tension reinforcement in a beam shall be greater than",
+"options": [
+"0.85 bd/fy",
+"0.87 bd/fy",
+"0.85 fy/bd",
+"0.04 bd"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-71",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The minimum thickness of edge of an RCC footing on soils shall not be less than",
+"options": [
+"150 mm",
+"100 mm",
+"200 mm",
+"120 mm"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-74",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The partial safety factor for material resistance governed by ultimate stress is taken in IS 800 as",
+"options": [
+"1.15",
+"1.5",
+"1.25",
+"1.10"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-75",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In property class 6.8 of bolts the number 6 and 8 indicates the ultimate stress of _________ and yield stress of __________ respectively.",
+"options": [
+"800 mPa/600 mPa",
+"600 mPa/800 mPa",
+"600 mPa/480 mPa",
+"800 mPa/480 mPa"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-76",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which is considered as the mode of failure of a fillet weld ?",
+"options": [
+"Shear",
+"Tension",
+"Bearing",
+"Bending"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-80",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The theoretical value of effective length of a column effectively held in position and restrained against rotation in one end and restrained against rotation but not held in position at the other end is",
+"options": [
+"1.0 l",
+"2 l",
+"0.5 l",
+"0.7 l"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-83",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The rate of filtration in rapid gravity filters is",
+"options": [
+"100 to 200 litres per hour per sq. m of filter area",
+"3000 to 6000 litres per hour per sq. m of filter area",
+"500 to 1000 litres per hour per sq. m of filter area",
+"1000 to 3000 litres per hour per sq. m of filter area"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-88",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The conventional activated sludge plant has been modified to eliminate the primary sedimentation tank, and sludge digestion tank, in a process is called",
+"options": [
+"Oxidation pond",
+"Oxidation ditch",
+"Anaerobic contact process",
+"UASB reactor"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-89",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The septic tank effluent is not disposed off in",
+"options": [
+"Biological filters",
+"Soil absorption system",
+"Upflow anaerobic filters",
+"Stabilisation ponds"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-90",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which type of plume occurs when an inversion layer occurs at a short distance above the top of the stack, and super adiabatic conditions prevail below the stack ?",
+"options": [
+"Trapping Plume",
+"Fumigating Plume",
+"Fanning Plume",
+"lofting Plume"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-93",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The specific part of a signal cycle allocated to a traffic movement or combination of movements is called as",
+"options": [
+"Cycle time",
+"Green time",
+"Clearance time",
+"Phase"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-96",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the correction to be applied to the basic runway length of 2000 m for an airport site with 600 m rise in elevation above mean sea level, as per ICAO ?",
+"options": [
+"280 m increase",
+"140 m increase",
+"100 m decrease",
+"100 m increase"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-97-2020-98",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A 5 degree curve is situated in a broad gauge track with a ruling gradient of 1 in 200. The actual ruling gradient allowing grade compensation for curvature is equal to",
+"options": [
+"0.5",
+"0.4",
+"0.3",
+"0.2"
+],
+"answer": 2,
+"explanation": ""
+}
+]

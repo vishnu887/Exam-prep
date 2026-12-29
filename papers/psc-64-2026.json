@@ -1,0 +1,632 @@
+[
+{
+"id": "psc-64-2026-7",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the relation between Rotation Factor (RF) and Distribution Factor (DF)?",
+"options": [
+"RF = 0.5 DF",
+"RF = – 0.5 DF",
+"RF = 0.75 DF",
+"RF = – 1.5 DF"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-21",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In a closed traverse, the algebraic sum of latitudes should be",
+"options": [
+"Equal to departure",
+"Zero",
+"Equal to perimeter",
+"Equal to area"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-23",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A triangulation station is best located on",
+"options": [
+"Valley bottom",
+"Dense forest area",
+"Elevated point with intervisibility",
+"River bank"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-24",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Total Station becomes ineffective if",
+"options": [
+"There is no benchmark nearby",
+"Line of sight between the instrument and the prism is obstructed",
+"The area is perfectly flat",
+"The survey area is small"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-25",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which remote sensing resolution determines the smallest object that can be identified?",
+"options": [
+"Spectral resolution",
+"Temporal resolution",
+"Spatial resolution",
+"Radiometric resolution"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-27",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A building costing ₹ 20 lakh has a scrap value of ₹ 2 lakh after 30 years. Annual straight-line depreciation is",
+"options": [
+"₹ 40,000",
+"₹ 50,000",
+"₹ 60,000",
+"₹ 70,000"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-28",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Two buildings have the same construction cost. Can their valuations differ?",
+"options": [
+"Both must have identical valuation",
+"Valuation depends only on cost",
+"Age has no effect on valuation",
+"Location and income potential affect valuation"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-29",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which item is least likely to be measured in cubic meters?",
+"options": [
+"Earth filling in plinth",
+"Concrete work",
+"Wood work in frames",
+"Half-brick thick masonry"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-31",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Identify the statement which is not true. The process of cold working of steel",
+"options": [
+"increases the yield strength",
+"increases the ductility",
+"decreases the percentage elongation",
+"results in residual strain"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-32",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The main function of alumina in brick earth is to",
+"options": [
+"impart plasticity",
+"increase durability",
+"prevent shrinkage",
+"increase impermeability"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-33",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "As the fineness modulus of aggregate increases, its particle size",
+"options": [
+"decreases",
+"increases",
+"remains same",
+"none of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-34",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The portion of a wall on which the end of an arch rests is known as",
+"options": [
+"Abutment",
+"Lintel",
+"Soffit",
+"Nosing"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-35",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "For the durability of water tanks, the minimum grade of concrete shall be",
+"options": [
+"M10",
+"M20",
+"M30",
+"M40"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-37",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The lowest part of a structure which transmits the load to the soil is known as",
+"options": [
+"Superstructure",
+"Plinth",
+"Foundation",
+"Basement"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-38",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Temporary structures for workmen to construct high walls/columns is called",
+"options": [
+"Shoring",
+"Scaffolding",
+"Underpinning",
+"Formwork"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-39",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Failure of a component or a structure due to several cycles of repeated loads is called",
+"options": [
+"Fatigue failure",
+"Buckling failure",
+"Brittle fracture",
+"Flexural failure"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-40",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following chemicals causes rapid corrosion of steel reinforcement?",
+"options": [
+"Sulphate",
+"Carbon dioxide",
+"Alkali",
+"Chloride"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-42",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which among the following is a PERT event?",
+"options": [
+"Foundation digging is in progress",
+"Assemble the steel truss components",
+"Electrical works completed",
+"Quality control tests are being done"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-44",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Resource allocation is done to",
+"options": [
+"Increase the number of project activities",
+"Reduce the fluctuations in resource demand and usage",
+"Increase the project risk",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-45",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The decisions of the arbitrator in disputes related to construction activities is",
+"options": [
+"Not having legal binding",
+"Having legal binding on both parties",
+"Advisory only",
+"Subjected to the approval of superior officer"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-46",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Following options cannot be related to construction quality.",
+"options": [
+"Doing it right the first time and every time",
+"Increasing the variability",
+"Meeting or exceeding the needs of the customer",
+"Right value for the money invested"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-48",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following tools is used in quality management?",
+"options": [
+"Cash flow diagram",
+"Fish bone diagram",
+"EOQ model",
+"ABC analysis"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-49",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In ABC analysis, A category materials are",
+"options": [
+"Obsolete items",
+"Low value materials in high quantities",
+"High value materials in low quantities",
+"Medium value materials in moderate quantities"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-50",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In construction industry, liquidated damages refer to",
+"options": [
+"Payment for extra work",
+"Bonus for early completion",
+"Pre-agreed amount payable as compensation if a specific obligation is breached",
+"Penalties imposed"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-51",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "English",
+"question": "Which one of the following pairs is not correctly matched?",
+"options": [
+"Check valve - To check water flow in all directions",
+"Sluice valve - To control flow of water through pipelines",
+"Air valve - To release the accumulated air",
+"Scour valve - To remove silt in a pipeline"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-57",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is an anaerobic process for treating sewage?",
+"options": [
+"Oxidation ditch",
+"Imhoff tank",
+"Rotating biological contractors",
+"Activated sludge process"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-58",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The detention period of a septic tank is ______.",
+"options": [
+"1 minute",
+"1 hour",
+"12-36 hours",
+"1 week"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-60",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "______ is formed in filters due to insufficient washing of sand grains.",
+"options": [
+"Mud ball",
+"Air binding",
+"Sand leakage",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-72",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "An RCC column is considered short when",
+"options": [
+"Slenderness ratio < 12",
+"Slenderness ratio < 10",
+"Slenderness ratio < 15",
+"Slenderness ratio < 20"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-73",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The heel slab of a cantilever retaining wall is located",
+"options": [
+"In front of stem",
+"Below stem only",
+"On retained earth side",
+"On exposed face side"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-74",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A circular slab supported along its circumference and subjected to UDL develops",
+"options": [
+"Only radial moments",
+"Only circumferential moments",
+"Both radial and circumferential moments",
+"No bending moment"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-75",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Water retaining structures are generally designed using",
+"options": [
+"Limit State Method only",
+"Working Stress Method",
+"Plastic Method",
+"Ultimate Load Method"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-76",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Prestressing is the process of",
+"options": [
+"Increasing concrete grade",
+"Introducing compressive stress before loading",
+"Increasing steel area",
+"Reducing dead load"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-77",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The permissible tensile stress in concrete for water tanks is restricted mainly to",
+"options": [
+"Increase strength",
+"Prevent cracking and leakage",
+"Reduce dead load",
+"Improve workability"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-78",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A fillet weld is primarily subjected to",
+"options": [
+"Bearing stress",
+"Shear stress",
+"Torsion only",
+"Compression only"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-79",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The primary tensile stress in a circular water tank wall is",
+"options": [
+"Radial tension",
+"Hoop tension",
+"Shear stress",
+"Bearing stress"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-80",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The purpose of shear connectors in composite beams is to",
+"options": [
+"Increase dead load",
+"Prevent slip between steel and concrete",
+"Reduce span length",
+"Improve aesthetics"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-85",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Increasing the compactive effort generally results in",
+"options": [
+"Lower MDD and Higher OMC",
+"Higher MDD and Lower OMC",
+"Higher MDD and Higher OMC",
+"Lower MDD and Lower OMC"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-87",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The time factor for 50% consolidation is approximately",
+"options": [
+"0.197",
+"0.848",
+"0.187",
+"0.500"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-88",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "During seepage through an earth dam, piping is most likely to occur when",
+"options": [
+"Seepage velocity becomes zero",
+"Water table intersects downstream slope",
+"Soil becomes partially saturated",
+"Exit gradient exceeds critical hydraulic gradient"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-92",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "For a summit curve, the length of curve is governed by",
+"options": [
+"Overtaking sight distance only",
+"Stopping sight distance and driver's eye-object geometry",
+"Rate of change of centrifugal force",
+"Extra widening requirements"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-64-2026-96",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The principal advantage of transition curves in highway is",
+"options": [
+"Reduction in pavement thickness",
+"Gradual introduction of centrifugal force and superelevation",
+"Reduction in right-of-way requirements",
+"Increase in stopping sight distance"
+],
+"answer": 1,
+"explanation": ""
+}
+]

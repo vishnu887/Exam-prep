@@ -1,0 +1,1352 @@
+[
+{
+"id": "psc-82-2023-8",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The major components that comprise of the Indian financial system are:",
+"options": [
+"Financial institutions and markets",
+"Financial instruments",
+"Financial services",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-9",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The treasury bills are sold by:",
+"options": [
+"Central bank",
+"Government",
+"Commercial banks",
+"Bill brokers"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-10",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Shares issued to ensure more loyalty and participation of employees is called:",
+"options": [
+"Equity shares",
+"Sweat equity",
+"Preference shares",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-11",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Who is a cautious speculator?",
+"options": [
+"Bull",
+"Bear",
+"Stag",
+"Lame duck"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-12",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The instrument which helps commercial banks to meet the Cash Reserve Ratio is:",
+"options": [
+"Treasury bills",
+"Call and short notice money",
+"Commercial papers",
+"Certificate of deposits"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-13",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "––––––––––– are referred as rule of thumb, which applies in decision making to reduce the cognitive resources to solve a problem :",
+"options": [
+"Framing",
+"Heuristics",
+"Emotions",
+"Market impact"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-14",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The propensity of individuals to hold on to their losing stocks while selling their winning stocks early:",
+"options": [
+"Cognitive dissonance",
+"Confirmation bias",
+"Disposition effect",
+"Narrow framing"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-15",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Under the Markowitz approach, the important variable(s) used to determine efficient set of portfolios for investors are:",
+"options": [
+"Coefficient of correlation",
+"Return",
+"Standard deviation",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-16",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The Corner portfolio provides an analysis of:",
+"options": [
+"Risk",
+"Return",
+"Liquidity",
+"Risk and Return"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-17",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In which of the following model(s), the return of a security or portfolio is a linear function of the market return and this is represented by market indices?",
+"options": [
+"Markowitz model",
+"Sharpe Single Index Model",
+"Capital Asset Pricing Model",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-18",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "––––––––––– determines the risk factor of Security Market Line :",
+"options": [
+"Alpha",
+"Beta coefficient",
+"Standard deviation",
+"Correlation"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-19",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "––––––––––– is a combination of one call option and one put option with different exercise prices, but with the same expiration date :",
+"options": [
+"Strangle",
+"Straddle",
+"Strap",
+"Strip"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-20",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Equity swaps are entered to:",
+"options": [
+"Avoid transaction cost",
+"Limitation on leverage",
+"Avoid local dividend taxes",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-21",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "––––––––––– is an agreement between two parties to exchange a series of cash flows over a period in the future :",
+"options": [
+"Swaps",
+"Options",
+"Futures",
+"Forwards"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-22",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Who is entitled to relief for award made by the government in public interest?",
+"options": [
+"HUF",
+"An individual",
+"All assesses",
+"A company assesse only"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-23",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Residential status is determined for:",
+"options": [
+"Assessment year",
+"Previous year",
+"Accounting year",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-24",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "––––––––––– is the highest administrative authority for income tax in India :",
+"options": [
+"Finance minister",
+"CBDT",
+"President of India",
+"Director of Income Tax"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-25",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Income from house property is exempted from tax under ––––––––––– of Income Tax Act 1961 :",
+"options": [
+"Section 12",
+"Section 16",
+"Section 10",
+"Section 15"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-26",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The authority to levy and collect IGST is:",
+"options": [
+"Union territories",
+"State governments",
+"Central government",
+"Central and State governments"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-27",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A registered person shall pay GST of a month:",
+"options": [
+"At the end of the month",
+"At the beginning of the month",
+"on 15th of next month",
+"on 20th of next month"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-28",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "X is appointed by a company in Delhi for a package of Rs.7,00,000 pa. which includes Basic Salary Rs.3,00,000 ,Transportation allowance Rs. 20,000, Deposit in approved Gratuity Rs. 21,000, Reimbursement of Medical expenses Rs. 15,000, House Rent Allowance Rs. 1,44,000, Special Allowance Rs. 2,00,000. Employee paid professional tax of Rs. 200 p.m. and house rent Rs. 15,000 p.m. What is his taxable income from salary for the assessment year 2022-23?",
+"options": [
+"4,88,200",
+"4,82,600",
+"4,68,200",
+"4,28,600"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-29",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "When actual loss in the process is greater than the estimated normal loss, it is the case of:",
+"options": [
+"Abnormal process loss",
+"Process loss",
+"Abnormal gain",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-30",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "––––––––––– refers to the amount by which sales revenue can fall before a loss is incurred. :",
+"options": [
+"Contribution",
+"Margin of safety",
+"Break-even point",
+"Break-even analysis"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-31",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A technique used for business decision making based on 80/20 rule:",
+"options": [
+"Total productivity management",
+"Pareto analysis",
+"Productivity audit",
+"Theory of constraint"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-32",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For ascertainment of cost of materials purchased, which of the following is deducted?",
+"options": [
+"Packing and forwarding charges",
+"Trade discount",
+"Quantity discount",
+"Trade discount and quantity discount"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-33",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "––––––––––– is that part of production which does not meet the dimensional or quality standard :",
+"options": [
+"Waste",
+"Spoilage",
+"Scrap",
+"Defectives"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-34",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Under ABC analysis, materials are classified on the basis of:",
+"options": [
+"Durability",
+"Importance to production",
+"Value of materials",
+"Size of materials"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-35",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "––––––––––– is that part of material cost variance which is due to the difference between standard quantity and actual quantity used :",
+"options": [
+"Material price variance",
+"Material usage variance",
+"Material mix variance",
+"Material yield variance"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-36",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Non-controlling interest is equal to:",
+"options": [
+"Paid up value of shares held by outsiders in the subsidiary company",
+"Paid up value of shares held by outsiders in the subsidiary company plus proportionate share in reserves and surplus of the subsidiary company belongs to outsiders",
+"Paid up value of shares held by outsiders in the subsidiary company plus proportionate share in reserves and surplus, and increase in the value of assets of the subsidiary company belongs to outsiders",
+"Paid up value of shares held by outsiders in the subsidiary company minus proportionate share in reserves and surplus and increase in the value of assets of the subsidiary company belongs to outsiders"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "While solving a problem of corporate restructuring, if the question gives you information to compute consideration under net payment method, net asset method, lumpsum method and share exchange method. Which method do you apply to compute purchase consideration?",
+"options": [
+"Share exchange method",
+"Lumpsum method",
+"Net asset method",
+"Net payment method"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-38",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The “insolvency resolution process costs” means:\n(i) the amount of any interim finance and the costs incurred in raising such finance\n(ii) the fees payable to any person acting as a resolution professional\n(iii) any costs incurred by the resolution professional in running the business of the corporate debtor as a going concern\n(iv) any costs incurred at the expense of the Government to facilitate the insolvency resolution process",
+"options": [
+"Only (ii), (iii) and (iv)",
+"Only (i), (ii) and (iii)",
+"Only (i), (ii) and (iv)",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-39",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statements are true about external reconstruction:\n(i) Company losses its identity\n(ii) Overvalued assets are revalued at their net worth and the losses are written off\n(iii) A new company is formed in place of the old company\n(iv) Debenture holders and creditors will have to be settled",
+"options": [
+"Only (i), (ii) and (iii)",
+"Only (i),(ii) and (iv)",
+"Only (i) , (iii) and (iv)",
+"Only (ii),(iii) and (iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-40",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "State the order of payment in the liquidation of companies:\n(i) Preferential creditors\n(ii) Expenses of winding up\n(iii) Creditors secured by a floating charge on assets\n(iv) Unsecured creditors",
+"options": [
+"(ii), (iii), (i) and (iv)",
+"(i), (ii), (iii) and (iv)",
+"(iii), (i), (ii) and (iv)",
+"(iii), (ii), (i) and (iv)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-41",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Hermanson model of valuation of human resource assets is used in:",
+"options": [
+"Return on effort employed model",
+"Present value method",
+"Replacement cost approach",
+"Standard cost method"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-42",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which approach in social responsibility accounting states “by maximizing the profits within the constraints of existing legal and ethical framework, business corporations are acting in the best interest of the society at large”:",
+"options": [
+"Integral Welfare Theoretical Approach",
+"Descriptive Approach",
+"Programme Management Approach",
+"Classical Approach"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-43",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "“The Companies establish a foreign subsidiary and empower its executives”. This statement is true for:",
+"options": [
+"Polycentric Approach",
+"Regiocentric Approach",
+"Ethnocentric Approach",
+"Geocentric Approach"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The significant features of TRIMs include:\n(i) Participation of foreign equity should be allowed up to 100%\n(ii) Export of the part of the final product will not be mandatory\n(iii) Granting of permission without restriction to import raw materials and other components\n(iv) Phased manufacturing programme will be introduced to increase the domestic content of manufacture",
+"options": [
+"(i), (ii) and (iii)",
+"(i), (ii) and (iv)",
+"(ii), (iii) and (iv)",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The exchange rate is determined based on the interaction of real income, interest rates, risk, price level and wealth. This statement stands for which theory of exchange rate behaviour:",
+"options": [
+"Balance of payment approach",
+"Monetary approach",
+"Portfolio balance approach",
+"Net income approach"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-46",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is not the funding objective of IBRD?",
+"options": [
+"To provide the funds to borrowers at the possible lowest cost through manipulating the currency mix",
+"To provide short-term assistance to correct the balance of payments disequilibrium of member countries",
+"To provide an appropriate degree of maturity transformation between borrowing and lending",
+"To make sure of the availability of funds in the market"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Japan sells its electronic products at a high price in Japan and sells the same product consistently at lower prices in the USA and India. Identify the type of dumping:",
+"options": [
+"Reverse dumping",
+"Sporadic dumping",
+"Predatory dumping",
+"Persistent dumping"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-48",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "This option can be exercised only on the exercise date:",
+"options": [
+"Call option",
+"Put option",
+"European option",
+"American option"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which among the following is the best example of international cartels?",
+"options": [
+"OPEC",
+"SAARC",
+"NAFTA",
+"ASEAN"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-50",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Under McKinsey 7-S framework for organizational effectiveness, the hard elements are:",
+"options": [
+"Style, staff and skills",
+"Structure, strategy and skills",
+"Strategy. structure and systems",
+"Structure, systems and styles"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-51",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "“There cannot be a particular management action which will be suitable for all situations” This quotation is the basic idea of :",
+"options": [
+"Systems approach",
+"Management science approach",
+"Human behaviour approach",
+"Contingency approach"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-52",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is not true about strategy?",
+"options": [
+"Determining what and why aspects of actions",
+"Prescribes direction for actions",
+"Derived from organizational objectives",
+"It indicates the destination"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-53",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "According to Herzberg’s motivation-hygiene theory, which one of the following is a motivating factor?",
+"options": [
+"Work itself",
+"Company policy",
+"Job security",
+"Interpersonal relations"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-54",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Managerial grid has been developed by:",
+"options": [
+"Elton Mayo",
+"Rensis Likert",
+"Blake and Mouton",
+"W J Reddin"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-55",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Internal failure cost does not include:",
+"options": [
+"the wasted time",
+"the missed milestones",
+"the overtime to get back onto schedule",
+"customer service costs"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-56",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "One who finishes the work well ahead of schedule, but fails to take his group’s needs into account is known as:",
+"options": [
+"Preemptive",
+"People pleaser",
+"Perfectionist",
+"Procrastinator"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-57",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The arguments of stakeholder theory are based upon:",
+"options": [
+"Trusteeship theory",
+"Social contract theory",
+"Transaction cost theory",
+"Opportunity cost theory"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-58",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The gatekeepers of corporate governance in India are :\n(i) SEBI\n(ii) RBI\n(iii) Auditors\n(iv) Board of Directors",
+"options": [
+"Only (i), (iii) and (iv)",
+"Only (i), (ii) and (iv)",
+"Only (i), (ii) and (iii)",
+"Only (ii), (iii) and (iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-59",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Identify the argument against the social responsibility of business :",
+"options": [
+"Long-run profits",
+"Public image",
+"Stakeholder interests",
+"Too much power"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-60",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The Companies Act has placed the following disabilities on the directors :\n(i) Any provision in the Articles which exempts a director from any liability on account of any negligence, default, misfeasance, breach of duty or breach of trust.\n(ii) An undischarged insolvent.\n(iii) Holding directorship in more than 15 companies.\n(iv) A company, without obtaining the previous approval of the central government make any loan to the director.",
+"options": [
+"Only (ii), (iii) and (iv)",
+"Only (i), (ii) and (iv)",
+"Only (i), (ii) and (iii)",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-61",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Where the chairman of the board is a non-executive director but is related to any promoter, the proportion of independent directors to be included in the board as per Companies Act 2013 :",
+"options": [
+"atleast 1/3",
+"atleast 1/2",
+"atleast 2/3",
+"atleast 1/4"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-62",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is not true about the audit committee as per Clause 49?",
+"options": [
+"The Company secretary shall act as secretary to the committee",
+"The Chairman of the audit committee shall be an independent director",
+"One-Third of the members of the audit committee shall be independent directors",
+"The chairman of the audit committee shall present at the annual general body meeting to answer the shareholder queries"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-63",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "According to M. Rokeach’s types of values, which one of the following is a terminal value?",
+"options": [
+"Comfortable life",
+"Hard work and achievement",
+"Education and intellectual pursuits",
+"Caring towards others"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-64",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is not true about the profitability index?",
+"options": [
+"Profitability index is the ratio of benefits to cost",
+"Profitability index is also called the present value index",
+"If the profitability index is equal to one, then the net present value will be equal to one",
+"If the profitability index is more than one accept the project"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "“Permanent working capital requirements should be financed by long-term funds and temporary working capital requirements should be financed out of short-term funds” Identify the approach :",
+"options": [
+"Hedging approach",
+"Conservative approach",
+"Aggressive approach",
+"Zero working capital approach"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-66",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Optimum capital structure is determined by taking into consideration :\n(i) Financial leverage\n(ii) Cost of capital\n(iii) Value of the firm",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which theory of dividend states “dividends are irrelevant to shareholders wealth”?",
+"options": [
+"Gordon’s dividend theory",
+"Walter’s dividend theory",
+"Modigliani and Miller dividend theory",
+"Graham and Dodd dividend theory"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A highly geared company exposes to :",
+"options": [
+"Inflation risk",
+"Financial risk",
+"Business risk",
+"Interest rate risk"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-69",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The salient features of a financial lease are :\n(i) It is an intermediate to the long-term non-cancellable arrangement\n(ii) The lessee is responsible for maintenance, insurance and taxes\n(iii) The lease is not fully amortized during the primary lease period\n(iv) The lessee usually enjoys the option of renewing the lease for further periods for very nominal lease rentals",
+"options": [
+"Only (i), (ii) and (iv)",
+"Only (i), (ii) and (iii)",
+"Only (i), (iii) and (iv)",
+"All of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-70",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Wealth maximization objective stands for",
+"options": [
+"Maximizing earnings per share",
+"Maximizing the value of debt instruments",
+"Maximizing the market value of equity share",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-72",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What does a Curriculum include?",
+"options": [
+"Instructional units, plans and resources",
+"Interactive system",
+"Outline of concepts taught",
+"All the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-73",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The Evaluation system that is used to identify the scope and potential for improvement",
+"options": [
+"Summative",
+"Formative",
+"Norm-referenced",
+"Criterion-referenced"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The effectiveness of teaching is evaluated in terms of :",
+"options": [
+"Learning Outcome",
+"Student’s interest",
+"Teaching aids used",
+"Coverage of syllabus"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-75",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The Theory of learning that provides support for active learner’s participation in the interactional setting with intrinsic motivation :",
+"options": [
+"Reinforcement theory",
+"S-R theory",
+"Constructivist theory",
+"Insight theory"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-76",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Research carried on several time periods :",
+"options": [
+"Descriptive",
+"Applied",
+"Longitudinal",
+"Fundamental"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-77",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A research design should provide detailed information about :\n(i) The ethical issues\n(ii) The data collection methods\n(iii) The study population",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"Only (ii) and (iii)",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-78",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is one of the major ethical problems in research?",
+"options": [
+"Breach of confidentiality",
+"Autonomous Technology",
+"Beneficence",
+"Fidelity"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-79",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The research process is outlined in the research proposal, so that the ____________ and appropriateness can be examined by others :",
+"options": [
+"Variance",
+"Validity",
+"Relevance",
+"Appearance"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-81",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are incorrect regarding the Environment Protection Act, 1986?\n(i) The Act empowers the central government or its officers to take for the purpose of analysis, samples of air, water, soil or other substances from any premise, factory and so on as maybe prescribed.\n(ii) The Act empowers the exclusive power to prosecute under Indian environmental laws to the government.\n(iii) The Act prescribes punishment with imprisonment or fine or both for the violators.",
+"options": [
+"Only (i)",
+"Only (ii)",
+"Only (iii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-82",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following Directive Principles can be described as liberal democratic in character?\n(i) To make provision for securing the right to work, to education and public assistance in cases of unemployment, old age, sickness and disablement and in other cases of undeserved want. (Article 41)\n(ii) To make provisions for just and human conditions of work and maternity relief. (Article 42)\n(iii) To prohibit the consumption of intoxicating drinks and drugs which are injurious to health (Article 47)",
+"options": [
+"Only (i) and (iii)",
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"None of the above (i), (ii) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-83",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are true regarding the provisions for resolving deadlock between two houses of the State Legislature regarding Bills other than money bills?\n(i) By a joint sitting of the two houses of the state legislature.\n(ii) The will of the upper house shall prevail ultimately.\n(iii) The will of the lower house shall prevail ultimately.",
+"options": [
+"Only (i)",
+"Only (ii)",
+"Only (iii)",
+"(i), (ii) and (iii) None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-84",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are incorrect regarding the circumstances under which the Governor cannot promulgate an ordinance without the prior sanction of the president?\n(i) If a bill containing the same provisions would require the prior sanction of the president before it is introduced.\n(ii) If he would have deemed necessary to reserve a bill containing the same provisions for the consideration of the president.\n(iii) If an act under the same provisions would have been reserved for the consideration of the president and require his assent.",
+"options": [
+"Only (i) and (iii)",
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"None of the above (i), (ii), (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-85",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following amendment Act provided for the establishment of a National Commission for Scheduled caste and Scheduled tribes?",
+"options": [
+"The Constitution (64th Amendment) Act, 1987",
+"The Constitution (56th Amendment) Act, 1988",
+"The Constitution (65th Amendment) Act, 1990",
+"The Constitution (61st Amendment) Act, 1990"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-86",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following features is/are correct regarding Right to Equality in Indian Constitution?\n(i) It ensures equality of opportunity in matters of public employment.\n(ii) It prohibits special treatment of any section of society including Scheduled Caste and Scheduled Tribes.\n(iii) It abolishes titles other than academic and military.",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"Only (ii) and (iii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-87",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following committees makes recommendations to the President of India regarding the appointment of the Chief Information Commissioner and Information Commissioners of the Central Information Commission?",
+"options": [
+"The Committee consisting of the Prime Minister of India, the leader of opposition in Lok Sabha and a Union Cabinet Minister nominated by the Prime Minister",
+"The Committee consisting of the Prime Minister of India, the leader of opposition in the Lok Sabha and Chief Justice of India.",
+"The Committee consisting of The Prime Minister, Speaker of Lok Sabha and chief Justice of India.",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-88",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are incorrect regarding the powers of National Human Rights Commission?\n(i) It enjoys judicial powers to punish the offenders.\n(ii) National Human Rights Commission receive financial assistance from the central Government.\n(iii) National Human Rights Commission investigates cases of human rights violations conducted by armed forces in the country.",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (i) and (iii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-89",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following procedures is/are correct regarding the procedure for the passing of Money Bills In Parliament?\n(i) A Money Bill shall not be introduced in the Council of States.\n(ii) The Council of States cannot reject Money Bill but it can amend it.\n(iii) The Council of States must return the Money Bill within a period of 14 days from the date of receipt of the Bill with or without recommendation.",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (i) and (iii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-90",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are true regarding the total number of members of the Union Public Service Commission?\n(i) The Constitution itself specifies the number of members of the Union Public Service Commission.\n(ii) The President is empowered to determine the number of members of the Union Public commission.\n(iii) The Parliament is empowered to determine the number of members of the Union Public Service Commission.",
+"options": [
+"Only (i)",
+"Only (ii)",
+"Only (iii)",
+"None of the above (i), (ii) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-91",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Who were the leaders of Vaala Samudaya Parishkarani Sabha?:\n(i) Panditkaruppan\n(ii) N. Krishnan\n(iii) V.V. Velukkutti Arayan\n(iv) Rao Bahadur Govindan",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"All of the above (i), (ii), (iii) and (iv)",
+"Only (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-92",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Who led the march, popularly known as savarnajatha in 1925 in Vaikam Sathyagraha?",
+"options": [
+"Mannath Pathmanabhan",
+"T. K. Madhavan",
+"K.P. Kesava Menon",
+"C.V. Kunhiraman"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-93",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The famous Janamma and others case is connected with which of the following religious sect?",
+"options": [
+"Sadhu Jana Paripalana Sangam",
+"Vaala Samudaya Parishkarani Sabha",
+"Prathyaksha Raksha Daiva Sabha",
+"Sahodara Prasthanam"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-94",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following organization supported the Rationalist movement of Kerala?",
+"options": [
+"Sahodara Sangham",
+"SNDP",
+"Sadhujana Paripalana Sangham",
+"Samathwasamajam"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-95",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Identify the newspapers which spread the messages of Sree Narayana Guru?\n(i) Sujanandini\n(ii) Keralakaumudi\n(iii) Yoganadam\n(iv) Deepika",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"All of the above (i), (ii), (iii) and (iv)",
+"Only (i), (ii) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-96",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Among the following which women leaders violated caste restrictions among the Brahmins :\n(i) Aryapallam\n(ii) Parvathy Nenmenimangalam\n(iii) Lalitha Prabhu\n(iv) Lalithambika Antharjanam",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"All of the above (i), (ii), (iii) and (iv)",
+"Only (i), (ii) and (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-97",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Kavibharatam was written by whom?",
+"options": [
+"Kodungallur Kunjikuttan Thampuran",
+"A. R. Rajaraja Varma",
+"Kerala Varma Valiyakoyithampuran",
+"Ullor S. Parameswara Iyyer"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-98",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which among the following drama Kerala People’s Arts club staged firstly in 1951?",
+"options": [
+"Ningalenne Communistakki",
+"Ente Makananu Sari",
+"Kootukudumbam",
+"Mudiyanaya Puthran"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-82-2023-99",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Puthuvayalil Narayanan Panicker is connected with which of the movements of Kerala?",
+"options": [
+"Library Movement",
+"Literary Movement",
+"Yukthivadi Movement",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+}
+]

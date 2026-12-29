@@ -1,0 +1,992 @@
+[
+{
+"id": "psc-75-2023-1",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Specific resistance of a conductor depends on",
+"options": [
+"Conductor diameter",
+"Conductor material",
+"Conductor length",
+"Conductor radius"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-3",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Given 3 equal resistances. How many combinations of these three resistances can be made ?",
+"options": [
+"4",
+"6",
+"3",
+"5"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-4",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Node analysis is an application of",
+"options": [
+"KVl",
+"KCl",
+"Ohm’s law",
+"Joule’s law"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-5",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Electric power is\ni. Voltage × current\nii. Rate of energy\niii. Rate of work done\niv. Capacity to build voltage",
+"options": [
+"i",
+"i and ii",
+"i, ii and iii",
+"all of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-6",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The rms value of Sinusoidal ac current is equal to its value at an angle of",
+"options": [
+"60°",
+"30°",
+"45°",
+"90°"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-8",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Peak factor of a Sinusoidal wave is",
+"options": [
+"1.11",
+"1.33",
+"1.41",
+"1.66"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-9",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The value of equivalent load resistance R to be connected across a battery of internal resistance r to get maximum power transfer to the load is",
+"options": [
+"R > r",
+"R < r",
+"R = 0",
+"R = r"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-11",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a three phase system, the voltage between 2 phases is",
+"options": [
+"Terminal voltage",
+"line voltage",
+"Phase voltage",
+"None"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-12",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a three phase system, voltage across phase to neutral is called",
+"options": [
+"line voltage",
+"Terminal voltage",
+"Phase voltage",
+"Neutral voltage"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-14",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a three phase ac circuit, the sum of all three generated voltages is",
+"options": [
+"Infinite",
+"One",
+"Zero",
+"3 times maximum value"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-15",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If time period of an alternating voltage is increased, what happens to its average value ?",
+"options": [
+"Increases",
+"Remains same",
+"Can’t determine",
+"decreases"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-16",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a parallel plate capacitor of capacitance value c, a plate is inserted at the middle of the capacitor. What happens to its capacitance ?",
+"options": [
+"Remains same",
+"doubles",
+"Became halved",
+"Quarter the value of initial capacitance"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-17",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If rms voltage of V volts gets transformed to another circuit to get 10 V rms, then the impedance of the transformed circuit will be",
+"options": [
+"Higher than initial circuit",
+"lower than initial circuit",
+"Cannot be determined",
+"10 times the first circuit"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-18",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If number of turns, area of core and length of magnetic path are doubled, what happens to the inductance of a coil ?",
+"options": [
+"2 times",
+"4 times",
+"remains same",
+"8 times"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-19",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An instantaneous change in voltage is not possible in",
+"options": [
+"Capacitor",
+"Inductor",
+"Resistor",
+"Battery"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-20",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Between 1 mA to 20 mA, electric shock will be",
+"options": [
+"just bearable",
+"painful",
+"stop breathing",
+"fibrillation of heart"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-25",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following types of charges on surface has position but not the dimensions ?",
+"options": [
+"line charge",
+"Surface charge",
+"Volume charge",
+"None of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-26",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "during thunderstorm a 50 C charge is discharged between clouds. The time of discharge is 20 ms. determine the lightning current.",
+"options": [
+"3 mA",
+"5 mA",
+"2.5 mA",
+"None of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-27",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A capacitor is charged from a battery. After fully charged the battery is removed and a identical uncharged capacitor is connected in parallel. The total energy of the combination is",
+"options": [
+"Increases by a factor of 2",
+"Remain constant",
+"decreases by a factor of 2",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-31",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Colour rendering index of lEd lamps",
+"options": [
+"60 – 75",
+"70 – 95",
+"95 – 100",
+"55 – 60"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-33",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "minimum size of earth conductor for 30 – 50 HP motor in SWG is",
+"options": [
+"5 SWG",
+"2 SWG",
+"1 SWG",
+"6 SWG"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-34",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "One lamb should be controlled from 6 different places, for that how many intermediate and two way switches are needed ?",
+"options": [
+"3 intermediate and 2 two way switch",
+"4 intermediate and 2 two way switch",
+"5 intermediate and 1 two way switch",
+"6 intermediate and 2 two way switch"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "IE Rule 88 deals with",
+"options": [
+"Shielding of equipment",
+"Guarding in electrical system",
+"Earthing of cable sheath",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-38",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The length of thread in GI conduit is",
+"options": [
+"11 mm – 27 mm",
+"5 mm – 10 mm",
+"27 mm – 35 mm",
+"15 mm – 30 mm"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-39",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the short time temperature rating of XlPE cable ?",
+"options": [
+"130°C",
+"110°C",
+"90°C",
+"80°C"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-40",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Typical tripping time for ‘C’ type mCB is of",
+"options": [
+"0.04 to 1 Second",
+"0.04 to 5 Second",
+"0.04 to 3 Second",
+"0.4 to 5 Second"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-42",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How can be connect the pressure coil of a wattmeter is, which consists of two pressure coils ?",
+"options": [
+"Series or parallel",
+"Series only",
+"Parallel only",
+"Cannot be connected at all"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-43",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Integrating principle in the digital measurement is the conversion of",
+"options": [
+"Voltage to current",
+"Current to voltage",
+"Voltage to frequency",
+"Frequency to voltage"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about Owen’s bridge ?\ni. measurement of unknown inductance.\nii. measurement of incremental permeability.\niii. measurement of incremental inductance.",
+"options": [
+"Only i",
+"Only i and ii",
+"Only ii and iii",
+"All of the above (i, ii and iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A circle is seen on the screen of a CRO when two time varying signals of same frequency and same magnitude are applied to X and y plates of CRO. The relative phase difference is",
+"options": [
+"360°",
+"90°",
+"180°",
+"45°"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-46",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Calibration of a voltmeter is done through",
+"options": [
+"A hertz meter",
+"An ampere hour meter",
+"A signal generator",
+"A potentiometer"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What would be the sensitivity of an ammeter which requires change of 2A in its coil to produce a change in deflection of the pointer by 6 mm ?",
+"options": [
+"0.3 mm/A",
+"0.3 A/mm",
+"3 mm/A",
+"3 A/mm"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-48",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A 0 to 300 V voltmeter has guaranteed accuracy of 1% full scale reading. The voltage measured by the instrument is 96 V. The percent limiting error is",
+"options": [
+"0.32%",
+"3.13%",
+"1.81%",
+"0.81%"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If an instrument has cramped scale for larger values, then it follows",
+"options": [
+"Uniform law",
+"Square law",
+"logarithmic law",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-50",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The power of a 1-phase 3.3 kV load drawing a current of 30 A is required to be measured by means of a wattmeter having potential terminals marked as 110 V and current terminals as 6 A. What is the transformation ratio of the CT ?",
+"options": [
+"5 A",
+"0.2 A",
+"18.33 A",
+"0.5 A"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-56",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A three phase slip-ring induction motor is wound for four poles in stator and six poles in rotor. When a three phase balanced voltage source at 50 Hz is applied to the motor, it will run at",
+"options": [
+"1500 rpm",
+"1000 rpm",
+"750 rpm",
+"Not run"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-58",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following single phase motor has highest starting torque ?",
+"options": [
+"Capacitor start motor",
+"Repulsion motor",
+"Shaded pole motor",
+"Split-phase motor"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-60",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For a given stepper motor, which of the following torque has the highest numerical value ?",
+"options": [
+"Pull in torque",
+"Pull out torque",
+"Holding torque",
+"detent torque"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-64",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A dC shunt motor having unsaturated magnetic circuit runs at 1500 rpm with rated voltage. If the applied voltage is half of rated voltage, the motor will run at",
+"options": [
+"750 rpm",
+"1000 rpm",
+"1200 rpm",
+"1500 rpm"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The most suitable generator for welding purpose is",
+"options": [
+"shunt generator",
+"separately excited generator",
+"cumulative compound generator",
+"differential compound generator"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-71",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For variable heads of near about less than 30 m, which type of turbine is used in hydropower station ?",
+"options": [
+"Pelton turbine",
+"Kaplan turbine",
+"Francis turbine",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-73",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Series capacitive compensation on EHV transmission lines is used to",
+"options": [
+"reduce the voltage profile",
+"reduce the line loading",
+"improve the protection of the line",
+"improve the stability of the system"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Type of tidal energy generator which uses in a large dam is known as",
+"options": [
+"barrage",
+"lagoon",
+"tidal stream",
+"gateway"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-75",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In an open cycle mHd steam power plant, the temperature at the entrance of mHd duct is",
+"options": [
+"1000 – 1250 K",
+"1500 – 2000 K",
+"2000 – 2500 K",
+"2500 – 3000 K"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-76",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The angle at which a PV panel is installed from the horizontal affect its output. The ideal angle from horizontal surface is",
+"options": [
+"10° – 20°",
+"20° – 30°",
+"30° – 45°",
+"50° – 60°"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-77",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Wind mill called as ‘darriens’ mill is",
+"options": [
+"Flexible boom mill",
+"Vertical axis mill",
+"Horizontal axis single blade mill",
+"Horizontal axis bicycle wheel mill"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-78",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the average wind velocity observed on earth ?",
+"options": [
+"14 m/sec",
+"9 m/sec",
+"4 m/sec",
+"1 m/sec"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-79",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The type of insulator used on line up 33 KV is\ni. Pin insulator\nii. Reel insulator\niii. Post insulator\niv. Strain insulator",
+"options": [
+"i and ii",
+"ii and iii",
+"i and iv",
+"iii and iv"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-80",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the angle between the pole and stay in overhead lines ?",
+"options": [
+"60°",
+"45°",
+"10°",
+"30°"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-81",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The output of an ANd gate is high when",
+"options": [
+"All inputs are high",
+"All inputs are low",
+"Any one of the inputs are high",
+"Any one of the inputs are low"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-82",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The decimal number corresponding to binary number 1101101.1011 is",
+"options": [
+"119.5786",
+"111.7856",
+"109.6875",
+"191.8657"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-83",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about de-morgan’s theorem ?\ni. The complement of a product variable is equal to the sum of the complement of the variables.\nii. The complement of a sum variable is equal to the product of the complement of the variables.\niii. The complement of two or more variables OR ed is equal to the ANd ing of the complement of the individual variables.",
+"options": [
+"Only i",
+"Only i and ii",
+"Only iii",
+"All of the above (i, ii and iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-84",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A digital circuit which accepts two input bits, one input carry bit and generates a sum output bit and a carry bit is known as",
+"options": [
+"BCd adder",
+"Full adder",
+"Half adder",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-85",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following flip-flop has invalid states in the output when all inputs are high ?",
+"options": [
+"S R Flip-flop",
+"J K Flip-flop and",
+"D Flip-flop",
+"Both"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-86",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The maximum voltage that appears across a diode in full wave rectifier during its blocking state is called",
+"options": [
+"Cut in Voltage",
+"Ripple Voltage",
+"Forward Breakdown Voltage",
+"Peak Inverse Voltage"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-87",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following method is/are not used for triggering a Thyristor ?",
+"options": [
+"di/dt triggering",
+"light triggering",
+"forward voltage triggering",
+"none of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-88",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is a bidirectional Thyristor ?",
+"options": [
+"SCR",
+"TRIAC",
+"IGBT",
+"FET"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-89",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following commutation method is employed in series inverters ?",
+"options": [
+"line commutation",
+"Natural commutation",
+"load commutation",
+"All of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-90",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is a dc regulated power supply that performs only stepdown of voltage ?",
+"options": [
+"Cuk converter",
+"Buck converter",
+"Cyclo converter",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-91",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following consists of a mechanical valve operated through an electrical coil ?",
+"options": [
+"Pneumatic valve",
+"Plug valve",
+"Hydraulic valve",
+"Solenoid valve"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-92",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following starter is most economical and suitable for starting a 3.5 KW SCIm ?",
+"options": [
+"Auto transformer starter",
+"Star delta starter",
+"direct on line starter",
+"Two point starter"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-93",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Two motors A and B are operated such a way that motor B should start only after motor A has started. Which of the following arrangement is correct for this operation ?\ni. Insert a normally open contact of contactor A in series with the contactor coil B.\nii. Insert a normally closed contact of contactor A in series with the contactor coil B.\niii. Insert a normally open contact of contactor B in series with the contactor coil A.",
+"options": [
+"Only i",
+"Only iii",
+"Only i and ii",
+"Only ii"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-94",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following sequence of connection is/are correct about an AC motor control circuit ?\ni. line – Fuse – N/C push button switch – N/O push button switch – OlR – Relay coil – Neutral\nii. line – Fuse – N/C push button switch – Neutral – N/O push button switch – OlR – Relay coil\niii. line – Fuse – N/C push button switch – N/O push button switch – OlR – Neutral – Relay coil",
+"options": [
+"Only ii",
+"Only iii",
+"Only i",
+"All of the above (i, ii and iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-95",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following relay have inverse time current characteristic ?",
+"options": [
+"Time delay relay",
+"Over current relay",
+"Frequency response relay",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-97",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A three phase induction motor is said to be operated in single phasing condition when\ni. Single phase is supplied to the motor.\nii. One of the three fuses on supply line blows off.\niii. Only two phases are supplied to the motor.",
+"options": [
+"Only i",
+"Only iii",
+"All of these (i, ii and iii)",
+"Only ii and iii"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-75-2023-98",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following single phase electric drive offers four quadrant operation ?",
+"options": [
+"Full converter drive",
+"dual converter drive",
+"Semi converter drive",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+}
+]

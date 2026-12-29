@@ -1,0 +1,812 @@
+[
+{
+"id": "psc-131-2023-11",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Workability of fresh concrete is measured by :",
+"options": [
+"Flexure test",
+"Compaction test",
+"Compression test",
+"Slump test"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-12",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Increase in volume of a given mass of sand due to the presence of moisture in it is termed as :",
+"options": [
+"Specific gravity",
+"Bulking",
+"Bulk density",
+"Porosity"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-13",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Portion of a brick obtained by cutting a brick length-wise into two portions is termed as :",
+"options": [
+"Closer",
+"Queen closer",
+"King closer",
+"Brick bat"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-14",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An offset is laid out at 30° from its true direction on the field. Find the resulting displacement of the plotted point on the paper in a direction parallel to the chain line given that the length of the offset is 25 m and the scale is 10 m to 1 cm:",
+"options": [
+"1.250 cm",
+"2.165 cm",
+"0.335 cm",
+"0.631 cm"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-15",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The consecutive readings taken at points A, B, C, D with a dumpy level at a single station are 5.21, 3.92, 4.12, 7.42. Reduce level at point A is 100 m. reduce level of the point D is :",
+"options": [
+"89.75 m",
+"90.67 m",
+"97.79 m",
+"92.58 m"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-16",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the purpose of a spark plug in a four-stroke internal combustion engine?",
+"options": [
+"To supply fuel to the engine",
+"To ignite the fuel-air mixture",
+"To remove exhaust gases from the engine",
+"To lubricate the engine"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-17",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How does a diesel engine differ from a gasoline engine in terms of combustion process?",
+"options": [
+"Gasoline engines have higher compression ratios",
+"Diesel engines do not use spark plugs",
+"Gasoline engines use less fuel",
+"Diesel engines produce less power"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-18",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is NOT a type of internal combustion engine?",
+"options": [
+"Two-stroke engine",
+"Four-stroke engine",
+"Rotary engine",
+"Steam engine"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-19",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the function of the carburetor in a gasoline engine?",
+"options": [
+"To compress the fuel-air mixture",
+"To ignite the fuel-air mixture",
+"To mix the fuel with air for combustion",
+"To remove exhaust gases from the engine"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-20",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is the most common fuel used in thermal power plants?",
+"options": [
+"Natural gas",
+"Coal",
+"Nuclear fuel",
+"Wind energy"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-23",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Two wattmeters are connected to measure the input power to a balanced three-phase. If the instrument readings are 8 kW and 4 kW, the load power factor is :",
+"options": [
+"0.5",
+"0.866",
+"0",
+"1"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-26",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A point at which two or more elements have a common connection is called :",
+"options": [
+"branch",
+"link",
+"node",
+"tree"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-27",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For a low pass filter, the attenuation is zero throughout the frequency range for which the characteristic impedance is :",
+"options": [
+"Purely inductive",
+"Purely resistive",
+"Purely capacitive",
+"Capacitive and inductive"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-30",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A straight conductor of 1 m carrying a current of 30 A lies perpendicular to a uniform magnetic field of flux density 0.8 T. The magnitude of force experienced by the conductor is :",
+"options": [
+"0 N",
+"24 N",
+"10 N",
+"15 N"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-32",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The direction of the Poynting vector indicates the direction of the instantaneous ————— at a point.",
+"options": [
+"Power flow",
+"Electric field",
+"Magnetic field",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-33",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A capacitor uses a dielectric 0.04 mm thick and operates at 30 V. The electric field strength across the dielectric at this voltage is :",
+"options": [
+"15 KV/m",
+"30 KV/m",
+"75 KV/m",
+"750 KV/m"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An e.m.f. of 2kV is induced in a coil when a current of 2 A collapses uniformly to zero in 4ms. The inductance of the coil is :",
+"options": [
+"40 mH",
+"4 mH",
+"4 H",
+"0.4 H"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-40",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Emitter follower amplifier has :",
+"options": [
+"Low input resistance and low output resistance",
+"High input resistance and low output resistance",
+"Low input resistance and high output resistance",
+"High input resistance and high output resistance"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-41",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The factors which affects the operating point stability are :",
+"options": [
+"Temperature",
+"Aging of transistor",
+"Transistor parameters",
+"All the above factors"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-42",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "When the input to class C amplifier is a sine wave, the output current will flow?",
+"options": [
+"Half the cycle",
+"More than half cycle",
+"Less than half cycle",
+"Full cycle"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-43",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The reduction in voltage gain in the low frequency region of an RC coupled amplifier is due to the presence of :",
+"options": [
+"Coupling capacitor",
+"Output shunt capacitance",
+"Voltage divider biasing",
+"Input shunt capacitance"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An amplifier has a voltage gain of 100. To reduce distortion 5% negative feedback is employed. The gain of the amplifier with feedback is :",
+"options": [
+"16.67",
+"5",
+"50",
+"6.67"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An Op-Amp circuit which converts sine wave signal into square wave signal :",
+"options": [
+"Multivibrator",
+"Wein bridge oscillator",
+"Schmitt trigger",
+"Integrator"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-48",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "FIR filters will have transfer function with :",
+"options": [
+"Only poles",
+"Only zeroes",
+"Poles and zeroes",
+"Only constants"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The time period of free running multivibrator output cycle of 555 astable multivibrator is :",
+"options": [
+"1.4/(Ra+Rb)C1",
+"693/(Ra+2Rb)C1",
+"0.693*(Ra+2Rb)C1",
+"1.4*(Ra+2Rb)C1"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-51",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In 8051 microcontroller, what is the contents of register A after the execution of the following code : CLR A ORL #99H CPL A",
+"options": [
+"66H",
+"99H",
+"00H",
+"69H"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-52",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A microprocessor with 12 address lines is capable of addressing :",
+"options": [
+"1024 locations",
+"2048 locations",
+"3024 locations",
+"4096 locations"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-53",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A single phase full wave mid point thyristor converter uses a 230/200V transformer with centre tap on secondary side. The PIV per thyristor is :",
+"options": [
+"100 V",
+"141.4 V",
+"200 V",
+"282.8 V"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-54",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Gain modulated field effect transistor is also known as :",
+"options": [
+"BJT",
+"MOSFET",
+"IGBT",
+"SCR"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-57",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The ideal SNR of 8 bit ADC is :",
+"options": [
+"49.92 dB",
+"3 dB",
+"99.84 dB",
+"1 dB"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-58",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In which memory the program data for the currently executing program will be stored :",
+"options": [
+"Auxiliary memory",
+"RAM",
+"ROM",
+"Cache memory"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-59",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A 200/400 V, 50Hz, two winding transformer is rated at 20 kVA. Its windings are connected as an auto-transformer of rating 200/600V. The power rating of the autotransformer is :",
+"options": [
+"10 kVA",
+"20 kVA",
+"30 kVA",
+"40 kVA"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-60",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a 200/100 V, 50 Hz transformer, 150V and 75Hz is applied to the primary side. Assuming that the magnetic circuit will remain unsaturated, the flux density will change to :",
+"options": [
+"2.25 times",
+"2 times",
+"0.5 times",
+"remain unchanged"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-61",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A 400/115 V delta/star transformer has 2A third harmonic current in all the three secondary phases. What is the magnitude of third harmonic line current on the primary side?",
+"options": [
+"zero",
+"0.58 A",
+"1A",
+"1.73 A"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-62",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The dc motor, which can provide zero speed regulation at full load without any controller is :",
+"options": [
+"series",
+"shunt",
+"cumulative compound",
+"differential compound"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-63",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The series field winding terminals of a differentially compounded dc generator are externally shorted. Then the output terminal voltage will :",
+"options": [
+"increase",
+"decrease",
+"reduce to residual voltage",
+"become zero"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-64",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A 220V dc motor produces 40 Nm torque at an armature current is 10 A. When the armature current is 15 A, the developed torque will be",
+"options": [
+"49 Nm",
+"60 Nm",
+"90 Nm",
+"135 Nm"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-66",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An alternator generates 400V, 50 Hz when excited with 5A field current. Assuming the magnetic circuit is unsaturated, the generated voltage when operating at 40 Hz and 4A field current is :",
+"options": [
+"400 V",
+"320 V",
+"256 V",
+"200 V"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A three phase, salient pole synchronous generator is connected to an infinite bus. It is operated at half full load and under excited condition. Then the operation of the generator will be at :",
+"options": [
+"close to unity power factor",
+"low lagging power factor",
+"low leading power factor",
+"close to zero power factor"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Distributed winding and short chording employed in AC machines will result in :",
+"options": [
+"increase in emf and reduction in harmonics",
+"reduction in emf and increase in harmonics",
+"increase in both emf and harmonics",
+"reduction in both emf and harmonics"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-69",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A three-phase 415 V, 6 pole, 50 Hz, squirrel cage induction motor is running at a slip of 5%. The speed of stator magnetic field relative to the rotor magnetic field is :",
+"options": [
+"Zero",
+"50 rpm",
+"950 rpm",
+"1000 rpm"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-70",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The full load slip of an induction motor depends on :",
+"options": [
+"Stator copper loss",
+"Rotor copper loss",
+"Synchronous speed",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-71",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A three-phase cage induction motor is started by Direct-On-Line (DOL) switching at the rated voltage. If the starting current drawn is 5 times the full load current, and the full load slip is 5%. then ratio of the starting developed torque to the full load torque is approximately equal to :",
+"options": [
+"2.24",
+"1.25",
+"1.56",
+"0.25"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-72",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "By design, what is the phase difference between the currents in the main winding and auxiliary winding in a capacitor start single phase induction motor?",
+"options": [
+"45 degrees",
+"90 degrees",
+"120 degrees",
+"180 degrees"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-73",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A 150 MW power station delivers 150 MW for 2 hours, 100 MW for 7 hours and is shut down for rest of the hours of each day. Calculate the annual load factor if the plant is shut down for 25 days for maintenance work in a year :",
+"options": [
+"20.56%",
+"30.5%",
+"27.78%",
+"23.33%"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "When Sag is increased on the OH lines?",
+"options": [
+"Repair can be done easily",
+"String efficiency is decreased",
+"String efficiency is increased",
+"Tension is decreased"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-76",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Current chopping occurs in :",
+"options": [
+"Bulk oil circuit breaker",
+"Air blast circuit breaker",
+"Minimum oil circuit breaker",
+"All the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-77",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The equal area criteria is used to obtain information about :",
+"options": [
+"transient stability",
+"swing curves",
+"reactive power limit",
+"short circuit current limit"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-78",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The positive sequence and negative sequence voltages are equal in a :",
+"options": [
+"line to line fault",
+"single line to ground fault",
+"symmetrical fault",
+"double line to ground fault"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-79",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Calculate the plug setting multiplier of a 6A over current relay having a current setting of 150%, connected to a supply circuit through 420/6A CT when the circuit carries a fault current of 4200A :",
+"options": [
+"6.67",
+"4.6",
+"8",
+"8.32"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-80",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The voltage magnitude and voltage phase angle are specified in a :",
+"options": [
+"Load bus",
+"Generator bus",
+"Swing bus",
+"Voltage controlled bus"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-81",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Find the number of revolutions made by a single phase energy meter when used to measure the energy consumption by a 230 V, 0.8 pf, 10A load for 2 hours if the energy meter constant is 750?",
+"options": [
+"1440",
+"1540",
+"1480",
+"1380"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-84",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which bridge is preferred for measuring the inductance of high Q coils?",
+"options": [
+"Maxwell’s bridge",
+"Hay’s bridge",
+"Anderson bridge",
+"Wien bridge"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-131-2023-85",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "There are 4 horizontal and 3 vertical tangencies in a lissajous pattern on an oscilloscope. If frequency of the horizontal input is 150 Hz, find the frequency of the vertical input :",
+"options": [
+"120 Hz",
+"162 Hz",
+"150 Hz",
+"200 Hz"
+],
+"answer": 3,
+"explanation": ""
+}
+]

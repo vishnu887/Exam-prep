@@ -1,0 +1,1007 @@
+[
+{
+"id": "psc-125-2023-1",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the shape of mandatory signs ?",
+"options": [
+"Square",
+"Circular",
+"Triangular",
+"Rectangular"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-2",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the reason for electric fire ?",
+"options": [
+"deviation",
+"Open circuit",
+"Overloading",
+"Proper earthing"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-3",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which fire extinguisher is used to put off class ‘C’ type of fire ?",
+"options": [
+"Foam type",
+"Jet of water",
+"dry powdered",
+"Carbon dioxide"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-4",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which artificial respiration method to be avoided to a person with abdomen injury ?",
+"options": [
+"Schafer’s method",
+"Mouth-to-nose method",
+"Nose-to-mouth method",
+"mouth-to-mouth method"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-5",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which method is used for blanketing with foam to extinguish the fire ?",
+"options": [
+"Cooling",
+"Starving",
+"Smothering",
+"Heating"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-6",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which electrical quantity is directly proportional to the current carrying capacity of the conductor ?",
+"options": [
+"Wire resistance",
+"Passing current",
+"Conductor’s shape",
+"Conductor’s diameter"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-7",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "EmF of a Cell does not depends on",
+"options": [
+"Nature of electrolyte",
+"Nature of material of electrode",
+"Concentration of electrolyte",
+"Size and spacing of electrode"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-10",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which metal has very good conductivity to the electric current ?",
+"options": [
+"Gold",
+"Copper",
+"Silver",
+"Aluminium"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-11",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following capacitors can have the Highest Capacitance Value ?",
+"options": [
+"mica",
+"Paper",
+"Ceramic",
+"Electrolytic"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-12",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Ferrite Cores are used for",
+"options": [
+"low Frequencies",
+"High Frequencies",
+"Very High Frequencies",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-14",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Neutral Atom must have the same no. of",
+"options": [
+"Neutrons and Electrons",
+"Protons and Electrons",
+"Positive and Negative Charges",
+"Protons and Neutrons"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-15",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "diameter of a Copper wire is doubled, its current carrying capacity becomes",
+"options": [
+"Four times",
+"Three times",
+"Twice",
+"Half"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-16",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "ln a Zener diode shunt voltage regulator, the diode regulates so long as it is kept in _____________ Conduction.",
+"options": [
+"Forward",
+"Reverse",
+"loaded",
+"Unloaded"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-20",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the range of temperature setting on soldering work station for soldering Smd lCs ?",
+"options": [
+"100° C to 200° C",
+"200° C to 250° C",
+"250° C to 280° C",
+"280° C to 400° C"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-21",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which material is used to make the drill bits for drilling PCB holes ?",
+"options": [
+"Stainless steel",
+"High speed steel",
+"High carbon steel",
+"Solid coated Tungsten carbide"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-23",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following devices does not have negative Resistance characteristics ?",
+"options": [
+"UJT",
+"Tunnel diode",
+"SCR",
+"FET"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-24",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Varactor diode is used for",
+"options": [
+"Electronic tuning",
+"Rectifier",
+"Amplifier",
+"Clipper circuit"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-31",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Three terminals of IGBT",
+"options": [
+"Emitter, base, collector",
+"Gate, emitter, collector",
+"Gate, source, drain",
+"Emitter, base 1, base 2"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-34",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The snubber circuit is used,",
+"options": [
+"To trigger the SCR",
+"To trigger the TRIAC",
+"To avoid false triggering of TRIAC",
+"To trigger the dIAC"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-36",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is a bidirectional device ?",
+"options": [
+"BJT",
+"TRIAC",
+"IGBT",
+"SCR"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The insulating layer in mOSFET is made of",
+"options": [
+"Silicon",
+"P type material",
+"N type material",
+"Silicon dioxide"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-38",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is a current driven device ?",
+"options": [
+"BJT",
+"IGBT",
+"JFET",
+"mOSFET"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-39",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The short cut for shut down the computer is",
+"options": [
+"Alt + F4",
+"Ctrl + S",
+"Ctrl+ C",
+"Alt + F5"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-40",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which is the primary memory ?",
+"options": [
+"Compact disc",
+"Hard disk",
+"RAm",
+"Floppy disk"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-41",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Typical forward voltage drop of red lEd is",
+"options": [
+"2.1 V",
+"2 V",
+"2.2 V",
+"1.8 V"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-42",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The rate of change of output voltage in operational amplifiers is called",
+"options": [
+"CmRR",
+"Slew rate",
+"differential gain",
+"Common mode gain"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "lf input AC wave have frequency of 50 Hz applied to fullwave rectifier, the output frequency of the pulsating dC will be",
+"options": [
+"25 Hz",
+"50 Hz",
+"75 Hz",
+"100 Hz"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-46",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The type code printed on a zener diode is BZC9V1, ‘B’ stands for",
+"options": [
+"Silicon",
+"Zener",
+"Tolerance",
+"Germanium"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Pin number 2 of timer lC 555 is",
+"options": [
+"Output",
+"Ground",
+"discharge",
+"Trigger"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Arsenic is",
+"options": [
+"acceptor impurity",
+"N type semiconductor",
+"donor impurity",
+"P type material"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-50",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Air core transformers used in high frequency application because",
+"options": [
+"these will have no copper loss",
+"these are large in size",
+"these will have no iron loss",
+"none of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-52",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which function makes a stable waveform displayed on the dSO screen ?",
+"options": [
+"Auto set function",
+"Triggering function",
+"Saving a setup function",
+"Recalling a setup function"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-55",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which part of the dSO store the processed data of input signal voltage ?",
+"options": [
+"memory",
+"Screen display",
+"Analog to digital converter",
+"digital to analog converter"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-56",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The function performed by the sample/hold circuit along with the AdC in digital storage oscilloscope is",
+"options": [
+"Storage",
+"data display",
+"data acquisition",
+"Upload to computer"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-58",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For commercial purposes, the digital storage oscilloscope will allows up to",
+"options": [
+"10 channel",
+"20 channel",
+"30 channel",
+"40 channel"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-59",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the bit size of the 8051 micro controller ?",
+"options": [
+"32 bit",
+"16 bit",
+"8 bit",
+"4 bit"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-61",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The number of input/output ports in 8051microcontroller",
+"options": [
+"4 ports",
+"5 ports",
+"3 ports",
+"6 ports"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-62",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "‘SCON’ in serial port is used for which operation ?",
+"options": [
+"Transferring data",
+"Receiving data",
+"Controlling data",
+"Controlling and transferring data"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-64",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "From the list, what is the order of the assembly and running of 8051 program ?\ni. Myfile.asm\nii. Myfile.lst\niii. Myfile.obj\niv. Myfile.hex",
+"options": [
+"i ii iii iv",
+"i iii ii iv",
+"i iv iii ii",
+"ii iii i iv"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which pin provides a ‘RESET’ option in MC51 ?",
+"options": [
+"Pin 11",
+"Pin 9",
+"Pin 8",
+"Pin 1"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-66",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "External Access (EA) is used to permit",
+"options": [
+"Peripherals",
+"Power supply",
+"AlE",
+"memory interfacing"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the address range of SFRs ?",
+"options": [
+"80H to FEH",
+"00H to FFH",
+"80H to FFH",
+"70H to 80H"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-69",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A three phase full wave fully controlled bridge uses",
+"options": [
+"4 SCRs",
+"8 SCRs",
+"3 SCRs",
+"6 SCRs"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-70",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A diac-triac built in the same chip is called",
+"options": [
+"thyratron",
+"quadrac",
+"thermistor",
+"ignitron"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-71",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A freewheeling diode is used in a controlled rectifier circuit in case of",
+"options": [
+"resistive loads",
+"capacitive loads",
+"inductive loads",
+"all types of loads"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-72",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "From the following list, a dC chopper circuit control can be adopted by\ni. keeping TON constant and varying TOFF\nii. keeping TOFF constant and varying TON\niii. varying [TON/TOFF] ratio",
+"options": [
+"i and ii",
+"ii and iii",
+"i and iii",
+"i, ii and iii"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-73",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The heart of an inverter is the",
+"options": [
+"oscillator circuit",
+"rectifier circuit",
+"step up transformer",
+"filter"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-75",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following is a measure of purity of the power output of power supply ?",
+"options": [
+"Rectification",
+"Ripple factor",
+"Regulation",
+"Knee voltage"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-76",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What will be the backup time of a UPS if it is backed by 150AH, 12V battery driving a load of 150W ?",
+"options": [
+"12 hours",
+"14 hours",
+"16 hours",
+"10 hours"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-78",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The most suitable device for high frequency inversion in SmPS is",
+"options": [
+"BJT",
+"IGBT",
+"mOSFET",
+"GTO"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-80",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Optical fiber works on the phenomenon of",
+"options": [
+"Total Internal Reflection",
+"Polarisation",
+"diffraction",
+"Refraction"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-81",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which type of mechanical splicing exhibits the permanent binding of prepared fiber ends with the rigid alignment of the tube ?",
+"options": [
+"Snug tube splicing",
+"loose tube splicing",
+"Elastometric splicing",
+"Precision pin splicing"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-82",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The macroscopic bending losses show an exponential increase due to __________ in radius of curvature.",
+"options": [
+"Increase",
+"decrease",
+"Stability",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-83",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The starting torque of dC motor is Independent of",
+"options": [
+"Speed",
+"Magnetic flux density",
+"Armature current",
+"No. of poles"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-84",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Servo motor has ________ terminals.",
+"options": [
+"Two",
+"Six",
+"Three",
+"Four"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-85",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statements related to Servo motor is incorrect ?",
+"options": [
+"Provides high levels of torque at highspeed",
+"It is inexpensive and widely available",
+"Servo motor can work in AC or dC",
+"It can be operated at 80-90% efficiency"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-86",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "large number of narrow slots in stator of an AC motor is preferred because",
+"options": [
+"It carries to make narrow slots than wide open slots",
+"large number of narrow slots reduces motor noise",
+"large number of narrow slots reduces noise and tooth pulsation losses",
+"It helps in uniform distribution of flux"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-87",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Armature voltage control of dC motor will provide",
+"options": [
+"Constant current drive",
+"Constant voltage drive",
+"Constant torque drive",
+"Constant hp drive"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-88",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which actuator does not need any external power source ?",
+"options": [
+"Three phase motor",
+"Solenoid valve",
+"Wax motor",
+"BO motor"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-89",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which valve should be used if there is a need of fluid to flow in 4 direction ?",
+"options": [
+"Spool valve",
+"Shuttle valve",
+"Check valve",
+"Rubber valve"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-91",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which is a Electro pneumatic device ?",
+"options": [
+"Seven Segment display",
+"BO motor",
+"Hydraulic cylinder",
+"lithium battery"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-92",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How many directions are there for a fluid to flow in shuttle valves ?",
+"options": [
+"1",
+"2",
+"3",
+"4"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-93",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The PLC is classified in to",
+"options": [
+"One",
+"Two",
+"Three",
+"Four"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-94",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which is the first PLC model ?",
+"options": [
+"PlC 084",
+"PlC 085",
+"PlC 086",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-95",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How many operations the PlC have ?",
+"options": [
+"1",
+"2",
+"3",
+"4"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-97",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "PLC’s can be programmed in",
+"options": [
+"ladder logic",
+"Instruction list",
+"Sequential function chart",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-125-2023-99",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The components that make PlC works can be divided in to ________ core areas.",
+"options": [
+"One",
+"Two",
+"Three",
+"Four"
+],
+"answer": 2,
+"explanation": ""
+}
+]

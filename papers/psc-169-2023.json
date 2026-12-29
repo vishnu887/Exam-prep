@@ -1,0 +1,752 @@
+[
+{
+"id": "psc-169-2023-6",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The Coriolis force affects moving objects in a rotating frame of reference, which of the following describes its effects :",
+"options": [
+"It has no effect on the motion of objects",
+"It causes objects to move in a straight line relative to the surface",
+"It always acts toward the centre of rotation",
+"It deflects the path of moving objects to the right in the northern hemisphere and to the left in southern hemisphere"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-7",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In the context of limit cycle what is Hopf bifurcation :",
+"options": [
+"The effect of damping on oscillatory systems",
+"A type of limit cycle that is always unstable",
+"A change in stability leading to the birth or death of the limit cycle",
+"A transition from chaos to periodic motion"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-8",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In Hamilton-Jacobi theory the function S(q, t) represents :",
+"options": [
+"The action of the system",
+"The Hamiltonian of the system",
+"The total energy of the system",
+"The wave function of the system"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-9",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What does the separability of variables in Hamilton-Jacobi theory allow?",
+"options": [
+"Predicting chaotic behaviour in system",
+"Easy numerical simulations",
+"Simplification of Hamiltonian into independent parts",
+"Exact solutions for all dynamical systems"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-10",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is a common method for analyzing nonlinear oscillator?",
+"options": [
+"Numerical simulations",
+"Linearization",
+"Perturbation",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-21",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following are true?\n(i) Only the carriers of one type are involved in FET\n(ii) Carriers move through the base by diffusion in bipolar transistor\n(iii) FET is thermally more stable than bipolar transistor",
+"options": [
+"(i) and (ii)",
+"(ii) and (iii)",
+"(i) and (iii)",
+"(i), (ii) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-22",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following are not the characteristics of an ideal OPAMP?\n(i) zero input impedance\n(ii) infinite output impedance\n(iii) zero common mode rejection ratio",
+"options": [
+"(i) and (ii)",
+"(ii) and (iii)",
+"(i), (ii) and (iii)",
+"(i) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-23",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "An electromagnetic wave of 500 MHz is in the band of :",
+"options": [
+"UV",
+"UHF",
+"VHF",
+"IR"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-24",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following states the operation of FET as a VVR?\n(i) resistance is controlled by gate-source voltage\n(ii) resistance is controlled by gate to drain current\n(iii) resistance is controlled by the voltage between drain and source",
+"options": [
+"(i)",
+"(ii)",
+"(iii)",
+"None of (i), (ii) and (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-26",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which one of the following is (are) correct for FET?\n(i) transconductance is the ratio of change in drain current to the change in gate- source voltage at constant drain-source voltage\n(ii) transconductance times a.c. drain resistance is the ratio of change in drain-source voltage to the change in gate-source voltage at constant drain current\n(iii) positive temperature coefficient of resistance",
+"options": [
+"(i) and (ii)",
+"(iii) and (i)",
+"(iii) and (ii)",
+"(i)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-29",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The peak to peak value of AM voltage has a maximum value of 9V and a minimum value of 3V. The percentage of modulation and the amplitude of unmodulated carrier are :",
+"options": [
+"0.5, 3V",
+"0.6, 2.5V",
+"0.8, 4V",
+"0.7, 1.5V"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-31",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements is correct in the case of parity operator?\n(i) Parity operator is Hermitian\n(ii) Eigen values of parity operator are +1 and –1\n(iii) Parity operator commutes with Hamiltonian\n(iv) None of the above",
+"options": [
+"(i) is correct",
+"(i) and (ii) are correct",
+"(i), (ii) and (iii) are correct",
+"(iv) is correct"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-38",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Fermi’s Golden Rule is used to determine the transition rate in :",
+"options": [
+"Strong Harmonic Perturbation",
+"Weak harmonic perturbation",
+"Strong and weak perturbation",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-39",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Regarding the Weyl Equation which of the following statements is correct?\n(i) It represents the relativistic wave equation for massless spin 1/2 particles\n(ii) It is applicable for neutrinos\n(iii) There exists two separate solutions for left handed and right handed Weyl Equations\n(iv) There exists one unique solution for left handed and right handed Weyl Equation",
+"options": [
+"(i) and (ii) are correct",
+"(i) and (iii) are correct",
+"(i) and (iv) are correct",
+"(i), (ii) and (iii) are correct"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-40",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Who introduced the Hole Theory in Quantum Mechanics during 1929?",
+"options": [
+"Wolfgang Pauli",
+"Paul Dirac",
+"Enrico Fermi",
+"Neils Bohr"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-50",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The low field susceptibility of an ideal fermi gas is negative. It indicates that :",
+"options": [
+"The effect is diamagnetic but it depends on the sign of charge on the particle",
+"The effect is paramagnetic which is irrespective of the sign of charge on the particle",
+"The effect is diamagnetic which is irrespective of sign of the charge on the particle",
+"The effect is neither diamagnetic nor paramagnetic"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-52",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "For a uniformly charged ellipsoidal nucleus, the electric quadrupole moment is related to its deformation. According to standard nuclear physics formulas, the quadrupole moment depends on which of the following parameters?",
+"options": [
+"The mass number A",
+"The radius of the nucleus",
+"The charge distribution and deformation parameter",
+"The binding energy per nucleon"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-53",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In the quark model, a baryon is composed of :",
+"options": [
+"Two quarks",
+"A quark and an antiquark",
+"Three quarks",
+"Four quarks"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-54",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The binding energy per nucleon decreases for very heavy nuclei (e.g., Uranium) because:",
+"options": [
+"Coulomb repulsion between protons becomes significant",
+"The number of neutrons far exceeds the number of protons",
+"There are too many electron shells",
+"The nuclear spin-orbit interaction weakens"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-56",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Parity violation in weak interactions implies that the laws of physics :",
+"options": [
+"Are the same for left-handed and right-handed coordinate systems",
+"Are not invariant under mirror reflection",
+"Maintain invariance under charge conjugation",
+"Are symmetric for all fundamental forces"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-57",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "X-ray diffraction is commonly used to determine :",
+"options": [
+"The electron configuration of atoms",
+"The lattice structure and interatomic spacing in crystals",
+"The magnetic properties of materials",
+"The thermal expansion coefficient of substances"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-58",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "If CPT symmetry is violated, which of the following implications might occur in a physical theory?",
+"options": [
+"Particles and antiparticles could have different masses",
+"Conservation of energy would be violated",
+"Lorentz invariance would still be maintained",
+"Electromagnetic interactions would cease to exist"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-59",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What are ‘‘magic numbers’’ in nuclear physics?",
+"options": [
+"Specific numbers of protons or neutrons at which nuclei exhibit extra stability",
+"Numbers corresponding to the sum of protons and neutrons that result in stable nuclei",
+"The number of excited states a nucleus can have before undergoing decay",
+"Numbers that represent the maximum possible spin for a given nucleus"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-60",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In QCD, gluons are responsible for :",
+"options": [
+"Mediating the electromagnetic force between charged particles",
+"Binding quarks together via the strong interaction",
+"Determining the mass of fundamental particles",
+"Interacting only with leptons, not hadrons"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-62",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the main difference between Type I and Type II superconductors?",
+"options": [
+"Type I superconductors have only one critical temperature",
+"Type II superconductors can exhibit both normal and superconducting states within a range of magnetic fields",
+"Type I superconductors are used in magnetic levitation",
+"Type II superconductors are restricted to low temperatures"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-63",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In the Kronig-Penney model, the formation of energy bands arises due to :",
+"options": [
+"Overlapping of electron orbitals between atoms",
+"The periodic potential of the lattice",
+"The effect of external electric fields",
+"The spin of the electron in the magnetic field"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-64",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which phenomenon does the Langevin’s theory primarily explain?",
+"options": [
+"Ferromagnetism",
+"Paramagnetism",
+"Diamagnetism",
+"Superconductivity"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-65",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Einstein’s model of specific heat is primarily limited to low temperatures because :",
+"options": [
+"It assumes atoms are non-interacting",
+"It considers only one vibrational mode",
+"It does not account for quantum mechanical effects",
+"It treats the crystal as a collection of independent harmonic oscillators"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-66",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which statement is true about antiferromagnetism?",
+"options": [
+"Magnetic moments of neighboring atoms align in parallel directions",
+"It shows no magnetic response to an external magnetic field",
+"Magnetic moments of neighboring atoms align in opposite directions",
+"It exhibits spontaneous magnetization even without an external field"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-68",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In a Type II superconductor, which of the following best describes the behavior of magnetic flux lines?",
+"options": [
+"The magnetic flux lines are fully expelled from the material",
+"The magnetic flux lines penetrate the material as quantized vortices",
+"The magnetic flux lines remain constant throughout the material",
+"The magnetic flux lines increase linearly with temperature"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-70",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The local electric field in a dielectric is different from the external field due to the contribution of :",
+"options": [
+"Bound charges",
+"Free charges",
+"Magnetic moments",
+"Heat capacity"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-76",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What kind of transitions do molecules undergo during the inverse Raman effect?",
+"options": [
+"Electronic transitions",
+"Rotational transitions",
+"Vibrational transitions",
+"Nuclear spin transitions"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-79",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements is true regarding electronic spectra of homonuclear diatomic molecules?",
+"options": [
+"Show electronic spectra with vibrational structures, but no rotational structures",
+"Show electronic spectra with both rotational and vibrational structures",
+"Show electronic spectra with rotational structures, but no vibrational structures",
+"Show pure rotational spectra"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-81",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In a microprocessor the register used to store memory address of the next instruction to be executed is called :",
+"options": [
+"Stack pointer",
+"Program counter",
+"Data pointer",
+"Accumulator"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-82",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In 8085 microprocessor the instructions : LXI H,2000 H MOV B, M",
+"options": [
+"Will move the content of the memory location 2000H to register B",
+"Will move the content of the register B to memory location 2000H",
+"Will move the value 2000H to register B",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-84",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The content of Accumulator A and register B of 8085 microprocessor are 47 H and 39 H respectively. The content of Accumulator (A), the status of Sign flag (S) and Auxiliary carry flag (AC) after the execution of the instruction ADD B is :",
+"options": [
+"A = 80 H AC = 0 and S = 1",
+"A = 80 H AC = 1 and S = 0",
+"A = 80 H AC = 1 and S = 2",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-85",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which one of the following flag condition is used for BCD arithmetic operations in 8085 microprocessor?",
+"options": [
+"Carry flag",
+"Parity flag",
+"Auxiliary carry flag",
+"All the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-86",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The lowest priority interrupt in 8085 is :",
+"options": [
+"INTR",
+"TRAP",
+"RST 6.5",
+"RST 7.5"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-87",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The programmable peripheral interface chip that can be interfaced with the 8085 microprocessor to perform various input/output operations is :",
+"options": [
+"8251",
+"8255",
+"8253",
+"8155"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-88",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The 8051 microcontroller has :",
+"options": [
+"16-bit address bus and 16-bit data bus",
+"8-bit address bus and 16-bit data bus",
+"8-bit address bus and 8-bit data bus",
+"16-bit address bus and 8-bit data bus"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-89",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The signal related to Direct Memory Access in 8085 microprocessor is :",
+"options": [
+"HOLD",
+"RST 5.5",
+"INTR",
+"SID"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-90",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The total external data memory that can be interfaced with 9051 microcontroller is :",
+"options": [
+"32 K",
+"16 K",
+"64 K",
+"4 K"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-91",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The ratio of spontaneous emission to stimulated emission in a laser system is governed by the Einstein A and B coefficients. If the Einstein A coefficient is increased, what effect does it have on the laser’s gain?",
+"options": [
+"Gain increases",
+"Gain decreases",
+"Gain remains unchanged",
+"Gain become negative"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-92",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In an optical system using spatial frequency filtering, which type of filter would you use to remove high-frequency noise?",
+"options": [
+"Low pass filter",
+"High pass filter",
+"Band pass filter",
+"Notch filter"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-94",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is a key advantage of a four-level laser system compared to a three-level system?",
+"options": [
+"Lower threshold pump energy",
+"No need for population inversion",
+"Higher quantum efficiency",
+"No thermal management required"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-95",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which mechanism is responsible for Doppler broadening?",
+"options": [
+"Collisions between atoms",
+"Thermal motion of atoms",
+"Quantum uncertainty",
+"Pressure of the medium"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-96",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In mode-locking, what is synchronized in the laser?",
+"options": [
+"Photon absorption",
+"Phases of longitudinal modes",
+"Atomic excitation",
+"Transverse modes"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-97",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which device can be used to modulate light in a Q-switched laser system?",
+"options": [
+"Diffraction grating",
+"Saturable absorber",
+"Optical fiber",
+"Pockels cell"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-98",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Inherent defect losses in optical fibers are primarily caused by :",
+"options": [
+"Manufacturing imperfections",
+"External electric fields",
+"Core misalignment",
+"Polarization of light"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-169-2023-99",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the typical application of a single-mode fiber?",
+"options": [
+"Short-distance communication",
+"High-power lasers",
+"Long-distance communication",
+"Fiber optics lighting"
+],
+"answer": 2,
+"explanation": ""
+}
+]

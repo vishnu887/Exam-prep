@@ -1,0 +1,782 @@
+[
+{
+"id": "psc-143-2023-4",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The valve stem to guide clearance is measured by using",
+"options": [
+"Feeler gauge",
+"dial gauge",
+"Outside micrometer",
+"Telescopic gauge"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-5",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The first cylinder in a four stroke four cylinder inline engine having the firing order 1-3-4-2 is in power stroke. The cylinder no. 4 will be in",
+"options": [
+"Suction stroke",
+"Compression stroke",
+"Power stroke",
+"Exhaust stroke"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-6",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If the thermostat valve is always closed, it will lead to",
+"options": [
+"Higher thermal efficiency and low engine output",
+"High vapourisation of the fuel in the engine",
+"Quick engine warm up and overheating of engine",
+"Lower engine temperature and lower efficiency"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-15",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which engine part is made by centrifugal casting ?",
+"options": [
+"Connecting rod",
+"Crankshaft",
+"Cylinder liner",
+"Cylinder block"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-16",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which type of muffler is also known as Helmholtz muffler ?",
+"options": [
+"Resonance type muffler",
+"Absorber type muffler",
+"Baffle type muffler",
+"Wave cancellation type muffler"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-21",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Gears used on the countershaft of a constant mesh gearbox are",
+"options": [
+"Spur gears",
+"Spiral bevel gears",
+"Helical gears",
+"Herringbone gears"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-24",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The oil used for the gearbox is generally",
+"options": [
+"SAE 20W/40",
+"SAE 30",
+"SAE 90",
+"SAE 140"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-25",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The trunnions in the universal joint are supported by",
+"options": [
+"Bushed bearings",
+"Ball bearings",
+"Roller bearings",
+"Needle bearings"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-26",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which PPE must be used for body protection ?",
+"options": [
+"Face shield",
+"Head shield",
+"leather aprons",
+"Safety shoes"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-27",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the shape of Warning safety sign ?",
+"options": [
+"Circular",
+"Triangular",
+"Square",
+"Oval"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-28",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the first step of 5S stands for ?",
+"options": [
+"Sort",
+"Set in order",
+"Standardize",
+"Sustain"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-29",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following is a multi-point cutting tool ?",
+"options": [
+"Scraper",
+"File",
+"Punch",
+"Chisel"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-30",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a micrometer, the stationary round component with a linear scale is called",
+"options": [
+"Spindle",
+"Ratchet stop",
+"Barrel",
+"Thimble"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-31",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is responsible for the current to flow ?",
+"options": [
+"Protons",
+"Electrons",
+"Nucleus",
+"Protons and Electrons"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-36",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The steering ratio for manual steering of a car is approximately",
+"options": [
+"5 : 1",
+"8 : 1",
+"15 : 1",
+"20 : 1"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-38",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The delivery pressure of hydraulic power steering pump is in the range of",
+"options": [
+"100 – 150 psi",
+"300 – 500 psi",
+"600 – 800 psi",
+"1000 – 1200 psi"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-41",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What types of service brakes are usually employed on cars ?",
+"options": [
+"mechanical",
+"Electrical",
+"Hydraulic",
+"Pneumatic"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-42",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the purpose of booster pump in ABS ?",
+"options": [
+"To pump the fluid form wheel cylinder",
+"To release the brake",
+"Provide pressurised fluid",
+"To pump fluid to accumulator"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If a tyre specification is 9.00 × 2.0.00 – 14 PR, what is meaning of 9.00 in the specification ?",
+"options": [
+"diameter of tyre",
+"Ply rating",
+"diameter of rim in inch",
+"Width of tyre in inch"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which part pressurises the refrigerant in car AC system ?",
+"options": [
+"Evaporator",
+"Expansion valve",
+"Condensor",
+"Compressor"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-48",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The data link connector for an OBd II system most often will be located",
+"options": [
+"Behind the front bumper",
+"Under the dash or center console, near the driver’s seat",
+"Behind the dash on the passenger’s side of the vehicle",
+"On the firewall, inside the engine compartment"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-52",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The time period of an Alternating quantity is 0.04 seconds. The frequency will be ________",
+"options": [
+"50 Hz",
+"100 Hz",
+"25 Hz",
+"0.04 Hz"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-54",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Conductance is analogous to ________",
+"options": [
+"Permeance",
+"Inductance",
+"Reluctance",
+"Flux"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-55",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Peak value of a sine wave is 100V. Its average value is ________",
+"options": [
+"63.7 V",
+"7.07 V",
+"6.37 V",
+"70.7 V"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-57",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one is the diamagnetic material ?",
+"options": [
+"Wood",
+"Sulphur",
+"Copper",
+"Nickel"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-58",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the unit of susceptance ?",
+"options": [
+"mho",
+"Ohm",
+"Henry",
+"Farad"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-59",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Power factor of an AC circuit is given by",
+"options": [
+"l/Z",
+"Z/R",
+"Cos R/Z",
+"R/Z"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-60",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The reciprocal of impedance",
+"options": [
+"Conductance",
+"Inductance",
+"Susceptance",
+"Admittance"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-63",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The power factor at resonance in R-l-C parallel circuit is",
+"options": [
+"0.08 lagging",
+"0.8 leading",
+"Unity",
+"Zero"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the unit of permeability ?",
+"options": [
+"Ampere turns",
+"Weber/meter",
+"Ampere turns/Weber",
+"No unit"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-71",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Silicon steel is used in electrical machines because it has _______",
+"options": [
+"low hysteresis loss",
+"High coersivity",
+"low retentivity",
+"High conductivity"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The RmS value of a sinusoidal AC current is equal to its value at angle of ________ degrees.",
+"options": [
+"90",
+"45",
+"60",
+"30"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-75",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "One ampere current is passed for one second is called as one",
+"options": [
+"Ohm",
+"Watt",
+"Volt",
+"Coulomb"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-76",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For a symmetrical wave form the average value of one full cycle is",
+"options": [
+"0.637",
+"1.11",
+"1",
+"Zero"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-79",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following frequencies has the longest time period ?",
+"options": [
+"10 Hz",
+"1 Hz",
+"100 KHz",
+"1 KHz"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-80",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Resistance of a conductor of diameter ‘d’ and length ‘l’ is ‘R’ ohm. If the diameter is halved and its length is doubled the resistance will be",
+"options": [
+"8R",
+"2R",
+"R",
+"4R"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-81",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How the capacity of batteries is specified ?",
+"options": [
+"Volt",
+"Watt",
+"Volt Ampere",
+"Ampere hour"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-82",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the output voltage of lithium cell ?",
+"options": [
+"1.2 V",
+"1.5 V",
+"2.5 V",
+"1.8 V"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-84",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which is used as an electrolyte in lead acid battery ?",
+"options": [
+"Hydrochloric acid",
+"Ammonium chloride",
+"Potassium hydroxide",
+"dilute sulphuric acid"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-85",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the name of defect that bending of plates in secondary cells ?",
+"options": [
+"Buckling",
+"local action",
+"Partial short",
+"Hard sulphation"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-87",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which material is used as positive electrode in a dry cell ?",
+"options": [
+"Carbon",
+"Zinc",
+"Copper",
+"lithium"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-88",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Why cells are connected in series ?",
+"options": [
+"To reduce total voltage",
+"To obtain higher current",
+"To obtain higher voltage",
+"To reduce current"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-89",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which method is used to charge the battery at very low rate and long period ?",
+"options": [
+"Rectifier method",
+"Trickle charging method",
+"Constant current method",
+"Constant potential method"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-90",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which is rechargeable cell ?",
+"options": [
+"Voltaic cell",
+"Carbon zinc cell",
+"lead acid cell",
+"mercury cell"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-91",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which meter is integrating type instrument ?",
+"options": [
+"Energymeter",
+"Ammeter",
+"multimeter",
+"Wattmeter"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-92",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the recommended minimum height of light fitting from the floor level ?",
+"options": [
+"1.5 m",
+"2 m",
+"2.25 m",
+"3 m"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-93",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the maximum power recommended to the light and fan sub circuit as per IE rules ?",
+"options": [
+"3000 watts",
+"1500 watts",
+"750 watts",
+"800 watts"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-94",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which represents the physical position of accessories in the wiring installation ?",
+"options": [
+"Wiring diagram",
+"Schematic diagram",
+"Installation plan",
+"layout diagram"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-95",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which classification of instrument tangent galvanometer belongs ?",
+"options": [
+"Secondary instrument",
+"Absolute instrument",
+"Recording instrument",
+"Integrating instrument"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-96",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which material is used for making control spring in instrument ?",
+"options": [
+"Phosphor bronze",
+"Copper",
+"Aluminium",
+"Nickrome"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-97",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The current rating of double pole iron clad switch is from",
+"options": [
+"15A to 200A",
+"16A to 220A",
+"16A to 200A",
+"16A to 400A"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-143-2023-99",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Three pin socket for light circuit rated as",
+"options": [
+"6A, 250 V",
+"6A, 240 V",
+"6A, 230 V",
+"6A, 220 V"
+],
+"answer": 0,
+"explanation": ""
+}
+]

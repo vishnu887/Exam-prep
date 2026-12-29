@@ -1,0 +1,1367 @@
+[
+{
+"id": "psc-87-2023-5",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Match list 1 with list 2 and select the correct answer using the codes given below the lists\nList 1 | List 2\n(a) Linear Expenditure system (1) Chamberlin\n(b) Marginalism | (2) B.P. Pashigian\n(c) Small Group model | (3) R. Stone\n(d) Limit Price | (4) F Mearchlup\n(a) (b) (c) (d)",
+"options": [
+"3 4 2 1",
+"4 3 2 1",
+"3 4 1 2",
+"1 2 4 3"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-6",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Consider the following examples:\n(i) A case where senior citizens are offered a product at discounts\n(ii) A case where prices are set by bargaining, as in antique markets\n(iii) A case where bulk discounts are available for large purchases If we arrange the above examples in the ascending order of Price discrimination say First Degree, Second Degree and Third Degree, which of the following sequences would be correct:",
+"options": [
+"Only (iii)-First Degree, (ii)-Second Degree. (i)-Third Degree",
+"Only (ii)-First Degree. (i)-Second Degree, (iii)-Third Degree",
+"Only (ii)-First Degree, (iii)-Second Degree, (i)-Third Degree",
+"Only (i)-First Degree, (ii)-Second Degree, (iii)-Third Degree"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-7",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is/are True?\n(i) The risk-averse consumer has a concave utility function\n(ii) The risk-loving consumer has a concave utility function\n(iii) The risk-averse consumer has a convex utility function\n(iv) The risk-loving consumer has a convex utility function\n(v) The risk-neutral consumer has a linear utility function",
+"options": [
+"Only (i), (iv) and (v)",
+"Only (vi), (iii) and (v)",
+"Only (ii), (iii) and (v)",
+"Only (i),(ii), (iv) and (v)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-8",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Of the following statements which is/are not true in the case of Stackelberg’s model of Duopoly?\n(i) The Stackelberg’s model is not applicable in a market in which the firms behave on Bertrand’s assumption.\n(ii) If only one firm is sophisticated, market equilibrium will turn out to be unstable.\n(iii) If both firms are sophisticated, the situation may lead to Stackleberg’s disequilibrium.\n(iv) Collusive agreement may take the duopolists to a point off the Edgeworth Contract Curve.",
+"options": [
+"Only (i), (iv)",
+"Only (ii), (iv)",
+"Only (ii), (iii)",
+"Only (i),(iii) (iv)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-9",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is/are True in the case of ‘product exhaustion’ theorems?\n(i) Euler’s Theorem does no hold good in the cases where production functions exhibit constant returns to scale.\n(ii) Euler’s Theorem holds good in cases where the productions functions are linear homogeneous.\n(iii) Clark, Wicksteed and Walras show that for the fulfilment of the postulates of marginal productivity theory the assumption of homogenous production function is necessary.\n(iv) Clark, Wicksteed and Walras argument in the above case is applicable only in the long run.",
+"options": [
+"Only (i) and (iv)",
+"Only (ii) and (iii)",
+"Only (ii) and (iv)",
+"Only (iii) and (iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-10",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Match list 1 with list 2 and select the correct answer using the codes given below the lists\nList 1 | List 2\n(a) Signalling Equilibrium (1) Hidden Information\n(b) Moral Hazard | (2) Separating Equilibrium\n(c) Adverse Selection | (3) Educational Signalling\n(d) Sheepskin Effect | (4) Hidden Action Problem\n(a) (b) (c) (d)",
+"options": [
+"4 2 3 1",
+"3 1 4 2",
+"1 2 3 4",
+"2 4 1 3"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-12",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Marginal Conditions of Pareto Optimality or Pareto Efficiency are :\n(i) Efficient combination of Products\n(ii) Efficient allocation of Resources among firms\n(iii) Efficient distribution of commodities between consumers.",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (i) and (iii)",
+"All the above (i), (ii) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-13",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Average Cost-Pricing models have been developed by:\n(i) P.W.S Andrews\n(ii) R. Barback\n(iii) H.R. Edwards\n(iv) R. Hall and C. Hitch",
+"options": [
+"Only (ii), (iii) and (iv)",
+"Only (i) and (iv)",
+"Only (i), (iii) and (iv)",
+"All the above (i), (ii), (iii) and (iv)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-14",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Based on the data given below, estimate the desired price using ‘Mark-Up’ Rule:\n(i) Total Fixed Cost: $ 100\n(ii) Average Variable Cost: $30\n(iii) Net Profit Margin: $10\n(iv) Panned Output: 20",
+"options": [
+"$ 35",
+"$ 45",
+"$ 25",
+"$ 40"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-15",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In Sylos’s model the determinants of the entry-preventing Price are:\n(i) The prices of factors of production, which, together with the technology, determine the total average cost of the firms.\n(ii) The role of government, subsidies and indirect taxes\n(iii) The elasticity of market demand\n(iv) The absolute size of the market",
+"options": [
+"Only (i), (ii) and (iii)",
+"Only (i), (iii) and (iv)",
+"Only (ii), (iii) and (iv)",
+"All the above (i), (ii), (iii) and (iv)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-16",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In Baumol’s theory of Sales Revenue Maximization (a single product model without advertising), the imposition of a lump-sum tax will:",
+"options": [
+"Shift the total profit curve downwards and given the profit constraint, the firm will be led to cut its output and increase price",
+"Shift the total profit curve upwards and, given the profit constraint, the firm will be led to cut its output and increase price",
+"Leave the total profit curve unchanged if other things remain unchanged",
+"Shill the total profit curve upwards and, given the profit constraint, the fill will be led not to change its output and price"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-17",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is/are true in the case of Marris’s Model of the Managerial Enterprise?\n(i) Firm grows only by diversification. Growth by merger or take-over is excluded from this model.\n(ii) The rate of growth of capital is determined by the average rate of profit and the diversification rate.\n(iii) The rate of growth demand for the products of the firm depends on the diversification rate and the percentage of successful new products.\n(iv) The managers aim the maximization of their own utility.",
+"options": [
+"Only (i), (ii) and (iv)",
+"Only (ii), (iii) and (iv)",
+"Only (i), (iii), (iv)",
+"All the above (i), (ii), (iii) and (iv)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-18",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In O. Williamson’s Model of Managerial Discretion, the managerial indifference curve shows:",
+"options": [
+"Various combinations of staff expenditure and discretionary profit which give the same satisfaction to the managers",
+"Various combinations revenue and output that yield same level of satisfaction to the managers",
+"Various combinations of staff expenditure and output that yield same level of managerial satisfaction",
+"Various combinations of capital expenditure and revenue that which given the same level of profit."
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-19",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The contradictory and inconsistent results of Kaldor-Hicks criterion in welfare economics was firstly pointed out by:",
+"options": [
+"William J Baumol",
+"J.R. Hicks",
+"K. J. Arrow",
+"Scitovsky"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-20",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which are the features of the Bergson-Samuelson social welfare function?\n(i) It is based on explicit value judgement and involves interpersonal comparisons of utility in cardinal terms\n(ii) It enables us to find a unique optimum solution (when used along with Pareto Optimality analysis) which combines economic efficiency with distributive justice.\n(iii) The maximization technique is used to obtain the maximum social welfare function at which allocation of resources is Pareto optimum.\n(iv) It is based on explicit value judgements and involves interpersonal comparisons of utility in ordinal terms.",
+"options": [
+"Only (i), (ii), (iii)",
+"Only (i), (ii), (iv)",
+"Only (ii), (iii) and (iv)",
+"Only (i), (iii), (iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-21",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statements is/are true in the case of ISLM Keynesian analysis?\n(i) The Current Account is equal to zero line (CA = 0 line) will shift to right when there is a decrease in autonomous exports.\n(ii) The Current Account is equal to zero line (CA = 0 line) will shift to right when there is an increase in autonomous exports.\n(iii) If the Marshall-Lerner condition holds, then a devaluation will shift the CA = 0 line to the right.\n(iv) If the Marshall-Lerner condition holds, then a revaluation will shift the CA = 0 line to the left.",
+"options": [
+"Only (i) and (iv)",
+"Only (ii) and (iii)",
+"Only (i), (ii) and (iii)",
+"Only (ii), (iii) and (iv)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-22",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The terms ‘outside’ and ‘inside’ money were introduced by :",
+"options": [
+"Gurley and Shaw",
+"A.C. Pigou",
+"Irvin Fischer",
+"Metzler"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-23",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is/are True in the case of demand for money?\n(i) The demand for money is interest inelastic\n(ii) The demand for money is Income elastic.\n(iii) The demand for money is interest elastic.\n(iv) The demand for money varies indirectly with income and directly with interest rate.\n(v) The demand for money varies directly with income and indirectly with interest rate.",
+"options": [
+"Only (i), (iii) and (iv)",
+"Only (ii), (iv) and (v)",
+"Only (i), (ii), (iv) and (v)",
+"Only (ii), (iii) and (v)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-24",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In the intertemporal choice of consumption that originated in the work of Irvin Fisher, the households’ wealth is:",
+"options": [
+"Nothing but the current or absolute income that they receive",
+"The present value of future income from physical and financial sources",
+"The present value of future income from Human resources",
+"The present value of future income from both human and non-human resources"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-25",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Transitory Positive income arises when :",
+"options": [
+"Permanent Income exceeds Measured Income",
+"Measured Income exceeds Permanent Income",
+"Income from Human resources exceeds Income from Non-human resources",
+"Income from Non-Human resources exceeds income from Human Resources"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-26",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The size of fiscal policy multiplier will be larger if :\n(i) Less interest elastic is the demand for money\n(ii) More interest elastic is the demand for money\n(iii) Less Interest elastic is the demand for investment goods\n(iv) More interest elastic is the demand for investment goods",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (iv)",
+"Only (ii) and (iv)",
+"Only (iii) and (iv)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-27",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statements is/are correct in the case of an Open-economy Keynesian model under a fixed exchange rate system?\n(i) In this model, the government does not allow money supply to adjust to the demand for money as money supply is exogenously determined.\n(ii) In this model, the government allows the money supply to adjust to the demand for money.\n(iii) Any change in exports will shift the IS curve leading to an increase in income only if interest rate remains unchanged.\n(iv) Any change in exports will cause income to rise if interest rate varies in accordance with the movement in other variables.",
+"options": [
+"Only (i) and (iv)",
+"Only (iii) and (iv)",
+"Only (ii) and (iii)",
+"Only (i) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-28",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An increase in net wealth due only to a net increase in the real value of the money supply is known as:",
+"options": [
+"Wealth Effect",
+"Keynes’ Effect",
+"Real Balance Effect",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-29",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is/are True in the case of Balance of official Financing (BOF) = 0 in an Open Economy Model:\n(i) For BOF = 0 to prevail Marshall Lerner condition should hold good and domestic prices do adjust completely to a change in the exchange rate.\n(ii) A depreciation (appreciation) of the domestic currency will shift the BOF = 0 function to the right (left).\n(iii) For BOF = 0 to prevail, Marshall Lerner condition should hold good and domestic prices do not adjust completely to a change in the exchange rate.\n(iv) An appreciation (depreciation) of the domestic currency will shift the BOF = 0 function to left (right)",
+"options": [
+"Only (iii) and (iv)",
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (ii) and (iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-30",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Real interest rate is:",
+"options": [
+"Nominal interest rate divided by rate of Inflation",
+"Nominal interest rate minus the rate of inflation",
+"Nominal interest rate plus the rate of inflation",
+"Nominal interest rate multiplied by the rate of inflation"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-31",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Adaptive Expectation concludes that:\n(i) There is long-run trade-off between unemployment and a steady rate of inflation\n(ii) A short-run trade-off does not exist as unemployment falls when inflation accelerates\n(iii) There is no long-run trade-off between unemployment and a steady rate of inflation\n(iv) A short-run trade-off exists as unemployment falls when inflation accelerates",
+"options": [
+"Only (iii) and (iv)",
+"Only (ii) and (iii)",
+"Only (ii),(iii) and (iv)",
+"Only (i) and (ii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-32",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In the explanation of Dual Decision Hypothesis:\n(i) The income is considered as an endogenous variable and the household’s notional consumption function is a function of the real wage rate.\n(ii) The optimal choice will occur at the consumption level and labour hours for which the marginal rate of substitution of consumption for leisure equals the nominal wage rate\n(iii) The income is considered as an exogenous variable and the household’s notional consumption function is a function of the real wage rate.\n(iv) The optimal choice will occur at the consumption level and labour hours for which the marginal rate of substitution of consumption for leisure equals the real wage rate.",
+"options": [
+"Only (ii) and (iv)",
+"Only (i) and (iv)",
+"Only (ii) and (iii)",
+"Only (iii) and (iv)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-33",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Repressed Inflation in Labour Market is a case where:",
+"options": [
+"Money wage rate rises in response to excess demand for labour",
+"Money wage does fall in response to excess demand for labour",
+"Money wage does not rise in response to excess demand for labour",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-34",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In Lucas Labour supply function, the supply of labour in the current period is a function of:",
+"options": [
+"The ratio of real wage rate in the long run to normal expected wage rate.",
+"The ratio of money wage rate in the short run to the supply of labour in the long run.",
+"The ratio of real wage rate in the current period to the supply of labour in the long run.",
+"The ratio of real wage rate in the current period to the normal expected real wage rate."
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-35",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Laffer Curve suggests that:",
+"options": [
+"Raising tax rate always increases revenue, and hence tax rate has no disincentive effect",
+"Raising tax rate up to a limit increases revenue, but beyond a limit it decreases tax revenue.",
+"Raising rate always decreases tax revenue.",
+"Raising tax rate up to a limit increases revenue, but beyond a limit it leaves tax revenue unchanged."
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-36",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The most distinguishing feature of Kaldor’s approach to Modern Trade Cycle theory is:",
+"options": [
+"The role of variation in the flows of money in determining trade cycle",
+"The role of oscillations in consumption in the determination of trade cycle",
+"The use of non-linear investment function in the explanation of trade cycle",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Of the following, which is/are True in the case both monetary and fiscal policy:\n(i) Fiscal policy is highly effective under fixed exchange rates with complete capital mobility.\n(ii) Monetary Policy is highly effective under floating exchange rates.\n(iii) Fiscal Policy is highly effective under floating exchange rate with complete capital mobility.\n(iv) Monetary Policy is highly effective under floating exchange rates.",
+"options": [
+"Only (i) and (iv)",
+"Only (ii) and (iii)",
+"Only (ii) and (iv)",
+"Only (i) and (ii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-38",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is/are True in the case of Behavioural Model of Money Supply Determination?\n(i) The Banking industry’s marginal cost curve rises because of the higher interest rate needed to lower the non-bank public’s currency-deposit ratio.\n(ii) The avenge revenue from bank deposit creation increases for the banking industry as a whole as deposits are expanded.\n(iii) A competitive banking industry will expand deposits up to the level at which average revenue equal the marginal cost.\n(iv) A profit-maximising monopoly banking industry will equate marginal revenue with marginal costs and will charge lower loan rate and provide a higher deposit rate than would a competitive banking industry.",
+"options": [
+"Only (i) and (iii)",
+"Only (i) and (iv)",
+"Only (ii) and (iii)",
+"Only (iii) and (iv)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-39",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The theoretical significance of the Pigou effect is that:",
+"options": [
+"It ensures that a model in which the price level is fixed and money wage rate is flexible will have a static equilibrium market-clearing solution.",
+"It ensures that a model in which both the price level and money wage rate are fixed will have a static equilibrium market-clearing solution.",
+"It ensures that a model in which both the price level and money wage rate are flexible will have a static equilibrium market-clearing solution.",
+"It ensures that a model in which the price level is flexible and money wage rate is fixed will have a static equilibrium market-clearing solution"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-40",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If the high powered money (H) rises at the rate of 8 percent and the value of money multiplier is 3, what would be the rate of total money supply growth?",
+"options": [
+"5 percent",
+"24 percent",
+"10 percent",
+"15 percent"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-41",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about National Education policy 2020?\n(i) NEP recommended for setting up National Research Foundation\n(ii) Curricular framework will be 5+3+3+2 system\n(iii) It aims to increase GER in higher education to 50%",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above (i), (ii) and (iii)",
+"Only (i) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-42",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about Special Economic Zones (SEZs)?\n(i) It promotes exports of goods and services\n(ii) It creates employment opportunities along with development of infrastructure facilities\n(iii) All laws of India are applicable in SEZs",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above (i), (ii) and (iii)",
+"Only (i) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-43",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about Fiscal deficit of India?\n(i) The target of FRBM Act is to limit fiscal deficit up to 3.5% of GDP by 31st March 2021\n(ii) The fiscal deficit fort the year 2022-23 is estimated at 6.4%\n(iii) The current target of fiscal deficit is 4.5% of GDP by 2025-26",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above (i), (ii) and (iii)",
+"Only (i) and (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about measures of central tendency?\n(i) Median is a positional average\n(ii) Arithmetic mean is affected by extreme values\n(iii) Mode is used for the measurement of qualitative variables",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"Only (i)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-46",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Grameen Bhandaran Yojana confined to",
+"options": [
+"Construction, renovation and expansion of rural water bodies",
+"Construction, renovation and expansion of rural go downs",
+"Construction, renovation and expansion of rural roads",
+"Construction, renovation and expansion of agricultural co-operatives"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Petroleum product pricing in India is determined by",
+"options": [
+"Public and Private sector oil marketing companies",
+"Private Sector oil marketing companies",
+"Public sector oil marketing companies",
+"International price movements"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-48",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are not correct about Exchange Rate?\n(i) Depreciation of a country’s currency makes its imports cheaper and export more expensive\n(ii) An appreciation of a country’s currency makes its exports more expensive and imports cheaper\n(iii) It is determined in the foreign exchange market",
+"options": [
+"Only (i)",
+"Only (iii)",
+"All of the above (i), (ii) and (iii)",
+"Only (i), (ii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "From the following statements about correlation, choose the statement which is not correct",
+"options": [
+"If the change in one variable affects a change in other variable, the variables are correlated",
+"Two independent variables are uncorrelated",
+"A measure of correlation is Karl Pearson coefficient of correlation",
+"The value of correlation coefficient ranges from –1 to 1"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-50",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about Industrial Policy of 1991?\n(i) It provides approval for up to 51% foreign equity in high priority industries\n(ii) It promotes license-permit raj\n(iii) It proposed to remove the limits of assets fixed for MRTP companies and dominant undertakings",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above (i), (ii) and (iii)",
+"Only (i) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-51",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are not come under the recommendations of 15th Finance Commission?\n(i) Aggregate share of net proceeds of union taxes to be devolved to states is 42%\n(ii) The weight given to area of states is 15%\n(iii) The weight given to income of states is 45%",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above (i), (ii) and (iii)",
+"Only (i) and (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-53",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about India’s energy sector?\n(i) The largest domestic source of energy supply and electricity generation is coal\n(ii) India’s power system is shifting to higher shares of renewable energy\n(iii) India is the third largest consumer of oil",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above (i) (ii) and (iii)",
+"Only (i) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-54",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A farming practice which uses diversification at the farm and landscape level using integrated production types",
+"options": [
+"Collective farming",
+"Agroecology",
+"Organic farming",
+"Green house farming"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-55",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is a centrally sponsored scheme of Government of India launched as recommended by National Health Policy, 2017?",
+"options": [
+"Pradhan Mantri Jan Arogya Yojana",
+"Rashtriya Arogya Nidhi",
+"Central Government Health Scheme",
+"Pradhan Mantri Swasthya Suraksha Yojana"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-56",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about Minimum Support policy?\n(i) In ensures farmers against sharp fall in farm prices\n(ii) It improves economic access to food for people\n(iii) It is announced by State governments",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above (i, ii and iii)",
+"Only (i) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-57",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following features of Agricultural sector of Kerala is/are correct?\n(i) Coconut occupied the major area followed by rice\n(ii) Agricultural sector is the primary source of livelihood for a majority of population\n(iii) Growth rate of Agriculture is greater than all India average",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above (i), (ii) and (iii)",
+"Only (i) and (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-58",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Self-Reliant India (SRI) is a scheme relating to",
+"options": [
+"Farmer support programme",
+"Credit guarantee scheme for self help groups",
+"Investment support of start-ups",
+"Credit support scheme of MSMEs"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-59",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is/are the schemes of Government of India to facilitate and encourage exports?\n(i) Interest Equalization Scheme\n(ii) Export Credit Guarantee\n(iii) Krishi Udan Scheme",
+"options": [
+"Only (i)",
+"Only (i) and (ii)",
+"All of the above (i), (ii) and (iii)",
+"Only (i) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-60",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about World Trade Organization?\n(i) India has been a WTO member since 1 January 1995\n(ii) TRIPS (Trade-Related Aspects of Intellectual Property Rights) agreement is administered by WTO\n(iii) Bajendra Navnit is India’s permanent representative to WTO",
+"options": [
+"Only (i)",
+"Only (i) and (ii)",
+"All of the above (i), (ii) and (iii)",
+"Only (i) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-61",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Two matrices A and B are multiplied to get AB if",
+"options": [
+"Both are rectangular",
+"Both have same order",
+"Number of columns of A is equal to column of B",
+"Number of rows of A is equal to number of columns of B"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-62",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement about Linear Programming Problem is/are correct?\n(i) In a LPP the limitation under which the objective function is to be optimized are called constraints\n(ii) The linear relation of the variables which are either to be maximized or minimized is called the objective function\n(iii) The variables used in the objective function are called decision variables",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above (i), (ii) and (iii)",
+"Only (i) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-63",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement about ANOVA is/are correct?\n(i) ANOVA is a statistical method of comparing means of several populations\n(ii) One-way ANOVA is used to determine the significant difference between means of three or more independent groups\n(iii) Two-way ANOVA examines the influence of two different categorical variables",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above (i), (ii) and (iii)",
+"Only (i) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about GST in India?\n(i) Liability to pay tax arises only when the taxable person crosses the exemption threshold\n(ii) 51% equity of GSTN is undertaken by government owned financial institutions\n(iii) The chairman of GST council is Union Finance Minister",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above (i), (ii) and (iii)",
+"Only (i) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-66",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement about Foreign Institutional Investors is/are correct?\n(i) FIIs are allowed to invest in primary and secondary capital markets in India\n(ii) The ceiling on investment for FIIs is 24% of the paid-up capital of the Indian company\n(iii) FIIs invest through portfolio investment scheme",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above (i), (ii) and (iii)",
+"Only (i) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Choose the correct answer about Standard Error",
+"options": [
+"It is the standard deviation of the population",
+"It is the standard deviation of the sampling distribution",
+"Mean of the sampling error",
+"Mean error of the population"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement about Chi-square Test is/are correct?\n(i) It is a non–parametric test\n(ii) The sample observations should not be Independent\n(iii) It is applicable for large values of n",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above (i), (ii) and (iii)",
+"Only (i) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-69",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In probability theory, two events are said to be mutually exclusive",
+"options": [
+"If the probability of occurrence of an event A is not affected by the occurrence of another event B",
+"If they cannot occur at the same time or simultaneously",
+"If events that have the same likelihood of occurring",
+"If one of the events will definitely occur whenever the experiment is performed"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-70",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement about normal distribution is not correct?",
+"options": [
+"It is applied for discrete and random variables",
+"The normal curve is bell shaped",
+"It is symmetric about its mean",
+"For a standard normal variat the value of mean is zero"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-71",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The main purpose of student Centric teaching is",
+"options": [
+"To develop the learner’s skills and abilities independently",
+"To acquaint the teacher with different modes of teaching",
+"To make teaching more flexible",
+"To impart factual information related to different topics"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-72",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Choose the correct statement/statements\n(i) Formative evaluation is done with the purpose of monitor student’s learning in regular basis\n(ii) Summative evaluation helps to identify and overcome learning deficiencies in knowledge, skills and abilities of the learner\n(iii) Terminal examinations are examples of summative evaluation\n(iv) Cumulative assessments done for the purpose of selection and promotion are examples of formative evaluation",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iv)",
+"Only (i) and (iii)",
+"Only (iii) and (iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-73",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Audio visual aids helps to achieve desired learning objectives, the main barriers of using them effectively in the classroom are",
+"options": [
+"Lack of proper training and knowledge of teachers in using Audio visual aids",
+"Lack of time and facilities in classrooms",
+"Failure of electricity",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Identify the factors affecting teaching in a democratic classroom\n(i) Subject competency of the teacher in presenting the content\n(ii) Immediate feedback and reinforcement\n(iii) Provision for Open discussions and opportunities for expressing views independently by the learner\n(iv) Creatively engage students in activities that are of the students’ choice",
+"options": [
+"Only (i) and (ii)",
+"Only (iii) and (iv)",
+"Only (ii) and (iv)",
+"Only (i) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-75",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which statement is correct with regard to the emotional characteristics of the learner?",
+"options": [
+"Learner work with peer members as a group or team with increased enthusiasm",
+"Learner respect individual differences that are reflected in peer group members",
+"Direct their own learning based on their learning objectives",
+"Learner acquires the ability to transfer or apply knowledge or skills learned in one context to a new different context."
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-76",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Philosophical principles of researches in science include\n(i) Findings of the research to be generalized\n(ii) Findings of the research to be replicable\n(iii) Research findings contribute to knowledge level\n(iv) All of these",
+"options": [
+"Only (i)",
+"Only (ii) and (iii)",
+"Only (iv)",
+"Only (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-77",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Identify the statement which negatively affect while interpreting research data\n(i) Use appropriate and trust worthy data\n(ii) Ensure Validity of the data\n(iii) Interaction between theoretical orientation and empirical observation\n(iv) Always include elements of Subjectivity",
+"options": [
+"Only (i) and (ii)",
+"Only (iii) and (iv)",
+"Only (i)",
+"Only (iv)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-78",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In order to conduct research on ‘enhancing motivation of undergraduate students’, the investigator can adopt",
+"options": [
+"Fundamental research",
+"Applied research",
+"Action research",
+"Ethnographic research"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-79",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An academic meeting in which the participants are also expected to participate and engaging in discussion about the relevant topics is called",
+"options": [
+"Symposium",
+"Brainstorming",
+"Workshop",
+"Seminar"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-80",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An investigator can analyse data to find out the strength and direction of the association between two or more variables using",
+"options": [
+"Standard deviation",
+"T score",
+"Median",
+"Correlation"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-81",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In India, both houses of Parliament collectively enjoy privileges such as\n(i) Right of publication and prohibition of publication of proceedings.\n(ii) Right to exclude strangers to ensure privacy\n(iii) Right to punish for contempt\n(iv) Right to regulate internal proceedings",
+"options": [
+"(i) and (iv) only",
+"(i), (iii) and (iv) only",
+"(iii) and (iv) only",
+"All the Above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-82",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The National Commission to Review the Working of the Constitution (2000) recommended the inclusion of the following fundamental rights:\n(i) Freedom of the Press and freedom of Information\n(ii) Right against torture and cruel, in human or degrading treatment or punishment\n(iii) Right to work\n(iv) Right to privacy",
+"options": [
+"All the Above",
+"(i), (ii) and (iii) only",
+"(ii), (iii) and (iv) only",
+"(iii) and (iv) only"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-83",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Identify the non-federal features of Indian Constitution from the following.\n(i) Dual Polity, Integrated Judiciary, Rigidity, Separation of powers\n(ii) Written Constitution, Independent Judiciary, Division of Powers, Bicameralism\n(iii) Single Citizenship, Integrated Judiciary, A Strong Central Government, Single Constitution for Union and States\n(iv) Supremacy of the Constitution, Single Citizenship, Division of Powers, independent Judiciary.",
+"options": [
+"(i) only",
+"(i) and (ii) only",
+"(iii) only",
+"(iii) and (iv) only"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-84",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Article 12 of the Constitution of India define state as\n(i) Government and Parliament of India\n(ii) Government and Legislature of states\n(iii) Elected representatives, Judges, Judicial officers, Bureaucrats\n(iv) Public Corporations Autonomous Bodies, Government Universities",
+"options": [
+"(i) and (ii) only",
+"(i), (ii) and (iv) only",
+"(ii), (iii) and (iv) only",
+"All the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-85",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "86th Constitutional Amendment (2002) changed the content and scope of",
+"options": [
+"Article 44",
+"Article 45",
+"Article 46",
+"Article 47"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-86",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The Public Information Officer can deny information:\n(i) Disclosure of which prejudicially affect the sovereignty and integrity of the country\n(ii) The disclosure of which would cause a breach of privilege of parliament or state legislature\n(iii) Received in confidence from foreign governments",
+"options": [
+"(i) and (ii) only",
+"(ii) and (iii) only",
+"(i), (ii) and (iii)",
+"None of the Above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-87",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The Nodal agency and Authority established to protect, conserve and rejuvenate the Ganga River Basin under Environment Protection Act (1986).",
+"options": [
+"The Namami Ganga Mission",
+"National Mission for Clean Ganga",
+"Nirmal Ganga",
+"Gyan Ganga"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-88",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement(s) is/are correct with regard to the Open Market Sales Scheme (Domestic) of Food Corporation of India?\n(i) Retail sale of excess stocks of food grains in open market at reserved price\n(ii) Special supply of food grains to charitable and non-governmental organisations\n(iii) Supply of food grains for running community kitchens",
+"options": [
+"(i) and (ii) only",
+"(i) and (iii) only",
+"(ii) and (iii) only",
+"All the Above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-89",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A child enrolled in health insurance under Ayushman Bharat Scheme get a coverage of Rs.",
+"options": [
+"3.5 Lakhs",
+"4 Lakhs",
+"5 Lakhs",
+"6 Lakhs"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-90",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The Syama Prasad Mukherji Urban Mission (SPMRM) of Ministry of Rural Development aims at\n(i) Development of cluster of villages that preserve and nurture community life with equity and inclusiveness\n(ii) Bridging the rural-urban divide\n(iii) Stimulating local economic development\n(iv) Attracting investments in rural areas",
+"options": [
+"(i) and (ii) only",
+"(i), (ii) and (iii) only",
+"(ii), (iii) and (iv) only",
+"All the Above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-91",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Considering the table:\nList 1 | List 2\n(a) Benjamin Bailey (1) Salvation Army\n(b) Rev.Mead | (2) B E M\n(c) Ringeltaube | (3) L M S\n(d) Herman Gundertt (4) C M S Identify and match the above\n(a) (b) (c) (d)",
+"options": [
+"4 1 3 2",
+"2 3 4 1",
+"3 2 1 4",
+"1 4 2 3"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-92",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Select the statement(s) suited for Yogakshema Sabha\n(i) The Yogakshema Sabha was started among the Namboothiris in 1908\n(ii) The Sabha tried to abolish purdha system among the Namboothiri females\n(iii) The slogan of the Yogakshema Sabha was “Make Namboothiri a human being”\n(iv) In 1944, the annual meeting of the sabha held at Edakkunni a resolution for widow marriage was introduced",
+"options": [
+"All of the above",
+"(i), (ii) and (iii) only",
+"(ii), (iii) and (iv) only",
+"(i) and (iii) only"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-93",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement regarding Swadeshabhimani Ramakrishna Pillai is/are correct?\n(i) Ramakrishna Pillai adopted journalism as his profession on 14th September, 1899, assuming charge as Editor of the Kerala Darpanam .\n(ii) On 22nd April, 1901, he became the Editor of Kerala Panchika and in August 1903, of the Malayali\n(iii) In 1904, he started a new publication named Swadheshabhimani to criticise the Government’s policy\n(iv) On 26th September 1910, by a Royal Proclamation, the Swadheshabhimani Ramakrishna Pillai was suppressed, its Editor banished from the state and the press confiscated to the Government",
+"options": [
+"All of the above",
+"(ii) and (iii) only",
+"(i), (ii) and (iv) only",
+"(i), (iii) and (iv) only"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-94",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is correct chronological order of the following events?\n(i) Vaikom Satyagraha\n(ii) Malayali Memorial\n(iii) Channar Agitation\n(iv) Temple Entry Proclamation",
+"options": [
+"(i), (ii), (iii), (iv)",
+"(iii), (ii), (i), (iv)",
+"(ii), (iv), (iii), (i)",
+"(i), (iii), (iv), (ii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-95",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about Library movement in kerala?\n(i) The library movement in Kerala began in the early part of the 19th century.\n(ii) The library movement in Travancore came to be organised as a popular and democratic movement.\n(iii) The Ernakulam public library was formally opened by the then Diwan T. Sankunny Menon.\n(iv) The Kerala Library Council set up under the provisions of Kerala Public Libraries Act, 1969 exercises control over the affairs.",
+"options": [
+"(i), (ii) and (iii) only",
+"(i), (iii) and (iv) only",
+"(iii) and (iv) only",
+"All of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-96",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following novels are not written by C.V. Raman Pillai?\n(i) The Marthandavarma\n(ii) Keralaputran\n(iii) Ramaraja bahadur\n(iv) Premamrutham",
+"options": [
+"(ii) only",
+"(ii) and (iv) only",
+"(iv) only",
+"(iii) only"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-97",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The following table shows some books and authors. Which of the following is the correct arrangement of book to the author\nBook | Author\n(a) Kazhinja Kalam | (1) C. Kesavan\n(b) Ente Nadukadathal | (2) B. Kalyani Amma\n(c) Vyzhavatta Smaranakal (3) Swadeshabimani Ramakrishnapillai\n(d) Jivitha Samaram | (4) K.P. Kesava Menon",
+"options": [
+"a-(4), b-(3), c-(2), d-(1)",
+"a-(2), b-(3), c-(4),d-(1)",
+"a-(3),b-(4),c-(1),d-(2)",
+"a-(1),b-(2),c-(3),d-(4)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-98",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are incorrect about Vaikunda Swami?\n(i) His original name was Mudichudan perumal\n(ii) Rev. Fr. Mead taught him the fundamentals of the Bible\n(iii) He tried to materialise his dream of social equality through the socialisation of the concept of Samatva Samajam.\n(iv) He was also known as Sadananda swami",
+"options": [
+"Only (i) and (iv) is incorrect",
+"Only (iii) is incorrect",
+"Only (i) and (ii) is incorrect",
+"Only (iv) is incorrect"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-87-2023-99",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Consider the following statements regarding Arya Pallam\n(i) Vathilpurappadu is the book written by Arya Pallam\n(ii) Arya inaugurated the annual meeting of yuvajana movement at Thalipparambu in 1932.\n(iii) A Namboothiri women’s organisation was formed with the name Antharjana Samajam under the leadership of Arya pallam.\n(iv) Arya Pallam actively participated in the Paliyam satyagraha. Which of the statements given above is/are correct?",
+"options": [
+"(i) and (ii) only",
+"(ii), (iii) and (iv) only",
+"(iii) and (iv) only",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+}
+]

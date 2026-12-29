@@ -1,0 +1,1127 @@
+[
+{
+"id": "psc-93-2023-1",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The muscle of the eyeball supplied by abducent nerve is",
+"options": [
+"medial Rectus",
+"lateral Rectus",
+"Superior Rectus",
+"Inferior Rectus"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-2",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The Uveal tract consists of all of the following structures except",
+"options": [
+"Choroid",
+"limbus",
+"Iris",
+"Ciliary body"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-3",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The refractive apparatus of the eye consists of the following structures except",
+"options": [
+"Cornea",
+"Aqueous humour",
+"Iris",
+"Vitreous humour"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-4",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What type of gland is meibomian gland ?",
+"options": [
+"Sweat gland",
+"Salivary gland",
+"Sebaceous gland",
+"Ceruminous gland"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-5",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Nasolacrimal duct opens into",
+"options": [
+"Superior meatus",
+"Conjunctival sac",
+"middle meatus",
+"Inferior meatus"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-6",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The floor of the bony orbit is formed by all of the following bones except",
+"options": [
+"Body of maxilla",
+"Zygomatic bone",
+"Palatine bone",
+"Sphenoid bone"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-7",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following branches of ophthalmic artery is most important ?",
+"options": [
+"lacrimal artery",
+"Central retinal artery",
+"Supra orbital artery",
+"Posterior ciliary artery"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-9",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "All of the following are actions of Superior Rectus muscle except",
+"options": [
+"Elevation",
+"Intorsion",
+"Adduction",
+"Abduction"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-11",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which parasite is associated with ocular infection in contact lens users ?",
+"options": [
+"Acanthamoeba",
+"Trypanosoma",
+"Toxoplasma",
+"Leishmania"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-13",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "multiple pearly white wart like umbilicated lesions over eyelid are caused by",
+"options": [
+"Adenovirus",
+"Enterovirus",
+"Herpes Simplex virus",
+"Molluscum contagiosum virus"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-15",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "mycotic keratitis is most commonly caused by",
+"options": [
+"Aspergillus",
+"Candida",
+"Fusarium",
+"Penicillium"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-17",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which organism classically causes epidemics of mucopurulent conjunctivitis especially in semitropical countries ?",
+"options": [
+"Haemophilus aegypticus",
+"Staphylococcus aureus",
+"Corynebacterium diphtheriae",
+"Moraxella lacunata"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-18",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is an etiological agent of Chorioretinitis ?",
+"options": [
+"Cytomegalovirus",
+"Toxoplasma gondii",
+"Toxocara canis",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-19",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which organism can readily invade intact corneal epithelium ?",
+"options": [
+"Neisseria gonorrhoeae",
+"Corynebacterium diphtheriae",
+"Staphylococcus aureus",
+"Both A & B"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-21",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the site of production of Aqueous humor ?",
+"options": [
+"Iris",
+"Ciliary body",
+"Cornea",
+"Fovea"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-22",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Normal Intra Ocular Pressure is",
+"options": [
+"55-60 mm Hg",
+"40-50 mm Hg",
+"30-35 mm Hg",
+"10-20 mm Hg"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-23",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is False about Optic disk ?",
+"options": [
+"Contains no visual receptors",
+"The site where optic nerve leaves the retina",
+"The point where visual acuity is greatest",
+"Corresponds to blind spot in visual field"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-24",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is not a response in Accommodation reflex ?",
+"options": [
+"Visual axes converge",
+"Pupil dilates",
+"Curvature of the lens is increased",
+"Pupil constricts"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-26",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "misalignment of the eyes is known as",
+"options": [
+"myopia",
+"Strabismus",
+"Amblyopia",
+"Scotoma"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-27",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Individuals with normal colour vision are called",
+"options": [
+"Trichromats",
+"dichromats",
+"monochromats",
+"Achromatopsia"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-28",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "When the eye is turned nasally which muscle elevates it ?",
+"options": [
+"Superior Rectus",
+"Inferior Oblique",
+"Superior Oblique",
+"Inferior Rectus"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-30",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Name the condition in which loss of Accommodation after the age of 40-45 years, resulting in difficulty in reading and close work.",
+"options": [
+"Hypermetropia",
+"Presbyopia",
+"myopia",
+"Astigmatism"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-31",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Fluoroquinolone used in ocular infections",
+"options": [
+"Gentamicin",
+"Ciprofloxacin",
+"Bacitracin",
+"Azithromycin"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-32",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which antiviral is not preferred in cytomegalovirus retinitis ?",
+"options": [
+"Acyclovir",
+"Ganciclovir",
+"Valganciclovir",
+"Cidofovir"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-33",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "All drugs cause cycloplegia except",
+"options": [
+"Atropine",
+"Cyclopentolate",
+"Phenylephrine",
+"Homatropine"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-34",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Carbonic anhydrase inhibitor used for glaucoma treatment",
+"options": [
+"Betaxolol",
+"latanoprost",
+"Pilocarpine",
+"Acetazolamide"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-35",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which group of drugs increase uveoscleral pathway ?",
+"options": [
+"Osmotic diuretics",
+"Prostaglandins",
+"miotics",
+"Beta blockers"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Constituent of artificial tear is",
+"options": [
+"Fluorescein",
+"Rose Bengal",
+"Hydroxymethyl cellulose",
+"Indocyanine green"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-38",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Topical NSAIds are all except",
+"options": [
+"Azelastine",
+"diclofenac",
+"Ketorolac",
+"Flurbiprofen"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-39",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Amphotericin B is",
+"options": [
+"An antihistamine",
+"An antifungal agent",
+"A lubricating agent",
+"A local anesthetic agent"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-40",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Ocular side effects of corticosteroids are except",
+"options": [
+"Posterior subcapsular cataract",
+"Glaucoma",
+"Secondary infection",
+"macular edema"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-41",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Snellen’s chart lines comprising letters have a breadth that will subtend at an angle of",
+"options": [
+"1 minute",
+"2 minutes",
+"3 minutes",
+"4 minutes"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-42",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which test is preferential looking test ?",
+"options": [
+"Boeck Candy test",
+"miniature toy test",
+"Teller acuity card test",
+"Visual evoked potential test"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-43",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A colour deficient person will read which Ishihara plate ?",
+"options": [
+"1st Plate",
+"4th Plate",
+"8th Plate",
+"10th Plate"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Tests to detect colour vision are",
+"options": [
+"Hardy-Rand-Ritter",
+"Fransworth munsell 100 hue test",
+"City University test",
+"All the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Hyperacuity is seen in",
+"options": [
+"Colour vision",
+"Snellen’s acuity test",
+"lipmann’s HOTV test",
+"Vernier acuity"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-46",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the principle of pinhole ?",
+"options": [
+"Stiles-Crawford effect",
+"Vernier Acuity",
+"Admits only central rays of light",
+"Preferential looking"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Sturm’s Conoid refers to configuration of the rays reflected through",
+"options": [
+"Concave spherical surface",
+"Convex spherical surface",
+"Toric surface",
+"Irregular surface"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-48",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The refractory power of an emmetropic eye is about",
+"options": [
+"+50 d",
+"+55 d",
+"+60 d",
+"+65 d"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The prism produces displacement of the objects seen through it towards the",
+"options": [
+"Apex",
+"Base",
+"Sideways",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-51",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Strongest cycloplegic is",
+"options": [
+"Tropicamide",
+"Homatropine 2%",
+"Cyclopentolate 2%",
+"Atropine 1%"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-53",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "At birth, eye is usually",
+"options": [
+"Hypermetropic",
+"myopic",
+"Emmetropic",
+"Aniseikonia"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-54",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An aphakia wearing aphakic glass will most commonly notice",
+"options": [
+"Pincushion distortion",
+"Spherical aberration",
+"Barrel distortion",
+"Chromatic aberration"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-56",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "during accommodation there occurs decrease in the radius of curvature of the",
+"options": [
+"Anterior surface of lens",
+"Posterior surface of lens",
+"Both surface of the lens",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-57",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "While performing duo-chrome test if the patient reports that he sees red letter more clear than green, it indicates that he is slightly",
+"options": [
+"myopic",
+"Hypermetropic",
+"Presbyopic",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-58",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Preferably, presbyopia should be",
+"options": [
+"Fully corrected",
+"Under corrected",
+"Over corrected",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-60",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The refractive index of CR-39 lenses is",
+"options": [
+"1.35",
+"1.49",
+"1.56",
+"1.73"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-61",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "deep meniscus lens has a base curve of",
+"options": [
+"1 d",
+"3 d",
+"6 d",
+"8 d"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-63",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Three-point touch technique is used for",
+"options": [
+"Soft contact lens",
+"RGP contact lens",
+"Therapeutic contact lens",
+"Toric contact lens"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-64",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Biometry is",
+"options": [
+"Ant chamber depth measurement",
+"Intra ocular lens power calculation",
+"Refractive error calculation",
+"Simple toric transposition"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Abbe value refers to",
+"options": [
+"Spherical aberration",
+"Chromatic aberration",
+"Prismatic effect of lens",
+"Coma"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Example of static perimeter",
+"options": [
+"lister perimeter",
+"Campimetry",
+"Humphrey perimeter",
+"Confrontation test"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following instrument is used for macular function test ?",
+"options": [
+"Autorefractometer",
+"Keratometer",
+"maddox rod test",
+"Placido’s disc"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-69",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The optical principle of Fundus camera is based on",
+"options": [
+"Gullstrand’s ophthalmoscope",
+"Imbert ficks law",
+"Snell’s law",
+"Scheiner principle"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-70",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Indirect ophthalmology gives",
+"options": [
+"Minified, virtual, erect image",
+"Magnified, virtual, erect image",
+"Magnified, real, inverted image",
+"Magnified, virtual, inverted image"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-72",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If i is the angle of incidence, r is the angle of refraction and n is the refractive index of the medium in which refracted ray lies, Snell’s law of refraction states that",
+"options": [
+"Sin r / Sin i = n",
+"Sin i / Sin r = n",
+"Sin i / Cos r = n",
+"Cos i / Sin r = n"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-73",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which is not a field defect typical of Primary Open Angle Glaucoma ?",
+"options": [
+"Hemianopia",
+"Seidel Scotoma",
+"Arcuate scotoma",
+"Roenne’s nasal step"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "National Eye donation fortnight is observed in India during",
+"options": [
+"July 25 to August 08",
+"September 25 to October 09",
+"August 05 to August 19",
+"August 25 to September 08"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-77",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Essential infantile esotropia may be associated with all except",
+"options": [
+"Large angle of deviation",
+"Absence of cross fixation",
+"dissociated vertical deviation",
+"Asymmetry of optokinetic nystagmus"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-78",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Christmas tree cataract is typically described in which of the following conditions ?",
+"options": [
+"Galactosemia",
+"Blunt trauma",
+"Wilson’s disease",
+"myotonic dystrophy"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-81",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The causative organism of dendritic ulcer is",
+"options": [
+"Aspergillus",
+"Herpes simplex",
+"Staphylococcus",
+"Pneumococcus"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-82",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which is a dry heat sterilization method ?",
+"options": [
+"Autoclaving",
+"Steaming",
+"Boiling",
+"Incineration"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-83",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Applanation tonometry values are influenced by",
+"options": [
+"Corneal diameter",
+"Anterior chamber depth",
+"lens thickness",
+"Corneal thickness"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-85",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The hallmark of proliferative diabetic retinopathy is",
+"options": [
+"microaneurysms",
+"dot and blot haemorrhages",
+"Neovascularisation",
+"Hard exudates"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-86",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which is not an example of kinetic perimetry ?",
+"options": [
+"Lister perimetry",
+"Humphrey field analyser",
+"Tangent screen",
+"Confrontation test"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-88",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which is the correct statement regarding convex lens ?",
+"options": [
+"It is used in correction of myopia",
+"It has a thin centre and thick periphery",
+"It is a diverging lens",
+"It magnifies an object held close to it"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-89",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "All of the following are antiglaucoma medications except",
+"options": [
+"latanoprost",
+"Netarsudil",
+"Natamycin",
+"Acetazolamide"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-90",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "All of the following parameters are used is SRK formula for intraocular lens power calculation except",
+"options": [
+"Keratometry",
+"Axial length",
+"Pachymetry",
+"‘A’ constant of lens"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-91",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "4-diopter prism test is used in the diagnosis of",
+"options": [
+"Exophoria",
+"microtropia",
+"diplopia",
+"Hypertropia"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-92",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Vitamin A deficiency can cause all of the following except",
+"options": [
+"Tranta’s spots",
+"Corneal ulcer",
+"Xerophthalmic fundus",
+"Night blindness"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-94",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Eye donation is contraindicated in all of the following conditions in the donor except",
+"options": [
+"AIdS or HIV infection",
+"Rabies",
+"Active viral hepatitis",
+"donor age more than 60 years"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-95",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which optical principle is used in antireflective coating in glasses and lenses ?",
+"options": [
+"Coherence",
+"diffraction",
+"Interference",
+"Polarization"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-96",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "All of the following can be used as low vision aids except",
+"options": [
+"monocular telescopes",
+"Bagolini’s striated glasses",
+"Magnifying spectacles",
+"Gottlieb field expanders"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-98",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the power of a convex lens with focal length of 25 centimetres ?",
+"options": [
+"0.5 d",
+"1 d",
+"2 d",
+"4 d"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-93-2023-99",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "All of the following are treatment modalities employed in glaucoma except",
+"options": [
+"Goniotomy",
+"Trabeculectomy",
+"Nd.yAG laser capsulotomy",
+"Nd.yAG laser iridotomy"
+],
+"answer": 2,
+"explanation": ""
+}
+]

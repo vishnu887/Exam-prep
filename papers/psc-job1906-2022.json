@@ -1,0 +1,1202 @@
+[
+{
+"id": "psc-job1906-2022-13",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A circular queue of characters is implemented using a linear array whose first index is 1. The array currently contains the elements d, –, –, a, b, c starting from index 1. Here ‘–’ denotes empty slot. If two elements are deleted and three are added, what are the new positions of rear and front?",
+"options": [
+"6, 1",
+"4, 6",
+"5, 3",
+"3, 5"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-17",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A hash function f defined as f (key) = key mod 7, with linear probing used to resolve collisions. Insert the keys 37, 38, 72, 48, 98 and 11 into the table indexed from 0 to 6. What will be the location of 11?",
+"options": [
+"3",
+"5",
+"4",
+"6"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-18",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the maximum height of any AVL tree with 7 nodes? Assume that the height of a tree with a single node is 0 :",
+"options": [
+"2",
+"3",
+"4",
+"5"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-19",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is not a keyword in C language?",
+"options": [
+"string",
+"auto",
+"long",
+"sizeof"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-20",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the output of the following C program? # include <stdio.h> int main() { int i = 0; for (i=0; i<20; i++) { switch(i) { case 0: i += 5; case 1: i += 2; case 5: i += 5; default: i += 4; break;\n} printf (\"%d \", i);\n} return 0;\n}",
+"options": [
+"5 10 15 20",
+"7 12 17 22",
+"16 21",
+"Compiler Error"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-21",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statement is correct for switch controlling expression:",
+"options": [
+"only int can be used in switch controlling expression",
+"only int and char can be used in switch controlling expression",
+"only int, char and float can be used in switch controlling expression",
+"switch controlling expression can be empty also"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-22",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the meaning of following declaration in C language? Int (*p)[5];",
+"options": [
+"p is a pointer to 5 integers",
+"p is a pointer to an integer array",
+"p is an array of 5 pointers to integers",
+"p is a pointer to an array of 5 integers"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-23",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following initializations of 2D arrays is correct?\n(i) int array[2][4] = {1, 2, 3, 4, 5, 6, 7, 8};\n(ii) int array[ ][4] = {1, 2, 3, 4, 5, 6, 7, 8};\n(iii) int array[2][ ] = {1, 2, 3, 4, 5, 6, 7, 8};\n(iv) int array[ ][ ] = {1, 2, 3, 4, 5, 6, 7, 8};",
+"options": [
+"all are correct",
+"only (i) is correct",
+"only (i) and (ii) is correct",
+"only (i) and (iii) is correct"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-24",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the output of the following C program? #include <stdio.h> #define square (x) x*x int main() { int x; x = 36/square(6); printf(\"%d\", x); return 0;\n}",
+"options": [
+"1",
+"36",
+"0",
+"Compiler Error"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-26",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Given code word 1110001010 to be transmitted with an even parity check bit. The encoded word to be transmitted for this code is :",
+"options": [
+"11100010101",
+"11100010100",
+"1110001010",
+"111000101"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-27",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The minimum number of flip flops required to design a decade counter is:",
+"options": [
+"3",
+"4",
+"5",
+"6"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-28",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Power dissipation is minimum in:",
+"options": [
+"TTL",
+"RTL",
+"CMOS",
+"DTL"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-29",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which addressing mode is used in the given 8086 instruction = MOV AX, [1234H]?",
+"options": [
+"Immediate Addressing Mode",
+"Base Addressing Mode",
+"Indexed Addressing Mode",
+"Direct Addressing Mode"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-30",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "How many 16 bit segment registers does 8086 have?",
+"options": [
+"4",
+"8",
+"2",
+"6"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-31",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Belady’s anomaly occurs in which algorithm?",
+"options": [
+"Optimal algorithm",
+"FIFO algorithm",
+"SSTF algorithm",
+"Elevator algorithm"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-32",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Banker’s algorithm is used in :",
+"options": [
+"Deadlock prevention",
+"Deadlock avoidance",
+"Deadlock detection",
+"Deadlock recovery"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-33",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A counting semaphore is initialized to 4. Then 8 P(wait) and 3 V (signal) operations are performed on the semaphore. The final value of the semaphore is :",
+"options": [
+"–1",
+"1",
+"2",
+"–2"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-34",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A system supports a virtual address space of 4096 pages each with 512 bytes. If the main memory has 1024 flames, the number of bits in physical address is :",
+"options": [
+"20",
+"23",
+"21",
+"19"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-35",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The method for updating the main memory as soon as a word is removed from the Cache is called :",
+"options": [
+"write-through",
+"write-back",
+"protected write",
+"cache-write"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-36",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "If the disk head is located initially at 32, find the number of disk moves required with FCFS if the disk queue of I/O blocks requests are 98, 37, 14, 124, 65 and 72 :",
+"options": [
+"319",
+"326",
+"338",
+"360"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-37",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The interrupt servicing mechanism in which the requesting device identifies itself to the processor to be serviced is :",
+"options": [
+"polling",
+"vectored interrupts",
+"interrupt nesting",
+"simultaneous requesting"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-38",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A process executes the code : fork (); fork (); fork (); The total number of child processes created is",
+"options": [
+"3",
+"4",
+"7",
+"8"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-39",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is not a web server?",
+"options": [
+"Apache",
+"IIS",
+"NginX",
+"Eclipse"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-40",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Arrays with named keys are called —————— in PHP.",
+"options": [
+"named arrays",
+"associative arrays",
+"keyed arrays",
+"numeric arrays"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-41",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The web server uses —————— to store client information in a web browser.",
+"options": [
+"xml",
+"event",
+"cookie",
+"log"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-42",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "HTML stands for :",
+"options": [
+"Hyperlink Text Markup Language",
+"Hyper Text Markup Language",
+"Home Tool Markup Language",
+"Home Text Markup Language"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-43",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Choose the correct html element for the largest heading :",
+"options": [
+"<h1>",
+"<h6>",
+"<head>",
+"<large>"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-44",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which tag is used to contain javascript code?",
+"options": [
+"<js>",
+"<jscript>",
+"<script>",
+"<javascript>"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-45",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which is the correct declaration of a variable ‘a’ in javascript?",
+"options": [
+"var a;",
+"variable a;",
+"v a;",
+"varchar a;"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-46",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following function used for the unset variables in PHP?",
+"options": [
+"delete",
+"block",
+"unset",
+"pop"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-47",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the correct syntax of xml declaration?",
+"options": [
+"<?xml version = \"1.0\">",
+"<xml version = 1.0>",
+"<xml version = 1.0/>",
+"<xml-version = 1.0>"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-48",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "DTD in XML stands for :",
+"options": [
+"Data Type Document",
+"Document Type Definition",
+"Direct Type Definition",
+"Data Type Definition"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-49",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Variable name in PHP start with :",
+"options": [
+"!",
+"#",
+"$",
+"%"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-50",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following tag is used to add rows in the table?",
+"options": [
+"<th>",
+"<td>",
+"<tr>",
+"<tp>"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-51",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "To which of the following packages the Scanner class belong?",
+"options": [
+"java.io",
+"java.lang",
+"java.awt",
+"java.util"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-52",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following methods will put the current thread on wait until the thread on which it is called is completed?",
+"options": [
+"sleep",
+"join",
+"resume",
+"suspend"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-53",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Destructor has the same name as the constructor and it is preceded by —————— in C++ :",
+"options": [
+"$",
+"~",
+"!",
+"@"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-54",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which option is false about the final keyword?",
+"options": [
+"A final method cannot be overridden in its subclasses",
+"A final class cannot be extended",
+"A final class cannot extend other classes",
+"A final method can be inherited"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-55",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is/are TRUE regarding JAVA?\n(1) Static variables are called instance variables\n(2) A class can only inherit one class but can implement multiple interfaces",
+"options": [
+"only 1 is true",
+"only 2 is true",
+"Both 1 and 2 are true",
+"Neither 1 nor 2 are true"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-56",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of these is a super class of all errors and exceptions in the Java language?",
+"options": [
+"Throwable",
+"Checked Exceptions",
+"Runtime Exception",
+"Try"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-57",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "We can make a class abstract in C++ by :",
+"options": [
+"Declaring it abstract using the final keyword",
+"making at least one member function as virtual function",
+"making at least one member function as pure virtual function",
+"making all member function const"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-58",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "An interface must be :",
+"options": [
+"private",
+"protected",
+"default",
+"public"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-59",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "When an applet begins, the first method that is called is :",
+"options": [
+"initial ()",
+"init ()",
+"run ()",
+"paint ()"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-60",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "When an expression consists of int, double, long, float, then the entire expression will get promoted into a data type that is :",
+"options": [
+"int",
+"float",
+"double",
+"long"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-61",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is a stream class in java?",
+"options": [
+"BitStream",
+"IntStream",
+"ShortStream",
+"ByteStream"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-62",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following methods is used to get the priority of the thread?",
+"options": [
+"getP()",
+"getPrior()",
+"getPriority()",
+"getThread()"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-63",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is not a set operation in SQL?",
+"options": [
+"Union",
+"Union all",
+"Minus",
+"Plus"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-64",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is an attribute that can uniquely identify a row in a table?",
+"options": [
+"tuple",
+"index",
+"candidate key",
+"none of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-66",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "—————— is a stored procedure in database which is automatically invoked whenever a special event in the database occurs.",
+"options": [
+"recovery",
+"function",
+"schedule",
+"trigger"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-67",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which operation extracts specified columns from a table?",
+"options": [
+"project",
+"select",
+"extract",
+"retrieve"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-68",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Consider a schema R(w, x, y, z) with functional dependancies w --> x and y --> z. The decomposition of R into R1(w, x) and R2(y, z) is :",
+"options": [
+"dependancy preserving but not lossless join",
+"lossless join but not dependancy preserving",
+"dependancy preserving and lossless join",
+"neither dependancy preserving nor lossless join"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-69",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is false in ER and relational model?",
+"options": [
+"an attribute of an entity can have more than 1 value",
+"an attribute of an entity can be composite",
+"in a row of a relational table, an attribute can have exactly one value or a NULL value",
+"in a row of a relational table, which is in 1NF an attribute can have more than one value"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-70",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Consider the following schedules involving two transactions : S1:r1(X);r2(X);r1(Y);r2(Y);w2(Y);W1(X); S2:r1(X);r2(X);r2(Y);w2(Y);r1(Y);w1(X); Which one of the following statements is true?",
+"options": [
+"Both S1 and S2 are not conflict serializable",
+"Both S1 and S2 are conflict serializable",
+"Only S1 is conflict serializable",
+"Only S2 is conflict serializable"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-71",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is true?",
+"options": [
+"every relation is 3NF is in BCNF",
+"lossless dependancy preserving decomposition into BCNF is always possible",
+"a relation with two attributes is in BCNF",
+"no relation can be in both BCNF and 3NF"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-72",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Number of tuples in a relation is referred to as :",
+"options": [
+"attributes",
+"keys",
+"entity",
+"cardinality"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-73",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is NOT part of ACID properties of database transaction?",
+"options": [
+"Atomicity",
+"Consistency",
+"Interdependance",
+"Durability"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-74",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is not an aggregate function in SQL?",
+"options": [
+"Avg()",
+"Max()",
+"Count()",
+"Add()"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-75",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is not a function of data link layer?",
+"options": [
+"Routing",
+"Flow Control",
+"Error Control",
+"Framing"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-77",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the maximum bit rate possible in a noiseless channel with a bandwidth of 2500 Hz transmitting signals with four signal levels?",
+"options": [
+"25 kbps",
+"5 kbps",
+"10 kbps",
+"1 kbps"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-78",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "—————— is the standard for token bus.",
+"options": [
+"IEEE 802.3",
+"IEEE 802.11",
+"IEEE 802.5",
+"IEEE 802.4"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-79",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Slow convergence problem occurs in :",
+"options": [
+"RIP",
+"OSPF",
+"CSMA",
+"SMTP"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-80",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "—————— is a connection oriented reliable protocol.",
+"options": [
+"UDP",
+"TCP",
+"IP",
+"ICMP"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-81",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "DNS is used to convert domain name into :",
+"options": [
+"MAC address",
+"Multicast address",
+"IP address",
+"Port address"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-82",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the port number used by SMTP?",
+"options": [
+"21",
+"20",
+"80",
+"25"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-83",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In RSA cryptosystem the sender A uses two prime numbers p = 3 and q = 11 to generate public and private keys. If the public key of A is 7, what is the private key of A?",
+"options": [
+"3",
+"7",
+"13",
+"11"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-84",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "—————— is a network authentication protocol.",
+"options": [
+"RSA",
+"Kerberos",
+"DES",
+"DHCP"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-85",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In RMI, the process of passing parameters to a remote method from client to server and vice-versa is called :",
+"options": [
+"Encryption and Decryption",
+"Multiplexing and Demultiplexing",
+"Marshalling and Unmarshalling",
+"Uploading and Downloading"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-86",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "UDDI stands for :",
+"options": [
+"Uniform Distributed Directory and Integration",
+"Universal Distributed Directory and Integration",
+"Uniform Description Discovery and Integration",
+"Universal Description Discovery and Integration"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-88",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The encryption protocol used by HTTPS :",
+"options": [
+"SHA",
+"TLS",
+"IMAP",
+"POP3"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-89",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "—————— is an evolutionary software process model that couples the iterative nature of proto-typing with the controlled and systematic aspects of the waterfall model.",
+"options": [
+"Spiral Model",
+"V Model",
+"Incremental Model",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-90",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In the context of an integration test strategy, —————— is the re execution of some subset of tests that have already been conducted to ensure that changes have not propagated unintended side effects.",
+"options": [
+"Smoke Testing",
+"Regression Testing",
+"Stress Testing",
+"Configuration Testing"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-91",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The —————— model indicates how software will respond the external events or stimuli.",
+"options": [
+"System",
+"Context",
+"Behaviour",
+"Data"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-92",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "—————— is a system whose operation is degraded if results are not produced according to the specified timing requirements.",
+"options": [
+"Embedded system",
+"Distributed system",
+"Hard real time system",
+"Soft real time system"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-93",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "—————— is an example of safety-critical system.",
+"options": [
+"Insulin Pump",
+"Spacecraft navigation system",
+"Online money transfer system",
+"Online gaming"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-94",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Risk-driven specification is an approach that has been widely used by —————— developers.",
+"options": [
+"Operating system",
+"Critical system",
+"Database Management system",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-95",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Boundary value analysis is a test case design strategy used in :",
+"options": [
+"Glass Box Testing",
+"White Box Testing",
+"Black Box Testing",
+"Manual Testing"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-96",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The feature of object oriented design that enables code reusability is :",
+"options": [
+"Encapsulation",
+"Polymorphism",
+"Abstraction",
+"Inheritance"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-97",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "UML stands for :",
+"options": [
+"Unified Modeling Language",
+"Unified Markup Language",
+"Uniform Modeling Language",
+"Uniform Markup Language"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-98",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "—————— are used to model a system's behavior in response to internal to external events.",
+"options": [
+"Use case diagram",
+"State diagram",
+"Activity diagram",
+"Timing diagram"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1906-2022-99",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The SRS document is often termed as :",
+"options": [
+"Use case specification",
+"Prototype specification",
+"Black box specification",
+"White box specification"
+],
+"answer": 2,
+"explanation": ""
+}
+]

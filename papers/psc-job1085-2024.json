@@ -1,0 +1,872 @@
+[
+{
+"id": "psc-job1085-2024-4",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which is/are not true in connection with the Fourth Industrial Revolution?\n(1) Focused on automation of single machine and process\n(2) Digitisation of product and service offerings\n(3) Assembly line led mass production with the use of electrical energy\n(4) Bring together technology forces such as IoT, cloud computing, big data analytics, Augmented Reality, robotics, etc",
+"options": [
+"(1) only",
+"(1), (2) and (3) only",
+"(3) only",
+"(1) and (3) only"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-5",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "If the Marginal Opportunity Cost (MOC) is constant, the Production Possibility Curve will be :",
+"options": [
+"Backward bending",
+"Convex to the Origin",
+"Concave to the Origin",
+"None of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-6",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Once the need for policy change is recognized, the government has to evaluate the possible alternative policies. It is termed as :",
+"options": [
+"Recognition lag",
+"Impact lag",
+"Decision lag",
+"Implementation lag"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-7",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Given below two statements, one is labelled as Assertion [A] and the other as Reason [R].\nAssertion [A] : Externalities can be a source of economic inefficiency\nReason [R] : Externalities are not reflected in market prices. Select the correct answer from the codes given below :",
+"options": [
+"Both [A] and [R] are true and [R] is not the correct explanation of [A]",
+"[A] is true and [R] is false",
+"Both [A] and [R] are true and [R] is the correct explanation of [A]",
+"[A] is false and [R] is true"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-8",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The Objectives of the FRBM Act. 2003 :\n(1) To introduce transparent fiscal management systems in the country.\n(2) To introduce a more equitable and manageable distribution of the country’s debts over the years.\n(3) To aim for fiscal stability for India in the long run.\n(4) To give necessary flexibility to the Reserve Bank of India for managing inflation in India.",
+"options": [
+"(4) only",
+"(1), (2) and (3) only",
+"(1) and (4) only",
+"All the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-9",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which is/are not the cultural services provided by the ecosystem for human well-being?\n(1) Climate regulation\n(2) Education and inspiration\n(3) Recreation and aesthetic values\n(4) Fresh Water",
+"options": [
+"(1) and (4) only",
+"(1), (2) and (4) only",
+"(4) only",
+"(2) and (3) only"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-10",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which statement/s is / are not related to Green GDP?\n(1) Green GDP (GGDP) incorporates quantifying the economic value of natural resources and ecosystems.\n(2) GGDP doesn’t allow policymakers to better understand the trade-offs between economic growth and environmental sustainability.\n(3) GGDP helps policy makers prioritize and allocate resources effectively.\n(4) GGDP highlights the depletion of natural resources and encourages their sustainable management.",
+"options": [
+"(1) only",
+"(2) only",
+"(2) and (3) only",
+"(1), (3) and (4) only"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-14",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Pick out the wrong statement as an outcome of multicollinearity from the given options :\n(i) Standard error of the explained variation is high\n(ii) No correlation between explanatory variables\n(iii) It is a feature of population",
+"options": [
+"Only (i) and (iii)",
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"All the above (i), (ii) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-16",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "If a qualitative variable has 3 categories, we can introduce :\n(i) 1 dummy variable\n(ii) 2 dummy variables\n(iii) 3 dummy variables\n(iv) 4 dummy variables",
+"options": [
+"(i)",
+"(ii)",
+"(iii)",
+"(iv)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-17",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In ANCOVA model, the regressors are :\n(i) Only quantitative variables\n(ii) Both quantitative and nominal variables\n(iii) Only qualitative variables\n(iv) Both quantitative and qualitative variables",
+"options": [
+"(i)",
+"(ii)",
+"(iii)",
+"(iv)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-18",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Choose the wrong the statement given about stationarity of time series :\n(i) Dicky-Fuller test statistics tests the stationarity of time series.\n(ii) Weak stationarity occurs when mean, variance and covariance are constant over time\n(iii) Random walk without drift is a stationary stochastic process\n(iv) None of these",
+"options": [
+"(i)",
+"(ii)",
+"(iii)",
+"(iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-19",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements are true about Box-Jenkins Approach?\n(i) It handles stationary as well as non-stationary time series\n(ii) Helpful for forecasting\n(iii) Tests whether the residuals estimated from the model are white noise.",
+"options": [
+"(i) and (ii)",
+"(ii) and (iii)",
+"All of the above (i), (ii) and (iii)",
+"(i) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-20",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements are true about panel data?\n(i) It is collected at one point of time\n(ii) The same-cross sectional units are surveyed over a period of time\n(iii) If each entity has different number of observations, we have unbalanced panel",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (i) and (iii)",
+"Only (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-21",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "To which country did India export the largest share of its total exports in the 2022-2023 financial year?",
+"options": [
+"China",
+"United states",
+"Netherland",
+"Saudi Arabia"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-22",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the ratio of Indian General Government’s debt to GDP in the 2022-23 financial year?",
+"options": [
+"84.5%",
+"45.9%",
+"97.3%",
+"64.5%"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-24",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following represents the total money value of all goods and services produced in an economy in an accounting year?",
+"options": [
+"Net National Product (NNP)",
+"National Income (NI)",
+"Gross National Product (GNP)",
+"Gross Domestic Product (GDP)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-25",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Suppose in a country, the nominal GDP for the year 2020 is Rs.10,000 and the real GDP (adjusted for inflation) for the same year is Rs.9,000. Then the value of GDP deflator is",
+"options": [
+"90",
+"100",
+"111.11",
+"124.98"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-26",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which sector attracted the highest Foreign Direct Investment (FDI) inflows into India in the last fiscal year?",
+"options": [
+"Computer Software and Hardware",
+"Telecommunication",
+"Drugs and Pharmaceuticals",
+"Trading"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-27",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "According to the SDG India Index 2020, which Indian state ranked first in sustainable development achievement?",
+"options": [
+"Tamil Nadu",
+"Karnataka",
+"Kerala",
+"Andhra Pradesh"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-28",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In calculating the Sustainable Development Goals (SDG) India index, how many goals are considered?",
+"options": [
+"5",
+"17",
+"30",
+"3"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-29",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In the United Nations Sustainable Development Goals (SDG) Index -2023, out of 166 countries, what was India’s rank?",
+"options": [
+"115th",
+"117th",
+"120th",
+"112nd"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-30",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which is the current base year used for estimating national income in India as of 2023?",
+"options": [
+"2004-05",
+"2015-16",
+"2011-12",
+"2018-19"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-31",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Whose theory affirms that humans have three motivational drivers regardless of age and gender?",
+"options": [
+"Maslow",
+"Herzberg",
+"Vrooms",
+"Mc Clelland"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-32",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which among the following is not a Quality management tool?",
+"options": [
+"Pareto Chart",
+"Histogram",
+"Scatter diagram",
+"Qlik"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-33",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A transaction that involves an increase in current ratio but no change in working capital :",
+"options": [
+"Purchase of goods on credit",
+"Cash payment of non current liabilities",
+"Payment to trade creditors",
+"Sale of fixed assets for cash"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-34",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Du Pont formula was developed by :",
+"options": [
+"Alfred Porter",
+"Donaldson Brown",
+"James Du Pont",
+"F.W. Taylor"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-35",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A –––––––––– hypothesis is one which is at low level of abstraction.",
+"options": [
+"Refined hypothesis",
+"Null hypothesis",
+"Crude hypothesis",
+"Descriptive hypothesis"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-36",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Longitudinal Research approach deals with :",
+"options": [
+"Long term Research",
+"Horizontal Research",
+"Short term Research",
+"Descriptive Research"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-37",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Type I error occurs when",
+"options": [
+"Null hypothesis gets accepted even if false",
+"Null hypothesis gets rejected even if it is true",
+"Both Alternate and Null hypotheses are rejected",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-38",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "If the field of enquiry is not homogenous and contains variety of items, the sampling method adopted is :",
+"options": [
+"Systematic sampling",
+"Stratified sampling",
+"Snowball sampling",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-39",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements is/are true regarding ARR method?\n(i) It is based on cash flows generated by a project.\n(ii) it does not differentiate between investments that yield different cash flows over the lifetime of the project.\n(iii) It ignores time value of money",
+"options": [
+"(i), (ii) and (iii)",
+"(i) and (ii) only",
+"(i) only",
+"(iii) only"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-40",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "–––––––––– is commonly referred to as index investing.",
+"options": [
+"Active Portfolio management",
+"Passive Portfolio management",
+"Indexed Portfolio management",
+"Integrative Portfolio management"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-41",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The key factor that distinguishes project management from just ‘management’ is that it :",
+"options": [
+"Is an ongoing process",
+"Has a finite time span",
+"Needs professional skills",
+"Requires effective team work"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-42",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which among the following is a type of project audit?",
+"options": [
+"Performance audit",
+"Compliance audit",
+"Financial audit",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-43",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "–––––––––– causes Over capitalisation.\n(i) Raising higher amount through issue of shares or debentures than company needs.\n(ii) Provision for depreciation is not made properly.\n(iii) Huge payment for the acquisition of fictitious assets like high payment is made to purchase goodwill etc.",
+"options": [
+"(i) and (iii)",
+"(iii) only",
+"(i), (ii) and (iii)",
+"(i) only"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-44",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements are true regarding CAPM?\n(i) It establishes relationship between risk and average rate of return.\n(ii) Beta is a measure of a security’s risk relative to the risk of market portfolio.\n(iii) The value of Beta measures both systematic and unsystematic risks of a security.",
+"options": [
+"(i) and (ii)",
+"(ii) only",
+"(iii) only",
+"(i), (ii) and (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-45",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "WACC for a given firm is the :",
+"options": [
+"Discount rate a firm applies on projects",
+"Maximum rate of return on any of the projects undertaken",
+"Rate of interest on the next bond issue",
+"Blended cost of capital of common shares, preferred stock, and debt"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-46",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The framework introduced by SEBI mandating certain listed companies to disclose their ESG related information is :",
+"options": [
+"TCFD",
+"BRSR",
+"SASB",
+"CDP"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-47",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The scale that reports the ranking of the data without actually establishing the degree of variation between them :",
+"options": [
+"Nominal scale",
+"Ordinal scale",
+"Interval scale",
+"Ratio scale"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-48",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In –––––––––– Research design method, researchers manipulate one or more independent variables and measure their effects on dependent variables :",
+"options": [
+"Observational",
+"Case study",
+"Experimental",
+"Cross sectional"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-49",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In order to achieve construct validity in measurement, which of the following is necessary :",
+"options": [
+"Face validity",
+"Content validity",
+"Criterion validity",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-50",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Comparative statements are also known as :",
+"options": [
+"Dynamic analysis",
+"Horizontal analysis",
+"Vertical analysis",
+"External analysis"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-56",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "From a population of size 30, a systematic sample of size 5 is drawn. If the first selected unit is 4, then the other units will be :",
+"options": [
+"9, 14, 19, 24",
+"8, 12, 16, 22",
+"10, 16, 22, 28",
+"9, 13, 17,21"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-57",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Suppose there is a population consisting of 40 units. A sample of size 7 is to be taken from the population using simple random sampling (SRS). Then, the ratio of the variances of sample mean in SRS with replacement and SRS without replacement is :",
+"options": [
+"10/13",
+"13/11",
+"10/11",
+"13/10"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-59",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In a randomized block design with 6 blocks and 5 treatments, the sum of squares for blocks and treatments are 200 and 180, respectively, If the total sum of squares is 500, then the mean square error (MSE) will be:",
+"options": [
+"9",
+"6",
+"4",
+"8"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-64",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is not an assumption for simple linear regression?",
+"options": [
+"Multicollinearity",
+"Constant variance",
+"Linear relationship",
+"Normally distributed residuals"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-81",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements is true for a discrete topology?",
+"options": [
+"Every point is an accumulation point of any set",
+"No point is an accumulation point of any set",
+"Number of accumulation points depend on the cardinality of the set",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-86",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "NSS 79th round is earmarked for :",
+"options": [
+"Collection of data on ‘Domestic Tourism Expenditure’ and ‘Multiple Indicators’",
+"Collection of data for compilation of a number of SDG indicators through a “Comprehensive Annual Modular Survey (CAMS)” along with a survey AYUSH",
+"Collection of data on ‘Land and Livestock Holdings of Households and Situation Assessment of Agricultural Households’ and ‘Debt and investment’",
+"All the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-87",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The headquarters of Survey Design and Research Division (SDRD) of NSSO located at :",
+"options": [
+"Kolkata",
+"New Delhi",
+"Faridabad",
+"Bangalore"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-88",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The General Crop Estimation Survey (GCES) under EARAS Scheme, Department of Economics and Statistics, Kerala is conducting crop cutting experiments of ____________ crops for the estimation of production and yield rate of crops.",
+"options": [
+"10",
+"19",
+"9",
+"14"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-89",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The list of all sampling units in the population is",
+"options": [
+"Sampling design",
+"Sampling frame",
+"Population",
+"Sample"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-90",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The design generally adopted for carrying out General Crop Estimation Surveys (GCES) :",
+"options": [
+"Cluster sampling",
+"Simple random sampling",
+"Multiphase sampling",
+"Stratified multi-stage random sampling design"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-92",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Level of significance refers to :",
+"options": [
+"Probability of non sampling error",
+"Probability of Type II error",
+"Probability of Type I error",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-93",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Mann-Whitney U test is used to test :",
+"options": [
+"The quality of means of two independent population",
+"Equality of variances of two independent populations",
+"Equality of medians of two independent populations",
+"To test the randomness"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-94",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Consider the following statements :\n(i) Principal components analysis is a data reduction technique\n(ii) Principal components are Un correlated\n(iii) Variances of principal components are equal to eigen values of variance covariance matrix\n(iv) Principal components are unobservable Then",
+"options": [
+"Only (i) is true",
+"Only (i), (ii) and (iii) are true",
+"Only (i) and (ii) are true",
+"All are true"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-96",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Consider the following statements :\n(i) R is a free and open source software\n(ii) R is a programming language for statistical computing and data visualization\n(iii) Key feature of R was that its syntax is very similar to S\n(iv) R is licensed by the GNU Project and available under the GNU General Public License\n(v) R runs only on Windows computing platform and operating system Then",
+"options": [
+"Only (v) is correct",
+"Only (i) and (iv) are correct",
+"Only (i), (ii) and (iv) are correct",
+"Only (i), (ii), (iii) and (iv) are correct"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-97",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The following commands are entered in R : data <- data.frame(x=1:3, y=2:4, z=8:10) data [, - c(1,3)] Then the output will be",
+"options": [
+"[1] 2 3 4",
+"[1] 8 9 10",
+"[1] 1 2 3",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1085-2024-99",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is not a valid function in MS Excel?",
+"options": [
+"AVERAGE( )",
+"PRODUCT( )",
+"COUNTA( )",
+"MEAN ( )"
+],
+"answer": 3,
+"explanation": ""
+}
+]

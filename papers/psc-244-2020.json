@@ -1,0 +1,767 @@
+[
+{
+"id": "psc-244-2020-4",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The element which has highest electron affinity is :",
+"options": [
+"Chlorine",
+"Fluorine",
+"Oxygen",
+"Nitrogen"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-7",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Born-Haber cycle helps to determine :",
+"options": [
+"Bond order",
+"Entropy",
+"Specific heat capacity",
+"Lattice energy"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-10",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements is/are correct?\n(i) Intermolecular hydrogen bonding is present in p-nitrophenol\n(ii) Boiling point of p-nitrophenol is higher than o-nitrophenol\n(iii) Intramolecular hydrogen bonding is present in p-nitrophenol",
+"options": [
+"Only (i)",
+"Only (ii)",
+"Only (iii)",
+"Both (i) and (ii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-11",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which among the following are not correct statements about Werner’s co-ordination theory?\n(i) In complexes, metal exhibit two types of valencies.\n(ii) Primary valency corresponds to the co-ordination number and secondary valency corresponds to the oxidation state.\n(iii) Every metal atom has fixed number of secondary valencies.\n(iv) Primary valencies are satisfied by positive ions.",
+"options": [
+"(i), (ii)",
+"(ii), (iv)",
+"(ii), (iii)",
+"(i), (iv)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-15",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which technique is used to determine the CFSE of transition metal complexes?",
+"options": [
+"IR spectroscopy",
+"UV - Visible Spectroscopy",
+"NMR - spectroscopy",
+"MW spectroscopy"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-19",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Match the following :\nColumn – I | Column – II\n(i) Hemoglobin | (a) Fe - storage\n(ii) Transferrin | (b) e transfer agent\n(iii) Ferritin | (c) Fe - transport\n(iv) Ferredoxin | (d) Oxygen transport",
+"options": [
+"(i)-(d), (ii)-(a), (iii)-(c), (iv)-(b)",
+"(i)-(a), (ii)-(b), (iii)-(c), (iv)-(d)",
+"(i)-(d), (ii)-(c), (iii)-(b), (iv)- (a)",
+"(i)-(d), (ii)-(c), (iii)-(a), (iv)-(b)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-23",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The shape of a singlet carbene is :",
+"options": [
+"Linear",
+"Bent",
+"Trigonal planar",
+"Tetrahedral"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-24",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The major product formed by the addition of HBr to propene in the presence of peroxide is :",
+"options": [
+"1-bromopropane",
+"2- bromopropane",
+"1,2-dibromopropane",
+"Allyl bromide"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-27",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Stereoisomers that contain chiral carbon atoms but are optically inactive are called :",
+"options": [
+"Enantiomers",
+"Diastereomers",
+"Meso compounds",
+"Epimers"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-28",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Select the method that is not used for the separation of racemic mixtures :",
+"options": [
+"Mechanical separation",
+"Biochemical method",
+"Chemical method",
+"Distillation under reduced pressure"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-29",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The E-Z system of nomenclature is used to identify :",
+"options": [
+"Optical isomers",
+"Geometrical isomers",
+"Conformational isomers",
+"Structural isomers"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-30",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The configuration of the product formed by the unimolecular nucleophilic substitution reaction of an optically active alkyl halide is :",
+"options": [
+"Completely retained",
+"Completely inverted",
+"A racemic mixture",
+"Same as that of the reactant"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-31",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Phenanthrene belongs to ______________ class of organic compound.",
+"options": [
+"Anti-aromatic",
+"Non-aromatic",
+"Homoaromatic",
+"Aromatic"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-32",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Name the reaction and the product, when bromobenzene is treated with bromomethane in presence of Na :",
+"options": [
+"Toluene and Wurtz - Fittig reaction",
+"Biphenyl and Wurtz reaction",
+"Ethane and Wurtz reaction",
+"Methyl benzene and Wurtz reaction"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-36",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Zeisel’s method is used to estimate",
+"options": [
+"Halogens",
+"Alcohols",
+"Ethers",
+"Esters"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-40",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the colour of sodium salt of indophenol in Libermann nitroso reaction?",
+"options": [
+"Pink",
+"Orange",
+"Green",
+"Blue"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-43",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following alkaloids contains a phenanthrene ring?",
+"options": [
+"Papaverine",
+"Atropine",
+"Morphine",
+"Quinine"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-44",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which toxic alkaloid, responsible for the death of the Greek Philosopher Socrates in 399 B.C., is obtained from the poisonous plant hemlock?",
+"options": [
+"Morphine",
+"Coniine",
+"Quinine",
+"Nicotine"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-45",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which value is used to determine average molecular weight of fatty acids in fats?",
+"options": [
+"Acid value",
+"Iodine value",
+"Saponification value",
+"Reichert-Meissl value"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-46",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which among the following is a monocyclic monoterpenoid?",
+"options": [
+"Citral",
+"Geraniol",
+"Menthol",
+"Limonene"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-47",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In lecithin, the phosphate group is typically attached to the glycerol backbone at :",
+"options": [
+"C - 1",
+"C - 2",
+"C - 3",
+"C - 4"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-48",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Identify the steroid hormone from the list :",
+"options": [
+"Epinephrine",
+"Cortisol",
+"Vasopressin",
+"TSH"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-52",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Mean free path is :",
+"options": [
+"Distance between two molecules",
+"Average distance between successive collisions",
+"Proportional to molecular size",
+"Independent of pressure"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-54",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following solutes will increase the surface tension of water when added at low concentration?",
+"options": [
+"Sodium dodecyl sulfate (anionic surfactant)",
+"Ethanol (a small alcohol)",
+"Long-chain alcohol (surface-active)",
+"NaCl (Simple electrolyte)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-55",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "For an ideal gas, the correct relationship between RMS speed (Urms), average speed (Uavg) and most probable speed (Ump) is :",
+"options": [
+"Ump > Urms > Uavg",
+"Uavg > Ump > Urms",
+"Urms > Uavg > Ump",
+"Urms > Ump > Uavg"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-56",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The Kraft temperature (Krafft point) of a detergent is :",
+"options": [
+"The temperature at which the detergent becomes completely miscible in water and micelles start to form",
+"The temperature at which the detergent decomposes into fatty acids and glycerol.",
+"The temperature at which surface tension of water becomes zero.",
+"The temperature at which micelles break down into individual ions and precipitation occurs."
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-59",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Identify the incorrect statement :",
+"options": [
+"Crystalline solids have definite melting point",
+"Amorphous solids are isotropic",
+"Crystalline solids are anisotropic",
+"Glass is an anisotropic solid"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-61",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The dispersed phase and dispersion medium in smoke are respectively :",
+"options": [
+"Liquid and gas",
+"Gas and liquid",
+"Solid and gas",
+"Gas and solid"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-63",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "When 1 ml 10% NaCl is added to 10 ml gold sol in the presence of 0.025 g of starch, the coagulation is just prevented. The gold number of starch will be :",
+"options": [
+"25",
+"2.5",
+"0.25",
+"10"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-64",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is not true about physisorption?",
+"options": [
+"It is reversible",
+"Forces involved are weak",
+"It is favoured by high temperature and low pressure",
+"It is favoured by low temperature and high pressure"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-65",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "For Freundlich adsorption isotherm, when log x/m is plotted against log P, the slope will be :",
+"options": [
+"n",
+"1/n",
+"log 1/n",
+"log K"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-67",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "For a first order reaction, a plot of rate versus concentration of reactant will be :",
+"options": [
+"Curve with negative slope",
+"Curve with positive slope",
+"Straight line with negative slope",
+"Straight line with positive slope"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-68",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The rate constant of a reaction with activation energy zero will be :",
+"options": [
+"Zero",
+"Independent of temperature",
+"Decreases with temperature",
+"Increases with temperature"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-70",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A change in which of the following factors will shift the position of equilibrium in a reaction?",
+"options": [
+"Temperature",
+"Concentration",
+"Pressure",
+"All the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-71",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is a systematic error ?",
+"options": [
+"Instrumental zero error",
+"Random fluctuation in readings",
+"Error due to parallax while reading scale",
+"Human estimation in end-point detection"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-72",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Match the following types of errors with their suitable examples:\nType of error | Example\n(a) Gross error | (1) Reading meniscus from different angles\n(b) Systematic error | (2) Constant drift in balance reading\n(c) Random error | (3) Spillage of titrant during titration\n(d) Personal error | (4) Wrongly recording data value\n(e) Instrumental error | (5) Wrong calibration of burette",
+"options": [
+"(a)-(3), (b)-(1), (c)-(4), (d)-(2), (e)-(5)",
+"(a)-(4), (b)-(5), (c)-(3), (d)-(2), (e)-(1)",
+"(a)-(5), (b)-(3), (c)-(1), (d)-(4), (e)-(2)",
+"(a)-(3), (b)-(5), (c)-(1), (d)-(4), (e)-(2)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-74",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "English",
+"question": "Which combination of terms correctly describes the distribution of random errors ?",
+"options": [
+"Skewed, asymmetric",
+"Bell-shaped, symmetric",
+"Flat, uniform",
+"Stepwise, irregular"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-75",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following radicals is not eliminated by treatment with concentrated nitric acid?",
+"options": [
+"Oxalate",
+"Phosphate",
+"Arsenite",
+"Chromate"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-76",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In the preparation of sodium-carbonate extract, boiling the mixture helps to :",
+"options": [
+"Decompose organic matter only",
+"Convert insoluble salts to soluble carbonates and release acid radicals",
+"Remove cations from the mixture",
+"Form insoluble hydroxides"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-77",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "English",
+"question": "Match Column I with Column II correctly and select the right option :\nColumn I | Column II\n(i) Nucleation | (a) Formation of tiny particles (embryos) of a new phase\n(ii) Co-precipitation | (b) Impurities carried down with the main precipitate\n(iii) Post-precipitation | (c) Formation of a secondary precipitate after the main one\n(iv) Digestion | (d) Standing or heating to improve purity and crystal size\n(v) Peptization | (e) Re-dispersion of coagulated precipitate into colloidal form\n(vi) Ignition | (f) Conversion of precipitate into stable, weighable form",
+"options": [
+"(i)-(a), (ii)-(b), (iii)-(c), (iv)-(d), (v)-(e), (vi)-(f)",
+"(i)-(a), (ii)-(c), (iii)-(b), (iv)-(d), (v)-(e), (vi)-(f)",
+"(i)-(a), (ii)-(b), (iii)-(c), (iv)-(f), (v)-(e), (vi)-(d)",
+"(i)-(a), (ii)-(c), (iii)-(b), (iv)-(f), (v)-(e), (vi)-(d)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-80",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which statement is correct regarding linear regression in analytical calibration?",
+"options": [
+"The slope corresponds to instrument intercept",
+"The correlation coefficient is always 0",
+"The regression equation expresses concentration as a function of response",
+"The regression equation has no practical use"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-81",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Select the correct statements from the following :\n(i) Wave number of MW radiation is higher than IR radiation\n(ii) Wave length of UV radiation is less than IR radiation\n(iii) Wave number of MW radiation is less than visible radiation\n(iv) Wave length of UV radiation is higher than visible radiation",
+"options": [
+"Only (i) and (iv)",
+"Only (iii) and (iv)",
+"Only (ii) and (iii)",
+"Only (i) and (ii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-83",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In UV-Visible spectroscopy, the term hypochromic effect refers to :",
+"options": [
+"Shift to longer wavelength",
+"Increase in absorption intensity",
+"Shift to shorter wavelength",
+"Decrease in absorption intensity"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-91",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is not correct for conductometric titration?",
+"options": [
+"As the end point in these titrations is the intersection of two lines, no extra care is needed near the end point.",
+"These titrations can be used for coloured solutions",
+"These titrations cannot be used for very dilute solutions",
+"These titrations can be used for the titrations of mixture of weak and strong acids"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-92",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In potentiometry which of the following is used to predict the variation in potential during a redox titration :",
+"options": [
+"Ohm’s law",
+"Boyles law",
+"Stokes equation",
+"Nernst equation"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-93",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In atomic absorption spectroscopy which of the following is used as radiation source?",
+"options": [
+"Hollow cathode lamp",
+"Prism",
+"Grating",
+"Photo multiplier tube"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-94",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Qualitative analysis can be done using flame emission spectroscopy by plotting :",
+"options": [
+"Velocity as function of wavelength",
+"Emitted intensity as function of wavelength",
+"Pressure as a function of wavelength",
+"Pressure as function of emitted intensity"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-95",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is not correct?",
+"options": [
+"In TG mass of sample is monitored as function of temperature",
+"DSC is not used to determine the purity of drugs",
+"DSC can be used to measure activation energy and rate constant for a particular transition",
+"DTA does not require a change in mass of the sample in order to obtain meaningful information"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-96",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The basic principle behind colorimetry :",
+"options": [
+"Beer-Lambert’s law",
+"Boyle’s law",
+"Hook’s law",
+"Avagadro’s law"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-97",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The resolving power of TEM is derived from :",
+"options": [
+"Spherical aberration",
+"Specimen",
+"Electrons",
+"X rays"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-244-2020-98",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is correct for Atomic Force Microscopy (AFM)?",
+"options": [
+"AFM do not have high resolution",
+"AFM require special treatments that would change or damage the sample",
+"AFM do not provide a three dimensional surface profile",
+"AFM commonly operated in two modes"
+],
+"answer": 3,
+"explanation": ""
+}
+]

@@ -1,0 +1,1217 @@
+[
+{
+"id": "psc-job1675-2023-1",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The viscosity of liquids decreases with increase in temperature due to",
+"options": [
+"Decreased cohesive forces",
+"Increased cohesive forces",
+"Decreased molecular momentum transfer",
+"Increased molecular momentum transfer"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-2",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In Newtonian fluids, the shear stress is",
+"options": [
+"directly proportional to the viscosity",
+"inversely proportional to the viscosity",
+"directly proportional to the deformation rate",
+"directly proportional to the shear strain"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-3",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The correct statement is",
+"options": [
+"Fire point is higher than the flash point",
+"Fire point is lower than the flash point",
+"There is no relation between Fire point and the flash point",
+"Sometimes Fire point is higher and some time is Flash point"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-4",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a centrifugal pump the liquid enters the pump",
+"options": [
+"at the centre",
+"at the top",
+"at the bottom",
+"from sides"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-5",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The type of flow in which the velocity at any given time does not change with respect to space is called",
+"options": [
+"Uniform flow",
+"Compressible flow",
+"Steady flow",
+"Rotational flow"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-6",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A venturimeter is preferred to an orifice plate because",
+"options": [
+"It is cheaper",
+"It is easy to install",
+"Energy loss is less",
+"It has very high life"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-7",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Hydraulic radius of a Notch is equal to",
+"options": [
+"Area divided by the square of wetted perimeter",
+"Area divided by the wetted perimeter",
+"Wetted perimeter divided by area",
+"Square root of area"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-9",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following head loss is significant in a pipe flow?",
+"options": [
+"Loss of head due to gradual contraction",
+"Loss of head due to friction",
+"Loss of head due to sudden enlargement",
+"Loss of head due to sudden contraction"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-10",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which relation is incorrect?",
+"options": [
+"Pelton Turbine - Impulse Turbine",
+"Francis Turbine - Impulse Turbine",
+"Kaplan Turbine - Reaction Turbine",
+"Francis Turbine - Reaction Turbine"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-11",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The energy of the isolated system is always a constant, which is given by:",
+"options": [
+"Zeroth law of thermodynamics",
+"First law of thermodynamics",
+"Second law of thermodynamics",
+"Third law of thermodynamics"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-12",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A series of operations, which takes place in a certain order and restore the initial conditions at the end, is known as",
+"options": [
+"Reversible cycle",
+"Irreversible cycle",
+"Thermodynamic cycle",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-13",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The most efficient method of compressing air is to compress it",
+"options": [
+"Adiabatically",
+"Isentropically",
+"Isothermally",
+"Isochorically"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-14",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "1°C is equal to",
+"options": [
+"273.15 K",
+"274.15 K",
+"283.15 K",
+"263.15 K"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-15",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following devices complies with the Clausius statement of the second law of thermodynamics?",
+"options": [
+"Closed-cycle gas turbine",
+"Internal combustion engine",
+"Steam power plant",
+"Domestic refrigerator"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-16",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Carnot cycle consists of",
+"options": [
+"Two constant volume & two isentropic processes",
+"Two isothermal and two isentropic processes",
+"Two constant pressure and two isentropic processes",
+"One constant volume, one constant pressure and two isentropic processes"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-17",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The ratio of brake power to indicated power of an I.C. engine is called",
+"options": [
+"Mechanical efficiency",
+"Thermal efficiency",
+"Volumetric efficiency",
+"Relative efficiency"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-18",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Morse test in Multi-cylinder engines is used to determine",
+"options": [
+"Volumetric efficiency",
+"Brake thermal efficiency",
+"Indicated power",
+"Brake power"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-19",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Thermal conductivity of copper with rise in temperature",
+"options": [
+"Decreases",
+"Increases",
+"Remains constant",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-20",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "By which of the following modes of heat transfer, Heat is mainly transferred from an insulated pipe to the surrounding still air?",
+"options": [
+"Conduction",
+"Radiation",
+"Forced convection",
+"Natural convection"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-21",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A sliding bearing which can support steady loads without any relative motion between the journal and the bearing is called",
+"options": [
+"Zero film bearing",
+"Boundary lubricated bearing",
+"Hydro dynamic lubricated bearing",
+"Hydrostatic lubricated bearing"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-22",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The piston pin bearings in heavy duty diesel engines are",
+"options": [
+"Needle roller bearing",
+"Tapered roller bearing",
+"Collar bearing",
+"Cylindrical roller bearing"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-23",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The diameter of the hub of the fly wheel is usually taken as",
+"options": [
+"Equal to the diameter of the shaft",
+"Twice the diameter of the shaft",
+"Three times the diameter of the shaft",
+"Four times the diameter of the shaft"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-25",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Lewis equation in a spur gear is used to find the",
+"options": [
+"Tensile stress in bending",
+"Shear stress",
+"Compressive stress in bending",
+"Fatigue stress"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-27",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The difference between the tooth space and the thickness, as measured along the pitch circle is",
+"options": [
+"Tooth depth",
+"Clearance",
+"Backlash",
+"Total depth"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-28",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In which property of steel has the ability to resist breaking rather than the ability to absorb energy during deformation?",
+"options": [
+"Machinability",
+"Hardness",
+"Toughness",
+"Malleability"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-30",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A device used to put off fire in the furnace of the boiler when the level of the water in the boiler falls to an unsafe limit is called",
+"options": [
+"Blow off cock",
+"Super heater",
+"Fusible plug",
+"Ecnomiser"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-31",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Modulus of elasticity is the ratio of",
+"options": [
+"Stress to strain",
+"Deformation to original length",
+"Stress to original length",
+"Strain to original length"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-32",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The ratio of lateral strain to the linear strain is",
+"options": [
+"Modulus of elasticity",
+"Modulus of rigidity",
+"Bulk modulus",
+"Poisson's ratio"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-33",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The maximum thermal stress in a circular tapering section is",
+"options": [
+"Directly proportional to the bigger diameter",
+"Direclty proportional to the smaller diameter",
+"Inversely proportional to the bigger diameter",
+"Inversely proportional to the smaller diameter"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-40",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The load required to produce a unit deformation in a spring is called",
+"options": [
+"Torsion of spring",
+"Stiffness of spring",
+"Bending of spring",
+"Deflection of spring"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-41",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The two-stroke cycle engine",
+"options": [
+"One suction valve and one exhaust valve operated by two cams",
+"Only ports covered and uncovered by piston to effect charging and exhausting",
+"One suction valve and one exhaust valve operated by one cam",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-42",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In SI. engine, to obtain required firing order",
+"options": [
+"Battery is installed",
+"Ignition Coil is installed",
+"Distributor is installed",
+"Carburettor is installed"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-43",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In 4-stroke cycle engine power is produced in",
+"options": [
+"Every revolution of the crankshaft",
+"Each stroke",
+"Every alternate revolution of the crankshaft",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which cross-section do compression rings have?",
+"options": [
+"Triangular cross-section",
+"Rectangular cross-section",
+"Circular cross-section",
+"Square cross-section"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The distance between the centres of the front wheel is called",
+"options": [
+"Wheel base",
+"Axle width",
+"Turning circle",
+"Track"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-46",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The venturi in the carburettor causes the",
+"options": [
+"Increase of air velocity",
+"Increase of manifold vacuum",
+"Decrease of air velocity",
+"Decrease of fuel flow"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The turbocharger uses ______ energy",
+"options": [
+"Energy of exhaust gases",
+"Engine energy",
+"Energy from a radiator",
+"Energy from a flywheel"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In the following system, lubricating oil is carried in separate tanks from where it is fed to the engine.",
+"options": [
+"Wet sump system",
+"Mist lubrication system",
+"Splash system",
+"Dry sump system"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-50",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which technology changes the timing of intake/exhaust valves when the engine is running?",
+"options": [
+"DOHC",
+"CRDI",
+"VVT",
+"TDI"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-51",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The longitudinal members of the chassis is connected by traverse members is known as",
+"options": [
+"Bumpers",
+"Cross member",
+"X-Member",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-52",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Weight of the vehicle produces in the side members of the frame",
+"options": [
+"Vertical Bending",
+"Horizontal Bending",
+"Torsion",
+"All of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-53",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The following type of spring is most commonly used for suspension in heavy vehicle",
+"options": [
+"Coil Spring",
+"Quarter elliptic leaf spring",
+"Semi-elliptic leaf spring",
+"Torsion spring"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-54",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In circulating ball type steering gear, the balls travel between the ball nut and _____",
+"options": [
+"Worm Wheel",
+"Worm Shaft",
+"Gear Rack",
+"Steering wheel shaft"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-55",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "_______ is the tilting in or out of the front wheels from the vertical when viewed from the front of the vehicle.",
+"options": [
+"Caster",
+"Toe-in",
+"King-pin inclination",
+"Camber"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-56",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "During braking the push rod directly operates",
+"options": [
+"Residual pressure valve",
+"Secondary piston",
+"Primary piston",
+"Compensating port"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-57",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If a tyre is designated as 175/65 R14 82 S, then the aspect ratio for the tyre is",
+"options": [
+"82",
+"175",
+"65",
+"14"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-58",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The main function of a master cylinder is to",
+"options": [
+"Ensure that all the wheel brakes are supplied with the same amount of fluid pressure",
+"Convert brake pedal force into hydraulic pressure",
+"Adjust the extent of brake pedal free play",
+"Boost the force applied to brake pedal"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-59",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The parking brake generally acts on",
+"options": [
+"Rear wheels",
+"Front wheels",
+"Front and rear wheels",
+"Differential"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-60",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The ______ allows for changes in the length of the leaf spring as it bends.",
+"options": [
+"Spring hanger",
+"Clamp bolt",
+"Spring centre bolt",
+"Shackle"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-61",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Where is the clutch located?",
+"options": [
+"Between transmission and engine",
+"Between transmission and rear axle",
+"Between transmission and propeller shaft",
+"Between transmission and differential"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-62",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is the disadvantage of the cone clutch?",
+"options": [
+"It is silent in operation",
+"It becomes difficult to disengage the clutch when the cone angle is less than 20°",
+"The normal force on the contact surface is larger than the axial force",
+"Same torque can be transmitted for the same size as the plate clutch"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-63",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In which of the gearbox all gears are always in contact?",
+"options": [
+"Constant-mesh gearbox",
+"Sliding mesh gearbox",
+"Synchromesh gearbox",
+"Epicyclical gearbox"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-64",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which types of joints are used when the shafts are inclined?",
+"options": [
+"Pivot joint",
+"Hinge joint",
+"Ball and socket joint",
+"Universal joint"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the angle between the steering axis and the vertical in the plane of the wheel?",
+"options": [
+"Castor",
+"Camber",
+"Steering axis inclination",
+"Kingpin inclination"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-66",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is the disadvantage of the magneto ignition system?",
+"options": [
+"Magneto ignition system has more maintenance problems",
+"Magneto ignition system occupies more space",
+"Magneto ignition system has a poor quality of spark during starting",
+"Magneto ignition system is used largely in four wheels"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The ignition timing is affected by ______",
+"options": [
+"Combustion chamber design",
+"Throttle opening",
+"Engine temperature",
+"All of the mentioned"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What does the 'ply rating' refer to?",
+"options": [
+"Aspect ratio",
+"Rated Strength",
+"Recommended inflation pressure",
+"The actual number of plies"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-69",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which type of wheels cannot be used with a tubeless tyre?",
+"options": [
+"Disc wheel",
+"Light alloy wheel",
+"Wire wheel",
+"Composite wheel"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-70",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What are the essential components of a battery ignition system?",
+"options": [
+"Battery",
+"Ignition switch",
+"Ballast resistor",
+"All of the mentioned"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What are the types of Mutli-point Fuel Injection System?",
+"options": [
+"Port Injection",
+"Throttle body injection",
+"Port & throttle body injection",
+"None of the mentioned"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-75",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "By means of EFI systems one can achieve the precise control of _______",
+"options": [
+"Fuel injection quality",
+"Injection rate during various stages of injection",
+"Injection pressure during injection",
+"All of the mentioned"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-76",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Electric Vehicles are generally powered by _______",
+"options": [
+"Aluminum batteries",
+"Lead-acid batteries",
+"Sodium batteries",
+"Magnesium batteries"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-77",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "When was the first electric car invented?",
+"options": [
+"1830",
+"1985",
+"1832",
+"1945"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-79",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In MPFI-Electronic control system, the ______ sensor sends information about the engine speed.",
+"options": [
+"Speed",
+"Ignition",
+"Air-Flow",
+"Air-Mass"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-81",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In case of vehicle breakdown on highways and major roads, reflective warning triangles shall be placed at a distance of _______ behind the broken-down vehicle.",
+"options": [
+"Ten meters",
+"Twenty meters",
+"Thirty meters",
+"Fifty meters"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-82",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The priority within the category of emergency vehicles shall be as follows:",
+"options": [
+"Ambulance, Fire service vehicle, Police service vehicle",
+"Fire service vehicle, Police service vehicle, Ambulance",
+"Fire service vehicle, Ambulance, Police service vehicle",
+"Ambulance, Police service vehicle, Fire service vehicle"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-83",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "The meaning of the word \"traffic\" is",
+"options": [
+"Vehicles of every description",
+"Pedestrians",
+"Herded animals",
+"Includes all of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-85",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The driver shall switch on the fog light headlamps only when the visibility is considerably affected due to fog, dust, rain or snow and to be used along with ______",
+"options": [
+"Dipped headlamps",
+"High beam",
+"Extra light",
+"Spot light"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-86",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "No person shall be granted a learner's licence to drive a transport vehicle unless he has held a driving licence to drive a light motor vehicle for at least ______",
+"options": [
+"Two years",
+"One year",
+"Three years",
+"Six months"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-87",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A person obtaining a driving licence to drive a Light Motor Vehicle at the age of completing 18 years and one month, be effective for a period ______",
+"options": [
+"Twenty years",
+"Until the date on which such person attains the age of 50 years",
+"Until the date on which such person attains the age of 40 years",
+"Ten years"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-88",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "As per the Motor Vehicles Act, 1988 a licence to drive a transport vehicle carrying hazardous goods is issued for a period of _______",
+"options": [
+"One year",
+"Two years",
+"Three years",
+"Five years"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-89",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If the application for renewal is made more than ______ after the driving licence has ceased to be effective, the applicant has to pass the test of competence to get the driving licence renewed.",
+"options": [
+"One month",
+"One year",
+"Three years",
+"Five years"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-90",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is not included in the class of vehicles for the purpose of driving licence as per Section 10(2) of the Motor Vehicles Act, 1988?",
+"options": [
+"Motorcycle with gear",
+"Adapted vehicle",
+"Transport vehicle",
+"Medium Goods vehicle"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-91",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following is not a Transport Vehicle?",
+"options": [
+"Public Service Vehicle",
+"Private Service Vehicle",
+"Educational Institution Bus",
+"None of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-92",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A motor vehicle constructed or adapted to carry more than six passengers, but not more than twelve passengers, excluding the driver, for hire or reward is",
+"options": [
+"Omni Bus",
+"Private Service Vehicle",
+"Maxi Cab",
+"Motor Cab"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-94",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A Goods Carriage having Gross Vehicle Weight 11500 Kg is categorized as a",
+"options": [
+"Light Motor Vehicle",
+"Medium Motor Vehicle",
+"Heavy Motor Vehicle",
+"N1 Category Vehicle"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-95",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following is excluded from the calculation of purchase value of realising life time tax of a motor car?",
+"options": [
+"Discount given by the dealer",
+"Goods and Services Tax (GST)",
+"Tax Collection at Source (TCS)",
+"Custom / Excise duty of an imported motor car"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-96",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Who among the following is exempted from wearing protective head gear (Helmet) while driving / riding a motor cycle?",
+"options": [
+"All Sikh persons, if he wears Turban or not",
+"Children below the age of 6",
+"Pillion riders",
+"None of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-97",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Who among the following officer is empowered to seize and detain a motor vehicle for non-payment of vehicle tax and also to sell the vehicle in public auction for realising tax arrears?",
+"options": [
+"Joint Regional Transport Officer",
+"Motor Vehicle Inspector",
+"Assistant Motor Vehicle Inspector",
+"All of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-98",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following type of vehicles is liable to pay green tax at the time of new registration?",
+"options": [
+"All category of Diesel vehicle",
+"Diesel Motor cars",
+"All four wheeled vehicles using fuel other than LPG / CNG / Electric",
+"Petrol Motor vehicle having four wheels or more"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1675-2023-99",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Cancellation of registration of a motor vehicle is not applicable to",
+"options": [
+"Removal of vehicle to another state",
+"Removal of vehicle to another country",
+"A motor vehicle is destroyed permanently",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+}
+]

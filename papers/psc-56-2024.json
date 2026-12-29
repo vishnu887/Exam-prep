@@ -1,0 +1,1322 @@
+[
+{
+"id": "psc-56-2024-7",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is true about cache memory?",
+"options": [
+"It is slower than RAM",
+"It is used to store data permanently",
+"It is used to store the entire contents of the hard drive",
+"It is more economical than CPU registers"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-8",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which input device is capable of reading alphabets, characters and numbers printed on paper?",
+"options": [
+"Flatbed digitizer",
+"Optical Character Reader (OCR)",
+"Magnetic Ink Character Recognition device (MICR)",
+"Optical Mark Reader (OMR)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-9",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following primary directory contains configuration files in Linux?",
+"options": [
+"/bin",
+"/boot",
+"/etc",
+"/home"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-10",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In Linux, the cat > test command helps to :",
+"options": [
+"view the contents of the test file",
+"creates a new file named test and allows the user to enter text into it",
+"copies the contents of the test file to another file",
+"appends text to the end of the test file"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-11",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In Microsoft Word which of the following options is NOT found on the Page Layout tab?",
+"options": [
+"Spelling & Grammar",
+"Margins",
+"Hyphenation",
+"Columns"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-12",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which template is used by default in Microsoft Word?",
+"options": [
+"Elegant",
+"Normal",
+"Contemporary",
+"Professional"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-13",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is the floating text box that highlights quotes from the Word document?",
+"options": [
+"Hyper link",
+"Display box",
+"Pull quote",
+"Graphics"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-14",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Office Button was introduced in which version of Microsoft Word?",
+"options": [
+"Word 2007",
+"Word 2010",
+"Word 2013",
+"Word 2016"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-16",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In Microsoft Word, the “Print to PDF” feature is used for :",
+"options": [
+"print the document directly to a PDF file",
+"preview the document as a PDF before printing",
+"send the document as a PDF attachment via email",
+"save the document in a printable PDF format"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-18",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In Microsoft Word, which feature is used to automate repetitive tasks?",
+"options": [
+"Hyperlink",
+"Template",
+"Mail merge",
+"Macro"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-19",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is not a main component of mail merge in Microsoft Word?",
+"options": [
+"Main document",
+"Address line",
+"Merge field",
+"Data source"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-20",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following functions can be accessed from the “Review” tab in Microsoft Word?",
+"options": [
+"Track changes",
+"Insert caption",
+"Insert citation",
+"Dropcap"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-21",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "How to set different print section in single EXCEL worksheet?",
+"options": [
+"Page Layout - > print area",
+"Insert - > print area",
+"Edit -> printable area",
+"Review - > printable area"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-22",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Process of sorting data by certain criteria in MS Excel is called :",
+"options": [
+"Sorting",
+"Rearrangement",
+"Filtering",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-23",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Function in MS EXCEL which return number of cells that satisfies a given criteria?",
+"options": [
+"COUNT",
+"COUNTIF",
+"IF",
+"SUM"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-24",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is/are data manipulation technique in MS EXCEL?",
+"options": [
+"Pivoting",
+"Sorting",
+"Transposing",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-25",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "How the cell address is represented in Excel?",
+"options": [
+"Row, Column",
+"Sheet, row",
+"Column, Row",
+"Sheet, Column"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-26",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which tab in MS Power Point Contains comments?",
+"options": [
+"File",
+"Review",
+"Slideshow",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-27",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Rehearse Timing is shown in ____________ menu/tab.",
+"options": [
+"Slide show",
+"Home",
+"Review",
+"Design"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-28",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Shortcut key to start slideshow from current slide in MS Power Point :",
+"options": [
+"Alt+F5",
+"Ctrl+F5",
+"F5",
+"Shift+F5"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-29",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In MS Power Point Animation is applied for :",
+"options": [
+"Text Box",
+"Picture",
+"Charts",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-30",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Shortcut key for new slide :",
+"options": [
+"Ctrl+N",
+"Shift+N",
+"F1",
+"f3"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-31",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "How to add artistic effect in MS Power Point?",
+"options": [
+"Select picture->Picture format->artistic effect",
+"Select home->Picture format->artistic effect",
+"Select Insert->artistic effect",
+"Select Edit->artistic effect"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-33",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which is/are Smart Art Types in MS Power Point?",
+"options": [
+"Cycle",
+"Relationship",
+"Matrix",
+"All of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-34",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In MS Power Point Transition is applied for :",
+"options": [
+"Content",
+"Picture",
+"Slides",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-35",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "How to add animation in MS Power Point?",
+"options": [
+"From Insert ->Animation",
+"From Home tab->Animation",
+"From Animation tab",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-37",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is not considered as range in MS Excel?",
+"options": [
+"C33",
+"A1:C1",
+"A1:D4",
+"None of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-38",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "When you copy $A$2 using autofill, then :",
+"options": [
+"Column does not change, but row change",
+"Row and column do not change",
+"Column change, but row does not change",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-39",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The intersection of row and column in Excel is known as :",
+"options": [
+"Cell",
+"Area",
+"Workbook",
+"Sheet"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-40",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Macros are added from which menu/tab in MS excel?",
+"options": [
+"Insert",
+"Developer",
+"Home",
+"Formulas"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-41",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Expanded form of BCNF :",
+"options": [
+"Boy Codd Normal Form",
+"Boyce Codd Normal Form",
+"Boyce Codded Normal Form",
+"Boy Codded Normal Form"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-42",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which one is DCL command?",
+"options": [
+"DELETE",
+"LOCK",
+"CALL",
+"GRANT"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-43",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which one is not a ACID property?",
+"options": [
+"Concurrency",
+"Automicity",
+"Durability",
+"Isolation"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-44",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In MySQL Count function returns :",
+"options": [
+"Sum of set of values",
+"Average value",
+"Number of records",
+"Maximum value"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-45",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Expanded form of DML :",
+"options": [
+"Data Multiplication Language",
+"Data Manipulation Language",
+"Data Manipulated Language",
+"Data Multiple Language"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-46",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In a relational database, what is a tuple?",
+"options": [
+"Object",
+"Table",
+"Relation",
+"Row"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-47",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In MySQL ‘Select now( )’ command returns :",
+"options": [
+"Table name",
+"Date only",
+"Date and Time",
+"Time only"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-48",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The Database Normalization is developed by :",
+"options": [
+"E F Codd",
+"Boyce",
+"Neumann",
+"J P Eckert"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-49",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which is not a Transaction Control Language command?",
+"options": [
+"COMMIT",
+"ROLLBACK",
+"REVOKE",
+"SAVEPOINT"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-50",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "JOIN is also known as :",
+"options": [
+"SELF JOIN",
+"INNER JOIN",
+"CROSS JOIN",
+"OUTER JOIN"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-51",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In OSI Model which layer provides transparent transfer of data between end users?",
+"options": [
+"Data link Layer",
+"Session Layer",
+"Transport Layer",
+"Presentation Layer"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-52",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In network TCP stands for :",
+"options": [
+"Transport Control Protocol",
+"Test Control Protocol",
+"Transfer Control Protocol",
+"Transmission Control Protocol"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-53",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In which layer of OSI network model bridge works?",
+"options": [
+"Layer 2",
+"Layer 6",
+"Layer 4",
+"Layer 3"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-54",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In network NIC stands for :",
+"options": [
+"Network Internal Card",
+"Network Interface Card",
+"New Internet Card",
+"Network Internet Card"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-55",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Expand DHCP :",
+"options": [
+"Dual Host Configuration Protocol",
+"Dual Host Configurated Protocol",
+"Dynamic Host Configuration Protocol",
+"Dynamic Host Configurated protocol"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-56",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The maximum speed supported by category 6 UTP cable is :",
+"options": [
+"10 mbp",
+"100 mbp",
+"100 mbps",
+"1000 mbps"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-57",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which protocol is used to deliver electronic mail?",
+"options": [
+"SMTP",
+"FTP",
+"TCP",
+"IMAP"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-58",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Expand URL :",
+"options": [
+"Uni Resource Locator",
+"Uniform Resource Locator",
+"Uniform Resource Location",
+"Uni Resource Location"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-59",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which is not search engine?",
+"options": [
+"Google.com",
+"Yahoo.com",
+"Bing.com",
+"Facebook.com"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-60",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In which, both caller and receiver can be seen on screen of both user along with audio?",
+"options": [
+"tel chat",
+"audio chat",
+"spam chat",
+"video chat"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-61",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which language is primarily used for coding static website?",
+"options": [
+"Java",
+"Javascript",
+"HTML",
+"PHP"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-63",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The HTML tag used to describe the definition of each term in definition list is :",
+"options": [
+"<td>",
+"<dd>",
+"<dl>",
+"<dt>"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-64",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the use of <iframe> in HTML?",
+"options": [
+"To display a webpage in a new tab",
+"To display a webpage with animation",
+"To display a webpage without browser",
+"To display a webpage within a webpage"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-65",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which one of the following is not links states in CSS?",
+"options": [
+"a:unvisited",
+"a:visited",
+"a:hover",
+"a:active"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-66",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the publishing tool of CMS?",
+"options": [
+"Kompozer",
+"Content Delivery Application",
+"Content Management Application",
+"Notepad"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-67",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which toolbar in Kompozer consists of buttons for the most used major operations?",
+"options": [
+"Format toolbar",
+"Status Toolbar",
+"Edit mode toolbar",
+"Composition toolbar"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-68",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which database is required WordPress for its installation?",
+"options": [
+"MongoDB",
+"MySQL",
+"Oracle",
+"MS Access"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-69",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is the correct syntax for referring an external style sheet?",
+"options": [
+"<style src = sample.css>",
+"<style src = “sample.css”>",
+"<stylesheet> sample.css </stylesheet>",
+"<link rel=“stylesheet” type=“text/css”href=“sample.css”>"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-70",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which control can be used with <form> element to define a drop-down list?",
+"options": [
+"checkbox",
+"radio",
+"select",
+"textarea"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-71",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which one of the following is a client side scripting language?",
+"options": [
+"Perl",
+"PHP",
+"Python",
+"JavaScript"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-72",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What will be the type of a variable in JavaScript that has been explicitly declared, but not assigned a value?",
+"options": [
+"integer",
+"NaN",
+"undefined",
+"string"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-73",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is not a web server available in market?",
+"options": [
+"SQL Server",
+"Ngnix",
+"IIS",
+"Lite Speed"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-74",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "When we execute the following JavaScript code segment, what will be the value of y? var y= 20+5+‘January’+20+24; document.write(y) ;",
+"options": [
+"25 January 44",
+"205 January2024",
+"25January2024",
+"No Output"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-75",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the output of the code document.write(typeof(null)); in JavaScript?",
+"options": [
+"boolean",
+"undefined",
+"null",
+"object"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-76",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which popup box contains a text box used to collect a string of input from the user?",
+"options": [
+"alert",
+"prompt",
+"confirm",
+"input"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-77",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Loops through the properties of an object in JavaScript is :",
+"options": [
+"for...in",
+"for",
+"while",
+"do...while"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-78",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Choose the operator which is not a unary operator from the following :",
+"options": [
+"typeof",
+"++",
+"!",
+"*"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-79",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which method is used to delete an element from the beginning of an array?",
+"options": [
+"push( )",
+"pop( )",
+"shift( )",
+"unshift( )"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-80",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following method is used for finding HTML Elements?",
+"options": [
+"document.write(text)",
+"document.createElement(element)",
+"element.setAttribute(attribute,value)",
+"document.getElementById(id)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-81",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "PDoS is also known as :",
+"options": [
+"Non-technical attack",
+"Brute force attack",
+"Smurf attack",
+"Phlashing"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-82",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The scope of e-commerce business platforms like Amazon, eBay, etc. is :",
+"options": [
+"National",
+"Virtual",
+"Local",
+"Global"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-83",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which e-commerce metrics measure the percentage of website visitors who make a purchase?",
+"options": [
+"Conversion rate",
+"Bounce rate",
+"Click-through rate",
+"Engagement rate"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-84",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the name for direct computer-to-computer transfer of transaction information contained in standard business documents?",
+"options": [
+"Transaction information Transfer",
+"Internet Commerce",
+"E-Commerce",
+"Electronic Data Interchange"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-85",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In credit/debit cards, CVV stands for ___________.",
+"options": [
+"Credit Verification Value",
+"Card Verification Value",
+"Credit Verification Visual",
+"Card Validity Value"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-86",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "____________ is the function of specifying access rights to resources related to information security.",
+"options": [
+"OTP",
+"Pin",
+"Authorization",
+"Pass Code"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-87",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the model in E-Commerce, if the seller and the buyer are both individuals?",
+"options": [
+"C2C",
+"C2B",
+"B2C",
+"B2B"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-88",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the term used to describe the practice of selling goods and services directly to consumers over the Internet?",
+"options": [
+"E-business",
+"E-service",
+"E-marketing",
+"E-commerce"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-89",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What does SSL stand for in the context of E-commerce?",
+"options": [
+"Secure Socket Layer",
+"Super Secure Link",
+"Safe Shopping Locator",
+"Secure Sales License"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-90",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is a commonly used payment gateway for eCommerce transactions?",
+"options": [
+"PayPal",
+"Facebook Pay",
+"Google Wallet",
+"Apple Pay"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-91",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which type of Malware is designed to remain undetected on a system and provide unauthorized access to cybercriminals?",
+"options": [
+"Trojan horse",
+"Ransomware",
+"Spyware",
+"Rootkit"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-92",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the default port number for HTTPS?",
+"options": [
+"80",
+"443",
+"8080",
+"21"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-93",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the term used to describe the practice of tricking individuals into providing sensitive information such as passwords or credit card numbers?",
+"options": [
+"Hacking",
+"Spoofing",
+"Phishing",
+"DDoS"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-94",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What does the acronym “DDoS” stand for in the context of cybersecurity?",
+"options": [
+"Direct Denial of Service",
+"Decentralized Denial of Service",
+"Distributed Denial of Service",
+"Data Disruption of Service"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-95",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the purpose of a Virtual Private Network (VPN) in cybersecurity?",
+"options": [
+"Protecting against malware",
+"Encrypting internet traffic",
+"Filtering spam emails",
+"Monitoring network activity"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-96",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "LDAP stands for __________?",
+"options": [
+"Light Weight Directory Access Protection",
+"Light Weight Directory Access Provider",
+"Light Weight Directory Access Protocol",
+"Light Weight Directory Access Program"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-97",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The unauthorized control/access over the computer system and destroys the data is known as :",
+"options": [
+"Defamation",
+"Carding",
+"Hacking",
+"Cyber-stalking"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-98",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which regulatory compliance standards focus on the protection of personal data and privacy?",
+"options": [
+"HIPAA",
+"GDPR",
+"PCI DSS",
+"ISO/IEC 27001"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-56-2024-99",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the maximum punishment for hacking under the Information Technology (IT) Act, of 2000?",
+"options": [
+"1 year imprisonment",
+"3 years imprisonment",
+"5 years imprisonment",
+"7 years imprisonment"
+],
+"answer": 1,
+"explanation": ""
+}
+]

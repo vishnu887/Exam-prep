@@ -1,0 +1,1142 @@
+[
+{
+"id": "psc-104-2025-1",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The ratio between Longitudinal Stress and volumetric strain is known as:",
+"options": [
+"Bulk modulus",
+"Shear modulus",
+"Rigidity modulus",
+"All of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-2",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Ultimate strength and breaking strength in tensile loading is almost same for :",
+"options": [
+"Ductile materials",
+"Brittle materials",
+"Crystalline materials",
+"Amorphous materials"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-3",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A bimetal strip of equal length for both metal is packed lengthwise in between two walls and the specimen is heated. Which material will be subjected to tension?",
+"options": [
+"Both specimen in equal amount",
+"The metal with higher thermal expansion coefficient",
+"The metal with lower thermal expansion coefficient",
+"There will be compression, instead of tension for both metals"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-4",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "If a simply supported beam of uniform cross section is centrally loaded in downward direction, according to the theory of simple bending, which portion will be subjected to compression?",
+"options": [
+"Portion above the neutral axis",
+"Portion below the neutral axis",
+"The neutral axis",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-5",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A torsionally equivalent shaft will have :",
+"options": [
+"Same angle of twist",
+"Same rigidity modulus",
+"Same torsional shear stress",
+"All the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-7",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The point of contraflexure of a beam means :\n(i) The point at which bending moment changes sign\n(ii) The point at which shear force changes sign\n(iii) This is also known as point of inflection\n(iv) The point of zero shear force.",
+"options": [
+"(i) and (ii) are true",
+"(i) and (iii) are true",
+"(i) and (iv) are true",
+"(i), (iii) and (iv) are true"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-9",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A simple shear stress acting on a body is accompanied by a complementary shear stress of equal magnitude acting in the __________ direction.",
+"options": [
+"Same direction",
+"Axial direction",
+"Perpendicular direction",
+"Longitudinal direction"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-10",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Work done on a material in simple tension upto fracture is known as :",
+"options": [
+"Proof resilience",
+"Modulus of resilience",
+"Modulus of toughness",
+"All the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-11",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Maximum principal stress theory is better applicable to :",
+"options": [
+"Brittle materials",
+"Ductile materials",
+"Both",
+"Impact loading"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-12",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Strongest columns are those with __________ - slenderness ratio.",
+"options": [
+"Highest",
+"Medium",
+"Extra large",
+"Smallest"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-14",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Second law of thermodynamics defines :",
+"options": [
+"Heat",
+"Work",
+"Gibb’s function",
+"Entropy"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-18",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The changes in Gibbs energy for vaporization of pure substance is :",
+"options": [
+"Positive",
+"Negative",
+"May be positive or negative",
+"Zero"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-22",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The main cause for the irreversibility is :",
+"options": [
+"Unrestricted expansion",
+"Mechanical and fluid friction",
+"Heat transfer with a finite temperature difference",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-23",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The amount of heat absorbed to evaporate 1 kg of water from its saturation temperature, without change of temperature, is called :",
+"options": [
+"Latent heat of vaporization",
+"Sensible heat of water",
+"Enthalpy of steam",
+"Entropy of water"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-24",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "An open system is one in which :",
+"options": [
+"Mass does not cross boundaries of the system and energy cross the boundary",
+"Neither mass nor energy crosses, the boundaries of the system",
+"Mass crosses the boundary but not the energy",
+"Both energy and mass cross the boundaries of the system"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-25",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The horizontal force on a curved surface immersed in a liquid equal :",
+"options": [
+"The weight of the column of liquid above the surface",
+"The pressure at the centroid multiplied by the area",
+"The force on the vertical projection on the surface",
+"The pressure multiplied by the average height of area"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-26",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "One of the following statements is true with regards to bodies that float or are submerged in liquids :",
+"options": [
+"For a body floating in a liquid the stability is ensured if the centre of buoyancy is below the centre of gravity",
+"For a body wholly submerged in a liquid the stability is ensured if the centre of buoyancy is above the centre of gravity of the body",
+"For a body floating in a liquid the stability is ensured if the centre of buoyancy is above the metacentre, regardless of the relative positions of centres of buoyancy and gravity.",
+"For a body floating in a liquid the stability is ensured if the centre of buoyancy is below the centre of gravity and the metacentre is below both the centres of gravity and buoyancy"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-27",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The Euler’s equation of motion is a statement of:",
+"options": [
+"Energy balance",
+"Conservation of momentum for an inviscid fluid",
+"Conservation of momentum for an incompressible flow",
+"Conservation of momentum for a real fluid"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-28",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The Reynolds number for flow of a fluid in a circular tube is specified at 2500. What will be the Reynolds number when the tube diameter is increased by 20% and the fluid velocity is decreased by 40% keeping the fluid same :",
+"options": [
+"200",
+"1200",
+"1800",
+"3600"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-29",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Velocity of flow through a circular pipe, measured at the centre is found to be 2 m / s . If the Reynolds number is 1200, what is the average flow velocity in the pipe :",
+"options": [
+"2 m / s",
+"1.5 m / s",
+"1 m / s",
+"0.5 m / s"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-30",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The drag force exerted by a fluid on a body immersed in the fluid is due to :",
+"options": [
+"Pressure and viscous forces",
+"Pressure and gravity forces",
+"Pressure and surface tension forces",
+"Pressure and inertia forces"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-31",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which place in a draft tube is most susceptible for cavitation?",
+"options": [
+"Inlet of a draft tube",
+"Draft tube exit",
+"Blade inlet",
+"Guide blade"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-32",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In order to have maximum power from a Pelton turbine, the bucket speed must be.",
+"options": [
+"Equal to the jet speed",
+"Half of the jet speed",
+"Twice the jet speed",
+"Independent of the jet speed"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-33",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "For negative value of slip, the coefficient of discharge in a reciprocating pump will be :",
+"options": [
+"Less than unity",
+"More than unity",
+"Equal to unity",
+"Infinite"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-34",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which one of the following statements is TRUE?",
+"options": [
+"Both Pelton and Francis turbines are impulse turbines",
+"Francis turbine is a reaction turbine but Kaplan turbine is an impulse turbine",
+"Francis turbine is an axial flow reaction turbine",
+"Kaplan turbine is an axial flow reaction turbine"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-35",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "For a Newtonian Fluid :",
+"options": [
+"Shear stress is proportional to shear strain",
+"Rate of shear stress is proportional to shear strain",
+"Shear stress is proportional to rate of shear strain",
+"Rate of shear stress is proportional to rate of shear strain"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-36",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a single-acting reciprocating pump without air vessel, the ratio of average friction head to maximum friction head in the suction/delivery pipe is :",
+"options": [
+"1/3",
+"1/2",
+"1/4",
+"2/3"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-38",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following material is most suitable for manufacturing of railway rails?",
+"options": [
+"Cast iron steel",
+"High carbon steel",
+"Alloy steel",
+"Mild steel"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-43",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The closed packed hexagonal space lattice is found in :",
+"options": [
+"Zinc, magnesium, cobalt cadmium, antimony and bismuth",
+"Alpha iron, tungsten, chromium and molybdenum",
+"Gamma iron, aluminium, copper, lead, silver and nickel",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-44",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The process of cyaniding and nitriding are the two methods of :",
+"options": [
+"Hardening",
+"Normalising",
+"Case hardening",
+"Tempering"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-46",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "An Atomic Packing Factor (APF) for the BCC unit cell of hard sphere atom will be :",
+"options": [
+"0.73",
+"0.68",
+"0.63",
+"0.78"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-47",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Recrystallization temperature is :",
+"options": [
+"Crystal grow bigger in size",
+"The allotropic form changes",
+"New spherical crystals first begin to form from the old deformed one when the strained is heated",
+"Crystal first start forming from molten metal when cooled"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-48",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Toughness in a steel is increased and brittleness is decreased by a heat treatment operation is called :",
+"options": [
+"Case hardening",
+"Tempering",
+"Annealing",
+"Normalising"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-49",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Rankine cycle comprises of :",
+"options": [
+"Two isentropic processes and two isothermal processes",
+"Two isentropic processes and two constant pressure processes",
+"Two isentropic processes and two constant volume processes",
+"Two isothermal processes and two constant pressure processes"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-50",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a steam nozzle, for the same pressure ratio, the effect of friction leads to :",
+"options": [
+"Increase in dryness fraction of the exit steam and increase in exit velocity from the nozzle",
+"Decrease in dryness fraction of the exit steam and decrease in exit velocity from the nozzle",
+"Increase in dryness fraction of the exit steam and decrease in exit velocity from the nozzle",
+"Decrease in dryness fraction of the exit steam and increase in exit velocity from the nozzle"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-51",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "De-Laval turbine is an example of :",
+"options": [
+"Simple impulse turbine",
+"Reaction turbine",
+"Pressure compounded impulse turbine",
+"Velocity compounded impulse turbine"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-52",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The standard firing order in a 4-cylinder petrol engine is :",
+"options": [
+"1-4-3-2",
+"1-3-4-2",
+"1-2-4-3",
+"1-4-2-3"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-53",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Knocking in S.I. engines can be reduced by :",
+"options": [
+"Increasing the compression ratio",
+"Increasing air inlet temperature",
+"Increasing cooling water temperature",
+"Retarding the spark advance"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-54",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a two stage gas turbine plant, with intercooling and reheating :",
+"options": [
+"Both work ratio and thermal efficiency increases",
+"Both work ratio and thermal efficiency decreases",
+"Work ratio increases and thermal efficiency decreases",
+"Work ratio decreases and thermal efficiency increases"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-55",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In reciprocating air compressors, the clearance ratio is given as the ratio of :",
+"options": [
+"Total volume of cylinder to clearance volume",
+"Clearance volume to total volume of cylinder",
+"Clearance volume to swept volume of cylinder",
+"Swept volume of cylinder to clearance volume"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-56",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A Carnot refrigerator is working between 250K and 300K. Its COP is :",
+"options": [
+"6/5",
+"5/6",
+"6",
+"5"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-57",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "If an unsaturated air is passed through a spray of continuously recirculate water :",
+"options": [
+"Both dry bulb temperature and specific humidity increases",
+"Both dry bulb temperature and specific humidity decreases",
+"Dry bulb temperature increases and specific humidity decreases",
+"Dry bulb temperature decreases and specific humidity increases"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-60",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which law in thermal radiation gives a relationship between the temperature of a black body and the wavelength at which the maximum value of monochromatic emissive power occurs?",
+"options": [
+"Wien’s displacement law",
+"Stefan-Boltzmann law",
+"Kirchhoff’s law",
+"Planck’s law"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-62",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is not an assumption used in LMTD analysis of heat exchangers?",
+"options": [
+"The overall heat transfer is constant",
+"Axial conduction is constant",
+"Specific heats and mass flow rates of the fluids are constant",
+"The flow conditions are steady"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-64",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is an inversion of double-slider-crank chain?\n(i) Whitworth Quick-return mechanism\n(ii) Elliptical trammel\n(iii) Scotch yoke\n(iv) Rotary Engine",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (iii) and (iv)",
+"Only (i), (ii) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-66",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A differential gear in an automobile is a :",
+"options": [
+"Simple gear train",
+"Reverted gear train",
+"Compound gear train",
+"Epicyclic gear train"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-67",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following type of viscous damping will give periodic motion to the vibrating body?\n(i) Critical damping\n(ii) Under damping\n(iii) Over damping",
+"options": [
+"Only (i)",
+"Only (ii)",
+"Only (iii)",
+"Only (i) and (ii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-68",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Primary forces in reciprocating engines :",
+"options": [
+"are partially balanced",
+"are completely balanced",
+"cannot be balanced",
+"are balanced by secondary forces"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-70",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Large field gun which comes to initial position after firing in possible time are :",
+"options": [
+"Critically damped",
+"Under damped",
+"Over damped",
+"Undamped"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-71",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following theories is suitable for the design of cast iron component?",
+"options": [
+"Maximum Principal stress theory",
+"Maximum shear stress theory",
+"Distortion energy theory",
+"Strain energy theory"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-72",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Ratio of the rivet hole diameter to the pitch of rivet when the tearing efficiency of the riveted joint is 40%",
+"options": [
+"0.25",
+"0.4",
+"1",
+"0.6"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-73",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The design of transverse fillet welded joint is based on :",
+"options": [
+"Shear strength",
+"Tensile strength",
+"Bending strength",
+"Compressive strength"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-75",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The Gears used for connecting two non interesting and non parallel shaft :",
+"options": [
+"Spiral gears",
+"Bevel gears",
+"Helical gears",
+"Mitre gears"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-76",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The circle on which the involute is generated in spur gear is called :",
+"options": [
+"Clearance circle",
+"Pitch circle",
+"Addendum circle",
+"Base circle"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-77",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Ornaments are cast by:",
+"options": [
+"Die casting",
+"Pressed casting",
+"Gravity casting",
+"Continuous casting"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-78",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In centrifugal casting impurities are :",
+"options": [
+"Uniformly distributed",
+"Collected in the centre of casting",
+"Forced outside surface",
+"Collected in the middle section of casting"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-79",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In machine tools, chatter is due to :",
+"options": [
+"Free vibrations",
+"Forced vibrations",
+"Self-excited vibrations",
+"Cutting vibrations"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-80",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A good lubricant for thread cutting operation is :",
+"options": [
+"Graphite",
+"Mineral lard oil",
+"Emulsified oil",
+"White lead"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-81",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Tool life is most effected by :",
+"options": [
+"Cutting speed",
+"Tool geometry",
+"Microstructure of material being cut",
+"Feed and depth"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-82",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The machining process in which the metal of work piece is dissolved is :",
+"options": [
+"Chemical machining",
+"Ultrasonic machining",
+"Electro discharge machining",
+"Electro chemical machining"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-83",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The powder metallurgy part has tiny capillary pores all over which can be filled by oil or other lubricant is called :",
+"options": [
+"Repressing",
+"Impregnation",
+"Infiltration",
+"Sintering"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-84",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Increasing the positive back rake angle will make the tool :",
+"options": [
+"Weaker",
+"Smoother",
+"Harder",
+"Stronger"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-85",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A shaft rotating in a bush bearing is an example of :",
+"options": [
+"Sliding fit",
+"Running fit",
+"Rotation fit",
+"Driving fit"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-86",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The following is not a method to find effective thread diameter :",
+"options": [
+"Thread micrometer",
+"Two wire method",
+"The V-piece method",
+"Three wire method"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-87",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The distance from the joint root to the toe of the weld is called :",
+"options": [
+"Leg",
+"Face",
+"Effective throat",
+"Actual throat"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-88",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In solid-state welding the contamination layers between the surfaces to be welded are removed by :",
+"options": [
+"Alcohol",
+"Plastic deformation",
+"Sand blasting",
+"Water jet"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-89",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is/are part of Taylor’s principles concerned with scientific management?\n(i) Ensure cooperation through incentives and provide a work environment that reinforces optimal work results in a scientific manner.\n(ii) Divide responsibility for managing and working and devise scientific education and training programmes.",
+"options": [
+"Only (i)",
+"Only (ii)",
+"Both (i) and (ii)",
+"None of the above (i) and (ii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-90",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is true about a line and staff organization?\n(i) The line managers can seek help from specialists by way of advice.\n(ii) Staff members have authority and responsibility in a line and staff organisation.",
+"options": [
+"Only (i)",
+"Only (ii)",
+"Both (i) and (ii)",
+"None of the above (i) and (ii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-91",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is/are used for selective inventory classification?\n(i) ABC analysis\n(ii) HML analysis\n(iii) VED analysis\n(iv) FSN analysis",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iv)",
+"None of the above (i), (ii), (iii) and (iv)",
+"All the above (i), (ii), (iii) and (iv)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-92",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is/are correct about duality in Linear Programming?\n(i) In the primal is a maximization problem dual will also be a maximization problem.\n(ii) The number of primal decision variables equals the number of dual constraints, and the number of primal constraints is equal to the number of dual variables.",
+"options": [
+"Only (i)",
+"Only (ii)",
+"Both (i) and (ii)",
+"None of the above (i) and (ii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-93",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Customers arrive at a hospital at the rate of 5/hour (Poisson arrival), and the doctor can serve at the rate of 10/hour(exponential). What is the probability that a customer does not have to wait and walks into the doctors room?",
+"options": [
+"1.0",
+"0.5",
+"0.33",
+"0.75"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-94",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is/are correct in a balanced transportation problem?\n(i) Total supply is equal to total demand\n(ii) Vogel’s approximation method cannot be used for finding a basic feasible solution.",
+"options": [
+"Only (i)",
+"Only (ii)",
+"Both (i) and (ii)",
+"None of the above (i) and (ii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-95",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The length of time between placing an order and receipt of items is called :",
+"options": [
+"Re-order level",
+"Order Cycle",
+"Inventory Turnover",
+"Lead Time"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-96",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is/are the assumption/s of Economic Ordering Quantity with instantaneous stock replenishment model (Basic Inventory Model)?\n(i) Demand is deterministic\n(ii) Lead time is high\n(iii) Price of materials is fixed.\n(iv) Ordering cost does not vary with order quantity.",
+"options": [
+"Only (i) and (ii)",
+"Only (i), (ii) and (iv)",
+"Only (i), (iii) and (iv)",
+"None of the above (i), (ii), (iii) and (iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-98",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which is the following is/are the advantages of acceptance sampling?\n(i) Less expensive than 100 percent inspection\n(ii) Where inspection may cause damage or complete destruction acceptance sampling is more useful",
+"options": [
+"Only (i)",
+"Only (ii)",
+"Both (i) and (ii)",
+"None of the above (i) and (ii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-104-2025-99",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which is the following is/are the advantages of Work Study?\n(i) Uniform and improved production flow\n(ii) Higher productive efficiency",
+"options": [
+"Only (i)",
+"Only (ii)",
+"Both (i) and (ii)",
+"None of the above (i) and (ii)"
+],
+"answer": 2,
+"explanation": ""
+}
+]

@@ -1,0 +1,1307 @@
+[
+{
+"id": "psc-659-2023-1",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The marking media used for marking out purpose which is poisonous is",
+"options": [
+"Prussian blue",
+"Copper Sulphate",
+"Chalk",
+"Charcoal"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-2",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "B grade surface plates are 0.02 mm of flatness. While A grade surface plates are within ___________ flatness.",
+"options": [
+"0.5 mm",
+"0.05 mm",
+"0.002 mm",
+"0.005 mm"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-3",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The smallest size of gauge block in a m88 set of slip gauge is",
+"options": [
+"1.0005 mm",
+"1.005 mm",
+"1.05 mm",
+"0.0005 mm"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-6",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "____________ is an example of precision measuring instrument.",
+"options": [
+"Slip gauge",
+"depth gauge",
+"Steel Rule",
+"Protractor"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-7",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A caliper which is extremely useful for scribing lines parallel to the edge of the work and for finding centre of a cylindrical work is",
+"options": [
+"Outside caliper",
+"Inside calliper",
+"divider",
+"Hermaphrodite caliper"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-8",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "If the bevelled edge of the thimble of an outside micrometer passed along the barrel from the zero to 18 divisions above reference line, 1 division below reference line and division 12 on the thimble line coincides with the longitudinal line. What will be the reading ?",
+"options": [
+"18.062 mm",
+"18.62 mm",
+"186.2 mm",
+"18.0062 mm"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-9",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Gauges are made in 5 grades of accuracy. In that which grade is most commonly used in the production of components, tools and gauges ?",
+"options": [
+"Grade 00",
+"Grade 0",
+"Grade II",
+"Grade I"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-10",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In a vernier caliper the vernier scale has 50 divisions which are numbered from 0 to 50. Every fifth division is numbered. The length of 50 divisions on the vernier is equal to the length of 49 divisions or 49 mm on the main scale. Then what is the least count of this vernier calliper ?",
+"options": [
+"0.01 mm",
+"0.002 mm",
+"0.02 mm",
+"0.2 mm"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-11",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which metal is used to make hammer ?",
+"options": [
+"low carbon steel",
+"High carbon steel",
+"drop forged carbon steel",
+"medium carbon steel"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-12",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "How bench vice is specified ?",
+"options": [
+"Length of fixed jaw",
+"Length of movable jaw",
+"Length of spindle",
+"Width of the jaws"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-14",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the accuracy of try square for 10 mm length ?",
+"options": [
+"0.0002 mm",
+"0.001 mm",
+"0.002 mm",
+"0.02 mm"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-15",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the other name of jenny caliper ?",
+"options": [
+"Vernier caliper",
+"Hermaphrodite caliper",
+"Outside caliper",
+"Inside caliper"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-16",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which instrument is used for testing the straightness and flatness of plane surfaces ?",
+"options": [
+"Steel rule",
+"Vernier caliper",
+"Spirit level",
+"Straight edge"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-17",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which part of combination set is used to locate the centre of cylindrical jobs ?",
+"options": [
+"Centre head",
+"Rule",
+"Protractor head",
+"Square head"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-18",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "How many minutes are in 1 degree ?",
+"options": [
+"30 minutes",
+"180 minutes",
+"60 minutes",
+"120 minutes"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-19",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the unit of mass in FPS system ?",
+"options": [
+"Kilogram",
+"milligram",
+"Pound",
+"Tonne"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-21",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is correct about Needle file ?",
+"options": [
+"File length = Nominal length + Tang length",
+"Tang length = Nominal length + File length",
+"Nominal length = File length + Tang length",
+"Nominal length = Handle length + Tang length"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-22",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct related to grinding wheel bond ?\ni. Shellac bond wheels have a milder action and cut with less harshness than vitrified bond wheels.\nii. Silicate bond is used for heavy duty, large diameter wheels where fine finish is required.\niii. Vitrified bond is the most widely used bond and it has high porosity and strength.\niv. Resinoid bond is used for speed wheels and are used in foundries for dressing castings.",
+"options": [
+"Only i and iii",
+"Only iii and iv",
+"Only i, iii and iv",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-23",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the point angle of chisel, having rake angle 30 degree and clearance angle 20 degree ?",
+"options": [
+"50 degree",
+"10 degree",
+"40 degree",
+"60 degree"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-24",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A hole is reamed with a 10 mm reamer, drill size should be",
+"options": [
+"9.00 mm",
+"9.70 mm",
+"9.80 mm",
+"9.75 mm"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-26",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements is/are true with related to file ?\ni. In a single cut file, the teeth are at an angle of 60 degree to the centre line and second cut file, over cut 70 degree and upcut 51 degree.\nii. Rasp cut files are available only in flat shape and curved cut files are available only in half round.\niii. Length of the file is the distance from the tip to handle.\niv. A bastard file is used for bringing the job close to the finishing size.",
+"options": [
+"Only i and ii",
+"Only i and iv",
+"Only i, ii and iii",
+"None of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-27",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The angle of counter sinking, for the use countersink head screws and deburring is",
+"options": [
+"75 degree",
+"90 degree",
+"120 degree",
+"80 degree"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-28",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about chisel angles ?\ni. The correct point angle and angle of inclination generate the correct rake and clearance angle.\nii. If the clearance angle is too great, the rake angle increases.\niii. Clearance angle is the angle between the bottom face of the cutting point, and the tangent to the work surface originating at the cutting edge.\niv. Rake angle is the angle between the top face of the cutting point, and normal (90 degree) to the work surface at the cutting edge.",
+"options": [
+"Only i, iii and iv",
+"Only i, ii and iii",
+"Only i and iii",
+"All of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-29",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements is/are correct with related to hack saw blade ?\ni. All hard blades should be thinner than flexible blades.\nii. In flexible blades, only the teeth are hardened.\niii. For cutting soft materials such as bronze, brass, soft steel, cast iron etc. uses 1.00 mm pitch blade.\niv. For cutting conduit and other thin tubing, sheet metal work etc. uses 0.8 mm pitch blade.",
+"options": [
+"Only ii and iv",
+"Only i, ii and iii",
+"Only i, ii and iv",
+"Only iv"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-30",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In a drill bit the narrow strip which extends to the entire length of the flute is known as",
+"options": [
+"Web",
+"Body Clearance",
+"Land",
+"Shank"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-31",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The difference between high limit and low limit is called",
+"options": [
+"Tolerance",
+"Clearance",
+"Allowance",
+"Fit"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-32",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is accuracy of metric outside vernier micrometer ?",
+"options": [
+"0.02 mm",
+"0.01 mm",
+"0.001 mm",
+"0.002 mm"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-33",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the term used for the relationship exist between two mating parts ?",
+"options": [
+"Limit",
+"Allowance",
+"Tolerance",
+"Fit"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-34",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which type of fixture is used for machines on evenly spaced surfaces ?",
+"options": [
+"Angle plate fixture",
+"Vice jaw fixture",
+"Indexing fixture",
+"Plate fixture"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-35",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which type of jig is used for awkwardly shaped work piece to drill at different angle ?",
+"options": [
+"Trunnion jig",
+"Indexing jig",
+"Post jig",
+"Solid jig"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-36",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the use of drill gauge ?",
+"options": [
+"Check the lip length",
+"Check the diameters of the drill",
+"Check the cutting angle of the drill",
+"Check the length of the drill"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-41",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the approximate composition of lead and tin in eutectic alloy ?",
+"options": [
+"60% Tin and 40% lead",
+"40% Tin and 60% lead",
+"66% Tin and 34% lead",
+"63% Tin and 37% lead"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-42",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which type of belt fastener is used on heavy-duty machines ?",
+"options": [
+"Wire type belt fastener",
+"Lagrelle type belt fastener",
+"Jackson type belt fastener",
+"Crescent type belt fastener"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-43",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which washer is used when the mounting holes are over size ?",
+"options": [
+"Internal type",
+"External type",
+"Internal and external type",
+"Counter sunk type"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-44",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which type of gears are widely used for speed reduction purposes ?",
+"options": [
+"Worm shaft and worm gear",
+"Rack and pinion",
+"Bevel gear",
+"mitre gear"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-45",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which type of bearing has provision for wear adjustment ?",
+"options": [
+"Self-aligning bush bearing",
+"Adjustable slide bearing",
+"Split bearing",
+"Solid bearing"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-46",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which set screw is used on parts requiring frequent adjustment ?",
+"options": [
+"Oval point set screw",
+"Cone point set screw",
+"Flat point set screw",
+"Dog point set screw"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-47",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which coupling is used on line shafts in textile mills ?",
+"options": [
+"Clamp coupling",
+"Universal coupling",
+"Safety coupling",
+"Plate coupling"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-48",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which rivets are used to reduce the height of the rivet head above the metal surface ?",
+"options": [
+"mushroom head rivets",
+"Snap head rivets",
+"Pan head rivets",
+"Flat head rivets"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-49",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following clutch is a positive drive ?",
+"options": [
+"Cone clutch",
+"Centrifugal clutch",
+"multi-plate clutch",
+"dog clutch"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-50",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which type of key is used for transmitting unidirectional torque ?",
+"options": [
+"Taper and jib-headed key",
+"Parallel or feather key",
+"Woodruff key",
+"Saddle key"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-51",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about Lead ?\ni. lead is extracted from ore called Galena.\nii. lead is a heavy metal.\niii. Solder is an alloy of lead.",
+"options": [
+"Only ii and iii",
+"Only i and ii",
+"All of the above i, ii and iii",
+"Only iii"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-52",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about Annealing ?\ni. Annealing soften the steel.\nii. Annealing reduce ductility.\niii. Annealing improves the machinability.",
+"options": [
+"Only iii",
+"Only i and ii",
+"Only i and iii",
+"All of the above i, ii, and iii"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-53",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct related to structure of steel ?\ni. Ferrite is relatively soft and ductile.\nii. Cementite is a chemical form of iron and carbon.\niii. Carbon content in ferrite is more than 1%.",
+"options": [
+"Only iii",
+"Only i and ii",
+"Only i and iii",
+"All of the above i, ii, and iii"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-54",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The major constituents of monel metal are",
+"options": [
+"Copper and Tin",
+"Tin and Iron",
+"Nickel and Copper",
+"Nickel and Zinc"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-55",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Major constituents of Muntz metal is",
+"options": [
+"Zinc",
+"Copper",
+"lead",
+"Tin"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-57",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "When heating the steel, changes its temperature commences from",
+"options": [
+"730°C",
+"703°C",
+"743°C",
+"723°C"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-59",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "double bell and happer arrangement mechanism is used in",
+"options": [
+"Blast furnace",
+"Open-hearth furnace",
+"Electric furnace",
+"Crucible process"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-60",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Alloy that contains lanthanoid metals is",
+"options": [
+"mischmetal",
+"Perm alloy",
+"Supermalloy",
+"mumetal"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-61",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The name of square hole in Anvil, which is used for holding square shank of various fitting",
+"options": [
+"Prichel hole",
+"Piercing hole",
+"Hardie hole",
+"Beak hole"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-62",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which are correct statement in the case of Chisel used in Forging ?\nI. The edges of cold chisel is hardened and tempered with an angle of 60°.\nII. The edges of cold chisel is hardened and tempered with an angle of 30°.\nIII. The edges of hot chisel is 30° and hardening is not necessary.\nIV. The edges of hot chisel is hardened and tempered with an angle of 60°.",
+"options": [
+"I and II",
+"II and III",
+"III and IV",
+"I and III"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-63",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The Forging operation holes are opened out driving through a larger tapered puch is called",
+"options": [
+"drift",
+"Prick punch",
+"Swage",
+"Hatch"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-64",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which are the statement correct in the case of Cutting in Forging ?\nI. It is the process of combined (packed) forging piece into heavy stock.\nII. It is the process of separating (cut off) long piece of stock into specified length.\nIII. This process, Steel must be heated in a furnace to an temperature from 850 to 950°C.\nIV. This process, Steel must be heated in a furnace to an temperature from 1110 to 1200°C.",
+"options": [
+"I and II",
+"II and III",
+"III and I",
+"IV and I"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-65",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In forging operations, the name of process of increasing the thickness of bar at the expense of its length is known as",
+"options": [
+"Swaging",
+"Setting down",
+"Up setting",
+"Drawing"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-66",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which are the statement correct in the case of Forging Fullers ?\nI. Fullers are used for necking down a piece of work.\nII. Fullers are used to give smoothness and accuracy to article which are already shaped.\nIII. It is used for work which has to be reduced and finished to round, square, hexagonal form.\nIV. They are made in top and bottom tool.",
+"options": [
+"I and II",
+"II and III",
+"III and IV",
+"IV and I"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-67",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In Forging, the material that should possess a property, which is the ability to sustain substantial plastic deformation without fracture even in the presence of tensile stresses ?",
+"options": [
+"Tenancity",
+"ductility",
+"Toughness",
+"Hardness"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-68",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the alloy Metal have good relative forgability ?",
+"options": [
+"maraging steel",
+"Titanium alloy",
+"Copper alloy",
+"molleybdenum"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-69",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In Forge weld, method of preparing the pieces of metal for welding is known as",
+"options": [
+"Scrafing",
+"Stuffing",
+"Thinning",
+"Pritching"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-70",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The process of producing correct size cylindrical hole by using hot puch over cylindrical Die in Forging operation is",
+"options": [
+"Shutting",
+"Heading",
+"Punching",
+"drifting"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-71",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the cutting angle of straight snips ?",
+"options": [
+"60°",
+"72°",
+"87°",
+"56°"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-72",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which mallet is used for hollowing operation ?",
+"options": [
+"Bossing mallet",
+"Rawhide mallet",
+"End-Faked mallet",
+"Ordinary mallet"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-73",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the least count of a metric outside micrometer ?",
+"options": [
+"0.1 mm",
+"0.5 mm",
+"0.2 mm",
+"0.01 mm"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-74",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The point angle of a Scriber is",
+"options": [
+"5° to 8°",
+"10° to 20°",
+"6° to 9°",
+"25° to 30°"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-75",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which type soldering iron is used for soldering heavy gauge metal ?",
+"options": [
+"Electric soldering iron",
+"Point soldering iron",
+"Handy soldering iron",
+"Straight soldering iron"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-76",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The angle of bevelled edge in a hatchet stake is",
+"options": [
+"65° to 70°",
+"30° to 45°",
+"20° to 30°",
+"50° to 60°"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-77",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which sheet is used for making highly corrosive acid tanks ?",
+"options": [
+"lead sheet",
+"Copper sheet",
+"Galvanised Iron sheet",
+"Aluminium sheet"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-78",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The process of removing metal to the desired shape from the side or edge of a sheet is known as",
+"options": [
+"Embossing",
+"Curling",
+"Notching",
+"Hemming"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-79",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The operation of producing thin-walled hollow shaped articles from sheet metal is known as",
+"options": [
+"Trimming",
+"drawing",
+"Blanking",
+"Slitting"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-80",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The allowance for Paned down joint is",
+"options": [
+"P = 3W + 2T",
+"P = 2W + 4T",
+"P = 3W + 3T",
+"P = 2W + 2T"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-81",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the melting point of Zinc ?",
+"options": [
+"419°C",
+"216°C",
+"659°C",
+"232°C"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-82",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The flame used for oxy-acetylene welding of copper must be",
+"options": [
+"Carburising flame",
+"Oxidizing flame",
+"Neutral flame",
+"Slightly oxidizing"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-83",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements are correct ?\ni. Never use oil or grease in any part or assembly of a gas welding plant.\nii. Use the match box to ignite oxy-acetylene flame.\niii. Always open the oxy-acetylene cylinder valves not more than one and a half turns.",
+"options": [
+"Only i and iii",
+"Only ii and iii",
+"Only i and ii",
+"All of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-84",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which among the following weld defects are internal defects ?\ni. Undercut\nii. Blowhole\niii. Spatters\niv. Crack",
+"options": [
+"Only ii and iii",
+"Only ii and iv",
+"Only i and ii",
+"Only i and iv"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-85",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following are not in connection with gas welding ?\ni. Welding blow pipe\nii. Electrode holder\niii. Welding cables\niv. Spark lighter",
+"options": [
+"Only i and iii",
+"Only i and iv",
+"Only ii and iii",
+"Only iii and iv"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-86",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What are the uses of oxy-liquid petroleum gas flame ?\ni. used for gas cutting steel\nii. used for underwater gas cutting of steel\niii. used for heating purposes\niv. used for brazing",
+"options": [
+"Only i and ii",
+"Only iii and iv",
+"Only ii and iv",
+"Only i and iii"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-88",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What should be done in oxy-acetylene welding flash back happens ?\ni. Close the blowpipe oxygen valve first\nii. Cool the blowpipe in water\niii. Increase the acetylene gas pressure\niv. The nozzle touche the molten pool",
+"options": [
+"Only ii and iii",
+"Only i and ii",
+"Only iii and iv",
+"Only i and iv"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-89",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which among the following welding tests are destructive tests ?\ni. Tensile test\nii. Stethoscopic test\niii. liquid penetrant test\niv. Impact test",
+"options": [
+"Only i and iv",
+"Only ii and iii",
+"Only ii and iv",
+"Only i and iii"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-90",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "For complete combustion one volume of acetylene requires",
+"options": [
+"3.5 volume of oxygen",
+"1.5 volume of oxygen",
+"2.5 volume of oxygen",
+"1 volume of oxygen"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-91",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which part of the lathe is used to support long workpieces ?",
+"options": [
+"Headstock",
+"Tailstock",
+"Carriage",
+"Tool post"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-92",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which one of the following is not the specification of a lathe machine ?",
+"options": [
+"Swing diameter over bed",
+"length between centres",
+"Swing diameter over compound slide",
+"diameter of spindle bore"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-93",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Four jaw chuck can be trued to the accuracy of",
+"options": [
+".02 mm",
+".002 mm",
+".10 mm",
+".05 mm"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-94",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The property of cutting tool which help to withstand sudden load while cutting is",
+"options": [
+"Brittleness",
+"Toughness",
+"Hot hardness",
+"ductility"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-95",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The back gear is provided on the conepully type headstock in lathe machine to",
+"options": [
+"Increase the spindle speed",
+"Increase the cutting speed",
+"Reduce the machining time",
+"Reduce the spindle speed"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-96",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Negative rake angle generally provided in the cutting tools which are made of",
+"options": [
+"High speed steel",
+"diamond",
+"High carbon steel",
+"Carbide"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-97",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the depth of cut given if the mild steel rod turn from diameter 40 mm to diameter 38 mm in one cut ?",
+"options": [
+"1 mm",
+"2 mm",
+"5 mm",
+"10 mm"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-98",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Calculate the driver gear teeth required to cut 2.5 mm pitch thread in a lathe having lead screw of 5 mm pitch with driven gear of 100 teeth.",
+"options": [
+"50",
+"100",
+"25",
+"75"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-659-2023-99",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In oblique cutting, the cutting edge of tool is",
+"options": [
+"Parallel to tool axis",
+"Right angle to the tool Axis",
+"At an angle to the tool axis",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+}
+]

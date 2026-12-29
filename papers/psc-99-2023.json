@@ -1,0 +1,542 @@
+[
+{
+"id": "psc-99-2023-5",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The general solution of xdy – ydx = 0 is",
+"options": [
+"y = cx",
+"0",
+"x + y = c",
+"none of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-99-2023-19",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "When the boundary layer on the cylinder becomes turbulent, the drag coefficient is reduced by a factor of about",
+"options": [
+"16",
+"8",
+"4",
+"2"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-99-2023-22",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A laminar boundary layer occurs over a flat plate at zero incidence to the flow. The thickness of boundary layer at a section 1.5 m from leading edge is 2 mm. The thickness of boundary layer at a section 3 m from the leading edge will be",
+"options": [
+"2.178 mm",
+"3.872 mm",
+"2.828 mm",
+"3.828 mm"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-99-2023-26",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In winter, a house need 198 mJ/hr heat requirement. For this purpose, how much amount of heat to be abstracted from outside by the heat pump if it is having 8.0 COP ?",
+"options": [
+"158400 kJ/hr",
+"162000 kJ/hr",
+"173250 kJ/hr",
+"180640 kJ/hr"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-99-2023-28",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Identify the wrong statement.\n1. Reversed Carnot cycle is nothing but Carnot Refrigeration cycle.\n2. The efficiencies of all reversible heat engines operating the same two reservoirs are the same.\n3. The Carnot efficiency approaches unity when the low temperature reservoir goes more than the high temperature reservoir.\n4. Work is more valuable form of energy than heat.",
+"options": [
+"1 and 3",
+"2",
+"3",
+"4"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-99-2023-34",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Identify the correct statements with regard to Otto cycle.\n1. Its efficiency can be improved by using a working fluid of higher value of ratio of specific heats.\n2. It is not a reversible cycle.\n3. The practical way of increasing its efficiency is to increase the compression ratio.\n4. Carburetted gasoline engines working on Otto cycle can work with compression ratios more than 12.",
+"options": [
+"All are correct",
+"1, 2 and 3 are correct",
+"1, 2 and 4 are correct",
+"2, 3 and 4 are correct"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-99-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Identify the wrong statement.\n1. The knocking tendency in CI engines increase with increasing the temperature of inlet air.\n2. To avoid knock in SI engine, the combustion chamber must have large bore.\n3. detonation in SI engine occurs due to pre-ignition of change before spark is struck.\n4. Advancing the spark timing in spark ignition engines leads to reduce the knocking tendency.",
+"options": [
+"1 and 2 are wrong",
+"1, 2 and 4 are wrong",
+"3 and 4 are wrong",
+"All are wrong"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-99-2023-38",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A Carnot refrigerator having the capacity of 15 tonnes. The higher temperature of the refrigerant in the system is 27°C and the lower temperature is –23°C. What is the work input value in mJ/hr ?",
+"options": [
+"42",
+"36",
+"30",
+"24"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-99-2023-39",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Helmholtz free energy (F) relation is",
+"options": [
+"F = U + TS",
+"F = U – TS",
+"F = H + TS",
+"F = H – TS"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-99-2023-40",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In hydrodynamic boundary layer, the energy, momentum and displacement thickness are observed to be 1/18, 1/15 and 1/3 respectively. The shape factor value will be",
+"options": [
+"1.2",
+"3",
+"5",
+"6"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-99-2023-41",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "When trying to turn a key into a lock __________ is applied.",
+"options": [
+"lever",
+"Coplanar force",
+"Couple",
+"moment"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-99-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A circular solid disc of uniform thickness 20 mm, radius 200 mm and mass 20 kg, is used as a flywheel. If it rotates at 600 rpm, the kinetic energy of the flywheel, in Joules is",
+"options": [
+"395",
+"790",
+"1,580",
+"3,160"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-99-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a clock mechanism, the hours and minute hands are connected by _________ gear train.",
+"options": [
+"Compound",
+"Simple",
+"Reverted",
+"Epicyclic"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-99-2023-50",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The locus of instantaneous centre of a moving body relative to a fixed body is known as the",
+"options": [
+"Surface centrode",
+"Body centrode",
+"moving centrode",
+"Space centrode"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-99-2023-53",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A rotating disc of 1 m diameter has two eccentric masses of 0.5 kg each at radii of 50 mm and 60 mm at angular positions of 0° and 150°, respectively. A balancing mass of 0.1 kg is to be used to balance the rotor. What is the radial position of the balancing mass ?",
+"options": [
+"50 mm",
+"120 mm",
+"150 mm",
+"280 mm"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-99-2023-56",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Consider the following statements regarding state of stress at a point :\n1. Number of components required to define the state of stress at a point are nine.\n2. Number of components required to define the state of stress at a point are twelve.\n3. Number of components required to define the state of stress at a point in equilibrium condition are six.\n4. Number of components required to define the state of stress at a point in equilibrium condition are sixteen.\nWhich of the following statements is/are correct ?",
+"options": [
+"1 and 3 only",
+"1 and 4 only",
+"2 and 3 only",
+"2 and 4 only"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-99-2023-59",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Consider the following statements regarding point of contraflexure :\n1. Shear force is zero at the point of contraflexure.\n2. Bending moment is zero at the point of contraflexure.\n3. Bending moment changes its sign at the point of contraflexure.\n4. Shear force changes its sign at the point of contraflexure. Which of the following statements is/are correct ?",
+"options": [
+"1 and 3 only",
+"1 and 4 only",
+"2 and 3 only",
+"2 and 4 only"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-99-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Consider the following statements regarding use of splined shaft :\n1. Transmitting power.\n2. Holding a fly wheel rigidly in position.\n3. moving axially the gears mounted on it.\n4. mounting V-belt pulley on it. Which of the following statements is/are correct ?",
+"options": [
+"1 and 3 only",
+"1 and 4 only",
+"2 and 3 only",
+"2 and 4 only"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-99-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following is the criterion in the design of hydrodynamic bearings ?",
+"options": [
+"Rating life",
+"Rotation factor",
+"Sommerfeld number",
+"Specific dynamic capacity"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-99-2023-69",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The value of bearing characteristic number corresponding to minimum coefficient of friction in hydrodynamic bearings is called",
+"options": [
+"Sommerfeld number",
+"Bearing modulus",
+"Friction variable",
+"Minimum film thickness and radial clearance ratio"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-99-2023-71",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statements are true in the case of Gray Cast Iron ?\ni. It has high compressive strength.\nii. It has self-damping property.\niii. It forms continuous chips while machining.",
+"options": [
+"Only ii",
+"Only i and ii",
+"i, ii and iii are correct",
+"Only i and iii"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-99-2023-73",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following welding is best suited for aluminium ?",
+"options": [
+"TIG",
+"mIG",
+"Submerged welding",
+"Gas welding"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-99-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is a single point cutting tool operation carried out in milling machine ?",
+"options": [
+"Gang milling",
+"Plain milling",
+"Straddle milling",
+"Fly cutting"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-99-2023-75",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "match the correct pairs :\nProcess | Characteristics\nP. Extrusion | 1. Squeezing out of material through hole\nQ. Forging | 2. Application of sudden blows\nR. Spinning | 3. High speed rotation for shaping",
+"options": [
+"P-1, Q-2, R-3",
+"P-3, Q-2, R-1",
+"P-1, Q-3, R-2",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-99-2023-78",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "match the correct pairs :\nProcesses | Function of fluid used\nP. Edm | 1. Abrasive action\nQ. USm | 2. Prevents electric cond.\nR. ECm | 3. Electrolyte",
+"options": [
+"P-1, Q-2, R-3",
+"P-3, Q-2, R-1",
+"P-3, Q-1, R-2",
+"P-2, Q-1, R-3"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-99-2023-79",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A spherical drop of molten metal of radius 5 mm was found to solidify in 20 seconds. A similar drop of radius 10 mm will solidify in",
+"options": [
+"20 sec",
+"50 sec",
+"60 sec",
+"80 sec"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-99-2023-80",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Compound rest is a part in lathe used to",
+"options": [
+"hold work piece",
+"hold the tool",
+"turn the tool for angular cuts",
+"move the carriage"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-99-2023-81",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a shaping machine, a work piece with 600 mm × 600 mm surface is to be machined. Return to cutting time ratio is 2 : 3, cutting speed is 6 m/min and feed is 2mm/double stroke. What is the minimum possible machining time required for complete one pass over surface ?",
+"options": [
+"50 min",
+"40 min",
+"30 min",
+"60 min"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-99-2023-82",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For checking the flatness of a surface which of the following instruments can be used ?\ni. dial gauge\nii. Autocollimator\niii. Plug gauge",
+"options": [
+"only ii",
+"only i and ii",
+"only i and iii",
+"all i, ii and iii"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-99-2023-84",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following are the different types of Cmm ?\ni. Bridge type\nii. Grantry type\niii. Cantilever type",
+"options": [
+"Only ii",
+"Only i and ii",
+"All i, ii and iii",
+"Only i and iii"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-99-2023-85",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Carbonyl process in powder metallurgy is used as",
+"options": [
+"Atomization operation",
+"Sintering operation",
+"Compacting operation",
+"Blending operation"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-99-2023-89",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The expected time to complete a project is estimated to be 42 weeks with a standard deviation of 2 weeks. What is the probability of completing the project by the scheduled time, if the scheduled time is given as 48 weeks ?",
+"options": [
+"0.9973",
+"0.9545",
+"0.9987 –",
+"0.6827"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-99-2023-90",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An X – control chart has shown a point above the control limit (UCl) during the monitoring period. The quality engineer suspected the process and finally could not find any assignable cause for the above situation. Finally, he concluded that this is a false alarm. The false alarm probability depends on",
+"options": [
+"Sample size only",
+"Sample size and sampling interval",
+"Control limit coefficient only",
+"Control limit coefficient and shift parameter"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-99-2023-92",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Two machines are located at the coordinates (–d, 0) and (d, 0). A new machine is located at the coordinate (x, y) and the level curves are found to be confocal ellipses with foci located at the two existing machines. The measure of distance between the new and existing facilities is",
+"options": [
+"Euclidean",
+"Rectangular",
+"mahalanobis",
+"discontinuous or intermittent"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-99-2023-98",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The first cost of a road laying machine is Rs. 80,00,000. Its salvage value after five years is Rs. 5,00,000. The length of the road that can be laid by the machine during its life time is 75,000 km. In its third year of operation, the length of road laid is 10,000 km. Find the depreciation of the equipment for that year from the below options :",
+"options": [
+"10 lakhs",
+"5 lakhs",
+"8 lakhs",
+"3 lakhs"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-99-2023-99",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A firm has a fixed cost of Rs. 50,000/-, selling price per unit Rs. 50/- and variable cost per unit Rs. 25. Present level of production is 3500 units. If the fixed cost is changed from Rs. 50,000/- to Rs. 60,000, the change in break even point is by ______ units.",
+"options": [
+"2000",
+"2400",
+"1100",
+"400"
+],
+"answer": 3,
+"explanation": ""
+}
+]

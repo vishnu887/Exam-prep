@@ -1,0 +1,1142 @@
+[
+{
+"id": "psc-93-2025-2",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The number of students who take both the subjects mathematics and chemistry is 30. This represents 10% of the enrollment in mathematics and 12% of the enrollment in chemistry. How many students take atleast one of these two subjects?",
+"options": [
+"520",
+"490",
+"560",
+"480"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-7",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The probability that a student will pass the final examination in both the subjects English and Hindi is 0.5 and the probability of passing neither of the subjects is 0.1. If the probability of passing the English examination is 0.75, then what is the probability of passing the Hindi examination?",
+"options": [
+"0.65",
+"0.9",
+"0.6",
+"0.95"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-14",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A decoder circuit with an enable input can also work as a :",
+"options": [
+"Multiplexer",
+"Demultiplexer",
+"Encoder",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-15",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "An SR flip-flop with an inverter in the R input is :",
+"options": [
+"JK flip-flop",
+"T flip-flop",
+"D flip-flop",
+"Master-slave flip-flop"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-17",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The sign-magnitude and 2’s complement representations of –114 are :",
+"options": [
+"11110010 and 10001110",
+"11110010 and 11001110",
+"01110010 and 10001110",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-18",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Average cache memory access time is measured using the formula :",
+"options": [
+"Number of misses * miss penalty",
+"Hit time + miss rate * miss penalty",
+"Hit time + miss penalty",
+"Hit rate + miss time * miss penalty"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-19",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The bit associated with a cache block that signifies that the cache block is modified is called :",
+"options": [
+"Flag bit",
+"Status bit",
+"Dirty bit",
+"Reference bit"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-20",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which among the following processor registers facilitates the communication between the processor and the memory?",
+"options": [
+"PC",
+"IR",
+"MAR",
+"PC and MAR"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-21",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "When handling interrupts from multiple devices, which among the following methods is easy to implement?",
+"options": [
+"Interrupt nesting",
+"Polling",
+"Priority schemes",
+"Vectored interrupt"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-22",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The interrupt handling mechanism where the device requesting the service identifies itself to the processor is called :",
+"options": [
+"Daisy chaining",
+"Polling",
+"Vectored interrupt",
+"Interrupt nesting"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-23",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A highly encoded representation of control words that uses compact codes to specify control signals is called :",
+"options": [
+"Horizontal organization",
+"Vertical organization",
+"Hardwired organization",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-24",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which among the following page replacement algorithms suffers from Belady’s anomaly?",
+"options": [
+"LRU",
+"Optimal page replacement",
+"FIFO",
+"LRU and FIFO"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-25",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Banker’s algorithm is used for :",
+"options": [
+"Deadlock avoidance",
+"Deadlock prevention",
+"Recovering from deadlock",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-26",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The atomic operations performed by semaphores are :",
+"options": [
+"Wait, signal",
+"Wait, stop",
+"Signal, stop",
+"Signal, wake"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-27",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "During context switch the following information need not be saved?",
+"options": [
+"Program counter",
+"Translation look ahead buffer",
+"General purpose registers",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-28",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The sorting technique in which the smallest element from the unsorted sublist is swapped with the element at the beginning of the unsorted sublist is :",
+"options": [
+"Selection Sort",
+"Insertion Sort",
+"Quick Sort",
+"Bubble Sort"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-29",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Assume that a stack is implemented with an array of size SIZE. If the array index starts from 0, the stack underflow can be identified using the condition :",
+"options": [
+"top = SIZE",
+"top = SIZE –1",
+"top = 0",
+"top = –1"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-30",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which among the following linked lists suffers from the problem of infinite traversal?",
+"options": [
+"Single linked list",
+"Circular linked list",
+"Double linked list",
+"Linked list with header node"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-31",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Depth first algorithm can be implemented using :",
+"options": [
+"Heap",
+"Stack",
+"Queue",
+"Deque"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-33",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A binary search tree is constructed out of the keys 5, –1, 12, 30, 15, 2, –87. The inorder traversal of this tree is :",
+"options": [
+"5, –1, 2, 30, 15, 12, –87",
+"5, 2, –1, 15, 30, 12, –87",
+"–87, –1, 2, 5, 12, 15, 30",
+"–1, 2, 5, 30, 12, 15, –87"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-34",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "All macro substitutions in a C program are carried out :",
+"options": [
+"Before compilation of the program",
+"After compilation",
+"During the execution of the program",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-36",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is not a storage class specifier in C?",
+"options": [
+"auto",
+"volatile",
+"register",
+"static"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-37",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The indirection operator used in C is :",
+"options": [
+"&",
+"->",
+"*",
+"?:"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-38",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Assuming that a pointer to a structure variable is declared, the operator used to access the members of the structure variable using the pointer is :",
+"options": [
+".",
+"->",
+"–",
+"^"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-39",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which among the following statements are correct?\nI. In C++, by default all data items defined in a class are Public\nII. In C++, by default all data items defined in a class are Private\nIII. In Java, by default all data items defined in a class are Private within the class.",
+"options": [
+"I and III",
+"II only",
+"II and III",
+"III only"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-40",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the output of the following C++ program? #include <iostream> using namespace std; class A { int a; public: A(int j) { a = j;\n} int geta() { return a;\n}\n}; int main() { A ob = 17; cout <<ob.geta(); return 0;\n}",
+"options": [
+"Compilation error",
+"Runtime error",
+"17",
+"0"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-41",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which among the following statements about a static member function in C++ is wrong?\nI. A static member function can be declared as const or volatile\nII. A static member function does not have a this pointer\nIII. Static member functions are used to pre-initialize private static data before any object is actually created.",
+"options": [
+"I only",
+"II and III",
+"II only",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-42",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which among the following statements about the dynamic memory allocation in C++ are true?\nI. C++ does not support malloc() and free() ; instead of them C++ provide new() and delete() operators.\nII. C++ supports malloc() and free() , as well as new() and delete() operators.\nIII. The new() operator automatically allocates enough memory to hold an object of the specified type.",
+"options": [
+"II only",
+"I and III",
+"II and III",
+"I only"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-43",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the following C++ code : #include<iostream> using namespace std; class A{ protected; int i;\npublic: void seti(int x){ i = x;\n}\n}; class B : protected A{ }; int main() { B b; b.seti(20); cout<<''Hai \\n''; return 0;\n} What will be the output of the above program?",
+"options": [
+"Hai",
+"Compilation Error",
+"0",
+"20"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-44",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the following C++ code : #include<iostream> using namespace std; class A{ public: virtual void vf(){ cout<<''Hello from Base Class\\n'';\n}\n}; class B : public A{ public : void vf(){ cout<<''Hello from Derived class \\n'';\n}\n}; int main(){ A *p; B b; p = &b; p->vf(); return 0;\n} What will be the output of the above program?",
+"options": [
+"Hello from Base Class",
+"Compilation Error",
+"Run Time Error",
+"Hello from Derived Class"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-45",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements are true about input-output operations in Java?\nI. The two abstract classes at the top of the byte stream class hierarchy are InputStream and OutputStream .\nII. The two abstract classes at the top of the character stream class hierarchy are Reader and Writer .\nIII. The System class in the java.lang package contains a stream variable err , which is defined as final in this class.",
+"options": [
+"All the above",
+"I and II",
+"I and III",
+"II and III"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-46",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements are true about serialization in Java?\nI. Serialization is the process of writing the state of an object to a byte stream.\nII. Variables that are declared static or transient can be saved by the process of serialization.\nIII. Variables that are declared static or transient are not saved by the process of serialization.",
+"options": [
+"I only",
+"I and III",
+"I and II",
+"III only"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-47",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements are true about multi-threading in Java?\nI. Multi-threaded programming in Java can be implemented by implementing the Runnable interface.\nII. Multi-threaded programming in Java can be implemented by extending the Thread class.\nIII. Inter-thread communication in Java is implemented with the help of wait() , notify () and notifyAll() methods.",
+"options": [
+"I only",
+"I and II",
+"II and III",
+"All the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-48",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements are true about applets in Java?\nI. AWT-based applets inherit from the Applet class, whereas Swing-based applets inherit from the JApplet class.\nII. The execution of an applet begins with the main() method.\nIII. Both <APPLET> and <OBJECT> tags in HTML can be used to deploy a Java applet.",
+"options": [
+"I only",
+"II and III",
+"I and III",
+"All the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-49",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements are true about applets in Java?\nI. The init() method in an applet is called only once during its lifetime.\nII. The start() method is used to restart an applet after it has been stopped.\nIII. The destroy() method is called when an applet is inactive.",
+"options": [
+"I and II",
+"I only",
+"II and III",
+"All the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-50",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements are true about multi-threaded programming in Java?\nI. Thread synchronization in Java is primarily implemented using monitors .\nII. Thread synchronization in java is primarily implemented using semaphores .\nIII. The sleep() method in a multithreaded Java program is used to pause the currently executing thread for a specified amount of time in milliseconds and optionally, in nanoseconds",
+"options": [
+"I only",
+"II and III",
+"I and II",
+"I and III"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-51",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "You are modeling a “Works_On” relationship between employee and project. Each employee can work on multiple projects and each project can have multiple employees. If the relationship includes an attribute “hours_worked\", how should this be represented?",
+"options": [
+"Add “hours_worked” as an attribute of employee",
+"Add “hours_worked” as a derived attribute of project",
+"Add “hours_worked” as an attribute of the works_On relationship",
+"Create a new entity called “Hours”"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-54",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following will not help in avoiding update anomalies?",
+"options": [
+"Eliminating multivalued dependencies",
+"Removing partial dependencies",
+"Having foreign keys",
+"Decomposing into BCNF relations"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-55",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following SQL queries will return NULL if there are no matching rows?",
+"options": [
+"SELECT COUNT (*) FROM Orders WHERE status = ‘delivered’;",
+"SELECT SUM (amount) FROM Orders WHERE status = ‘cancelled’;",
+"SELECT COUNT (amount) FROM Orders WHERE status = ‘cancelled’;",
+"SELECT COUNT (1) FROM Orders WHERE status = ‘cancelled’;"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-56",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which is true about this query? SELECT department, SUM (salary) FROM employees GROUP BY department WHERE salary > 50000;",
+"options": [
+"Returns total salary per department for salaries > 50000",
+"Gives syntax error due to WHERE after GROUP BY",
+"Executes successfully",
+"WHERE must be replaced with HAVING to work"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-58",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following queries returns employees who earn more than some employee in department 10?",
+"options": [
+"salary > ALL (SELECT salary FROM Employees WHERE dept_id = 10)",
+"salary = (SELECT MIN (salary) FROM Employees WHERE dept_id = 10)",
+"salary > ANY (SELECT salary FROM Employees WHERE dept_id = 10)",
+"salary IN (SELECT salary FROM Employees WHERE dept_id = 10)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-59",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following best describes a materialized view?",
+"options": [
+"A view stored as a permanent index",
+"A temporary result that is discarded after execution",
+"A physically stored copy of the result set that is periodically refreshed",
+"A system view provided by the DBMS"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-60",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the query: SELECT * FROM A LEFT JOIN B ON A. id = B. id WHERE B. id IS NULL; What does this return?",
+"options": [
+"Rows common to both A and B",
+"Rows in A with no matching row is B",
+"Rows in B with no matching row in A",
+"Rows in A and B with NULLs in both"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-61",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following schedules is conflict-serializable?",
+"options": [
+"T1 reads A; T2 writes A",
+"T1 writes A; T2 read A",
+"T1 writes A; T2 writes A",
+"T1 read A; T2 reads A"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-62",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the schedule: T1 : Read (A), Write (A) T2 : Read (A), Write (A) If both transactions execute concurrently and commit, which anomaly may occur?",
+"options": [
+"Phantom read",
+"Lost update",
+"Dirty read",
+"Deadlock"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-63",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a three-tier web application, which of the following is a valid reason for using a middle tier?",
+"options": [
+"To increase the response time of the database",
+"To allow direct access to the database from the client",
+"To enforce business rules and isolate client from data logic",
+"To avoid session management"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-65",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In VBScript , what is the scope of a variable declared with Dim inside a procedure?",
+"options": [
+"Global",
+"Static",
+"Procedure-level",
+"Object-level"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-66",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In JSP, which object is not implicitly available?",
+"options": [
+"Request",
+"Session",
+"Config",
+"Application context"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-67",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In AJAX, which of the following best describes the use of XMLHttpRequest. readyState = = 4 && XMLHttpRequest. status = = 200",
+"options": [
+"Data is being sent",
+"The server is unreachable",
+"Request completed successfully",
+"Request failed"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-68",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following PHP functions is used to prevent SQL injection in form data?",
+"options": [
+"addslashes ()",
+"mysqli_real_escape_string()",
+"stripslashes()",
+"htmlspecialchars()"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-69",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "English",
+"question": "Which of the following correctly represents a benefits of using SignalR over traditional polling in web applications?",
+"options": [
+"It provides real-time two-way communication using transport negotiation",
+"It uses only WebSockets for communication",
+"It reduces the server load by keeping connections open forever",
+"It automatically scales across databases"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-70",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What does the following JavaScript code output? let a = [1, 2, 3]; let b = a. map (x => x * x); console. log (type of b == typeof a && Array.isArray (b));",
+"options": [
+"True",
+"False",
+"Object",
+"Error"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-72",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In AJAX with fetch( ), what happens if the server returns a 404 status code?",
+"options": [
+"The then( ) block is still executed, with response.ok as false",
+"The catch block is invoked automatically",
+"An exception is thrown",
+"The browser redirects to an error page"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-73",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the output of the following Javascript expression? console.log(''5'' + 1 * ''2'');",
+"options": [
+"511",
+"52",
+"7",
+"NaN"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-74",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following ASP.NET features allows state to be preserved across page requests without using cookies or URL rewriting?",
+"options": [
+"Session",
+"ViewState",
+"TempData",
+"QueryString"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-75",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider a TCP connection where the sender has a Maximum Segment Size (MSS) of 1500 bytes. The Round-Trip Time (RTT) is 200 milliseconds. The initial congestion window is set to 1 MSS and the receiver’s advertised window size is 12,000 bytes. Assuming slow start phase, how many Round-Trip Times (RTTs) will it take for the congestion window to reach the size of the receiver’s advertised window?",
+"options": [
+"16",
+"8",
+"4",
+"2"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-76",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which scenario best illustrates the benefit of using the Kerberos protocol for authentication in a networked environment?",
+"options": [
+"A user can access multiple network services securely without needing to repeatedly enter their credentials.",
+"The network administrator can manually distribute passwords to all users.",
+"A user can directly connect to another user’s device without any intermediary.",
+"The system can automatically detect and remove unauthorized devices from the network."
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-77",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "An email client uses the IMAP protocol to access a mail server. The user checks their email every 10 minutes. Each email synchronization session transfers an average of 200 KB of data. The user is active for 8 hours a day. How many synchronization sessions occur in one day and how much data is transferred in total during these sessions in one day?",
+"options": [
+"19.2 MB",
+"9.6 MB",
+"4.8 MB",
+"2.4 MB"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-78",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following best explains how the Domain Name System (DNS) improves the user experience on the internet?",
+"options": [
+"DNS encrypts user data to ensure secure communication between clients and servers.",
+"DNS provides direct connections between user devices, bypassing servers for faster communication.",
+"DNS monitors and regulates internet traffic to prevent network congestion.",
+"DNS translates human-readable domain names into IP addresses, allowing users to access websites using easy-to-remember names."
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-80",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Assume you have a plaintext block of 8 bits that you want to encrypt using DES. The initial permutation is as follows : 2 4 6 8 3 5 1 7 If the plaintext block is P = 10101010 (binary), what text is obtained by performing the initial permutation (IP) on P?",
+"options": [
+"00100111",
+"11100100",
+"11001010",
+"00001111"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-81",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a TFTP implementation using UDP sockets, which statements best describes how the protocol handles reliability and error recovery?",
+"options": [
+"TFTP relies on TCP for reliable data delivery and error recovery.",
+"TFTP uses UDP for fast data transfer and relies on application-layer acknowledgements and retransmissions for reliability.",
+"TFTP ensures reliability by encrypting data packets to prevent loss during transmission.",
+"TFTP utilizes IP checksums to verify packet integrity and ensures error-free data transfer."
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-82",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In the context of TLS (Transport Layer Security), why is Perfect Forward Secrecy (PFS) considered an important feature for securing communications? Choose the most appropriate reason from the options below :",
+"options": [
+"PFS prevents replay attacks by ensuring that each session key is unique and not reused.",
+"PFS ensures that if a private key is compromised, previously encrypted communications remain secure.",
+"PFS protects against man-in-the-middle attacks by ensuring that session keys are ephemeral and not stored.",
+"PFS guarantees that all data exchanged during a session remains confidential and encrypted."
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-83",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the following Python code snippet for a simple client-server interaction using sockets : # Server side import socket server_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM) server_socket.bind(('localhost', 12345)) server_socket.listen(5) print(''Server is listening on port 12345'') client_socket, client_address = server_socket.accept() print(f''Connection established with {client_address}'') client_message = client_socket.recv(1024).decode() print(f''Received message from client: {client_message}'') client_socket.sendall(''Hello from server!''.encode()) client_socket.close() server_socket.close() Which statement accurately describes the code snippet above?",
+"options": [
+"The server listens for incoming TCP connections on port 12345 and sends a response to the client after receiving a message.",
+"The server sends a UDP broadcast message to all clients listening on port 12345 and closes the connection.",
+"The server establishes a secure TLS connection with the client using certificates stored in local directory.",
+"The server uses HTTP protocol to handle GET requests and responses for web applications."
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-84",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Assume you are testing the task management API implemented in Flask. You send a POST request to create a new task with the following JSON payload : { ''title'': ''Task 3'', ''description'': ''This is task 3.''\n} If the current state of tasks in the server is as follows : tasks = [ {'id': 1, 'title': 'Task 1', 'description': 'This is task 1.', 'done': False}, {'id': 2, 'title': 'Task 2', 'description': 'This is task 2.', 'done': False},\n] After successfully creating the new task, what will be the total number of tasks stored on the server?",
+"options": [
+"2",
+"3",
+"4",
+"5"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-85",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In the Kerberos authentication protocol, which of the following statements accurately describes the purpose of the Ticket Granting Ticket (TGT) and the Service Ticket?",
+"options": [
+"The TGT is used by the client to request access to network resources, while the Service Ticket is used by the Key Distribution Center (KDC) to verify the client’s identity.",
+"The TGT is used by the client to request access to network resources, while the Service Ticket is issued by the KDC to grant access to specific services on behalf of the client.",
+"The TGT is used by the KDC to authenticate network services, while the Service Ticket is used by the client to establish a secure channel with the KDC.",
+"The TGT is used by the KDC to issue certificates to clients, while the Service Ticket is used by network administrators to monitor user activity."
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-87",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the following Python code snippet using the requests library to perform an HTTPS request : import requests url = 'https://api.example.com/data' headers = {'Authorization': 'Bearer YOUR_ACCESS_TOKEN'} response = requests.get(url, headers=headers) print(response.status_code) What security measure does HTTPS primarily provide in this context?",
+"options": [
+"Encrypts the HTTP request headers sent to the server.",
+"Encrypts the entire HTTP request and response data exchanged with the server.",
+"Verifies the client’s identity using a digital certificate.",
+"Enforces access control policies on the server-side."
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-89",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In the classical waterfall life-cycle, which phase immediately precedes implementation?",
+"options": [
+"System testing",
+"Requirements analysis",
+"Architectural design",
+"Maintenance"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-90",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which clause is mandatory in a well-formed SRS as per IEEE 830?",
+"options": [
+"Project funding details",
+"Functional requirements",
+"Post-deployment marketing plan",
+"Corporate HR policy"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-91",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A context model most commonly represents a system using :",
+"options": [
+"UML state-machine diagrams",
+"Level-0 data-flow diagrams",
+"Entity-relationship diagrams",
+"CRC cards"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-92",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "During a feasibility study, economic feasibility primarily evaluates :",
+"options": [
+"Algorithmic time complexity",
+"Return on investment and cost-benefit",
+"Regulatory compliance",
+"Staff morale impacts"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-93",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Incremental development statements:\nI. Early increments act as prototypes;\nII. Functionality delivered in equal-sized increments;\nIII. Reduces risk vs waterfall. Which are true?",
+"options": [
+"I only",
+"I and III only",
+"II and III only",
+"I, II and III"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-95",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Validation and verification are distinct QA activities. Which activity-question pair is correct?",
+"options": [
+"Validation – “Are we building the product right?”",
+"Verification – “Are we building the right product?”",
+"Validation – acceptance testing with the customer",
+"Verification – beta release to end users"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-96",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A hard real-time control system must ensure that :",
+"options": [
+"Outputs are eventually produced",
+"Average response time below a threshold",
+"Every deadline is met; a miss is catastrophic",
+"Throughput is maximised even if deadlines slip"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-97",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Select the only combination always classed as behavioural models :",
+"options": [
+"Class diagrams + statecharts",
+"Statecharts + sequence diagrams",
+"Deployment diagrams + activity diagrams",
+"Object diagrams + data-flow diagrams"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-98",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which statement about design evolution and refactoring is FALSE?",
+"options": [
+"Continuous refactoring maintains low complexity",
+"Behaviour must be preserved",
+"Design patterns introduced only during initial design",
+"Regression tests support refactoring"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2025-99",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "For critical-system specification (e.g., nuclear reactor), which requirement property is essential?",
+"options": [
+"Ambiguity acceptable under time pressure",
+"Use formal notations to reduce misinterpretation",
+"UI aesthetics over safety proofs",
+"Informal prose alone suffices"
+],
+"answer": 1,
+"explanation": ""
+}
+]

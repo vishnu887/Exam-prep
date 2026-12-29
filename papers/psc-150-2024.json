@@ -1,0 +1,782 @@
+[
+{
+"id": "psc-150-2024-13",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The derivative of an increasing function is :",
+"options": [
+"not defined",
+"zero",
+"negative",
+"positive"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-25",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Find the mean of 20, 22, 28, 24 :",
+"options": [
+"22",
+"25",
+"23.5",
+"28"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-44",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The sensing medium in an intrinsic optical fibre sensor is :",
+"options": [
+"Fibre",
+"Photodiode",
+"LDR",
+"Laser light"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-45",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which material is commonly used in the production of blue LEDs?",
+"options": [
+"Silicon",
+"Gallium Arsenide",
+"Gallium Nitride",
+"Silicon Carbide"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-46",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The Fermi level in an n -type semiconductor lies :",
+"options": [
+"Closer to the valence band",
+"At the centre of the band gap",
+"Closer to the conduction band",
+"Outside the conduction band"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-48",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In BCS theory, Cooper pairs are composed of which of the following particles?",
+"options": [
+"Two electrons with opposite spins and momentum",
+"Two electrons with the same spin and opposite momentum",
+"Two electrons with the opposite spin and same momentum",
+"Two electrons with the same spin and momentum"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-51",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In which of the following applications are infrasonic waves most commonly used?",
+"options": [
+"Sonar detection",
+"Earthquake monitoring",
+"Ultrasonic cleaning",
+"Medical imaging"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-53",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A change in the intensity level of 1 dB alters the intensity of sound by :",
+"options": [
+"1%",
+"10%",
+"26%",
+"2%"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-54",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The property of sound closely related to its pitch is :",
+"options": [
+"Frequency",
+"Loudness",
+"Intensity",
+"Amplitude"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-55",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the primary purpose of using a coupling gel in medical ultrasound imaging?",
+"options": [
+"To protect the patient’s skin",
+"To reduce tissue heating",
+"To eliminate air between the transducer and the skin",
+"To enhance image contrast"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-56",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The monomers of Kevlar are :",
+"options": [
+"Hexamethylene diamine and Adipic acid",
+"Ethylene glycol and Tererphthalic acid",
+"Metaphenylene diamine and Isophthalic acid",
+"Paraphenylene diamine and Tererphthalic acid"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-57",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the purpose of developing chamber in TLC?",
+"options": [
+"To hold the stationary phase",
+"To separate the components of the mixture",
+"To visualize the components of the mixture",
+"To mix the mobile phase"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-58",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is a p-type dopant for polyaniline (PANI)?",
+"options": [
+"Lithium chloride",
+"Hydrazine",
+"Alkali metals like sodium or potassium",
+"Iodine"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-59",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The low thermal expansion of borosilicate glass is primarily due to the presence of :",
+"options": [
+"Aluminium oxide",
+"Boron trioxide",
+"Silicon dioxide",
+"Zirconium oxide"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-60",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following ingredient in Portland cement regulates the setting time of cement?",
+"options": [
+"Silica",
+"Iron oxide",
+"Gypsum",
+"Alumina"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-61",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "TGA can be used for :",
+"options": [
+"Determining the melting point of a material",
+"Measuring the specific heat capacity of a material",
+"Studying the phase transitions of a material",
+"Analysing the thermal stability of polymers"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-62",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What of the following statements are correct for carbon dioxide molecule?\nI. All molecular vibrations of carbon dioxide are not IR active\nII. Four molecular vibrations are possible for carbon dioxide\nIII. Only two absorption bands are observed in the IR spectrum of carbon dioxide",
+"options": [
+"I and II",
+"I and III",
+"I , II and III",
+"II only"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-63",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which is the most common fissionable nuclei used in Pressurised Water Reactors?",
+"options": [
+"Uranium -235",
+"Uranium -238",
+"Thorium -228",
+"Plutonium -242"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-64",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the purpose of the Scanning coil in Scanning Electron Microscope?",
+"options": [
+"To detect secondary electrons",
+"To focus the electron beam",
+"To produce a beam of electrons",
+"To deflect the electron beam"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-65",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The absorbance of 0.002 M solution of a dye shows an absorbance of 0.1750 at 720 nm; while a test solution of the same dye shows absorbance of 0.2625 under the same conditions. Find the concentration of the test solution :",
+"options": [
+"0.001 M",
+"0.003 M",
+"0.004 M",
+"0.005 M"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-66",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "International day for the preservation of the ozone layer is observed on :",
+"options": [
+"January 26",
+"June 15",
+"September 16",
+"September 22"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-67",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Both top-down approaches and bottom-up approaches are used to synthesis nanomaterials. Which of the following is a top-down method to synthesise nanomaterials?",
+"options": [
+"Laser ablation",
+"Sol-gel method",
+"Chemical reduction",
+"Laser pyrolysis"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-68",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following water treatment helps to remove dissolved gases?",
+"options": [
+"Sedimentation",
+"Disinfection",
+"Aeration",
+"Reverse osmosis"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-69",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following polymer membrane is used in PEM fuel cells?",
+"options": [
+"PET",
+"Nafion",
+"PPE",
+"Teflon"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-70",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Blue baby syndrome or methemoglobinemia is caused by excess concentration of –––––––––– in drinking water :",
+"options": [
+"Nitrate ions",
+"Fluoride ions",
+"Lead ions",
+"Phosphate ions"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-71",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which management concept suggests that low-importance decisions be handled by subordinates, so that managers can focus on high-importance decisions?",
+"options": [
+"Management By Exception",
+"Exclusionary Management",
+"Inclusionary Management",
+"Management By Objective"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-72",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A process in which a group of individuals generate and state ideas, but in which the rules prohibit questioning, evaluating, or rejecting any ideas, even if they seem ridiculous is called?",
+"options": [
+"Delphi technique",
+"Brain storming",
+"Nominal group technique",
+"Bounded rationality"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-73",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What kind of organizational structure combines a vertical chain of command with horizontal reporting requirements?",
+"options": [
+"Line Authority",
+"Matrix",
+"Functional",
+"Quality Circle"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-74",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In an organization if the manager once determines policy, program’s and limitations for action and the entire process is entrusting to the subordinates for execution, then the leadership style is called?",
+"options": [
+"Participative leadership",
+"Benevolent autocrat",
+"Laissez faire",
+"Dominant leadership"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-75",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Functional managers are responsible :",
+"options": [
+"For A Single Area Of Activity",
+"To The Upper Level Of Management And Staff",
+"For Complex Organizational Sub-Units",
+"For Obtaining Copyrights And Patents For Newly Developed Processes And Equipment"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-76",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Find Breakeven point in units as per the following details: Sales @ Rs.30 per unit, Variable cost @ Rs.15 per unit and Fixed cost Rs.45,000, produced 2500 units.",
+"options": [
+"1000",
+"2000",
+"3000",
+"3200"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-77",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "That the authority rests solely with the management with no right to anyone to challenge it is the basis of the :",
+"options": [
+"Pluralist approach",
+"System approach",
+"Unitary approach",
+"Social action approach"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-78",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "During the selection process while the candidate is being evaluated, the candidate too tries to evaluate the company and its culture, apart from the job, and comes to a decision about suitability of the organization, this means that",
+"options": [
+"Only qualified candidate will make it to the next stage of the employment process",
+"During the selection process, the candidate should not be allowed to have contact with the existing employees of the organization",
+"The selection process also involves selling the organization to the candidate",
+"Suitable candidates are often rejected"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-79",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which component of performance management refers to communicating a firm’s higher-level goals throughout the organization and then translating them into departmental and individual goals?",
+"options": [
+"Role clarification",
+"Goal alignment",
+"Performance monitoring",
+"Direction sharing"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-80",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A process theory of motivation is most likely to focus on :",
+"options": [
+"Frustration-regression",
+"Expectancies regarding work outcomes",
+"Lower-order needs",
+"Higher-order needs"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-81",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Liquidity risk :",
+"options": [
+"Increases whenever interest rates increase",
+"Risk associated with secondary market transactions",
+"Is lower for small OTCEI stocks than for large NSE stocks",
+"Is the risk that investment bankers normally face"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-82",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The method that calculates the expected monetary gain or loss from a project by discounting all expected future cash inflows and outflows to the present point in time, using the required rate of return is :",
+"options": [
+"Net present value",
+"Internal rate of return",
+"Payback",
+"Accounting rate of return"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-83",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "According to the capital-asset pricing model (CAPM), a security’s expected (required) return is equal to the risk-free rate plus a premium :",
+"options": [
+"based on the systematic risk of the security",
+"based on the unsystematic risk of the security",
+"based on the total risk of the security",
+"based on the beta risk of the security"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-84",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The return on capital employed shows the combined effect of :",
+"options": [
+"Net Profit Ratio And Inventory Turnover Ratio",
+"Operating Ratio And Net Profit Ratio",
+"Net Profit Ratio and Capital Turnover Ratio",
+"Gross Profit Ratio and Capital Turnover Ratio"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-85",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "–––––––––– model states that the value of a company’s shares is sustained by the expectation of future dividends:",
+"options": [
+"The dividend valuation model",
+"The Gordon growth model",
+"MM Theory",
+"Modified MM Theory"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-86",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Debt Financing is a cheaper source of finance because of :",
+"options": [
+"Time Value of Money",
+"Rate of Interest",
+"Tax-deductibility of Interest",
+"Dividends not Payable to lenders"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-87",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements are correct?\n1. Staff manager is authorized to direct the work of a subordinate and is responsible for accomplishing the organizations task\n2. Staff authority gives a manager right to advice other managers or employees\n3. Controlling labor cost is one of the primary responsibilities of Line manager",
+"options": [
+"Only 1 is correct",
+"Only 2 is correct",
+"1 and 2 are correct",
+"2 and 3 are correct"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-88",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A machine operator is injured while working with heavy machinery, leading to a temporary disability that prevents them from working for five days. According to the Workmen’s Compensation Act, 1923, which of the following most accurately outlines the employer’s liability in this case ?",
+"options": [
+"The employer is liable to pay compensation as the operator miss more than three days of work due to injury.",
+"The employer is not liable to pay compensation as the injury did not result in permanent disablement",
+"The employer is not liable to pay compensation as the operator did not miss more than seven days of work due to injury",
+"The employer is not liable to pay compensation because the injury was temporary and did not cause long-term damage."
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-89",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following criticism is incorrect related to Forced distribution method?\n1. It damages moral of employees by placing them in lower rating categories, as they may feel demotivated and disengaged.\n2. It does not produce relative rating for pay rise\n3. Force ranking measure use subjective assessment to grade the employee, which makes it challenging to meaningfully differentiate employees.",
+"options": [
+"Only 1 is incorrect",
+"Both 1 and 3 are incorrect",
+"Only 2 is incorrect",
+"All are correct"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-90",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "According to the Industrial Disputes Act, 1947, regarding the representation of parties in a dispute, which of the following accurately outlines the entitlements of a workman who is a party to an industrial dispute?\n1. A workman can be represented by any member of the executive or other office bearer of a registered trade union of which he is a member.\n2. If the workman is not a member of any trade union, he can be represented by any workman employed in the same industry, authorized in the prescribed manner\n3. A workman can be represented by a member of the executive or other office bearer of a federation of trade unions, regardless of whether his trade union is affiliated to it.",
+"options": [
+"Only 1 and 2",
+"Only 1 and 3",
+"Only 2 and 3",
+"1, 2 and 3"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-91",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "Philip Kotler defines various demand states. Consider the following examples of product demand in India :\n1. Spotify users subscribe to the premium service to avoid listening to ads, which they find intrusive and disruptive during their music experience.\n2. A state government offers highly subsidized green materials to build sustainable homes, but most consumers are unaware of the program or its benefits.\n3. State transport buses are consistently overcrowded, with more passengers than available seats.\n4. Restaurants serving traditional foods experience a decline in demand as younger consumers shift their preferences toward Western cuisines.\nWhich of the following options correctly identifies the demand state for each example?",
+"options": [
+"1 : Negative Demand, 2 : Non-existent Demand, 3 : Full Demand, 4 : Irregular Demand",
+"1 : Latent Demand, 2 : Irregular Demand, 3 : Overfull Demand, 4 : Declining Demand",
+"1 : Negative Demand, 2 : Non-existent Demand, 3 : Overfull Demand, 4 : Declining Demand",
+"1 : Full Demand, 2 : Unwholesome Demand, 3 : Overfull Demand, 4 : Latent Demand"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-93",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "According to Alan R. Andreasen to be labelled social marketing, a program :\n1. Must not apply commercial marketing technology.\n2. Have as its bottom line the influencing of voluntary behavior.\n3. Primarily seek to benefit individuals/families or the broader society and not the marketing organization itself.\nWhich of the above statement is incorrect?",
+"options": [
+"Only 1 is incorrect",
+"Only 2 is incorrect",
+"1 and 2 and incorrect",
+"None is incorrect"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-94",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following examples best illustrates the representativeness heuristic in consumer decision-making?\n1. A consumer buys a product solely because it was featured in a celebrity’s social media post, associating the celebrity’s popularity with the product’s value.\n2. Consumers tend to view brands with similar packaging in the same product category as having similar quality and meeting the typical standards of that category.\n3. Consumers viewing recent product failure to inflate the likelihood of future product failure and buys a product warranty.\n4. A customer sees a pizza worth 1500/- on the menu and as a result, perceives a pizza worth 750/- as a good deal, even though it’s still relatively expensive.",
+"options": [
+"1",
+"2",
+"3",
+"4"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-95",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements about Cultural Branding are true?\n1. The concept of Cultural Branding is primarily attributed to Douglas B. Holt.\n2. Cultural Branding defines a brand as a performer of and container for an identity myth.\n3. The most appropriate application of cultural branding is for new fashion and new technology.",
+"options": [
+"All statements are true",
+"Statement 2 and 3 are true",
+"Statement 1 and 3 are true",
+"Statement 1 and 2 are true"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-97",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Arrange the following steps for benchmarking in correct order :\n1. Plan\n2. Decide what to benchmark\n3. Study others\n4. Understand the current performance\n5. Use the findings\n6. Learn from data",
+"options": [
+"4, 2, 1, 3, 6, 5",
+"2, 1, 4, 6, 3, 5",
+"1, 2, 3, 4, 5, 6",
+"2, 4, 1, 3, 6, 5"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-98",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "In the DMAIC process, which of the following combinations of technique and stage is incorrectly matched?\n1. Design of Experiments (DOE) – Improve\n2. Value Stream Map – Define\n3. Pareto Chart – Control\n4. Failure Mode and Effects Analysis (FMEA) – Analyze",
+"options": [
+"Only 1",
+"Only 3",
+"1 and 3",
+"2 and 4"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-150-2024-99",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A production process has a fixed cost of Rs. 1,10,000 per year and a variable cost of Rs. 2 per unit. If the selling price of the product is Rs. 14 per unit, what is the annual break-even quantity for the process?",
+"options": [
+"7,500 units",
+"7,857 units",
+"8,500 units",
+"9,167 units"
+],
+"answer": 3,
+"explanation": ""
+}
+]

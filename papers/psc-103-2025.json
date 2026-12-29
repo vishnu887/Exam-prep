@@ -1,0 +1,542 @@
+[
+{
+"id": "psc-103-2025-11",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Hysteresis loss in magnetic materials are primarily due to",
+"options": [
+"rapid reversals of its magnetization",
+"flux density lagging behind magnetizing force",
+"retentivity",
+"magnetic friction"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-103-2025-12",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Air gaps are provided in magnetic circuits to",
+"options": [
+"increase permeability of the circuit",
+"increase the magnetic flux",
+"prevent saturation",
+"reduce magnetic flux leakage"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-103-2025-13",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a parallel magnetic circuit with two branches, the net mmf required to create magnetic flux is",
+"options": [
+"mmf of the low reluctance path",
+"mmf of the high reluctance path",
+"sum of mmfs of both low and high reluctance paths",
+"difference between mmfs of high and low reluctance paths"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-103-2025-14",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A coil of 1000 turns carrying a current of ' l ' A produces a magnetic flux of 5 mWb. If the current in the coil is reversed in 0.1s, then the average value of emf induced in the coil will be",
+"options": [
+"10 V",
+"100 V",
+"50 V",
+"5 V"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-103-2025-15",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A coil of 500 turns carrying 5A current produces 5mWb flux in an adjacent coil of 1000 turns. The mutual inductance between the coils is",
+"options": [
+"0.5 H",
+"1 H",
+"0.75 H",
+"1.5 H"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-103-2025-16",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Two identical coils with 1000 turns and self inductance of 100 mH each are lying in parallel planes. If current changing at the rate of 100 A/s in the first coil induces an emf of 5 V in the second coil, then the coupling of coefficient between the coils will be",
+"options": [
+"1",
+"0.5",
+"0.1",
+"0.05"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-103-2025-20",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements hold for the divergence of electric and magnetic flux densities?",
+"options": [
+"Both are zero",
+"These are zero for static flux densities and non-zero for time varying flux densities",
+"Divergence is zero for electric flux density",
+"Divergence is zero for magnetic flux density"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-103-2025-21",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A 4-pole lap wound DC generator has 720 conductors, a flux of 40 mWb per pole is driven at 400 rpm. Find the generated emf.",
+"options": [
+"192 V",
+"184 V",
+"200 V",
+"190 V"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-103-2025-22",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A shunt generator running at 1000 rpm has generated emf as 220 V. If the speed increases to 1200 rpm, then the generated emf will be",
+"options": [
+"150 V",
+"175 V",
+"240 V",
+"264 V"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-103-2025-23",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The condition for maximum power in case of DC motor is",
+"options": [
+"back emf = 2 × supply voltage",
+"back emf = half of the supply voltage",
+"supply voltage = half of the back emf",
+"supply voltage = back emf"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-103-2025-24",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A 20 kVA single phase transformer has 400 turns on the primary and 60 turns on the secondary. The primary is connected to 2000 V, 50 Hz supply. The secondary voltage on open circuit is",
+"options": [
+"250 V",
+"300 V",
+"500 V",
+"600 V"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-103-2025-26",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A 3-phase 400 V, 50 Hz induction motor has 5% slip. The frequency of rotor emf will be",
+"options": [
+"250 Hz",
+"50 Hz",
+"2.5 Hz",
+"0.25 Hz"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-103-2025-27",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The power factor of a squirrel cage induction motor is",
+"options": [
+"low at light loads only",
+"low at heavy loads only",
+"low at both light and heavy loads",
+"low at rated load only"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-103-2025-29",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The frequency of voltage generated by an alternator having 6 poles and rotating at 1800 rpm is _____ Hz.",
+"options": [
+"60 Hz",
+"90 Hz",
+"100 Hz",
+"120 Hz"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-103-2025-30",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The V-curves of a synchronous motor show the relationship between",
+"options": [
+"excitation current and back emf",
+"field current and power factor",
+"D.C. field current and A.C. armature current",
+"armature current and supply voltage"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-103-2025-31",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the minimum number of NAND gates required to realize an X-OR gate?",
+"options": [
+"3",
+"4",
+"5",
+"6"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-103-2025-33",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "2421 code is",
+"options": [
+"weighted self-complementing code",
+"non weighted self-complementing code",
+"weighted non-self-complementing code",
+"non-weighted and non-self-complementing code"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-103-2025-34",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "When an inverter is placed between the input of an S-R flip-flop, then the resulting flip-flop is a",
+"options": [
+"J-K flip-flop",
+"Master slave flip-flop",
+"T flip-flop",
+"D flip-flop"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-103-2025-35",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The number of flip-flops required for a mod-12 Johnson counter is",
+"options": [
+"4",
+"6",
+"12",
+"24"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-103-2025-37",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The total memory capacity of 8085 processor is",
+"options": [
+"64 KB",
+"1 MB",
+"64 MB",
+"10 MB"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-103-2025-38",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The _____ instruction is used to store the accumulator content into memory pointed by register pair DE in 8085 processors.",
+"options": [
+"STA D",
+"STA E",
+"STAX D",
+"STAX E"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-103-2025-39",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The order of 8085 machine cycle executed in executing the instruction STA 1200H are",
+"options": [
+"opcode fetch, memory read, memory write",
+"opcode fetch, memory write, memory read",
+"opcode fetch, memory read, memory read, memory read",
+"opcode fetch, memory read, memory read, memory write"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-103-2025-42",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A three-unit insulator string is fitted with a guard ring. The capacitance of the link pins to metal work and guard ring can be assumed to be 15% and 5% of the capacitance of each unit. Determine the string deficiency.",
+"options": [
+"30.2 %",
+"86.5 %",
+"38.54 %",
+"13.5 %"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-103-2025-43",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In Newton-Raphson method of load flow analysis, what happens if the Q limit is violated for a PV bus?",
+"options": [
+"PV bus is changed to PQ bus and Q value is assigned to limit violated",
+"PV bus is changed to Slack bus and Q value is assigned to limit violated",
+"PV bus is changed to PQ bus and Q is allowed to vary within limits",
+"PV bus is not changed and Q value is assigned to limit violated"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-103-2025-46",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A 100 MVA, 50 Hz alternator operates at its rated speed. The H constant of the machine is 5 kW sec per kVA. The load suddenly increases by 50 MW. Due to delay in governor action, there is a delay of 0.6 sec in opening of steam valves. Find the frequency deviation.",
+"options": [
+"– 3.046 %",
+"– 96.95 %",
+"3.046 %",
+"96.95 %"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-103-2025-73",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The deflection angle of the pointer of an ideal moving iron ammeter is 10° for 1.0 ampere DC current. If a current of 3 sin (314 t) amperes is passed through the ammeter, then the deflection angle is",
+"options": [
+"0°",
+"30°",
+"45°",
+"90°"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-103-2025-77",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Two wattmeter method is used for the measurement of power in a symmetrical three phase system and load. One of the wattmeters reads half of the other. What will be the power factor of the load if both are having positive readings?",
+"options": [
+"0.532",
+"0.632",
+"0.707",
+"0.866"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-103-2025-78",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A single phase energy meter disc makes 2208 revolutions for a constant load of 230 V, 4 A at unity power factor for 6 hours. What will be the energy consumption by the load if the meter disc completes 1240 revolutions?",
+"options": [
+"2.5 kWh",
+"2.8 kWh",
+"3.5 kWh",
+"3.1 kWh"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-103-2025-79",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A sinusoidal waveform has peak - peak amplitude of 5 cm viewed on a CRO screen. The vertical sensitivity is set to 4V/ cm. The RMS value of the signal is",
+"options": [
+"7.07V",
+"10.2V",
+"14.14V",
+"20V"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-103-2025-80",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The deflection sensitivity of a Cathode Ray Tube is",
+"options": [
+"Directly proportional to the deflection voltage",
+"Directly proportional to the square of the deflection voltage",
+"Inversely proportional to the deflection voltage",
+"Independent of the deflection voltage"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-103-2025-88",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The impulse response h[n] of a linear time-invariant system is given by h[n] = u[n+2]+u[n – 3]–2u[n – 8], where u[n] is the unit step response. The given system is",
+"options": [
+"Stable but not causal",
+"Stable and causal",
+"Causal but unstable",
+"Unstable and not causal"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-103-2025-91",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The LVDT has",
+"options": [
+"Movable primary winding",
+"Movable secondary winding",
+"Fixed core",
+"Movable core"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-103-2025-93",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which instrument is used to measure the specific gravity of battery electrolyte?",
+"options": [
+"Hygrometer",
+"Hydrometer",
+"Barometer",
+"Anemometer"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-103-2025-96",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "As per the recommendation of ISI, the maximum load that can be connected in one subcircuit is",
+"options": [
+"800 watts",
+"1000 watts",
+"1600 watts",
+"500 watts"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-103-2025-97",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the minimum required length of pipe in a pipe electrode earthing system?",
+"options": [
+"5.0m",
+"1.5m",
+"2.0m",
+"2.5.0m"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-103-2025-98",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the average intensity of illumination on a surface located 8 m from a 500 – candela power lamp when the surface is inclined at an angle of 30 degrees to the rays?",
+"options": [
+"2.9 lux",
+"7.8 lux",
+"3.9 lux",
+"4.0 lux"
+],
+"answer": 2,
+"explanation": ""
+}
+]

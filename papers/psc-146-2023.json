@@ -1,0 +1,1322 @@
+[
+{
+"id": "psc-146-2023-6",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which is the correct flow route of Exhaust gas from Cylinder?",
+"options": [
+"Exhaust Manifold -Tail pipe - Catalytic Converter - Muffler",
+"Exhaust Manifold - Catalytic Converter - Muffler - Tail pipe",
+"Exhaust Manifold - Muffler -Catalytic Converter - Tail pipe",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-7",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "V G T is associated with :",
+"options": [
+"Super Charger",
+"Turbo Charger",
+"Catalytic Converter",
+"Engine Control Unit"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-8",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which Sensor gives information about the Valve Timing to ECU in Engines?",
+"options": [
+"C M P Sensor",
+"M A P Sensor",
+"T P Sensor",
+"I A T sensor"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-9",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statements are true in open belt drive?\n(I) It is used between parallel shafts\n(II) Driving and driven shafts are in same direction\n(III) It is used in intersecting shafts\n(IV) Driving and driven shafts in opposite direction",
+"options": [
+"(I) and (II)",
+"(I) only",
+"(I) and (IV)",
+"(I), (III) and (IV)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-10",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The difference between the tooth thickness and tooth space of a gear measured on the pitch circle is termed as :",
+"options": [
+"Clearence",
+"Interference",
+"Backlash",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-11",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following drive is used as speed reducer for non-intersecting, right angled shafts with high velocity ratio?",
+"options": [
+"Helical gear",
+"Rack and pinion",
+"Worm gears",
+"Bevel gears"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-12",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In 14.5° full depth involute standard gear the addendum in terms of module (m) is:",
+"options": [
+"m",
+"1.157m",
+"2.157m",
+"0.157m"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-13",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the followings are the essential properties of bearing materials?\n(I) Good thermal conductivity\n(II) Ability to deform slightly for compensating minor misalignments and surface irregularities\n(III) Ability to operate in the required temperature range",
+"options": [
+"(I) only",
+"(I) and (III)",
+"(II) and (III)",
+"(I), (II) and (III)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-14",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the width of a saddle key in terms of the diameter of shaft ‘d’?",
+"options": [
+"0.25d + 2 mm",
+"0.50d + 2 mm",
+"0.55d + 3 mm",
+"0.7d + 1 mm"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-15",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In the rope drive system, the diameter of the pulley should be :",
+"options": [
+"Less than 30 times of rope dia",
+"Greater than 30 times of rope dia",
+"Between 15 to 30 times of rope dia",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-16",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which standard lays down the standards for parallel or feather keys?",
+"options": [
+"IS:1366",
+"IS:2269",
+"IS:2292",
+"IS:2048"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-17",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following is used as lubricant where oil film cannot be maintained because of the pressures or temperature?",
+"options": [
+"Graphite",
+"Carbon",
+"Synthetic Oil",
+"Mineral Oil"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-18",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How many tolerance grades are there in Indian Standard System?",
+"options": [
+"20",
+"18",
+"25",
+"27"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-19",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the term represented by H in 25H7 tolerance size of a hole?",
+"options": [
+"Fundamental deviation",
+"Clearence",
+"Grade",
+"Toughness value"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-20",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The arithmetical difference between sizes of shaft and hole is negative before assembly that is called as :",
+"options": [
+"Clearence",
+"Transition",
+"Interference",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-21",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Match the following :\n(P) Zero line | (i) 25 Nos\n(Q) Fundamental deviation | (ii) Internal features\n(R) Hole | (iii) Actual size\n(S) Measurement after manufacture (iv) Basic size",
+"options": [
+"P-(iii), Q-(i), R-(iv), S-(ii)",
+"P-(iv), Q-(ii), R-(iii), S-(i)",
+"P-(iv), Q-(i), R-(ii), S-(iii)",
+"P-(iii), Q-(iv), R-(ii), S-(i)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-22",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Why the fundamental deviation symbol ‘H’ is chosen for holes?",
+"options": [
+"Upper deviation of H is zero",
+"Lower deviation of H is zero",
+"Mean deviation of H is zero",
+"Fundamental deviation of H is zero"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-23",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In double start thread the lead is expressed I terms of pitch is:",
+"options": [
+"L = 1p",
+"L = 1.5p",
+"L = 2p",
+"L = 3p"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-24",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which thread uses in Instruments and other precision work?",
+"options": [
+"BSW thread",
+"BA thread",
+"BSF thread",
+"Acme thread"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-25",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which thread has one of its flanks is perpendicular to the axis of thread?",
+"options": [
+"Acme thread",
+"Metric thread",
+"Buttress thread",
+"Modified Buttress thread"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-26",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Name the shape of grinding wheel used for sharpening milling cutters and reamers:",
+"options": [
+"Straight cup",
+"Flaring cup",
+"Disc wheel",
+"Dish wheel"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-27",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which tool angle is ground to prevent the tool rubbing from the work in a lathe?",
+"options": [
+"Clearance angle",
+"Rake angle",
+"End cutting edge angle",
+"Side cutting edge angle"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-28",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is name of the gear unit of the lathe which consists of three gears, each having same number of teeth?",
+"options": [
+"Fixed stud gear",
+"Spindle gear",
+"Tumbler gear unit",
+"Change gear unit"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-29",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the purpose of steady rest in a lathe?",
+"options": [
+"To support a shorter job",
+"To support a long job",
+"To support a large diameter job",
+"To support an irregular shape job"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-30",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How will be the face, if the tool is not set to the correct centre height while performing facing on a lathe?",
+"options": [
+"Concave face",
+"Correct face",
+"Convex face",
+"Pip at the centre"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-31",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the formula for Index crank movement for Simple Indexing?",
+"options": [
+"24/N",
+"N/24",
+"40/N",
+"N/40"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-32",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the shape of Angle gauge?",
+"options": [
+"Wedge",
+"Rectangle",
+"Square",
+"Cylinder"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-33",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which type of Cutter is used for Milling the flutes on Taps or Reamers?",
+"options": [
+"Single angle milling cutter",
+"Slitting saw",
+"Equal angle milling cutter",
+"Double and unequal angle cutter"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-34",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Name the process of enlarging a hole to a given depth to accommodate heads of socket screw:",
+"options": [
+"Boring",
+"Counter-boring",
+"Spot-facing",
+"Counter-sinking"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-35",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which type of Maintenance is having the advantage of reduced Equipment failure?",
+"options": [
+"Breakdown maintenance",
+"Predictive maintenance",
+"Preventive maintenance",
+"Corrective maintenance"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-36",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the expansion of “rpm” used in Drilling?",
+"options": [
+"Revolution per meter",
+"Revolution per minute",
+"Revolution per microns",
+"Revolution per mile"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the property of Lubricant to withstand Pressure and remain on bearing surface?",
+"options": [
+"Viscosity",
+"Flash point",
+"Fire point",
+"Oilness"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-38",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one is an Example for Semi-liquid Lubricant?",
+"options": [
+"Synthetic Oil",
+"Mineral Oil",
+"Graphite",
+"Grease"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-39",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which is the common Cutting fluid used to reduce the heat produced by Tool and work?",
+"options": [
+"Water",
+"Soluble Oil",
+"Animal Oil",
+"Mineral Oil"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-40",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In which portion of Drill the Flutes are cut?",
+"options": [
+"Body",
+"Tang",
+"Point",
+"Shank"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-41",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Why the Tap drill size to be calculated before Drilling?",
+"options": [
+"To avoid drill breaking",
+"To avoid material wastage",
+"To maintain sufficient material for the tap",
+"To calculate sufficient cutting speed"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-43",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about the basic components of CNC system?\n(I) Program of Instructions\n(II) Machine Control Unit (MCU)\n(III) Machine tool or processing unit",
+"options": [
+"Only (I) and (III)",
+"Only (I) and (II)",
+"Only (II) and (III)",
+"All of the above (I), (II) and (III)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about the general safety precautions for the safe machine operation on CNC Turning centers?\n(I) First know all the emergency switches location before proceeding with operation\n(II) Check the speed override position\n(III) Do not use compressed air for cleaning",
+"options": [
+"Only (I) and (II)",
+"Only (I) and (III)",
+"Only (II) and (III)",
+"All of the above (I), (II) and (III)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about the advantages of using linear motion guideways?\n(I) To decrease the heat smoothness\n(II) To reduce the friction\n(III) To reduce the amount of wear",
+"options": [
+"Only (I) and (III)",
+"Only (I) and (II)",
+"Only (II) and (III)",
+"All of the above (I), (II) and (III)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-46",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about the absolute co-ordinate system?\n(I) Based on the work end point\n(II) Based on the origin\n(III) Based on the tool geometry",
+"options": [
+"Only (I)",
+"Only (II)",
+"Only (I) and (II)",
+"All of the above (I), (II) and (III)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following command the G02 code Indicates?",
+"options": [
+"Circular interpolation clockwise direction",
+"Linear Interpolation",
+"Circular interpolation counter clockwise direction",
+"Data input in mm"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-48",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which mode is used for moving the turret in X and Z direction?",
+"options": [
+"MDI mode",
+"Jog mode",
+"Manual mode",
+"Edit mode"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following machine is/are correct about the use for flat type of work where the machining is done on only one face of the part in single set up?\n(I) CNC horizontal machining centre\n(II) CNC vertical machining centre\n(III) CNC horizontal boring mil",
+"options": [
+"Only (I)",
+"Only (II)",
+"Only (II) and (III)",
+"Only (I) and (II)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-50",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which code is used for “Program end and reset”?",
+"options": [
+"M02",
+"M05",
+"M19",
+"M30"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-51",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In Fire extinguishers, which colour band denotes carbon dioxide content?",
+"options": [
+"Blue",
+"Maroon",
+"Grey",
+"Black"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-52",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Different colour codes are available for waste segregation bins, which one of the following coloured bin is used for collecting plastic waste?",
+"options": [
+"Blue",
+"Yellow",
+"Red",
+"Green"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-53",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In ABC of first aid, what is the abbreviation of letter ‘B’?",
+"options": [
+"Breating",
+"Breaking",
+"Beware of accident",
+"Blood circulation"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-54",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following are the benefits of 5S methodology?\n(I) Increases in productivity\n(II) Increases in quality\n(III) Reduction in initial investment\n(IV) Improve operator efficiency.",
+"options": [
+"(I), (II) and (III)",
+"(I), (III) and (IV)",
+"(I), (II) and (IV)",
+"(II), (III) and (IV)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-55",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In case of a medical emergency, which time period is referred as golden period?",
+"options": [
+"First 20 Minutes",
+"First 30 Minutes",
+"First 40 Minutes",
+"First 50 Minutes"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-56",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In First aid, what is the abbreviation of CPR?",
+"options": [
+"Cardio-Pulmonary Restoration",
+"Cardio-Pulmonary Resuscitation",
+"Cardio-Pulmonary Rectification",
+"Cardio-Pulmonary Resolution"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-57",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following tool is used for marking lines parallel to an edge, the edge may curved or in any other profile shape?",
+"options": [
+"Scriber",
+"Divider",
+"Inside caliper",
+"Jenny caliper"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-58",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the leastcount of vernier caliper having 24 main scale divisions coincide with 25 divisions of the vernier?",
+"options": [
+"0.01 mm",
+"0.02 mm",
+"0.04 mm",
+"0.06 mm"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-59",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statements are correct about jenny caliper?\n(I) Jenny caliper is used for locating centre of round bars.\n(II) Jenny caliper is otherwise called leg and point caliper.\n(III) Jenny caliper is otherwise called Hermaphrodite caliper.\n(IV) Jenny caliper is otherwise called Odd leg caliper.",
+"options": [
+"(II), (III) and (IV)",
+"(I), (III) and (IV)",
+"(II) and (III)",
+"(I), (II), (III) and (IV)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-60",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following statement is correct about Eye hole of Hammer?",
+"options": [
+"Eye hole is an oval shaped parallel hole",
+"Eye hole is an oval shaped taper hole",
+"Eye hole is a circular parallel hole",
+"Eye hole is a circular taper hole."
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-61",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Bench vice is used for holding work pieces, which one of the following material is used for making vice clamps?",
+"options": [
+"Grey cast iron",
+"High carbon steel",
+"Mild steel",
+"Aluminium"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-62",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following statement is not correct about Combination set?",
+"options": [
+"Spirit level is the integral part of the combination set",
+"The accuracy of protractor head is one degree",
+"Combination set may included with scriber for easy marking",
+"Square head is used for locating centre of round bars"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-63",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In Micrometer, what is the distance advanced by the spindle in one complete revolution of the thimble?",
+"options": [
+"0.05 mm",
+"0.01 mm",
+"0.5 mm",
+"1 mm"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-64",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is correct for Sandwich Jig?\n(I) Used to locate the piece part from its face\n(II) Ideal for thin or soft work pieces\n(III) Easy loading and unloading of components\n(IV) Used for drilling small piece parts",
+"options": [
+"Only (I)",
+"Only (III) and (IV)",
+"Only (II)",
+"All of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is true about slip gages?\n(I) Slip gages are made in sets and consist of a number of hardened blocks.\n(II) Slip gages are precision measuring instrument for checking and setting of angles.\n(III) Slip gages are used as standard for precision length measurement.\n(IV) Slip gages is a tool used for marking purpose only.",
+"options": [
+"Only (I) and (III)",
+"Only (I) and (IV)",
+"Only (III) and (IV)",
+"All of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-66",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which is the correct order in the stages of Heat treatment?\n(I) Heating\n(II) Quenching\n(III) Soaking",
+"options": [
+"(I), (II), (III)",
+"(I), (III), (II)",
+"(II), (III), (I)",
+"(II), (I), (III)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is correct about the purpose of Gears?\n(I) To change the velocity ratio\n(II) To change the direction of rotation\n(III) To get a positive drive\n(IV) Used to transmit torque or motion from the driving shaft to the driven shaft",
+"options": [
+"Only (I), (II) and (III)",
+"Only (I) and (IV)",
+"Only (III) and (IV)",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which file is not under the category of special files?\n(I) Riffer file\n(II) Barrette file\n(III) Knife edge file\n(IV) Mil saw file",
+"options": [
+"(I) and (II)",
+"(III) and (IV)",
+"Only (IV)",
+"Only (III)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-69",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following is the correct statement for Dog clutch?\n(I) Engaged progressively whilst one or both of the elements are rotating\n(II) Widely used in machine tools to connect the transmission gear box to the driving motor.\n(III) Joints the shaft and the gear\n(IV) Provide a positive drive but can only be engaged when two elements of the clutch are stationary.",
+"options": [
+"Only (I) and (IV)",
+"Only (I) and (III)",
+"Only (IV)",
+"All of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-70",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a hypoid gear, which statement is true?\n(I) Used in automatic differential gear boxes.\n(II) Used for speed reduction purposes.\n(III) Change rotary into linear movement and vice versa.\n(IV) The tooth action between each gear is a combination of rolling and sliding action along a straight line.",
+"options": [
+"All of the above",
+"(I) and (IV)",
+"(I) and (II)",
+"(I), (IV), (III)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-71",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A lock washer is used to prevent :\n(I) Bolt or nut from loosening under vibration\n(II) Used to distribute the clamping pressure",
+"options": [
+"Only (I)",
+"Only (II)",
+"Only (I) and (II)",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-72",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which statement is incorrect about uses of Bearing?\n(I) Support and hold the shaft in a fixed position.\n(II) Allow the shaft to run freely\n(III) To connect or disconnect the various mechanism to the power source.\n(IV) Restrain moving elements",
+"options": [
+"(I), (II) and (IV)",
+"Only (IV) and (III)",
+"Only (III)",
+"Only (I) and (II)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-73",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is correct for Galvanizing?\n(I) Mild steel is coated with zinc.\n(II) Medium carbon steel is coated with zinc.\n(III) High speed steel is coated with zinc.\n(IV) Cast iron is coated with zinc",
+"options": [
+"(IV)",
+"(III)",
+"(II)",
+"(I)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following purpose is not true about a Lubricant?\n(I) Reduce friction\n(II) Prevents wear\n(III) Prevents adhesion\n(IV) Can absorb shocks",
+"options": [
+"Only (II) and (IV)",
+"Only (IV)",
+"Only (II) and (III)",
+"Only (I) and (II)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-75",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is correct about Lapping?\n(I) Improves geometrical accuracy\n(II) Refines surface finish\n(III) Improve the quality of fit between the mating components.\n(IV) To relive the internal stresses",
+"options": [
+"Only (I) and (III)",
+"Only (III) and (IV)",
+"Only (I), (II) and (III)",
+"Only (II) and (IV)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-76",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How many electrons are there in the third shell of the Aluminium atom?",
+"options": [
+"18",
+"3",
+"8",
+"13"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-78",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following effect of electric current is used in electric bell?",
+"options": [
+"Heating effect",
+"Chemical effect",
+"Magnetic effect",
+"Shock effect"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-80",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is the example of semiconductor?",
+"options": [
+"Manganin",
+"Gallium",
+"Boron",
+"Germanium"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-81",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the unit of conductance?",
+"options": [
+"Ohm",
+"Mho",
+"Coulomb",
+"Tesla"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-83",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the indication of neon polarity indicator used for checking DC supply?",
+"options": [
+"Both electrodes will glow",
+"Only one electrode will glow",
+"Both electrodes will be flickering",
+"One electrode will glow and other will be flickering"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-84",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which law states that in a closed electric circuit the applied voltage is equal to the sum of the voltage drops?",
+"options": [
+"Ohm’s law",
+"Kirchhoff’s first law",
+"Kirchhoff’s second law",
+"Laws of resistance"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-85",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the change of resistance value of the conductors as it’s diameter is doubled?",
+"options": [
+"Increases to two times",
+"Decreases to half of the value",
+"Decreases to four times",
+"No change in value of resistance"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-87",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Calculate the total power of the circuit having two lamps rated as 200 W / 240 V are connected in series across 240 V supply?",
+"options": [
+"100 W",
+"400 W",
+"200 W",
+"300 W"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-88",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An ammeter in a short circuit indicates :",
+"options": [
+"No deflection",
+"Maximum value",
+"Minimum value",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-89",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In Sensistors",
+"options": [
+"As temperature increases, resistance increases",
+"As temperature increases, resistance decreases",
+"As temperature increases, resistance doesn’t change",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-91",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which material is having negative temperature co-efficient property?",
+"options": [
+"Copper",
+"Eureka",
+"Silicon",
+"Nichrome"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-92",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which electrical quantities are related in Ohm’s law?",
+"options": [
+"Current, Resistance and Power",
+"Resistance, Voltage and Conductance",
+"Current, Voltage and Inductance",
+"Current, Voltage and Resistance"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-93",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which energy source is used for non conventional power generation?",
+"options": [
+"Steam",
+"Diesel",
+"Wind",
+"Water"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-94",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which type of turbine is suitable for high head hydro electric power plant?",
+"options": [
+"Kaplan turbine",
+"Impulse turbine",
+"Francis turbine",
+"Reaction turbine"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-95",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which device in a steam power plant is used to heats the feed water on its way to boiler?",
+"options": [
+"Condenser",
+"Super Heater",
+"Air pre heater",
+"Economiser"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-96",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which is the shape of mandatory sign symbol?",
+"options": [
+"Squaren",
+"Circular",
+"Triangular",
+"Rectangular"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-97",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one is an example for class C fire?",
+"options": [
+"Fire on metal",
+"Fire on paper",
+"Fire on liquified gas",
+"Fire on flammable liquid"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-98",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the use of pincer?",
+"options": [
+"Twisting the wires",
+"Extracting nails from the wood",
+"Bending the thin sheets",
+"Holding small objects"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-146-2023-99",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the angle of the tip of a centre punch?",
+"options": [
+"72°",
+"75°",
+"85°",
+"90°"
+],
+"answer": 3,
+"explanation": ""
+}
+]

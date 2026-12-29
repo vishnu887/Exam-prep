@@ -1,0 +1,1052 @@
+[
+{
+"id": "psc-95-2023-1",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following special symbol can be used in a C variable name ?",
+"options": [
+"-",
+"#",
+"_",
+"$"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-2",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "At a time a function can return",
+"options": [
+"one value",
+"two values",
+"three values",
+"many values"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-3",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What will be the output of the following C statements ? void main() { char str1[10] =\"hello\",str2[10]=\"hello\"; printf(‘‘%d’’,strcmp(str1,str2)); }",
+"options": [
+"1",
+"0",
+"–1",
+"none of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-4",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following operator is used to access structure elements ?",
+"options": [
+"dot(.) operator",
+"& operator",
+"* operator",
+"none of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-5",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If there is any error while opening a file, fopen() returns",
+"options": [
+"0",
+"1",
+"EOF",
+"NUll"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-9",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a tree a node which does not have any child is called",
+"options": [
+"non terminal node",
+"internal node",
+"leaf node",
+"sibling node"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-10",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which data structure is used for backtracking in dFS traversal ?",
+"options": [
+"queue",
+"stack",
+"linked list",
+"none of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-11",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The default visibility label of a class in C++",
+"options": [
+"public",
+"protected",
+"private",
+"none of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-12",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following operator that cannot be overloaded ?",
+"options": [
+"( )",
+"[ ]",
+"->",
+"? :"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-13",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A derived class with several base class is called",
+"options": [
+"single inheritance",
+"multiple inheritance",
+"multilevel inheritance",
+"hierarchical inheritance"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-14",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In C++ run time polymorphism is achieved using",
+"options": [
+"virtual functions",
+"operator overloading",
+"function overloading",
+"data abstraction"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-15",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How many types of templates are in C++ ?",
+"options": [
+"1",
+"3",
+"4",
+"2"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-16",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Java compiler translates source code into",
+"options": [
+"object code",
+"byte code",
+"machine code",
+"none of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-18",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "AWT in Java stands for",
+"options": [
+"Application Window Toolkit",
+"Abstract Windowing Toolkit",
+"Advanced Window Toolkit",
+"Abstract Window Toolkit"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-19",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is the basic class for all SWING GUI components ?",
+"options": [
+"Container",
+"Jcomponent",
+"Component",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-20",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Oracle Call Interface (OCI) is a",
+"options": [
+"Type 1 JdBC driver",
+"Type 2 JdBC driver",
+"Type 3 JdBC driver",
+"Type 4 JdBC driver"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-21",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which are the properties of transaction in database ?\ni) Atomicity | ii) Consistency iii) Isolation | iv) Concurrency",
+"options": [
+"i, ii and iii only",
+"All the above",
+"ii only",
+"ii and iii only"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-22",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Another name of tuple is",
+"options": [
+"Record",
+"Field",
+"File",
+"Relation"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-24",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In three tier architecture, query processing languages resides in",
+"options": [
+"Application tier",
+"User tier",
+"database tier",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-25",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Suppose you are assigned with the task of removing all data in a table “Student” without deleting table definition. Which statement is used ?",
+"options": [
+"dROP TABlE Student",
+"TRUNCATE TABlE Student",
+"UPdATE TABlE Student",
+"All the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-26",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A stored program needs to be invoked automatically before a new record is inserted into a table. Then which of the following is more correct ?",
+"options": [
+"Define a row level trigger",
+"Define a statement level trigger",
+"Define a procedure",
+"Define a function"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-28",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Normalization is a method to remove which of the following anomaly ?",
+"options": [
+"Insert anomaly",
+"deletion anomaly",
+"Update anomaly",
+"All the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-29",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is a ddl STATEmENT ?",
+"options": [
+"GRANT",
+"COmmIT",
+"AlTER",
+"UPdATE"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-30",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "“Shared memory, Shared disk, Shared nothing” are the three main architectures that have been proposed for",
+"options": [
+"mobile databases",
+"Parallel databases",
+"OOdBmS",
+"distributed dBmS"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-33",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which is the correct syntax to call an external JavaScript file in the current HTML document ?",
+"options": [
+"<script src=\"jsfile.js\"></script>",
+"<script href=\" jsfile.js\"></script>",
+"<import src=\" jsfile.js\"></import>",
+"<script link=\" jsfile.js\"></script>"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-36",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is not an example for container tag ?",
+"options": [
+"<html>",
+"<p>",
+"<img>",
+"<center>"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "All communications between browsers and servers use ______ protocol.",
+"options": [
+"HTTP",
+"FTP",
+"HTml",
+"SmTP"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-39",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In PHP which type of array can be used to assign Register Number to Name of student ?",
+"options": [
+"Numeric array",
+"multi dimensional array",
+"Associative array",
+"All of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-40",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In the HTml < input> tag which type attribute is set in order to accept single-line text input but it masks the character as soon as a user enters it.",
+"options": [
+"TextArea",
+"Text",
+"Password",
+"Reset"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-41",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which fundamental component of Android is used to receive the notification to the user when Battery is low ?",
+"options": [
+"View",
+"Intent",
+"Activities",
+"Broadcast Receiver"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-42",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "dalvik Virtual machine (dVm) is the part of ______ section in the architecture of Android operating system.",
+"options": [
+"Application frame work",
+"linux Kernel",
+"Android Runtime",
+"libraries"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-43",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which Android SQlite Java Class is used to provides access to the results of a database query ?",
+"options": [
+"SQlitedatabase",
+"SQliteOpenHelper",
+"Content Values",
+"Cursor"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In which directory Androidmanifest.xml layout files are stored ?",
+"options": [
+"/assets",
+"/src",
+"/res/values",
+"/res/layout"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following converts Java byte code into dalvik byte code ?",
+"options": [
+"dalvik converter",
+"dex compiler",
+"mobile Interpretive Compiler (mIC)",
+"Java Virtual machine"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-46",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which method is used to launch a new activity or get an existing activity to do something new ?",
+"options": [
+"Context.startActivity()",
+"Context.startService()",
+"Context.sendBroadcast()",
+"All the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "you can create a custom view by extending class",
+"options": [
+"android.widget.View",
+"android.widget.linearlayout",
+"android.view.View",
+"android.content"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What type of CSS is the following code snippet ? <h1 style=\"color:blue; \">A Blue Heading</h1>",
+"options": [
+"Inline",
+"Internal",
+"External",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-57",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following codes exhibit even parity ?",
+"options": [
+"10011000",
+"01111010",
+"11010111",
+"11010101"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-58",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "To enter a byte of data serially into an 8-bit shift register, there must be",
+"options": [
+"one clock pulse",
+"eight clock pulses",
+"two clock pulses",
+"four clock pulses"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-59",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A modulus-12 counter must have",
+"options": [
+"4 flip-flops",
+"12 flip-flops",
+"3 flip-flops",
+"synchronous clocking"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-60",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A 5-bit binary counter has a maximum modulus of",
+"options": [
+"3",
+"8",
+"32",
+"16"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-62",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Calculate mIPS rate in case when a benchmark program results in the execution of 2 million instructions on a 380-mHz processor with an average CPI of 2.5.",
+"options": [
+"120",
+"250",
+"152",
+"160"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-64",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Consider a 32-bit microprocessor, with a 16-bit external data bus, driven by an 8-mHz input clock. Assume that this microprocessor has a bus cycle whose minimum duration equals four input clock cycles. What is the maximum data transfer rate across the bus that this microprocessor can sustain, in bytes/s ?",
+"options": [
+"4 mbytes/sec.",
+"3 mbytes/sec.",
+"2 mbytes/sec.",
+"1.5 mbytes/sec."
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the disk capacity of a magnetic disk drive with 8 surfaces, 512 tracks per surface, and 64 sectors per track with sector size 1 KB ?",
+"options": [
+"512 KB",
+"64 KB",
+"256 mB",
+"128 mB"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Consider a 32-bit microprocessor having 32-bit instructions composed of two fields, the first byte contains the opcode and the remainder the immediate operand or an operand address. What is the maximum directly addressable memory capacity (in bytes) ?",
+"options": [
+"16 mBytes",
+"8 mBytes",
+"32 mBytes",
+"64 mBytes"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-69",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The number of 3 to 8 line decoders to construct a 9 to 512 line decoder with an enable input and without using any other logic gates are",
+"options": [
+"56",
+"73",
+"69",
+"91"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-70",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A given microprocessor has words of 1 byte. What is the smallest and largest integer that can be represented in the Ones complement representations ?",
+"options": [
+"0; 255",
+"–127;127",
+"0, 99",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-71",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "match the following :\nI) SNMP | a) Host Configuration\nII) NFS | b) mail Transfer\nIII) dHCP | c) Network management\nIV) POP | d) Name System\ne) File Sharing",
+"options": [
+"I-c, II-e, III-a, IV-b",
+"I-c, II-e, III-b, IV-a",
+"I-d, II-c, III-e, IV-a",
+"I-b, II-d, III-a, IV-e"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-72",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Snort is a",
+"options": [
+"Network Operating System",
+"Intrusion detection System",
+"Security Auditing System",
+"Encryption System"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-73",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Bandwidth for a signal transmitting at 12mbps for QPSK is _______. The value of d is 0.",
+"options": [
+"2 mHz",
+"4 mHz",
+"6 mHz",
+"8 mHz"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-75",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A topology that is responsible for describing the geometric arrangement of components that make up the lAN.",
+"options": [
+"Complex",
+"Physical",
+"logical",
+"Incremental"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-76",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The access control policy in which an entity may be granted access rights that allow the entity, by its own volition, to enable another entity to access some resources.",
+"options": [
+"discretionary access control",
+"mandatory access control",
+"Role based access control",
+"Reliable access control"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-77",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In 8086 microprocessor, if dS=1111H, SI=0500H, BP=5010H, CX=0000H, the address accessed by the instruction mOV CX,[BP+SI] is",
+"options": [
+"66210H",
+"11121H",
+"51711H",
+"16620H"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-78",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The minimum and maximum frame length of IEEE 802 lAN in bytes",
+"options": [
+"46 and 1500",
+"32 and 1024",
+"32 and 1518",
+"64 and 1518"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-79",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The AdC of AVR has ___________ bit resolution.",
+"options": [
+"8",
+"10",
+"12",
+"16"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-81",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The type of firewall that examines packet data and keeps track of information about TCP connections.",
+"options": [
+"Packet filter",
+"Stateful inspection",
+"Proxy",
+"message digest"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-86",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "multistreaming and multihoming are allowed in ________ Protocol.",
+"options": [
+"TCP",
+"UdP",
+"IP",
+"SCTP"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-87",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The register is responsible for handling all the external hardware interrupts in AVR",
+"options": [
+"TImSK",
+"GICR",
+"mCUCR",
+"IVCE"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-88",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "linux command to display the owner of the processes along with the processes.",
+"options": [
+"ps ax",
+"ps ag",
+"ps aux",
+"ps dx"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-89",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A computer program that can to run independently and spread a fully functional copy of itself to other hosts on a network, typically through software flaws in the target system.",
+"options": [
+"Worm",
+"Virus",
+"Backdoor",
+"Spyware"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-90",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Using RSA algorithm, find the value of public key, if the plain text M = 5 and p = 3, q = 11 and d = 7.",
+"options": [
+"(3, 33)",
+"(7, 33)",
+"(3, 20)",
+"(5, 33)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-91",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "LDS instruction loads data from memory location to the specified register and",
+"options": [
+"CS register",
+"SS register",
+"dS register",
+"ES register"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-92",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "HdlC _______ contains system management information.",
+"options": [
+"I Frame",
+"S Frame",
+"A Frame",
+"U Frame"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-93",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The hashed passwords are stored separately from the user IDs in a file known as",
+"options": [
+"Hashed password file",
+"Symbol table file",
+"Shadow password file",
+"Authentication file"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-94",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a fibre optic cable, the signal is propagated along the inner core by",
+"options": [
+"modulation",
+"dispersion",
+"Refraction",
+"Reflection"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-95",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "AVR Instruction CBI PORTB,1",
+"options": [
+"Clear the PORT B register",
+"Clear the first bit of PORT B register",
+"Set the PORT B register",
+"Set the first bit of PORT B register"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-96",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The nonmaskable interrupt in 8086",
+"options": [
+"INTR",
+"Breakpoint",
+"Trap",
+"Overflow"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-97",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Attack the ability of a network server to respond to TCP-connection requests by overflowing the tables used to manage such connections.",
+"options": [
+"CON spoofing attack",
+"SYN flooding attack",
+"masquerade attack",
+"SYN spoofing attack"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-98",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An analog signal has a bit rate of 8000bps and baud rate of 1000baud. How many data elements are carried by each signal element ?",
+"options": [
+"8 bits/baud",
+"16 bits/baud",
+"128 bits/baud",
+"256 bits/baud"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-95-2023-99",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The Bus Interface Unit of 8086 microprocessor prefetches the instruction and store in",
+"options": [
+"Register",
+"memory",
+"Queue",
+"Cache"
+],
+"answer": 2,
+"explanation": ""
+}
+]

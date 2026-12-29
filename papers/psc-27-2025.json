@@ -1,0 +1,1187 @@
+[
+{
+"id": "psc-27-2025-7",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The cutting edges of unequal length of drill causes :",
+"options": [
+"Drill to be break easily",
+"Insufficient clearence angle",
+"Over sized drill hole",
+"Under sized drill hole"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-8",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Recommended cutting fluids used for drilling cast iron :",
+"options": [
+"Kerosene",
+"Dry or compressed air",
+"Water",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-10",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The size of the drill is determined and governed by :",
+"options": [
+"Diameter over the lands",
+"Diameter over the shank",
+"Diameter of flank",
+"Thickness of web"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-11",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What will happen if the carriage is not being locked while facing?",
+"options": [
+"Concave face",
+"Convex face",
+"Pip at the centre",
+"None of the these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-13",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which part of the lathe gives angular movement to the tool?",
+"options": [
+"Cross slide",
+"Carriage",
+"Compound slide",
+"Tailstock"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-14",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which part of the lathe contains mechanism for the moving and controlling of the lathe carriage ?",
+"options": [
+"Top slide",
+"The apron",
+"Cross slide",
+"Compound slide"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-15",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The crown wheel of three jaw chuck is made of :",
+"options": [
+"High carbon steel",
+"Cast iron",
+"Alloy steel",
+"Brass"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-16",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which is the example of ferrous tool material?",
+"options": [
+"High speed steel",
+"Ceramics",
+"Stellite",
+"Diamond"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-17",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A tumbler gear mechanism consists of :",
+"options": [
+"2 gears",
+"4 gears",
+"1 gear",
+"3 gears"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-18",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The tool material which has very low heat conductivity and used without coolant is :",
+"options": [
+"Stellite",
+"Ceramics",
+"Cemented carbides",
+"High carbon steel"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-20",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which type of thread cut on the screw shaft of an independent chuck?",
+"options": [
+"Left hand V thread",
+"Right hand V thread",
+"Left hand square thread",
+"Left hand acme thread"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-21",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Determine the least count when one main scale division is equal to 1 mm and one vernier division equal to 9/10 :",
+"options": [
+"0.01 mm",
+"0.10 mm",
+"1.00 mm",
+"0.001 mm"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-22",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "On which part of micrometer the datum line and graduations are marked?",
+"options": [
+"Thimble",
+"Frame",
+"Barrel",
+"Anvil"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-23",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "English",
+"question": "The minimum measurement that can be correctly read with a vernier caliper is called:",
+"options": [
+"Least count",
+"Zero reading",
+"Main scale reading",
+"Zero error"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-24",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The micrometer spindle will have pitch of:",
+"options": [
+"0.75 mm",
+"0.25 mm",
+"1.00 mm",
+"0.50 mm"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-25",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Ratchet stop in the micrometer helps to:",
+"options": [
+"Control the pressure",
+"Hold the work piece",
+"Adjust zero error",
+"Lock the spindle"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-27",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The accuracy of digital vernier caliper is:",
+"options": [
+"0.02 mm",
+"0.001 mm",
+"0.05 mm",
+"0.01 mm"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-28",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a micrometer, the zero of the thimble rest below the datum line of the sleeve the error is called as:",
+"options": [
+"Positive error",
+"No zero error",
+"Negative error",
+"Zero error"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-29",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the least of an outside micrometer having 50 divisions on thimble and pitch of screw in 0.5 mm?",
+"options": [
+"0.001 mm",
+"0.05 mm",
+"0.01 mm",
+"0.02 mm"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-32",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which type of micrometer used to check the pitch diameter of a screw rod?",
+"options": [
+"Tube micrometer",
+"Flange micrometer",
+"Screw thread micrometer",
+"Digital micrometer"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-33",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which range of cutting speed is set for drilling a mild steel using HSS drill?",
+"options": [
+"70 – 100 m/min",
+"20 – 30 m/min",
+"25 – 40 m/min",
+"35 – 50 m/min"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-34",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Measuring errors which are due to the measuring instrument are known as :",
+"options": [
+"Gauge and Instrument errors",
+"Observation errors",
+"Random errors",
+"Systematic errors"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-35",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The rate at which the drill advances into the material for each rotation of the drill is termed as :",
+"options": [
+"Depth of cut",
+"Cutting Speed",
+"Feed",
+"RPM"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-36",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which process is used for enlarging and truing an existing drilled or cored hole with a single point tool?",
+"options": [
+"Boring",
+"Punching",
+"Reaming",
+"Drilling"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-37",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Chamfering end of hole to 120° is meant for :",
+"options": [
+"Deburring",
+"Threading",
+"Riveting",
+"Self tapping screw"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-38",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The Number drill is specified :",
+"options": [
+"A – Z",
+"1 – 50",
+"0 – 80",
+"1 – 80"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-39",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which factor decides the point angle of a drill?",
+"options": [
+"Diameter of the drill",
+"Material of the drill",
+"Material to be drilled",
+"Type of the drilling machine"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-40",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "It is a machining operation for producing a flat seat for bolt head, washer or nut at the opening of a drilled hole :",
+"options": [
+"Boring",
+"Spot facing",
+"Counter boring",
+"Counter sinking"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-41",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is Knurling?",
+"options": [
+"Cutting operation",
+"Grinding Operation",
+"Pinning operation",
+"Forming operation"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-42",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Coarse knurling is done by using coarse pitched knurls of",
+"options": [
+"1.94 mm",
+"1.75 mm",
+"2.94 mm",
+".75mm"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-43",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which is the wrong statement about properties of a good cutting fluid?",
+"options": [
+"It should have a high evaporation rate",
+"It should be sufficiently viscous",
+"It should not corrode the workpiece or machine",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-44",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which method is employed for the gears and bearings inside all gear drives, the lower parts of the gears actually dipping in the oil?",
+"options": [
+"Gravity feed method",
+"Force feed method",
+"Splash method",
+"Oil gun method"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-45",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Split bushing mandrel is a example of __________ mandrel.",
+"options": [
+"Gang Mandrel",
+"Cone mandrel",
+"Expansion mandrel",
+"Plain mandrel"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-46",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which term denotes the algebraic difference between a size, to its corresponding basic size, It may be positive, negative or zero?",
+"options": [
+"Upper limit",
+"Tolerance",
+"Actual size",
+"Deviation"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-47",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which is the false statement about the advantages of the limit system?",
+"options": [
+"Interchangeability assured",
+"Necessary to employ highly skilled operators",
+"Not necessary to use conventional measuring instruments",
+"Comparatively lesser time for manufacturing than conventional method"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-48",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In the BIS system of limits and fits, all external features of a component including those which are not cylindrical are designated",
+"options": [
+"Shaft basis system",
+"Hole basis system",
+"Shaft",
+"Hole"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-49",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of fit is H7-p6?",
+"options": [
+"Clearence Fit",
+"Interference fit",
+"Transition fit",
+"Intermediate fit"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-50",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which accessory has elongated slots and ‘T’ slots?",
+"options": [
+"Face plate",
+"Driving plate",
+"Angle plate",
+"Catch plate"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-51",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Large, flat, irregular shaped workpieces, castings, jigs and fixtures may be firmly clamped to a __________ for various turning operations.",
+"options": [
+"Catch plate",
+"Faceplate",
+"Safety Driving plate",
+"Magnetic chuck"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-52",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Where is follower steady can be clamped on?",
+"options": [
+"Lathe bed",
+"Swivel base",
+"Apron",
+"Saddle"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-53",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which Fundamental deviations for fine mechanisms are added later?",
+"options": [
+"CD, EF and FG",
+"CD, EF and FH",
+"AD, EE and FG",
+"AD, EF and FH"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-54",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Tool setting on British type tool post requires greater skill in clamping as the adjustment of the __________ is needed to give a grip on the full width of the tool.",
+"options": [
+"Rack",
+"Lever",
+"Nut and screw",
+"Heel pin"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-55",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which Lathe centre has serrated grooves?",
+"options": [
+"Self driving live centre",
+"Swivel v type centre",
+"Insert type centre",
+"Tipped type centre"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-56",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which one of the following is not a method of taper turning?",
+"options": [
+"Form tool method",
+"Conical feed method",
+"Combining feed method",
+"Tail stock set over method"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-57",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A taper 1:20 signifies :",
+"options": [
+"1 unit change in length per 20 unit change in diameter",
+"initial diameter must be 1 unit and final diameter must be 20 unit",
+"1 unit diameter change per 20 unit length",
+"for every 20 unit length there will be a change in diameter of 1 unit"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-61",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Let larger diameter ‘D’ = 90 mm and smaller diameter ‘d’ = 80 mm, and the conicity or the amount of taper is 1:20, then the length of taper is :",
+"options": [
+"200 mm",
+"100 mm",
+"170 mm",
+"10 mm"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-62",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Morse tapers are available in ____________ sizes.",
+"options": [
+"6",
+"7",
+"8",
+"5"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-63",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In British system which one of the following is not a taper system?",
+"options": [
+"Whitworth standard taper",
+"Morse standard taper",
+"Brown and Sharpe standard taper",
+"Jarno standard taper"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-64",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which one of the following is not a Metric size taper?",
+"options": [
+"80",
+"6",
+"120",
+"8"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-65",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In taper turning using form tool, it is essential that the tool cutting edge should be set accurately :",
+"options": [
+"slightly below not greater than 2 mm below the centre line of the work piece",
+"slightly above not greater than 2 mm above the centre line of the work piece",
+"on the center line of the work piece",
+"slightly inclined on the center line of the work piece to avoid under cutting"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-66",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which one of the following is not a size of Morse taper?",
+"options": [
+"0",
+"7",
+"3",
+"6"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-68",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which one of the following is not an advantage of using taper turning attachment?",
+"options": [
+"Very steep taper on a long workpiece may be turned",
+"Accurate taper on large number of workpieces may be turned",
+"Internal tapers cannot be turned with ease",
+"The alignment of live and dead centers being not disturbed, both straight and taper turning may be performed on a work piece in one setting without much loss of time"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-69",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In combined feed method of taper turning :",
+"options": [
+"the tool moves in a diagonal path",
+"the tool moves parallel to the center line of work piece",
+"At a time only one type of feed is given",
+"Longitudinal and cross feeds are done at specific intervals"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-70",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In metric taper sizes the amount of taper or conicity is :",
+"options": [
+"1:19",
+"1:20",
+"1:19.180",
+"1:20.047"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-71",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Change gear train is a train of gears serving the purpose of\n(i) Connecting the fixed stud gear to the quick-change gearbox\n(ii) Connecting the fixed stud gear to the tumbler gears.\n(iii) Connecting the spindle gear to the lead screw",
+"options": [
+"Only (i) is correct",
+"Only (i) and (ii) are correct",
+"Only (ii) is correct",
+"Only (ii) and (iii) are correct"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-72",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "To have a different ratio of motion between the headstock spindle and the lead screw during thread cutting\n(i) Tumbler gear mechanism is used\n(ii) All geared headstock is used\n(iii) Change gear train is used",
+"options": [
+"Only (i) is correct",
+"Only (ii) is correct",
+"Only (iii) is correct",
+"Only (ii) and (iii) are correct"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-73",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a simple gear train there is an idler gear between the driver gear and driven gear\n(i) which does not affect the gear ratio?\n(ii) which just ink the driver and the driven gears?\n(iii) which serves the purpose of getting the desired direction to the driven wheel?",
+"options": [
+"Only (ii) and (iii) are correct",
+"Only (iii) is correct",
+"Only (i) and (iii) are correct",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-74",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a simple gear train the driver gear and the driven gear are changed according to:\n(i) The hand of thread to be cut on the job\n(ii) The lead of thread to be cut on the job\n(iii) The direction of rotation of lead screw",
+"options": [
+"Only (i) is Correct",
+"Only (ii) is correct",
+"Only (iii) is correct",
+"Only (ii) and(iii) are correct"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-75",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Find the change gears required to cut a 3 mm pitch on a job in a lathe having a lead screw of 6 mm pitch:\n(i) Driver gear 20 teeth, driven gear 40 teeth.\n(ii) Driver gear 25 teeth, driven gear 50 teeth.\n(iii) Driver gear 60 teeth, driven gear 120 teeth.",
+"options": [
+"Only (i) is correct",
+"Only (ii) is correct",
+"Only (iii) is correct",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-76",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The factor/factors to be considered for the selection of a thread cutting method is :\n(i) Type and number of components required.\n(ii) Accuracy of thread and its surface finish.\n(iii) Availability of cutting tools.",
+"options": [
+"Only (i) and (ii) are correct",
+"Only (ii) and (iii) are correct",
+"Only (iii) is correct",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-77",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Helix is:\n(i) a type of curve generated by a point which moves at a uniform speed parallel to the axis.\n(ii) a type of curve generated by a point which is moving at a uniform speed around the cylinder/cone and at the same time moves at a uniform speed parallel to the axis.\n(iii) a type of curve generated by a tool which is moving at a uniform speed around the cylinder.",
+"options": [
+"Only (i) is correct",
+"Only (ii) is correct",
+"Only (iii) is correct",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-78",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Pitch diameter is :\n(i) equal to the major diameter minus one depth.\n(ii) equal to the major diameter minus two depth.\n(iii) equal to the minor diameter plus one depth.",
+"options": [
+"Only (i) is correct",
+"Only (ii) is correct",
+"Only (i) and (iii) are correct",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-79",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Pitch diameter of a thread can be measured by :\n(i) Three wire method\n(ii) Outside micrometer\n(iii) Screw thread micrometer",
+"options": [
+"Only (i) and (iii) are correct",
+"Only (iii) is correct",
+"Only (ii) and (iii) are correct",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-81",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a unified thread form :",
+"options": [
+"crest is flat and root is rounded-off",
+"crest is rounded-off and root is flat",
+"crest and root are flat",
+"crest and root are rounded-off"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-82",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The application of knuckle thread is :",
+"options": [
+"valve spindles",
+"railway carriage couplings",
+"hose connections",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-83",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "BFS thread :\n(i) is similar to BSW thread\n(ii) has less number of threads per inch than BSW thread for a particular thread size\n(iii) has more number of threads per inch than BSW thread for a particular thread size",
+"options": [
+"Only (i) is correct",
+"Only (i) and (iii) are correct",
+"Only (ii) is correct",
+"Only (i) and (ii) are correct"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-84",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "BSP thread is cut externally with a small taper for the threaded length :\n(i) avoids leakage in the assembly\n(ii) provides for further adjustment when slackness is felt\n(iii) to suit with the internal taper thread.",
+"options": [
+"Only (iii) is correct",
+"Only (i) and (ii) are correct",
+"Only (ii) and (iii) are correct",
+"Only (i) and (iii) are correct"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-85",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Saw tooth thread :\n(i) is a modified form of Buttress thread\n(ii) in which the flank taking the load is inclined at an angle of 3°\n(iii) in which the flank that does not taking the load is inclined at an angle of 30°",
+"options": [
+"Only (i) is correct",
+"Only (i) and (ii) are correct",
+"Only (i) and (iii) are correct",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-86",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "CNC systems are classified as Open loop and Closed loop control system based on :",
+"options": [
+"Feedback control",
+"Range of speeds",
+"Back lash",
+"Chip removal system"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-87",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A series of coded information that direct the operations of the CNC machine is called :",
+"options": [
+"Machining Instruction",
+"Cutting parameter",
+"Part program",
+"Feedback"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-88",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The distance, tool moves along the work for each revolution of the work is called :",
+"options": [
+"Feed",
+"Cutting Speed",
+"Depth of cut",
+"Machinability"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-89",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "According to ISO standard, while specifying inserts, the first letter indicates :",
+"options": [
+"Relief angle",
+"Shape",
+"Cutting edge condition",
+"Cutting direction"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-90",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The point at which the cutting tool is positioned is taken as datum point for calculating the coordinate of the next point to which movement is to be made in :",
+"options": [
+"Incremental coordinate data input system",
+"Polar coordinate system",
+"Cartesian coordinate system",
+"Absolute coordinate data input system"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-91",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The most significant factor affecting tool life when the work material, tool material and tool shape are chosen for a machining operation is :",
+"options": [
+"Depth of cut",
+"Tool shape",
+"Cutting speed",
+"Feed"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-92",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In ISO designation system for boring bars, first character represents :",
+"options": [
+"Clamping method",
+"Clearance angle",
+"Cutting speed",
+"Insert shape"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-94",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In CVD coated tipped tools, CVD stands for :",
+"options": [
+"Chemical Vapour Deposition",
+"Coated Vapour Deposition",
+"Chemical Vapour Diamond",
+"Chemical Vitrified Diamond"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-95",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The speed at which the cutting edge passes over the material which is expressed in metres per minute is :",
+"options": [
+"Feed",
+"Depth of cut",
+"Cutting speed",
+"Spindle speed"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-96",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The difference between machined and unmachined surface is called :",
+"options": [
+"Feed",
+"Depth of cut",
+"Cutting speed",
+"Spindle speed"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-27-2025-98",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "ATC in CNC machining stands for :",
+"options": [
+"Advanced Tool Code",
+"Automatic Tool Changers",
+"Advanced Tool Carrier",
+"Automatic Tool Centering"
+],
+"answer": 1,
+"explanation": ""
+}
+]

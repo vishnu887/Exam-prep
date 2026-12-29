@@ -1,0 +1,347 @@
+[
+{
+"id": "psc-86-2026-1",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "How many subsets does a finite set containing exactly 4 elements have?",
+"options": [
+"4",
+"16",
+"8",
+"32"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-86-2026-2",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which combination of properties must a relation satisfy to be classified as a partial order relation?",
+"options": [
+"Reflexive, Symmetric, Transitive",
+"Irreflexive, Symmetric, Transitive",
+"Reflexive, Antisymmetric, Transitive",
+"Reflexive, Asymmetric, Transitive"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-86-2026-7",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In how many distinct ways can the letters of the word “MATH” be arranged?",
+"options": [
+"4",
+"12",
+"16",
+"24"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-86-2026-8",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A committee of 3 people is to be formed from a group of 5 individuals. In how many ways can this committee be chosen?",
+"options": [
+"10",
+"15",
+"20",
+"60"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-86-2026-9",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In a right-angled triangle, the sine of an acute angle is defined as the ratio of :",
+"options": [
+"Adjacent side to Hypotenuse",
+"Opposite side to Adjacent side",
+"Hypotenuse to Opposite side",
+"Opposite side to Hypotenuse"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-86-2026-25",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is a pair of co-prime numbers ?",
+"options": [
+"8 and 12",
+"2 and 20",
+"4 and 9",
+"14 and 42"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-86-2026-43",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about sequences?\n(i) Every monotone sequence is convergent\n(ii) Every monotone sequence is bounded\n(iii) Every convergent sequence is bounded\n(iv) Every bounded monotone sequences is convergent",
+"options": [
+"Only (i) and (iii)",
+"Only (iii) and (iv)",
+"Only (ii) and (iv)",
+"Only (i) and (iv)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-86-2026-64",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statement is true regarding the data measurement levels?",
+"options": [
+"In interval level data absolute zero exists",
+"Ordinal level is the lowest data measurement level",
+"Nominal level data can be converted into a ratio level data",
+"Interval level data can be converted into ordinal level data"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-86-2026-65",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statement is always true ?",
+"options": [
+"Absolute measures are independent of unit of measurements",
+"Quartile deviation is a measure of central tendency",
+"Unit of measurement of variance is the square of the unit of the original data set",
+"Kurtosis measures the symmetry of the data distribution"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-86-2026-66",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The mean and variance of the observations 10, 20, 30, 40 and 50 are 30 and 200 respectively. What are the mean and variance of the data set 100, 200, 300, 400 and 500 respectively?",
+"options": [
+"300 and 2000",
+"300 and 20000",
+"300 and 200",
+"300 and 290"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-86-2026-67",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Marks obtained by the students in a class test were 40, 50, 60, 70 and 80. The computed mean and variance of the marks were 60 and 200 respectively. After revaluation, the new marks are 40, 50, 60, 60 and 90. The new mean and variance are respectively,",
+"options": [
+"60 and 280",
+"60 and 200",
+"60 and 220",
+"60 and 300"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-86-2026-69",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Two distinguishable fair coins are tossed simultaneously. Given that the first one lands up head, the probability of the second one also lands up head is equal to :",
+"options": [
+"1/2",
+"1/4",
+"3/4",
+"2/3"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-86-2026-70",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A fair die is thrown three times independently. The probability that 3 is the maximum value that appears among these throws is equal to :",
+"options": [
+"1/2",
+"1/216",
+"27/216",
+"19/216"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-86-2026-74",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Three factories A, B and C supply respectively 70%, 20% and 10% of the bricks needed by a construction company. From the past experience it is known that 2%, 3% and 5% of the bricks supplied by these factories are defective. What is the probability that a brick found defective was supplied by C?",
+"options": [
+"0.20",
+"0.30",
+"0.25",
+"0.15"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-86-2026-79",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "If X and Y are independent random variables following Poisson distribution, then the conditional distribution of X given X + Y is :",
+"options": [
+"Poisson",
+"Binomial",
+"Uniform",
+"Geometric"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-86-2026-81",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "If X has a binomial distribution with parameters 10 and 1/2 , which is the most likely outcome?",
+"options": [
+"X = 0",
+"X = 5",
+"X = 8",
+"X = 10"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-86-2026-86",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statements is wrong?",
+"options": [
+"Correlation coefficient is the geometric mean of regression coefficients",
+"Arithmetic mean of the regression coefficients is always greater than the correlation coefficient",
+"If one of the regression coefficients is greater than 1, the other will be less than 1",
+"Regression coefficients are independent of change of origin but not scale"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-86-2026-89",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is/are true for simple random sampling?\n(i) All units need to be homogeneous\n(ii) If the population is heterogeneous then population should be stratified and select sample from each strata\n(iii) Variance of sample mean is always less than all other sampling schemes\n(iv) Only first unit is selected at random",
+"options": [
+"(i) only",
+"(i) and (ii) only",
+"(iii) and (iv) only",
+"(i), (ii) and (iv) only"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-86-2026-90",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is/are correct in sampling theory?\n(i) Systematic sampling is applied when population is heterogeneous only\n(ii) In simple random sampling, every member of the population has an equal and independent chance of being selected\n(iii) In stratified random sampling, the population is first divided into mutually exclusive, homogeneous subgroups (strata) based on shared characteristics and take samples from each strata.\n(iv) Stratified random sampling is more efficient than cluster sampling when units are homogeneous",
+"options": [
+"(i) only",
+"(ii) and (iii) only",
+"(iii) and (iv) only",
+"(iv) only"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-86-2026-91",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following tests is/are based only on stratum variance and stratum size in the population?\n(i) Equal allocation\n(ii) Proportional allocation\n(iii) Neyman allocation\n(iv) Optimum allocation",
+"options": [
+"(i) and (ii) only",
+"(ii) and (iv) only",
+"(iii) and (iv) only",
+"(iii) only"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-86-2026-94",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is/are the properties of Uniformly minimum variance unbiased estimator?\n(i) The estimator is sufficient\n(ii) The estimator has least variance\n(iii) The estimator is complete\n(iv) The estimator is unbiased",
+"options": [
+"(i) and (ii) only",
+"(ii) and (iii) only",
+"(iii) only",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-86-2026-96",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which is/are true for testing of hypothesis?\n(i) If a complete statistic T exist for a family of distributions, the Neyman–Pearson most powerful test is a function of T .\n(ii) If a sufficient statistic T exist for a family of distributions, the Neyman-Pearson most powerful test is a function of T .\n(iii) Neyman Pearson most powerful test is always a function of minimal sufficient statistic\n(iv) Neyman Pearson most powerful test is always a functions of complete statistic",
+"options": [
+"(i) only",
+"(i) and (ii) only",
+"(ii) only",
+"(iv) only"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-86-2026-97",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following properties is/are always true for a maximum likelihood estimator (MLE)?\n(i) MLE is always unbiased\n(ii) MLE is always consistent\n(iii) MLE is always UMVUE\n(iv) MLE is always sufficient",
+"options": [
+"(i) and (ii) only",
+"(ii) and (iii) only",
+"(iii) and (iv) only",
+"(ii) and (iv) only"
+],
+"answer": 3,
+"explanation": ""
+}
+]

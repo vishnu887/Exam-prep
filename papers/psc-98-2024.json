@@ -1,0 +1,1292 @@
+[
+{
+"id": "psc-98-2024-2",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "When the same word is used in multiple locations or a word is used that was not quite appropriate, a thesaurus can be used to look up a (n) __________ or a word similar in meaning.",
+"options": [
+"synonym",
+"homonym",
+"antonym",
+"metronym"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-4",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The key F12 opens a",
+"options": [
+"Open dialog box",
+"Save As dialog box",
+"Save dialog box",
+"Close dialog box"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-5",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "When we insert a table, we got the following tabs\n1. design\n2. layout\n3. Format\n4. Table",
+"options": [
+"1 only",
+"2 only",
+"1 and 2",
+"1, 2 and 3"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-6",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Tabs stop position cannot be the following alignment",
+"options": [
+"decimal alignment",
+"Center alignment",
+"Bar alignment",
+"Justify alignment"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-7",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is not essential component to perform a mail merge operation ?",
+"options": [
+"main document",
+"data source",
+"Merge fields",
+"Word fields"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-8",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which feature helps you to inserts the contents of the Clipboard as text without any formatting ?",
+"options": [
+"Paste Special",
+"Format Painter",
+"Page Setup",
+"Styles"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-9",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Switching between portrait and landscape modes involves the",
+"options": [
+"Print layout view",
+"Header and footer toolbar",
+"Page setup dialog box",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-10",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A __________ is a collection of predefined design elements and color schemes.",
+"options": [
+"Feature",
+"Hyperlink",
+"Palette",
+"Theme"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-14",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In Word, the mailing list is known as",
+"options": [
+"data source",
+"source",
+"data sheet",
+"sheet"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-16",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Operation to move a block of text",
+"options": [
+"Paste and delete",
+"Paste and Cut",
+"Copy and Paste",
+"Cut and Paste"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-18",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In the following options, which is not listed in rotate options ?\n1. Rotate by 90° left | 2. Rotate by 45° right\n3. Rotate by 45° left | 4. Rotate by 90° right",
+"options": [
+"1 and 4",
+"1 and 3",
+"2 and 3",
+"2 and 4"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-19",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "File extension for all Word documents",
+"options": [
+".word",
+".docs",
+".docx",
+".txts"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-21",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the shortcut key to inserts a new worksheet into the workbook in Excel 2007 ?",
+"options": [
+"Ctrl + Shift + F1",
+"Alt + Shift + F1",
+"Ctrl + Alt + F11",
+"Alt + Shift + F11"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-22",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Excel is a program that is used to prepare a",
+"options": [
+"database",
+"Text document",
+"Spreadsheet",
+"Slide presentation"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-23",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "All formulas in Excel always begins with",
+"options": [
+"An equal sign",
+"Colon",
+"Comma",
+"Space"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-24",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the extension of saved file in MS Excel ?",
+"options": [
+".xks",
+".xos",
+".xls",
+".xbs"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-25",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the maximum number of rows supported in an Excel 2007 worksheet ?",
+"options": [
+"10,28,576",
+"10,48,576",
+"10,38,576",
+"10,58,576"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-26",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the shortcut key use displays the Print Preview Window in mS Excel 2007 ?",
+"options": [
+"Ctrl + F3",
+"Shift + F2",
+"Ctrl + F2",
+"Shift + F3"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-27",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the shortcut key to highlight the entire column in mS Excel 2007 ?",
+"options": [
+"Ctrl + C",
+"Ctrl + Space Bar",
+"Ctrl + Page Up",
+"Ctrl + Enter"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-28",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "How do you display current date in mS Excel ?",
+"options": [
+"date ()",
+"Today ()",
+"Now ()",
+"Time ()"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-29",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "mS Excel is based on which Operating System ?",
+"options": [
+"UNIX",
+"dOS",
+"WINdOWS",
+"OS/2"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-30",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the shortcut key to replace a data with another in mS Excel 2007 sheet ?",
+"options": [
+"Ctrl + H",
+"Ctrl + R",
+"Ctrl + Shift + R",
+"Ctrl + F"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-31",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which shortcut key inserts a new slide in current presentation in mS Power Point 2007 ?",
+"options": [
+"Ctrl + N",
+"Ctrl + m",
+"Ctrl + S",
+"Ctrl + R"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-33",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which file format can be added to a Power Point show ?",
+"options": [
+".jpg",
+".gif",
+".wav",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-34",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In mS Power Point 2007 special effects used to introduce slides in a presentation are called",
+"options": [
+"Effects",
+"Custom animations",
+"Transitions",
+"Present animations"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-35",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In mS Power Point 2007, which tool enables you to add text to a slide without using the standard placeholders ?",
+"options": [
+"Text tool box",
+"line tool",
+"drawing tool",
+"Auto shapes tool"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-36",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In mS Power Point 2007 presentation designs regulate the formatting and layout for the slide and are commonly called",
+"options": [
+"design plates",
+"Templates",
+"Placeholders",
+"Blueprints"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-37",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is the default page setup orientation for slides in mS Power Point 2007 ?",
+"options": [
+"Vertical",
+"landscape",
+"Portrait",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-38",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In mS Power Point 2007, what are symbols used to identify items in a list ?",
+"options": [
+"Icons",
+"markers",
+"Bullets",
+"Graphics"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-39",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In mS Power Point 2007, which of the following format options should be used to display dollars on an axis ?",
+"options": [
+"Normal",
+"Percentage",
+"Currency",
+"Comma"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-40",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The maximum zoom percentage in microsoft Power Point 2007 is",
+"options": [
+"100%",
+"200%",
+"400%",
+"500%"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-41",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which among the following parts of the typewriter need to be oiled for proper maintenance ?\n1. Feed rolls\n2. Carriage rail\n3. Keyboard\n4. Ratchet wheel",
+"options": [
+"1, 2 and 4",
+"2 and 4",
+"2 and 3",
+"1, 2, 3 and 4"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-42",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Paper side guide is used for\n1. Getting uniform margins to all papers inserted.\n2. Protect paper from oily parts of the typewriter.\n3. Easy insertion of the paper.\n4. Reducing the noise while typing.",
+"options": [
+"1 only",
+"1 and 2",
+"2 and 3",
+"1, 2 and 4"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-43",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The function of the main spring in a typewriter\n1. movement of the carriage.\n2. Ribbon vertical movement.\n3. Ribbon up and down movement.",
+"options": [
+"1 only",
+"2 and 3",
+"1, 2 and 3",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-44",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The roman numeral for 500 and 1000 are",
+"options": [
+"l, C",
+"d, m",
+"C, d",
+"C, m"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-45",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Guide keys in a typewriter are\n1. N\n2. ;\n3. A\n4. QWERTy",
+"options": [
+"4 only",
+"1 and 3",
+"2 and 3",
+"1, 2 and 3"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-46",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which among the following is not true about the line space lever ?\n1. It brings the carriage back to the left margin.\n2. It takes to the next line.",
+"options": [
+"1",
+"2",
+"1 and 2",
+"None of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-47",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which among the following is/are not true about a d.O. letter ?\n1. The salutation is ‘Sirs’.\n2. The ‘to address’ is typed on the bottom left side of the letter.\n3. The complimentary close used is ‘yours Sincerely’.",
+"options": [
+"1 only",
+"1 and 2",
+"2 and 3",
+"3 only"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-48",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Bichrome is the name connected with\n1. Carbon paper\n2. Stencil\n3. Paper\n4. Ribbon",
+"options": [
+"1 only",
+"2 and 3",
+"4 only",
+"2 and 4"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-49",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The paper size for A4 and legal (in inches)\n1. 8.25 × 11.69\n2. 8.5 × 14\n3. 5.5 × 8.5\n4. 7.17 × 10.12",
+"options": [
+"2 and 3",
+"1 and 4",
+"1 and 2",
+"2 and 4"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-50",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which finger is used to type the letters ‘h’ and ‘j’ ?\n1. Left index finger\n2. Left middle finger\n3. Right index finger\n4. Right middle finger",
+"options": [
+"4 only",
+"2 and 1",
+"1 and 4",
+"3 only"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-51",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The discount rate that equates the present value of the cash inflows that are incremental to the taking of the financial opportunity with the present value of its incremental cash outflows is",
+"options": [
+"Explicit cost",
+"Implicit cost",
+"Opportunity cost",
+"Specific cost"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-54",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Accounting does not record non financial transactions because of the concept of",
+"options": [
+"entity",
+"cost",
+"accrual",
+"measurement"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-55",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Return outward appearing in the trial balance is to be deducted from",
+"options": [
+"sales",
+"purchases",
+"closing stock",
+"none of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-57",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following documents is used for issuing materials to the production department ?",
+"options": [
+"Purchase requisition",
+"material requisition",
+"Goods received note",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-58",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "When fixed cost is Rs. 20,000 and P/V ratio is 50%, the Break even point will be",
+"options": [
+"40,000",
+"10,000",
+"15,000",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-59",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The costing method in which the fixed factory overheads are added to inventory is",
+"options": [
+"marginal costing",
+"direct costing",
+"absorption costing",
+"none of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-60",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The scientific task setting under scientific management includes",
+"options": [
+"time study",
+"motion study",
+"method study",
+"all of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-61",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Who is known as the father of modern theory of management ?",
+"options": [
+"Henry Fayol",
+"Harold Koontz",
+"F.W. Taylor",
+"max Weber"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-62",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Planning and policy making are the functions of",
+"options": [
+"Top management",
+"middle management",
+"Operating management",
+"All of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-64",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "__________ is the type of demand which is creates if the product is disliked in general.",
+"options": [
+"Negative demand",
+"dormant demand",
+"No demand",
+"All of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-65",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which among the following is not an element of market demand ?",
+"options": [
+"Product",
+"Customer group",
+"Geographic area",
+"None of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-66",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The property of a company belongs to",
+"options": [
+"Company",
+"Shareholders",
+"Board of directors",
+"Promoters"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-67",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The liability of members of a company limited by guarantee is",
+"options": [
+"unpaid value of shares",
+"guaranteed amount",
+"unlimited liability",
+"none of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-68",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The person who conceives the idea of starting a company are called",
+"options": [
+"directors",
+"Promoters",
+"Auditors",
+"Shareholders"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-69",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "___________ is the regulatory body of capital markets in India.",
+"options": [
+"SEBI",
+"RBI",
+"Both of these",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-70",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The first computerised stock exchange in India was",
+"options": [
+"BSE",
+"NSE",
+"OTCEI",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-71",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which among the following is not a credit rating agency ?",
+"options": [
+"CARE",
+"CRISIL",
+"NIKKEI",
+"CIBIL"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-72",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The highest administrative authority for Income tax in India is",
+"options": [
+"CBdT",
+"Finance ministry",
+"Income tax officer",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-73",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Income tax came into force on",
+"options": [
+"1st April 1935",
+"1st April 1961",
+"1st April 1962",
+"1st April 1956"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-74",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A company cannot become a",
+"options": [
+"Resident",
+"Non-Resident",
+"Not Ordinarily Resident",
+"All of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-75",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "____________ is considered as the father of modern marketing.",
+"options": [
+"Philip Kotler",
+"Peter Drucker",
+"Abraham maslow",
+"martin lindstrom"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-76",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "__________ is a marketing concept which decides the complete market set up into smaller subsets of consumers with similar taste, demand and preference.",
+"options": [
+"market positioning",
+"market targeting",
+"market differentiation",
+"market segmentation"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-77",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Brand switching is preferred in ___________ stage of product life cycle.",
+"options": [
+"Introduction",
+"Growth",
+"maturity",
+"decline"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-78",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "___________ are cash memos, bills or other documents that were issued or received at the time of transaction for future references.",
+"options": [
+"Vouchers",
+"ledgers",
+"Accounts",
+"All of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-79",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The word audit is derived from the latin word ‘audire’ which means",
+"options": [
+"think",
+"search",
+"enquiry",
+"listen"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-80",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "__________ is a method of misappropriation of cash by concealing cash shortages and covering them through recoveries from another customer.",
+"options": [
+"Teaming and lading",
+"Cash misappropriation",
+"Book keeping",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-81",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about the First Five years Plan ?\n(i) Plan addressed, mainly the agrarian sector including investment in dams and irrigation.\n(ii) Socialist pattern of society was reflected in the Plan.\n(iii) K. N. Raj, a young economist involved in drafting the Plan.",
+"options": [
+"All the above (i), (ii), (iii)",
+"Only (ii) and (iii)",
+"Only (i) and (iii)",
+"Only (i) and (ii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-82",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following are the main pillars of the Namami Gange Program ?\n(i) Bio-diversity.\n(ii) Afforestation.\n(iii) River-Surface Cleaning.",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"Only (ii) and (iii)",
+"All the above (i), (ii), (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-83",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements are correct ?\n(i) The yamuna, the longest tributary of the Ganga.\n(ii) The mahananda is a tributary of Ganga.\n(iii) Jhelum is the largest tributary of the Indus.",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (iii)",
+"Only (i) and (ii)",
+"All the above (i), (ii), (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-84",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements are correct of soils ?\n(i) Alluvial soils are widespread in the northern plains and the river valleys.\n(ii) Saline soils develop in areas with high temperature and high rainfall.\n(iii) Black soils covers most of the deccan Plateau.",
+"options": [
+"All the above (i), (ii), (iii)",
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"Only (ii) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-85",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Among the following statements, which are true ?\n(i) K. N. Raj is the architect of Indian planning.\n(ii) P. C. mahalanobis established the Indian Statistical Institute (ISI).\n(iii) P. C. mahalanobis started a journal ‘Sankhya’.",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"All the above (i), (ii), (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-86",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct ?\n(i) A fall in the exchange rate which reduces the value of a currency in terms of other currencies is called devaluation.\n(ii) A sustained rise in the general price level is called Inflation.\n(iii) A situation where the revenue of the government exceeds its expenditure is called deficit financing.",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (i) and (iii)",
+"All the above (i), (ii), (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-87",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Choose the correct statements from the following.\n(i) Vaikunda Swamikal was the first to make consecration (Kannadi Prathishta) in South India.\n(ii) The famous saying of Sree Narayana Guru was ‘One Cast, One Religion and One God for man’.\n(iii) Ayyankali changed the monopoly of the brahmins in Vedic Scriptures.",
+"options": [
+"All the above (i), (ii), (iii)",
+"Only (i) and (iii)",
+"Only (ii)",
+"Only (i) and (ii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-88",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A list of civil rights in movements is given below. Choose the correct match.\n(i) Kallumala Agitation | – Ayyankali\n(ii) Guruvayur Satyagraha – mannath Padmanabhan\n(iii) Palliyam Satyagraha – Vakkom moulavi",
+"options": [
+"Only (i) and (iii)",
+"Only (i) is correct",
+"Only (i) and (ii)",
+"All of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-89",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct ?\n(i) ‘Purna Swaraj’ accepted as Congress goal at lahore Congress.\n(ii) ‘Quit India’ Campaign was launched after the failure of the Cabinet mission.\n(iii) Jinnah called for a direct Action day to press the muslim leagues demand for Pakistan.",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"All of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-90",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Choose the correct statements from the following.\n(i) Congress forms Interim Government with Nehru as the Vice President.\n(ii) Cabinet mission presents scheme for the formation of an interim Government at the Centre.\n(iii) Jinnah elected President of Constituent Assembly of Pakistan.",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (i) and (iii)",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-91",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "The serang used a ____________ rope to secure the boat to the dock.",
+"options": [
+"nylon, old, thick",
+"thick, nylon, old",
+"thick, old, nylon",
+"nylon, thick, old"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-92",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "The idiom ‘To haul over the coals’ means",
+"options": [
+"To speak angrily",
+"To make a confusion",
+"To exaggerate dramatically",
+"To destroy one’s reputation"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-93",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "Choose the correct question tag to fill up the blank. don’t be late, ____________ ?",
+"options": [
+"will you",
+"would you",
+"do you",
+"doesn’t you"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-94",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "Find the correctly spelt word.",
+"options": [
+"manouvere",
+"manevour",
+"manouvre",
+"manoeuvre"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-95",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "Choose the correct one word for a person or thing that is the centre of attention.",
+"options": [
+"Flotilla",
+"Cynosure",
+"Banter",
+"Parlance"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-96",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "Convert into passive voice. let him try this.",
+"options": [
+"This will be tried by him.",
+"This may be tried by him.",
+"may this be tried by him.",
+"let this be tried by him."
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-97",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "Adolescents easily _______________ peer pressure. Choose the appropriate phrasal verb from below to complete the sentence.",
+"options": [
+"succumb with",
+"succumb to",
+"succumb by",
+"succumb for"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-98",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following sentence is correct ?",
+"options": [
+"The jury is divided in their opinion regarding the film selected for the award.",
+"The jury was divided in their opinion regarding the film selected for the award.",
+"The jury were divided in their opinion regarding the film selected for the award.",
+"The jury are divided in their opinion regarding the film selected for the award."
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-98-2024-99",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "The director as well as the Staff __________ eagerly waiting for the new project.",
+"options": [
+"were",
+"was",
+"have been",
+"are"
+],
+"answer": 1,
+"explanation": ""
+}
+]

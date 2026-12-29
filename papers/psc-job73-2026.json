@@ -1,0 +1,857 @@
+[
+{
+"id": "psc-job73-2026-3",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The largest unit to measure distance is",
+"options": [
+"light year",
+"Parsec",
+"Astronomical Unit",
+"Km"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-5",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The power of a crane which can lift a car of mass 2000 kg upto a height of 30 m within one minute is",
+"options": [
+"588 KW",
+"39.2 KW",
+"9.8 KW",
+"58.8 KW"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-6",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "When we shake the branches of a mango tree, ripe mangoes fall down. This is due to",
+"options": [
+"inertia of motion",
+"inertia of rest",
+"inertia of direction",
+"none of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-7",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "From the following statements, which represents negative work ?",
+"options": [
+"Work done by gravity on a ball falling down",
+"Work done by the electrostatic force when a positive charge is brought near another negative charge",
+"Work done by the gravitational force of earth on moon",
+"Work done by a man who carefully places a glass sheet on the floor"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-9",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The minimum distance between two points in a wave having the same phase is called",
+"options": [
+"Frequency",
+"Wavelength",
+"Phase Constant",
+"Amplitude"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-10",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Identify the odd one.",
+"options": [
+"Radio wave",
+"micro wave",
+"matter wave",
+"X-ray"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-11",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Thermodynamic process in which temperature is constant is",
+"options": [
+"Isobaric process",
+"Isochoric process",
+"Isothermal process",
+"Adiabatic process"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-12",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The temperature in Fahrenheit Scale equivalent to 100°C is",
+"options": [
+"98°F",
+"273°F",
+"212°F",
+"100°F"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-13",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The uniform velocity attained by raindrops when falling freely",
+"options": [
+"Terminal velocity",
+"Critical velocity",
+"Average velocity",
+"Instantaneous velocity"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-14",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The principle behind dynamic lift of aircraft wing while moving through air",
+"options": [
+"Pascal’s law",
+"Hooke’s law",
+"Bernoulli’s Principle",
+"Wheatstone’s Principle"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-15",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The magnetic field on the axis of a current carrying toroidal solenoid depends on\ni. Permeability of its core\nii. Radius of the toroid\niii. Number of turns per unit length\niv. Current flowing through it",
+"options": [
+"i and iv",
+"ii and iv",
+"i, iii and iv",
+"ii, iii and iv"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-17",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The speed of propagation of electromagnetic wave through a medium depends on\ni. permittivity of medium\nii. permeability of medium\niii. frequency of wave\niv. temperature of medium",
+"options": [
+"i and ii",
+"i, ii and iv",
+"All of the above",
+"iii only"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-22",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Three band colour code combinations for some resistors are given below.\ni. Brown Brown Brown\nii. Orange Orange Orange\niii. Black Black Black\niv. Red Red Red Among these, combination/combinations which are not usually find in resistors is",
+"options": [
+"i and iv",
+"ii",
+"iii",
+"i and ii"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-23",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A diverging lens of power 4 dioptre and a converging lens of power 8 dioptre are combined together, the focal length of combination.",
+"options": [
+"25 cm",
+"0.25 cm",
+"8.5 cm",
+"8.5 m"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-27",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "If a radioactive element having half life of 20 minutes is undergoing beta decay. The fraction of radioactive element remains undecayed after 80 minutes will be",
+"options": [
+"1/6",
+"1/32",
+"1/16",
+"1/12"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-30",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "statement 1 : Resistivity of a semiconductor is greater than that of a conductor.\nstatement 2 : Semiconductor has negative temperature coefficient of resistance.",
+"options": [
+"Both 1 and 2 are correct",
+"1 is correct 2 is incorrect",
+"2 is correct 1 is incorrect",
+"Both 1 and 2 are incorrect"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-31",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is commonly used as an emulsifying agent ?",
+"options": [
+"Soap",
+"Sugar",
+"Sand",
+"Salt"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-32",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "How many moles are present in 9 gm water ?",
+"options": [
+"1 mol",
+"2 mol",
+"0.5 mol",
+"3 mol"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-33",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which atom is best explained by Bohr model ?",
+"options": [
+"Helium",
+"Oxygen",
+"Neon",
+"Hydrogen"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-34",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "How many orbitals are present in a d subshell ?",
+"options": [
+"7",
+"3",
+"5",
+"1"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-35",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct ?\ni. A solution of pH 8 is basic.\nii. Acidic solutions have pH greater than 7.\niii. As pH increases acidity decreases.",
+"options": [
+"only ii",
+"only i and iii",
+"only ii and iii",
+"only i"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-36",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "milk is an example of",
+"options": [
+"foam",
+"sol",
+"emulsion",
+"gel"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-37",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "molarity changes with temperature because",
+"options": [
+"mass of solute changes",
+"Number of moles changes",
+"Volume of solution changes",
+"density of solute changes"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-38",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The cell commonly used in hearing aids is",
+"options": [
+"mercury cell",
+"Fuel cell",
+"daniell cell",
+"Nickel-Cadmium cell"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-40",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which one of the following metals does not dissolve in concentrated nitric acid due to passivation ?",
+"options": [
+"Zinc",
+"Aluminium",
+"Copper",
+"magnesium"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-46",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statements is/are true regarding the disadvantages of using hard water in domestic and industrial settings ?\n1. Hard water forms scales in boilers, reducing heat transfer efficiency.\n2. It enhances the cleansing action of soaps and detergents.\n3. It leads to wastage of soap due to formation of scum.\n4. It prevents corrosion in industrial pipelines due to its mineral content.",
+"options": [
+"1 and 3 only",
+"2 and 4 only",
+"1, 3 and 4 only",
+"All statements are correct"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-49",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which hydrocarbon contains only single covalent bonds ?",
+"options": [
+"Alkene",
+"Alkyne",
+"Alkane",
+"Aromatic hydrocarbon"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-52",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which purification method is suitable for separating a mixture of Iodine and Common salt ?",
+"options": [
+"Fractional distillation",
+"Sublimation",
+"Steam distillation",
+"Crystallisation"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-53",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which reagent is commonly used to distinguish phenol and ethanol ?",
+"options": [
+"Neutral ferric chloride solution",
+"Fehling’s solution",
+"Tollen’s reagent",
+"Benedicts solution"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-54",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which compound give Brisk effervescence with sodium metal ?",
+"options": [
+"Benzene only",
+"Acetone only",
+"Benzaldehyde only",
+"Ethanol and Phenol"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-56",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which artificial sweetener is not suitable for cooking, because it decompose on heating ?",
+"options": [
+"Saccharin",
+"Sucralose",
+"Aspartame",
+"Alitame"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-59",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The total rate of conversion of light energy into chemical energy of organic molecules within an ecosystem is called",
+"options": [
+"Net Primary Productivity",
+"Net Secondary Productivity",
+"Gross Primary Productivity",
+"Gross Secondary Productivity"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-60",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which chromosome has a terminal centromere ?",
+"options": [
+"Acrocentric",
+"metacentric",
+"Telocentric",
+"Sub-metacentric"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-61",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Restriction enzyme EcoRI cleaves DNA at which specific sequence ?",
+"options": [
+"GTATAT",
+"AAGCTT",
+"AAGTTC",
+"GAATTC"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-62",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Exine of a pollen grain is formed of",
+"options": [
+"Callose",
+"Sporopollenin",
+"lignin",
+"Pectose"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-64",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "An abnormal gene is replaced by a normal gene. This process is known as",
+"options": [
+"Cloning",
+"mutation",
+"Gene therapy",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-65",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Tapetum is seen in which of the following parts ?",
+"options": [
+"Ovary wall",
+"Anther wall",
+"male gametophyte",
+"Female gametophyte"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-66",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Virus-free plants can be obtained by",
+"options": [
+"meristem culture",
+"Embryo culture",
+"Root culture",
+"Antibiotic treatment"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-67",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Enzymes required for the Polymerase Chain Reaction (PCR) are",
+"options": [
+"RNA Polymerase",
+"Taq Polymerase",
+"Ribonuclease",
+"Endonuclease"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-68",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The number of chromosomes in the nucellus is 16. Then the number of chromosomes in the megaspore mother cell would be",
+"options": [
+"8",
+"32",
+"24",
+"16"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-69",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Spirulina is an example of",
+"options": [
+"Edible fungus",
+"Fortified rice",
+"Biopesticide",
+"Single cell protein"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-70",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Hydrophily occurs in which plant ?",
+"options": [
+"Eicchornia",
+"Nymphaea",
+"Vallisneria",
+"Nelumbo"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-71",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In which organisms does mitotic cell division take place in haploid cells ?",
+"options": [
+"House fly",
+"Male honey bee",
+"Female honey bee",
+"Fruit fly"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-74",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Select the structures that are not parts of the female reproductive system.\ni. Ampulla | ii. Vas deferens iii. Epididymis iv. Infundibulum",
+"options": [
+"i, ii",
+"i, iv",
+"ii, iii",
+"iii, iv"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-76",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "English",
+"question": "different types of joints and their locations in the human body are given below. Select the correctly matched pairs.\ni. Hinge joint – between humerus and pectoral girdle\nii. Ball and socket joint – Knee joint\niii. Pivot joint – between atlas and axis\niv. Gliding joint – between the carpals",
+"options": [
+"iii, iv",
+"i, ii",
+"ii, iii",
+"i, iv"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-77",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "match the glands with their respective hormones.\n1. Adrenal gland | a. melatonin\n2. Thymus gland | b. Glucagon\n3. Pineal gland | c. Glucocorticoids\n4. Pancreas | d. Thymosin",
+"options": [
+"1-c, 2-d, 3-a, 4-b",
+"1-b, 2-d, 3-a, 4-c",
+"1-a, 2-d, 3-b, 4-c",
+"1-d, 2-a, 3-c, 4-b"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-78",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is not a copper releasing IUd ?",
+"options": [
+"CuT",
+"multiload 375",
+"lNG-20",
+"Cu7"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-79",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Identify the correct option regarding different chromosomal disorders.\ni. Turner’s syndrome : Genetic disorder caused due to the presence of additional copy of the chromosome number 21.\nii. Klinefelter’s syndrome : Genetic disorder caused due to the presence of an additional copy of X-chromosome.\niii. down’s syndrome : Genetic disorder caused due to the absence of one of the X-chromosomes.",
+"options": [
+"i, iii",
+"ii",
+"ii, iii",
+"iii"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-80",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which type of sex determination is found in human beings ?",
+"options": [
+"ZZ-ZW",
+"XX-XO",
+"XX-Xy",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-81",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following forms the “beads-on-string” appearance of chromatin ?",
+"options": [
+"Ribosome",
+"Centrosome",
+"Chromosome",
+"Nucleosome"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-83",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Select all the secondary lymphoid organs from the following :\ni. Spleen | ii. Bone marrow\niii. Thymus | iv. Tonsils",
+"options": [
+"i, iv",
+"i, ii",
+"iii, iv",
+"i, iii"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-84",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is the widely used diagnostic test for AIdS ?",
+"options": [
+"Widal test",
+"ElISA",
+"mantoux test",
+"mAT test"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-85",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Identify the phylum that exhibits metagenesis.",
+"options": [
+"Arthropoda",
+"Porifera",
+"Echinodermata",
+"Coelenterata"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-88",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The number of different teams of 7 players that can be chosen from 10 players is",
+"options": [
+"110",
+"120",
+"130",
+"115"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-89",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "How many chords can be drawn through 19 points on a circle ?",
+"options": [
+"210",
+"211",
+"171",
+"181"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-91",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A man starts repaying a loan as first instalments of ₹ 100. If he increases the instalment by ₹ 5 every month, what will be the 30th instalment ?",
+"options": [
+"215",
+"225",
+"245",
+"255"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job73-2026-96",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Range of signum function is",
+"options": [
+"{–1, 0, 1}",
+"{–1, 0, –1}",
+"{1, 0, 1}",
+"{0, 1, 0}"
+],
+"answer": 0,
+"explanation": ""
+}
+]

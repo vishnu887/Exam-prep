@@ -1,0 +1,962 @@
+[
+{
+"id": "psc-job789-2024-11",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The critical speed of a DC generator is defined as the speed at which :",
+"options": [
+"No voltage is induced in the armature",
+"The generated voltage is maximum",
+"The generated voltage drops to zero",
+"The commutation becomes ineffective"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-12",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The function of the commutator in a DC generator is to :",
+"options": [
+"Convert AC voltage to DC voltage",
+"Control the speed of the generator",
+"Change the direction of the induced current",
+"Maintain constant voltage output"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-13",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A DC generator is said to be over compounded when :",
+"options": [
+"Its generated voltage is greater than its terminal voltage",
+"Its terminal voltage is greater than its generated voltage",
+"Its speed is greater than its rated speed",
+"Its efficiency is maximum"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-14",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which parameter does not affect the regulation of a transformer?",
+"options": [
+"Load power factor",
+"Transformer core material",
+"Frequency of the supply",
+"Transformer winding resistance"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-15",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The leakage reactance of a transformer depends primarily on :",
+"options": [
+"Core material",
+"Number of turns in the windings",
+"Frequency of the supply",
+"Size of the transformer"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-16",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which type of transformer core material exhibits the highest permeability?",
+"options": [
+"Silicon steel",
+"Ferrite",
+"Cast iron",
+"Aluminum"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-18",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The primary advantage of a salient-pole rotor in alternators is :",
+"options": [
+"Higher stability during load changes",
+"Higher efficiency at high speeds",
+"Ease of manufacture and maintenance",
+"Lower mechanical stresses"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-20",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The pitch factor in an alternator winding refers to :",
+"options": [
+"The ratio of conductor length to pole pitch",
+"The ratio of pole pitch to pole arc",
+"The ratio of distribution factor to winding factor",
+"The ratio of turns per coil to total turns in the winding"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-22",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "For a transmission line exhibiting significant Ferranti effect, what type of compensation would be most effective in mitigating it?",
+"options": [
+"Series capacitive compensation",
+"Series inductive compensation",
+"Shunt capacitive compensation",
+"Shunt inductive compensation"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-23",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In the context of pollution performance of insulators, which parameter is most critical for evaluating the flashover voltage of a contaminated insulator?",
+"options": [
+"Specific creepage distance",
+"Dielectric strength of the insulator material",
+"Surface roughness",
+"Mechanical tensile strength"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-24",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is a factor of critical consideration when designing an SF6 circuit breaker to ensure reliable operation at extreme temperatures?",
+"options": [
+"The thickness of the insulator materials",
+"The dielectric strength of the SF6 gas under varying pressure",
+"The mechanical strength of the moving contacts",
+"The heating effect of the circuit breaker during operation"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-25",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What harmonic component is used to provide restraining torque in an over current relay to avoid false tripping during transformer inrush current?",
+"options": [
+"Fundamental",
+"Second harmonic",
+"Fifth harmonics",
+"Seventh harmonics"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-26",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Choose the correct option. Given :\nAssertion [A] : Arcing ground faults are often more challenging to detect compared to solid ground faults.\nReason [R] : Arcing ground faults have higher impedance and produce less fault current, making detection by conventional protection schemes more difficult.",
+"options": [
+"Both Assertion and Reason are correct, and the Reason is the correct explanation for the Assertion",
+"Both Assertion and Reason are correct, but the Reason is not the correct explanation for the Assertion.",
+"Assertion is correct, but the Reason is incorrect",
+"Both Assertion and Reason are incorrect"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-27",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Choose the correct option. Given :\nAssertion [A] : A higher power angle increases the critical clearing time of a transmission line.\nReason [R] : The critical clearing time is the time interval within which a fault must be cleared to maintain system stability.",
+"options": [
+"Both Assertion and Reason are correct, and the Reason is the correct explanation for the Assertion",
+"Both Assertion and Reason are correct, but the Reason is not the correct explanation for the Assertion",
+"Assertion is correct, but Reason is incorrect",
+"Assertion is incorrect, but Reason is correct"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-29",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Why is a relay coordination study crucial in a power system?",
+"options": [
+"To ensure all relays operate simultaneously",
+"To minimize the number of relays in the system",
+"To ensure selective isolation of the faulty section while maintaining system stability",
+"To reduce the cost of relay installation"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-31",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Assertion [A] : Eddy current damping cannot be used in moving iron instruments.\nReason [R] : Moving iron instruments have a very weak operating magnetic field, and the introduction of a permanent magnet required for eddy current damping would distort the operating magnetic field.",
+"options": [
+"Both [A] and [R] are individually true but [R] is not the correct explanation of [A]",
+"Both [A] and [R] are true and [R] is the correct explanation of [A]",
+"[A] is true, [R] is false",
+"[A] is false, [R] is true"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-32",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Two wattmeters are connected to measure the total power in a three-phase system supplying a balanced load. The readings are 10.2 kW and –2.5 kW, respectively. It can be concluded that the power factor of the circuit is :",
+"options": [
+"unity",
+"zero",
+"0.5 (lagging)",
+"less than 0.5 (lagging)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-33",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In an electrodynamometer type wattmeter, the inductance of pressure coil circuit produces error and the instrument gives :",
+"options": [
+"high reading on lagging power factor and low reading on leading power factor",
+"low reading on lagging power factor and high reading on leading power factor",
+"low reading on lagging power factor and zero reading on leading power factor",
+"indication of wattmeter is not affected by the effect of pressure coil inductance"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-36",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In measurement systems, errors arising from the pointer and the scale not being on the same plane are called :",
+"options": [
+"random error",
+"backlash",
+"hysteresis",
+"parallax error"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-38",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The phase error in a single-phase energy meter is compensated by :",
+"options": [
+"adjustable copper band placed over the central limb of the shunt magnet",
+"lag adjustment",
+"self-braking action",
+"preliminary light load adjustment"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-39",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following quantity cannot be measured/determined using hall effect?",
+"options": [
+"Magnetic field strength",
+"Displacement",
+"Type of semiconductor",
+"Diffusion constant"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-40",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The horizontal deflection plates in a CRT are 20 mm long and 5 mm apart. The centre of the plates is 20 cm from the screen. The deflection sensitivity for an accelerating voltage of 1000V is :",
+"options": [
+"0.2 mm/V",
+"0.8 mm/V",
+"0.4 mm/V",
+"0.1 mm/V"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-41",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Two thyristors of same rating and same specifications :",
+"options": [
+"will have equal turn-on and turn-off periods",
+"will have equal turn-on, but unequal turn-off periods",
+"may have equal or unequal turn-on and turn-off periods",
+"will have unequal turn-on and turn-off periods"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-44",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A single phase full bridge inverter can operate in load commutation mode if the load type is :",
+"options": [
+"RL",
+"Critically damped RLC",
+"Under damped RLC",
+"Over damped RLC"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-46",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The di/dt rating of an SCR is specified for its :",
+"options": [
+"rising gate current",
+"decaying anode current",
+"rising anode current",
+"decaying gate current"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-47",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A differential amplifier has a differential gain of 20,000 and CMRR of 80dB. The common mode gain of the amplifier will be :",
+"options": [
+"250",
+"2",
+"0.5",
+"0.004"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-50",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The turn on time of an SCR in series with an RL circuit can be reduced by :",
+"options": [
+"increasing R",
+"increasing L",
+"decreasing L",
+"decreasing R"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-51",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The distribution that offers an appropriate framework for representing the inherent uncertainty and variability in activity durations within a PERT chart.",
+"options": [
+"Beta",
+"Binomial",
+"Poisson",
+"Normal"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-52",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "If the pessimistic completion time for an activity is 10 days and the optimistic completion time is 4 days, the variance of the activity’s duration will be :",
+"options": [
+"1",
+"3",
+"4",
+"5"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-53",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "An initial feasible solution for a transportation problem can be obtained using :",
+"options": [
+"Optimal solution",
+"North-west corner rule",
+"Vogels’s approximate solution",
+"Minimal Cost Solution"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-54",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "EOQ formula is taken using :",
+"options": [
+"Integral Calculus",
+"Matrix Algebra",
+"Multi variance analysis",
+"Differential Calculus"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-55",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following principles is most commonly applied in material handling?",
+"options": [
+"Unit Load Principle",
+"Ohm’s Principle",
+"Newton’s Principle",
+"Gravitation Principle"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-56",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In micro motion study SIMO stands for :",
+"options": [
+"Standard Industrial Motion",
+"Sequential and Intermittent Motion",
+"Simultaneous Motion Cycle",
+"Standardized Input and Output Motion"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-57",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The shift of the mean describes the process where the mean moves from its current value to a new value and stays constant thereafter is called :",
+"options": [
+"Continuous",
+"Abrupt",
+"Random",
+"Sustained"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-60",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Standard normal distribution has following properties :",
+"options": [
+"Both Mean and variance is same and equal to 1",
+"Both standard deviation and variance is same and equal to zero",
+"Mean value zero and variance value one",
+"Both Mean and standard deviation is same"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-61",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which crystal structure is most commonly found in pure iron at room temperature ?",
+"options": [
+"BCC",
+"FCC",
+"HCP",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-62",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which furnace is primarily used for the manufacturing of pig iron ?",
+"options": [
+"Cupola furnace",
+"Blast furnace",
+"Electric arc furnace",
+"Induction furnace"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-63",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which welding process uses a flux-coated electrode to generate heat?",
+"options": [
+"TIG welding",
+"MIG welding",
+"Arc welding",
+"Gas welding"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-64",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the function of electrode coating in arc welding?",
+"options": [
+"Improves electrical conductivity",
+"Protects the weld from oxidation",
+"Increases hardness of the weld",
+"Acts as a heat insulator"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-65",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which type of welding is suitable for joining thick sections of metal in a single pass?",
+"options": [
+"Gas welding",
+"TIG welding",
+"MIG welding",
+"Thermit welding"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-66",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the primary cause of porosity in welds?",
+"options": [
+"Inadequate shielding gas",
+"Too high welding current",
+"Insufficient filler metal",
+"Excessive welding speed"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-67",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which type of cutting involves the tool being fed at an angle to the direction of the workpiece’s rotation?",
+"options": [
+"Orthogonal cutting",
+"Oblique cutting",
+"Parallel cutting",
+"Conventional cutting"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-68",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which machine tool is used primarily for producing flat surfaces in metalworking?",
+"options": [
+"Lathe",
+"Milling machine",
+"Shaper",
+"Drilling machine"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-69",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the main purpose of indexing in milling operations?",
+"options": [
+"To rotate the workpiece",
+"To align the cutting tool",
+"To move the workpiece longitudinally",
+"To divide the workpiece for angular cuts"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-70",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which property of materials describes the ability to resist permanent deformation under load?",
+"options": [
+"Toughness",
+"Ductility",
+"Hardness",
+"Elasticity"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-72",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Tooth paste is an example of :",
+"options": [
+"Pseudo plastic fluid",
+"Dialatant fluid",
+"Bingham plastic fluid",
+"Visco elastic fluid"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-73",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which type of blades are used for getting high pressure ratio in centrifugal pumps?",
+"options": [
+"radial blades",
+"forward curved blades",
+"backward curved blades",
+"does not depend on blade curvature"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-74",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A negative slip will occur in a reciprocating pump when :",
+"options": [
+"suction pipe is long",
+"delivery pipe is short",
+"pump is running at high speed",
+"all the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-76",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The characteristic length for calculating the Reynold’s number of water flowing in a channel of height 4 m and width 8 m is :",
+"options": [
+"6 m",
+"8 m",
+"10 m",
+"12 m"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-77",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "One torr is approximately equal to –––––––––– Pascal.",
+"options": [
+"33.33 pascal",
+"66.66 pascal",
+"133.33 pascal",
+"760 pascal"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-78",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In the case of free vortex flow, as the radius increases the velocity :",
+"options": [
+"Decreases",
+"Increases",
+"Remains constant",
+"Follows a sinusoidal trend"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-80",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Water flows through a horizontal convergent pipe having 6 cm diameter at the inlet and 4 cm diameter at the outlet, if a pressure drop of 100 pa occurs while flowing from inlet to exit. What is the velocity of water at pipe exit?",
+"options": [
+"0.2 m/s",
+"0.4 m/s",
+"0.6 m/s",
+"0.8 m/s"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-81",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which one of the following is an inversion of double slider crank mechanism?",
+"options": [
+"Skotch Yoke mechanism",
+"Peaucellier mechanism",
+"Watt’s indicator",
+"Reciprocating engine"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-84",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Two Involute gears are in mesh. The number of teeth on pinion is 20 and the gear ratio is 2. The pitch is 5 mm with the pitch line velocity 1.5 m/s. What is the length of the path of approach if it is greater than the length of path of recess and if the maximum velocity of sliding is 0.45 m/s?",
+"options": [
+"15 mm",
+"10 mm",
+"12 mm",
+"12.5 mm"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-85",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In the case of a flywheel, the ratio of maximum fluctuation of energy to the rotational kinetic energy is :",
+"options": [
+"coefficient of fluctuation of speed",
+"half the coefficient of fluctuation of speed",
+"double the coefficient of fluctuation of speed",
+"one-fourth the coefficient of fluctuation of speed"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-87",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "If the diameter of a long column is reduced by 80% the percentage reduction in Euler’s buckling load will be :",
+"options": [
+"99.84%",
+"98.84%",
+"20%",
+"96.84%"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-91",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In Otto cycle the heat addition takes place at :",
+"options": [
+"Constant Pressure",
+"Constant Volume",
+"Constant Entropy",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-92",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Among the following fuels which has the highest calorific value?",
+"options": [
+"Kerosene",
+"Petrol",
+"Methane",
+"LPG"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-94",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The heat transfer in natural convection is significantly affected by :",
+"options": [
+"Grashoff Number",
+"Stanton Number",
+"Prandtl Number",
+"Reynolds Number"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-95",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The position of cooling fan in an automobile is –––––––––– the radiator.",
+"options": [
+"In front of",
+"At the top of",
+"By the side of",
+"Behind"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-96",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Efficiency of a refrigerator –––––––––– COP.",
+"options": [
+"Is directly proportional to",
+"Independent of",
+"Equal to",
+"Inversely proportional to"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-97",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The lowest temperature component in a vapour compression cycle is :",
+"options": [
+"Condenser",
+"Compressor",
+"Evaporator",
+"Expansion valve"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-98",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is not a desirable property of a refrigerant?",
+"options": [
+"Low freezing point",
+"High thermal conductivity",
+"Low specific volume",
+"Low latent heat of vaporisation"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job789-2024-99",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The difference between dry bulb temperature and wet bulb temperature is :",
+"options": [
+"Wet bulb depression",
+"Dew point depression",
+"Dry bulb depression",
+"Degree of saturation"
+],
+"answer": 0,
+"explanation": ""
+}
+]

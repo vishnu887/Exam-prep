@@ -1,0 +1,1382 @@
+[
+{
+"id": "psc-53-2026-1",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which programme of ELEFAN provides the estimation of growth parameters?",
+"options": [
+"ELEFAN-I",
+"ELEFAN-II",
+"ELEFAN-III",
+"ELEFAN-IV"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-2",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the term used for the group of fish of same age belonging to same stock?",
+"options": [
+"Year class",
+"Zero year class",
+"Age group",
+"Cohort"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-3",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the name of stock, when abundance is over MSY?",
+"options": [
+"Under exploited",
+"Over exploited",
+"Virgin stock",
+"Equilibrium stock"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-4",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the annual mortality rate, if survival rate is 0.54?",
+"options": [
+"0.44",
+"0.54",
+"0.46",
+"0.64"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-5",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is not a Surplus Production Model?",
+"options": [
+"Schaefer model",
+"Fox model",
+"Ricker model",
+"Pella Tomlinson"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-6",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct for estimation of MEY?\n(i) It shows the relationship between sustainable revenue, fishing costs and fishing effort.\n(ii) The open access point where earning from the catch just balance the fishing cost.\n(iii) The level of fishing effort required to get the MEY occurs at one third of the fishing effort than MSY.",
+"options": [
+"Only (i) & (ii)",
+"Only (ii) & (iii)",
+"Only (i) & (iii)",
+"All the above (i), (ii) & (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-8",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct for natural mortality (M) of fish?\n(i) Small Pelagic fishes have higher initial natural mortality\n(ii) Natural mortality is related to longevity\n(iii) Fish mature early in life have high natural mortality",
+"options": [
+"Only (i) & (ii)",
+"Only (ii) & (iii)",
+"Only (i) & (iii)",
+"All the above (i), (ii) & (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-9",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct for application of remote sensing in fisheries?\n(i) It focuses in data collection of remote location.\n(ii) It is a software based frame wok.\n(iii) It is used to locate PFZ.",
+"options": [
+"Only (i) & (ii)",
+"Only (i) & (iii)",
+"Only (ii) & (iii)",
+"All the above (i), (ii) & (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-10",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct for eumetric fishing?\n(i) It focuses on implementing specific mesh sizes.\n(ii) It provides the ideal combination of fishing level and mesh size.\n(iii) It decreases the operational cost.",
+"options": [
+"Only (i) & (ii)",
+"Only (i) & (iii)",
+"Only (ii) & (iii)",
+"All the above (i), (ii) & (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-11",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "With reference to the “Malia boat”, consider the following points.\n(1) Flat bottom boat which measure about 6-7 m in length, breadth 1.5 m with 65 cm draft.\n(2) Ends are pointed and there is a small rudder.\n(3) Carvel planking.\n(4) Two masts carry two lateen sails.\n(5) Used in tidal waters for prawn fishery. Which of the above points are the features of the Malia boat?",
+"options": [
+"(1) and (2) only",
+"(1), (2), (4) and (5) only",
+"(1), (2), (3) and (4) only",
+"(1), (2), (3) and (5) only"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-12",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "With reference to the “Boat construction”, consider the following materials.\n(1) Wood\n(2) Steel\n(3) Copper\n(4) Aluminum\n(5) Ferro–cement Which of the above materials are considered as ideal for construction of the boat?",
+"options": [
+"(1) and (2) only",
+"(1), (2), (4) and (5) only",
+"(1), (2), (3) and (4) only",
+"(1), (2), (3) and (5) only"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-13",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Consider the following devices.\n(1) Battery, switch\n(2) Bentix\n(3) Starter pinion\n(4) Flywheel\n(5) Air compressor, Air bottle Which of the above have link with the electrical starting system of marine engine?",
+"options": [
+"(1), (2) and (3) only",
+"(1), (2), (3) and (4) only",
+"(1), (4) and (5) only",
+"(1), (2), (3), (4) and (5) only"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-14",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "With reference to the “Deck layout”, consider the following areas?\n(1) Aft or stern deck\n(2) Side decks\n(3) Engine room\n(4) Main working deck\n(5) Fore deck Which of the above are the main areas, with reference to the “Deck layout”?",
+"options": [
+"(1) and (2) only",
+"(1), (2), (4) and (5) only",
+"(1), (2), (3) and (4) only",
+"(1), (2), (3) and (5) only"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-15",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Consider the following statements:\nAssertion [A] : Whenever the boat is heeled, there is change in the position of centre of gravity, while the position of centre of buoyancy remains same.\nReason [R] : The position of centre of gravity changes due to change in position of the body, but the volume of displacement of the boat remains same.\nChoose the correct answer from the options given below:",
+"options": [
+"Both Assertion and Reason are true and Reason is the correct explanation for the Assertion",
+"Both Assertion and Reason are true and Reason is not the correct explanation for the Assertion",
+"Assertion is true, but Reason is false",
+"Both Assertion and Reason are false"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-16",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "With reference to the “Fishing gear”, consider the following statements.\n(1) Gill net is dragged at the bottom with the help of the otter boards.\n(2) Pole and line fishing is commercially used in Lakshadweep to catch Tuna.\n(3) Purse seine net is used to catch shoal of fish by encircling. Which of the above statements are correct?",
+"options": [
+"(1) and (2) only",
+"(2) and (3) only",
+"(1) and (3) only",
+"(1), (2) and (3) only"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-17",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Match List-I with List-II :\nList-I | List-II\n(a) Poly Amide | (I) PVAA\n(b) Poly Vinylidine Alcohol | (II) PVC\n(c) Poly Ester | (III) PA\n(d) Poly Vinyl Chloride | (IV) PES\n(V) PVA\nChoose the correct answer from the options given below :\n(a) (b) (c) (d)",
+"options": [
+"I III II V",
+"II V III I",
+"III I IV II",
+"III I II IV"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-18",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Match List-I with List II :\nList-I | List II\n(a) Oval type otter board (I) Dragged at the bottom/ Mid-water / pelagic.\n(b) Trawling | (II) Used to get the Horizontal mouth opening of the net\n(c) Bobbins | (III) Used to get the Vertical mouth opening of the net\n(d) Head rope and foot rope (IV) Used in rocky and uneven bottom\n(V) Used in pole and line fishing\nChoose the correct answer from the options given below :\n(a) (b) (c) (d)",
+"options": [
+"I IV V III",
+"V II III I",
+"II I IV III",
+"III II IV I"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-19",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "English",
+"question": "Consider the following pairs\nWebbing | Merits and Demerits\n(1) Knotless webbing | – It is less in weight\n(2) Knotted webbing | – It is more in weight\n(3) Trawl net | – PP twine\n(4) Squid Jigging | – Nylon How many pairs given above are correctly matched?",
+"options": [
+"Only one pair",
+"Only two pairs",
+"Only three pairs",
+"All four pairs"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-20",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Match List-I with List II :\nList-I | List II\n(a) Trawling | (I) Nylon webbing\n(b) Purse Seining | (II) Monofilament\n(c) Pole and line | (III) Poly propylene webbing\n(d) Gill net | (IV) Coir webbing\n(V) Monofilament/Nylon webbing\nChoose the correct answer from the options given below:\n(a) (b) (c) (d)",
+"options": [
+"I IV V III",
+"III I II V",
+"IV I V II",
+"III II IV I"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-21",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "With reference to the “INTERNATIONAL CODE OF SIGNALS” consider the following\nstatements.\n(1) My engines are going astern.\n(2) I require a TUG.\n(3) When made by fishing vessel “it means” I am shooting my nets. Which of the above meanings are correct according to the international code of signal “ZULU”?",
+"options": [
+"(1) and (2) only",
+"(2) and (3) only",
+"(1) and (3) only",
+"(1), (2) and (3)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-22",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "With reference to the “LIFE SAVING APPLIANCES” consider the following statements :\n(1) Inner diameter is 400 mm.\n(2) Outer diameter is 800 mm.\n(3) Inner diameter is 600 mm. Which of the above statements are correct of an approved “LIFE BUOY”?",
+"options": [
+"(1) and (2) only",
+"(2) and (3) only",
+"(1) and (3) only",
+"(1), (2) and (3)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-23",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "English",
+"question": "Consider the following pairs :\nCode of signal | Its meaning\n(1) O (Oscar) | – Man over board\n(2) F (Foxtrot) – I have a diver down, keep clear of me at slow speed\n(3) U (Uniform) – You are running into danger\n(4) Y (Yankee) – I am dragging my Anchor How many pairs given above are correctly matched?",
+"options": [
+"Only one pair",
+"Only two pairs",
+"Only three pairs",
+"All four pairs"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-24",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Considering the ‘Rule of the Road’ (ROR) to avoid collision out at sea.\n(1) A ‘sailing vessel’.\n(2) A ‘power driven vessel’.\n(3) A ‘vessel aground’. Which of these vessels has to be kept out of the way of a vessel which is engaged in trawling?",
+"options": [
+"(1) and (2) only",
+"(2) and (3) only",
+"(1) and (3) only",
+"(1), (2) and (3)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-25",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "With reference to the “Vessel at Distress” consider the following statements:\n(1) International code of signals indicated by NC.\n(2) Slowly and repeatedly raising and lowering of arms outstretched on each side.\n(3) Use of sextant. Which of the above statements are correct?",
+"options": [
+"(1) and (2) only",
+"(2) and (3) only",
+"(1) and (3) only",
+"(1), (2) and (3)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-26",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct with reference to uFiSh1.0?\n(i) It is an ISO Global Food Composition Database for Fish and Shellfish\n(ii) It provides energy, macronutrients, minerals, vitamins, amino acids and fatty acids data for various fish and shellfish species\n(iii) The database contains a total of 78 fish and shellfish species, holding 515 food entries",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (i) and (iii)",
+"All the above (i), (ii) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-28",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Assertion [A] : Dehydration produces good quality fish with better texture retention and low risk of contamination\nReason [R] : Dehydration is a slow process done in mechanical dryers at fluctuating temperature.",
+"options": [
+"Both [A] and [R] are true; and [R] is the correct explanation of [A]",
+"Both [A] and [R] are true but [R] is NOT the correct explanation of [A]",
+"[A] is true, but [R] is false",
+"[A] is false, but [R] is true"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-31",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct relating to refrigerants used in fish preservation?\n(i) R717 is used in large-scale and industrial cold storage system\n(ii) Liquid Nitrogen is a cryogenic refrigerant used for direct-contact rapid freezer\n(iii) R12 is employed in modern block ice and flake ice machines used to chill fish",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (iii)",
+"Only (ii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-32",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A Fishing Harbour needs ice that cools rapidly without damaging fish. Which one is most suitable?",
+"options": [
+"Dry ice",
+"Flake ice",
+"Tube ice",
+"Slush ice"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-33",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Arrange the refrigeration cycle in sequence?\n1. Compression\n2. Condensation\n3. Expansion\n4. Evaporation",
+"options": [
+"4, 1, 2, 3",
+"2, 1, 4, 3",
+"1, 3, 2, 4",
+"1, 2, 3, 4"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-34",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Match the fish products with the most suitable packaging\n(1) Fresh chilled fish | (a) HDPE bags\n(2) Fish pickle | (b) EPS boxes\n(3) Salted fish | (c) LDPE pouches\n(4) Surimi | (d) PET jars",
+"options": [
+"(1) – (c), (2) – (d), (3) – (b), (4) – (a)",
+"(1) – (d), (2) – (b), (3) – (a), (4) – (c)",
+"(1) – (b), (2) – (d), (3) – (a), (4) – (c)",
+"(1) – (c), (2) – (a), (3) – (d), (4) – (b)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-36",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Assertion [A] : Acid value is used to assess fish quality\nReason [R] : It indicates enzymatic hydrolysis of fish phospholipids.",
+"options": [
+"Both [A] and [R] are true; and [R] is the correct explanation of [A]",
+"Both [A] and [R] are true but [R] is NOT the correct explanation of [A]",
+"[A] is true, but [R] is false",
+"[A] is false, but [R] is true"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-37",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Match the instrumental fish quality assessment methods\n(1) HPLC | (a) Heavy metals – Cd, As, Pb, Hg\n(2) GC-MS | (b) Histamine, Biogenic amines\n(3) NIR Spectroscopy (c) Benzopyrene, PAH\n(4) ICP-MS | (d) Free fatty acid, TVB-N",
+"options": [
+"(1) – (c), (2) – (d), (3) – (a), (4) – (b)",
+"(1) – (b), (2) – (c), (3) – (d), (4) – (a)",
+"(1) – (d), (2) – (c), (3) – (a), (4) – (b)",
+"(1) – (b), (2) – (a), (3) – (d), (4) – (c)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-38",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Assertion [A] : Salmonellosis is frequently caused by naturally occurring marine bacteria in fish\nReason [R] : Salmonella contamination usually occurs through fecal contamination and poor hygiene",
+"options": [
+"Both [A] and [R] are true; and [R] is the correct explanation of [A]",
+"Both [A] and [R] are true but [R] is NOT the correct explanation of [A]",
+"[A] is true, but [R] is false",
+"[A] is false, but [R] is true"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-39",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In HACCP implementation, a metal detector installed after packaging is primarily an example of",
+"options": [
+"Pre-requisite programme",
+"Corrective action",
+"Critical control point",
+"Verification audit"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-40",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct with reference to Seafood Regulations?\n(i) FSSAI primarily regulates food safety standards for seafood sold domestically and seafood imported to India\n(ii) A seafood batch is considered non-compliant, if it passes microbiological limits and lacks mandatory labelling\n(iii) A seafood testing laboratory gets NABL accreditation fulfilling ISO 22001 requirements\n(iv) In seafood processing plants, HACCP is mainly intended to control sanitation and hygiene conditions",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iv)",
+"Only (ii) and (iii)",
+"Only (ii) and (iv)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-41",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A symbiotic relationship in which one organism benefit whereas other partner is neither harmed benefited is known as",
+"options": [
+"Commensalism",
+"Mutualism",
+"Parasitism",
+"Amensalism"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-42",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The tide which occurs when the earth, sun and moon are in line with each other is:",
+"options": [
+"Spring tide",
+"Neap tide",
+"Diurnal tide",
+"Semidiurnal tide"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-43",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which one of the following is an example of western - boundary currents?",
+"options": [
+"Humboldt",
+"Peru",
+"Bengulea",
+"Gulf Stream"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-44",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Method of treating contaminated soils by drawing oxygen through the soil to stimulate microbial growth and activity is known as :",
+"options": [
+"Bio - augmentation",
+"Bio - filters",
+"Bio - reactors",
+"Bio - venting"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-45",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Ecological succession that starts on the sandy habitat is known as :",
+"options": [
+"Lithosere",
+"Psammosere",
+"Mesosere",
+"Hydrosere"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-46",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Food chain starts from dead organic matter into microorganisms is known as :",
+"options": [
+"Predator food chain",
+"Parasitic food chain",
+"Saprophytic food chain",
+"Detritus food chain"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-47",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Feed additives which are added to improve metabolic efficiency and to promote protein deposition is known as :",
+"options": [
+"Hormones",
+"Pigments",
+"Anabolic agents",
+"Feeding stimulants"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-48",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Petrichor is a term that is associated with :",
+"options": [
+"Earthy smell stimulates the spawning",
+"Multiple breeding of carps",
+"Maturation process of fish",
+"Breeding season of fish"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-49",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "English",
+"question": "Which of the following is correctly matched?\n(i) Golden mahseer – Carassius carassius\n(ii) Chocolate Mahseer – Neolissochilus hexagonolepis\n(iii) Fringed lipped carp – Labeo fimbriatus\n(iv) Pacu | – Pygocentrus nattereri",
+"options": [
+"(i) & (ii) only",
+"(ii) & (iii) only",
+"(iii) & (iv) only",
+"(i) & (iii) only"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-50",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In Kerala's “One Paddy, One Fish” integrated farming scheme, which fish species is most commonly cultured along with rice?",
+"options": [
+"Atlantic salmon",
+"Catla",
+"Pearl spot",
+"Rainbow trout"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-51",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Match the following :\nGroup A | Group B\n(1) Pituitary gland | (a) Synthetic spawning agent\n(2) Ovaprim | (b) Hypophysation in carps\n(3) Ablation | (c) Reproductive hormone\n(4) Gonadotropin | (d) Shrimp maturation\n(1) (2) (3) (4)",
+"options": [
+"b a d c",
+"a b c d",
+"c d a b",
+"c b a d"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-52",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is an essential amino acid for the fishes?",
+"options": [
+"Proline",
+"Glutamic acid",
+"Hydroxyproline",
+"Arginine"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-53",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Under the Exclusive Economic Zone (EEZ) Rules, 2025, which of the following fishing practices has been specifically restricted/banned?",
+"options": [
+"Long lining",
+"Gill netting",
+"Drift net",
+"Pair trawling"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-54",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The ideal percentage of organic carbon in pond soil suitable for fish culture is:",
+"options": [
+"3 – 4%",
+"5 – 6%",
+"1.5 – 2%",
+"7 – 8%"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-55",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The device used Recirculatory Aquaculture System (RAS) to increase settling of waste particles and to remove the suspended particles is:",
+"options": [
+"U-tube",
+"Hydrocyclone",
+"Counter – current injector",
+"Micro – bubble device"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-56",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Ouch ouch disease is caused by eating fish contaminated with :",
+"options": [
+"Mercury",
+"Zinc",
+"Cadmium",
+"Fluorine"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-57",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which shrimp disease has not been reported in India?",
+"options": [
+"WSD",
+"YHD",
+"AHPND",
+"IHHN"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-58",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Decapod iridescent virus 1 was reported in :",
+"options": [
+"India",
+"Thailand",
+"Indonesia",
+"China"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-59",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which one of the following is not a “antigen-presenting cell”?",
+"options": [
+"Dendritic cell",
+"B lymphocytes",
+"Red blood cells",
+"Macrophages"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-60",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which is the first immunoglobulin to be produced during a primary immune response?",
+"options": [
+"IgG",
+"IgM",
+"IgA",
+"IgE"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-61",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Immuno-stimulants are effective against ———————.",
+"options": [
+"Overt disease",
+"Acute diseases",
+"Overt & sub-clinical diseases",
+"Clinical diseases"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-62",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which organ contains the enzyme systems involved in the biotransformation of drugs?",
+"options": [
+"GI tract",
+"Liver",
+"Kidneys",
+"Lungs"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-63",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "——————— is a measure of its capacity to bind to the receptor.",
+"options": [
+"Potency",
+"Intrinsic activity",
+"Affinity",
+"Efficacy"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-64",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Aqualact is a ———————.",
+"options": [
+"Disinfectant",
+"Probiotics",
+"Antiseptics",
+"Immunostimulant"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-65",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Non-specific immunity is mediated through :",
+"options": [
+"Erythrocyte",
+"Leucocyte",
+"Thrombocyte",
+"None"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-66",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which ornamental fish is globally recognized as the 'King of Aquarium Fishes' due to its vibrant colours and hardy nature?",
+"options": [
+"Angelfish ( Pterophyllum scalare )",
+"Discus ( Symphysodon Spp. )",
+"Goldfish ( Carassius auratus )",
+"Betta ( Betta splendens )"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-67",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which disease is most commonly associated with neon tetras in ornamental aquaculture?",
+"options": [
+"Columnaris",
+"Mycobacteriosis",
+"Ichthyophthiriasis (White Spot)",
+"Pleistophora hyphessobryconis"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-68",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is a live-bearing ornamental fish?",
+"options": [
+"Zebra danio",
+"Swordtail",
+"Discus",
+"Oscar"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-69",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which body in India is responsible for trade certification in India for export?",
+"options": [
+"MPEDA",
+"CAA",
+"EIC",
+"MSC"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-70",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Velvet disease in ornamental fish is caused by which organism?",
+"options": [
+"Saprolegnia spp .",
+"Ichthyophthirius multifiliis",
+"Myxobolus spp .",
+"Oodinium pillularis"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-71",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A heterogeneous fish population is divided into species-based groups before sampling. Which method is used?",
+"options": [
+"Simple random sampling",
+"Stratified sampling",
+"Systematic sampling",
+"Cluster sampling"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-72",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Fish length data collected from a large population show a symmetric bell-shaped pattern. Which distribution best describes this?",
+"options": [
+"Poisson",
+"Binomial",
+"Normal",
+"Geometric"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-74",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A fisheries scientist increases the sample size from 25 to 100 while estimating the mean fish weight. What happens to the standard error?",
+"options": [
+"Increases",
+"Remains constant",
+"Becomes Zero",
+"Decreases"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-75",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A strong positive correlation is observed between fish length and weight. What does this imply?",
+"options": [
+"No relationship",
+"Inverse relationship",
+"Direct relationship",
+"Random variation"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-76",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Large sample data is used to test the population mean of fish length. Which test is most appropriate?",
+"options": [
+"t-test",
+"Z-test",
+"F-test",
+"Chi-square"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-77",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A researcher takes repeated samples from fish population and computes mean each time. The distribution of these means is called :",
+"options": [
+"Sampling distribution",
+"Population distribution",
+"Frequency distribution",
+"Probability distribution"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-78",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A regression model is developed to predict fish weight from length. What is the purpose of this model?",
+"options": [
+"Measure variability",
+"Test significance",
+"Calculate probability",
+"Predict one variable from another"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-79",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A scientist compares variability in fish growth between two ponds. Which test should be used?",
+"options": [
+"t-test",
+"F-test",
+"Z-test",
+"Chi-square"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-80",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Skewness of the normal distribution is:",
+"options": [
+"Positive",
+"Negative",
+"Zero",
+"Infinite"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-81",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which statement best describes the main objective of extension education?",
+"options": [
+"To control farmers’ decisions through government rules",
+"To award academic degrees to rural learners",
+"To replace traditional knowledge completely with modern science",
+"To bring about voluntary changes in the behaviour and practices of people"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-82",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which principle of extension education emphasizes involving all family members, regardless of gender or age, in the family profession or enterprise?",
+"options": [
+"Principle of voluntary participation",
+"Principle of cultural change",
+"Principle of whole family approach",
+"Principle of indigenous technical knowledge"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-83",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "According to the principle of cultural change, extension workers should :",
+"options": [
+"Encourage people to completely discard all indigenous technical knowledge",
+"Avoid any attempts to change traditional beliefs, myths, and taboos",
+"Prohibit agricultural activities like ploughing land using animals on Mondays",
+"Educate people to desirable cultural changes when cultural practices have a negative effect on social structure"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-84",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "According to the distinction made by Coombs and Ahmed (1974), which type of education is described as a “lifelong process” where knowledge and skills are acquired from daily experiences?",
+"options": [
+"Formal Education",
+"Non-Formal Education",
+"Extension Education",
+"Informal Education"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-85",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In comparing Formal and Extension Education, which of the following is true regarding their approach to teaching and learning?",
+"options": [
+"In formal education, the extension agent teaches through local leaders",
+"In extension education, knowledge only flows from teacher to learners",
+"Formal education starts with the theoretical and works up to the practical",
+"Extension education has a fixed curriculum with examinations and degrees"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-86",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is classified as a “Group method” of fisheries extension?",
+"options": [
+"Farm and home visit",
+"Demonstration",
+"Television",
+"Circular letter"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-87",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Mass methods are particularly useful for:",
+"options": [
+"Teaching complex practices and changing attitude of people",
+"Direct, face-to-face contact for practical skill building",
+"Creating general awareness among people quickly",
+"Interacting with small, homogeneous groups"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-88",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "According to the principles of adult learning, why should adults be motivated to learn new knowledge and skills?",
+"options": [
+"Because they can be taught everything in a formal setting",
+"Because their past experience is always an asset to learning",
+"Because they cannot be ‘taught’ and must have a strong inner motivation",
+"Because pedagogy emphasizes the importance of diagnosis of needs by the teacher"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-89",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which characteristic is used to classify individuals into adopter categories in the technology transfer programme?",
+"options": [
+"Profitability",
+"Innovativeness",
+"Cosmopolite channels",
+"Education level"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-90",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "English",
+"question": "Which adjective is specifically paired with the characteristic of “Laggards”?",
+"options": [
+"Skeptical",
+"Venturesome",
+"Deliberate",
+"Traditional"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-91",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What are the different ways to measure GDP?\n(i) Output Method\n(ii) Income Method\n(iii) Expenditure Method",
+"options": [
+"Only (ii) & (iii)",
+"Only (i) & (iii)",
+"Only (i) & (ii)",
+"All of the above (i), (ii), (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-92",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which statement is applicable for long run production function?\n(i) All factors are variable\n(ii) No Fixed factor\n(iii) At least one of the factors remains fixed",
+"options": [
+"Only (i) & (ii)",
+"Only (i) & (iii)",
+"Only (ii) & (iii)",
+"All of the above (i), (ii), (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-93",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A point where the marginal product is maximum is known as",
+"options": [
+"Point of inflexion",
+"Local maxima",
+"Stationary point",
+"Turning point"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-95",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following deals with GMO trials or release in India?",
+"options": [
+"Genetic Engineering Appraisal Committee under MoEFCC",
+"GMO Approval Committee under DST",
+"Genetic Engineering Monitoring Committee under DBT",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-96",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statements are true for PM-MKSSY scheme?\n(i) It is a Central Sponsored sub-scheme under the PMMSY\n(ii) NFDP is created under PM-MKSSY\n(iii) The scheme was approved in 2024\n(iv) Improving fisheries value chain is one objective of this scheme",
+"options": [
+"Only (i), (ii) & (iii)",
+"Only (ii), (iii) & (iv)",
+"Only (i), (ii), & (iv)",
+"Only (i), (iii) & (iv)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-97",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Fisheries in India fall under which list of the Constitution",
+"options": [
+"Union list",
+"State list",
+"Concurrent list",
+"Residuary list"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-98",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Uniform fishing ban is in effect on India’s East Coast from :",
+"options": [
+"April 15 to June 14",
+"June 01 to July 31",
+"April 01 to May 31",
+"June 15 to August 14"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-53-2026-99",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following Fisheries Institution’s headquarter is situated in Kochi?\n(i) Central Institute of Fisheries Technology\n(ii) National Institute of Fisheries Post Harvest Technology and Training\n(iii) Marine Products Export Development Authority\n(iv) Coastal Aquaculture Authority",
+"options": [
+"Only (i), (ii) & (iii)",
+"Only (ii), (iii) & (iv)",
+"Only (i), (ii), & (iv)",
+"Only (i), (iii) & (iv)"
+],
+"answer": 0,
+"explanation": ""
+}
+]

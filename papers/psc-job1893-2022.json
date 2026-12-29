@@ -1,0 +1,1142 @@
+[
+{
+"id": "psc-job1893-2022-9",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following conics has an eccentricity as unity?",
+"options": [
+"Circle",
+"Parabola",
+"Ellipse",
+"Hyperbola"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-10",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Projection of point in third quadrant will be :",
+"options": [
+"Front view in VP",
+"Front view in HP",
+"Front view in XY",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-11",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the name of surveying, the setting out work on the ground?",
+"options": [
+"Engineering survey",
+"Preliminary survey",
+"Location survey",
+"Reconnaissance survey"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-13",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "How the chain is adjusted if the chain is found to increase in length than the standard length?",
+"options": [
+"By lengthening the links at handle",
+"By inserting the new rings as required",
+"By removing some of the rings",
+"By straightening the bent of links"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-14",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which surveying is taken to determining different strata in earth’s crust?",
+"options": [
+"Geological survey",
+"Astronomical survey",
+"Archeological survey",
+"Geodetic survey"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-15",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Chain surveying uses the principle of :",
+"options": [
+"Traversing",
+"Chaining",
+"Ranging",
+"Triangulation"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-16",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "How many fundamental principles in surveying?",
+"options": [
+"1",
+"2",
+"3",
+"4"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-17",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In a metric chain the ends of each link is connected by :",
+"options": [
+"3 oval rings",
+"4 oval rings",
+"2 oval rings",
+"1 oval rings"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-18",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which is used to measure the accuracy of the framework of survey?",
+"options": [
+"Base line",
+"Check line",
+"Tie line",
+"Subsidiary line"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-19",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the process of establishing the intermediate points on survey line?",
+"options": [
+"Aligning",
+"Extending",
+"Ranging",
+"Offsetting"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-20",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the lateral distance from the survey line to the object measured?",
+"options": [
+"Base line",
+"Offset",
+"Check line",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-21",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Where single line field book is used in surveying?",
+"options": [
+"Ordinary work",
+"Small scale work",
+"Large scale survey with detailed work",
+"Precision work"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-22",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Area of a trapezoid is :",
+"options": [
+"Base multiplied by the half the sum of perpendiculars",
+"Base multiplied by the half the product of perpendiculars",
+"Base multiplied by the half the difference of perpendiculars",
+"Base multiplied by the sum of perpendiculars"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-23",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which is the first temporary adjustment of a prismatic compass?",
+"options": [
+"Centering",
+"Levelling",
+"Focussing of the prism",
+"Removing the parallax"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-24",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The box of the compass is made of :",
+"options": [
+"Aluminium",
+"Brass",
+"Silver",
+"Lead"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-29",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the magnetic declination of the sun, if the magnetic bearing of the sun at noon is 355°?",
+"options": [
+"5°E",
+"5°W",
+"6°E",
+"6°W"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-30",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "What is the inclination of the needle with the horizontal in prismatic compass?",
+"options": [
+"Dip of the needle",
+"The magnetic needle",
+"Declination of needle",
+"Local attraction of needle"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-31",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Local attraction of compass surveying occur due to :",
+"options": [
+"In correct levelling of the needle",
+"Loss of magnetism of needle",
+"Presence of magnetic substances near the instrument",
+"Friction of the needle at pivot"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-35",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which method of plane table surveying is suitable, when it is difficult or impossible to measure distances in a mountainous country and also used for checking distant objects?",
+"options": [
+"Radiation",
+"Intersection",
+"Resection",
+"Traversing"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-36",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The most suitable surveying used for the filling in of the details between the stations previously fixed by triangulation or theodolite traversing is :",
+"options": [
+"Chain survey",
+"Compass survey",
+"Theodolite survey",
+"Plane table survey"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-37",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which statement given below is not an advantage of plane tabling?\n(i) Most suitable for preparing small scale maps\n(ii) Surveyor can compare the plotted work with actual features of the area surveyed\n(iii) It is not intended for accurate work\n(iv) There is no possibility of omitting the necessary measurements as the map is plotted in the field",
+"options": [
+"(i)",
+"(ii)",
+"(iii)",
+"(iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-38",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following instrument is used for marking the direction of the magnetic meridian on the paper in plane table surveying?",
+"options": [
+"A plumbing fork",
+"A trough compass",
+"A ‘U’ frame",
+"An alidade"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-39",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The operation of placing the table over the station on the ground that the point plotted on the sheet corresponding to the station occupied should be exactly over the station on the ground is known as :",
+"options": [
+"Orienting the table",
+"Centering the table",
+"Fixing the table",
+"Levelling the table"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-40",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The line joining the intersection of the cross-hairs to the optical centre of the object glass and its continuation is called —————— or ——————.\n(i) The line of collimation\n(ii) The line of sight\n(iii) The plane of collimation\n(iv) The plane of sight\n(v) The height of instrument\n(vi) The axis of telescope",
+"options": [
+"(i) or (ii)",
+"(iii) or (iv)",
+"(i) or (iii)",
+"(v) or (vi)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-41",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The vertical distance above or below the datum is —————— of a point.",
+"options": [
+"The Bench Mark",
+"The vertical line",
+"The elevation",
+"The plumb line"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-42",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The method of levelling in which it is necessary to set-up the level in several positions and to work in a series of stages is :",
+"options": [
+"Differential levelling",
+"Compound levelling",
+"Continuous levelling",
+"All of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-43",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In Trigonometrical levelling :",
+"options": [
+"The elevation of points are computed from the vertical angles and horizontal distances measured in the field",
+"The altitudes of points are determined by the means of a barometer",
+"The heights of mountains are found by observing the temperature at which water boils",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-44",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In precise levelling work, the effect of curvature is that the objects sighted to appear :",
+"options": [
+"Lower than they really are",
+"Higher than they really are",
+"Equal to the sight",
+"Level line"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-45",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "‘Pick the wrong statement’. The advantage of reciprocal levelling is that it eliminates :",
+"options": [
+"The errors due to curvature",
+"The errors due to refraction",
+"The collimation error",
+"The atmospheric error"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-46",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Find the correction for curvature for a distance of 4 km :",
+"options": [
+"1.963 m",
+"0.314 m",
+"0.0196 m",
+"1.256 m"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-47",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Sensitiveness of bubble tube increased by :",
+"options": [
+"Increase in the length of bubble",
+"Decrease of viscosity",
+"Surface tension of the liquid in level tube",
+"All the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-48",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Staff reading taken on a point of known R.L as on a bench mark or a change point is a :",
+"options": [
+"Back sight",
+"Fore sight",
+"Intermediate sight",
+"Height of instrument"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-49",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "If the higher values in a series of closed contours on a map are outwards it indicates a :",
+"options": [
+"Hill",
+"Depression",
+"Ridge",
+"Over hanging cliff"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-50",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The process of spacing the contours proportionally between the plotted ground points is the :",
+"options": [
+"Interpolation of contours",
+"Contour interval",
+"Horizontal equivalent",
+"Contouring by spot levels"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-51",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The prismoidal formula in computation of volumes can be applied to —————— number of sections.",
+"options": [
+"Even",
+"All",
+"Odd",
+"Equal"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-52",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The light, compact, hand instrument of low precision used for measuring angles of elevation and depression is :",
+"options": [
+"Dumpy level",
+"Tilting level",
+"Modern level",
+"Abney level"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-53",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Find the height of the corbel above the floor level from the following data : Reduced level of floor level = 98.580 m Staff reading on the floor = 1.055 m Reading on the staff held inverted, touching the bottom portion of the corbel is 3.065m.",
+"options": [
+"99.635 m",
+"4.120 m",
+"95.515 m",
+"3.010 m"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-54",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Focussing the eye-piece and object glass in temporary adjustments of a level is performed to :",
+"options": [
+"Eliminate parallax error",
+"Level up the instrument",
+"To set up the instrument",
+"Eliminate closing error"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-55",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The various sizes of theodolite varying from 8 cm to 25 cm is defined by the :",
+"options": [
+"Measurement of horizontal and vertical angles",
+"Revolution of the telescope about horizontal axis",
+"Height of the telescope",
+"Diameter of the graduated circle on the lower plate"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-58",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The sensitiveness on sensitivity of a level tube is expressed in terms of the :",
+"options": [
+"Radius of curvature",
+"Angular value of one division of scale",
+"Angle subtended at the centre by an arc of one division of the scale",
+"All the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-61",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Horizontal curves are provided in the horizontal plane to change the :",
+"options": [
+"Grade",
+"Direction",
+"Radius",
+"Curve"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-62",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A curve may be designated by :\n(i) The radius\n(ii) The angle subtended at the centre by a chord of particular length",
+"options": [
+"(i)",
+"(ii)",
+"Both (i) and (ii)",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-63",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The stadia markings on a tacheometer are made on :",
+"options": [
+"Diaphragm",
+"Eye piece",
+"Object glass",
+"All the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-64",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Reading both the verniers of a theodolite eliminates :",
+"options": [
+"Observational errors",
+"Graduation errors",
+"Eccentricity error",
+"Index error"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-65",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which EDM instrument is fabricated and worked on the propagation of the modulated light waves?",
+"options": [
+"Total station",
+"Tellurometer",
+"Geodimeter",
+"Decca navigator"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-66",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In modern surveying ‘GIS’ stands for :",
+"options": [
+"Global Investigation System",
+"Grouping of Information in Surveying",
+"Geographic Information System",
+"Geological Investigation standard"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-67",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "As per the theory of EDM, which is not the fundamental measurement of a total station :",
+"options": [
+"Level difference",
+"Vertical angle",
+"Slope distance",
+"Horizontal angle"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-68",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "For accurate centring of modern theodolite, especially in windy climates, which arrangement is most suitable :",
+"options": [
+"Centring rod",
+"Plumb bob",
+"Optical micrometer",
+"Optical plummet"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-69",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Surveying which deal with the mapping of large water bodies for the purpose of navigations, construction of harbour works prediction of tides etc. is:",
+"options": [
+"Geological survey",
+"Hydrographic survey",
+"Cadastral survey",
+"Astronomical survey"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-70",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which part of an EDM instrument propagate electromagnetic waves?",
+"options": [
+"Reflector",
+"Receiver",
+"Prism",
+"Transmitter"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-71",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The number of times the electromagnetic wave completes a cycle in one second is termed as :",
+"options": [
+"Wave length",
+"Frequency",
+"Period",
+"Velocity"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-72",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The process of determination of the bed depth of a water body is called :",
+"options": [
+"Sounding",
+"Tidal datum",
+"Float gauge",
+"Tide gauge"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-73",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Short cut key ‘A’ is used to create —————— in AutoCAD.",
+"options": [
+"Align",
+"Arc",
+"Array",
+"Area"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-74",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In AutoCAD, the full form of UCS is :",
+"options": [
+"User Commanding System",
+"User Control System",
+"User Coordinate System",
+"User Configuration System"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-75",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Command used to delete a portion of an object specified by a starting point and ending point is :",
+"options": [
+"Trim",
+"Erase",
+"Break",
+"Export"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-76",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Shortcut used in AutoCAD for pasting object is :",
+"options": [
+"Ctrl + c",
+"Ctrl + x",
+"Ctrl + p",
+"Ctrl + v"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-77",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A filled ring of two different diameter with a specified centre, the command used to create in AutoCAD is :",
+"options": [
+"Doughnut",
+"Circle",
+"Hatch",
+"Fillet"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-78",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "For object snap tracking on or off, use function key :",
+"options": [
+"F 4",
+"F 8",
+"F 5",
+"F 11"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-79",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "To creates multiple copies of selected object in a regular interval in a rectangular or polar form, most suitable AutoCAD command is :",
+"options": [
+"Offset",
+"Array",
+"Mirror",
+"Copy"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-80",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Function key for ‘Online Help’ in Auto CAD is :",
+"options": [
+"F 4",
+"F 8",
+"F 1",
+"F 3"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-81",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Unit of energy is :",
+"options": [
+"Watt",
+"Newton metre",
+"Candela",
+"Joule"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-83",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "60% of number is 6, Identify the number :",
+"options": [
+"12",
+"10",
+"36",
+"18"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-84",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "When a cone is cut by a plane parallel to the base and upper part is removed, the balance portion’s known as :",
+"options": [
+"Pyramid",
+"Trapezium",
+"Frustum of a cone",
+"Tetrahedron"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-87",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The bond formed by sharing of electrons between atoms rather than by transfer of electrons is :",
+"options": [
+"Ionic bonds",
+"Electrostatic bonds",
+"Metallic bonds",
+"Covalent bonds"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-88",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Mass per unit volume of a substance is :",
+"options": [
+"Density",
+"Weight",
+"Specific gravity",
+"Force"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-89",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Unit of specific gravity is :",
+"options": [
+"Gram/cubic centimetre",
+"Dyne",
+"Kilogram",
+"No unit, simply expressed in a number"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-90",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A iron ball of 2 kg is dropped from a height of 10 metre, what will be the velocity when it reaches the ground level, if acceleration due to gravity is 9.8 m/s :",
+"options": [
+"9.8 m/s",
+"28 m/s",
+"14 m/s",
+"196 m/s"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-91",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The quantity of heat required to raise the temperature of a substance by one Celsius degree is :",
+"options": [
+"Vaporisation heat",
+"Latent heat",
+"Specific heat",
+"Equivalent heat"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-92",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Nut cracker is an example of :",
+"options": [
+"Lever of first order",
+"Lever of second order",
+"Lever of third order",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-93",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The rocks formed due to pouring of magma at earth’s surface are :",
+"options": [
+"Plutonic rocks",
+"Volcanic rocks",
+"Hypabyssal rocks",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-94",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The perfect binding of alumina and sand is happened during —————— process of brick manufacturing.",
+"options": [
+"Preparation of clay",
+"Moulding",
+"Drying",
+"Burning"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-95",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The product obtained after slaking of quick lime is :",
+"options": [
+"Hydrated lime",
+"Quick lime",
+"Caustic lime",
+"Poor lime"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-96",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The defects in timber, which is due to over maturity or by poor ventilation during storage :",
+"options": [
+"Foxiness",
+"Druxiness",
+"Upsets",
+"Case-hardening"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-97",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The most suitable cement used in works of under water or running water concrete is :",
+"options": [
+"Acid resistance cement",
+"Rapid hardening cement",
+"Quick setting cement",
+"Expanding cement"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-98",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The arrangement of taking one road over or under another by means of a bridge, when two or more roads meet or cross one another is :",
+"options": [
+"Grade separation",
+"Roundabout",
+"Grade intersection",
+"Channelizing"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1893-2022-99",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Area in which crop is grown at a particular time or crop season is :",
+"options": [
+"Culturable commanded area",
+"Culturable cultivated area",
+"Gross commanded area",
+"Culturable uncultivated area"
+],
+"answer": 1,
+"explanation": ""
+}
+]

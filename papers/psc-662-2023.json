@@ -1,0 +1,1217 @@
+[
+{
+"id": "psc-662-2023-9",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the purpose of a latching relay?",
+"options": [
+"To energize and De-energize the circuit",
+"To amplify the circuit signal",
+"To hold a circuit in a specific state",
+"To convert AC signal to DC signal"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-10",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Three resistors of 2 ohms, 3 ohms and 5 ohms are connected in series. What is the potential difference across the 3 ohm resistor if the total voltage is 10 V?",
+"options": [
+"5 V",
+"3 V",
+"2 V",
+"10 V"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-11",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The dynamic characteristic of measurement system is :",
+"options": [
+"Fidelity",
+"Speed of response",
+"Dynamic error",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-12",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The time required by a measurement system to begin to respond to a change in the measurement is called :",
+"options": [
+"Dead time",
+"Dead zone",
+"Threshold",
+"Response time"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-13",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The ionization gauge an instrument used for the measurement of :",
+"options": [
+"Very low pressure",
+"High pressure",
+"Very high pressure",
+"Medium pressure"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-14",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "An example of inverse transducer is :",
+"options": [
+"Thermocouple",
+"Strain gauge",
+"RVDT",
+"Piezo electric crystal"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-15",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The principle of operation of LVDT is based on the variation of :",
+"options": [
+"Reluctance",
+"Permeance",
+"Mutual inductance",
+"Self inductance"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-16",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Seismic transducer is used for measurement of :",
+"options": [
+"Pressure",
+"Angular velocity",
+"Acceleration",
+"Temperature"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-17",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The rotation speed of a shaft can be measured using :",
+"options": [
+"Eddy current tachometer",
+"Drag type tachometer",
+"Stroboscopic tachometer",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-18",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Pitot-static tube measures :",
+"options": [
+"Dynamic pressure",
+"Static pressure",
+"Total pressure",
+"Difference between total and static pressure"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-19",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Standard range of pneumatic signal for transmission is :",
+"options": [
+"0 to 20 PSI",
+"3 to 15 PSI",
+"1 to 15 PSI",
+"0 to 15 PSI"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-20",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Capacitive transducer used for :",
+"options": [
+"Level measurement",
+"Displacement measurement",
+"Force measurement",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-21",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the RMS value of a sinusoidal AC voltage with a peak value of 100 V?",
+"options": [
+"Peak value",
+"RMS value",
+"Zero",
+"707 times the peak value"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-22",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The effective value of an alternating current is also known as :",
+"options": [
+"Peak value",
+"RMS value",
+"Average value",
+"Instantaneous value"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-23",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is true for AC electricity?",
+"options": [
+"It has constant magnitude",
+"It changes direction periodically",
+"It flows only in one direction",
+"It cannot be transmitted over long distances"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-24",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "If the frequency of an AV waveform is 50 Hz, what is its time period?",
+"options": [
+"0.02 seconds",
+"0.05 seconds",
+"0.2 seconds",
+"0.5 seconds"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-25",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The time period of a waveform is the :",
+"options": [
+"Number of cycles per second",
+"Time taken for one complete cycle",
+"Maximum displacement of the wave",
+"Frequency multiplied by amplitude"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-26",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The RMS value of a sinusoidal AC current with a peak value of 10 A is :",
+"options": [
+"10 A",
+"7.07 A",
+"5 A",
+"3.54 A"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-28",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In an RLC series circuit, the impedance is minimum at :",
+"options": [
+"Resonance",
+"Half power frequency",
+"Peak current",
+"Cut-off frequency"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-29",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The phasor representation of AC quantities is used to represent :",
+"options": [
+"Amplitude only",
+"Magnitude and phase",
+"Frequency only",
+"Power only"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-30",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The peak value of an AC waveform is 100 V. The RMS value is approximately :",
+"options": [
+"70.7 V",
+"50 V",
+"63.2 V",
+"90 V"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-31",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements are correct in an open circuit test of a transformer?\n(i) Rated voltage is applied to the high voltage winding\n(ii) Rated voltage is applied to the low voltage winding\n(iii) High voltage winding is kept open circuited\n(iv) A watt meter, volt meter and ammeter are connected in high voltage winding",
+"options": [
+"Option (i) and (iii) are correct",
+"Option (i) and (iv) are correct",
+"Option (ii) and (iv) are correct",
+"Option (ii) and (iii) are correct"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-32",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A 100 KVA transformer has a full load loss of 2 kW, the losses being equally divided between iron and copper losses. During a day, the transformer operates on full load for 3 hours, one half load for 4 hours, the output being negligible for the remaining day time. Assume the load is lighting load (Unity power factor load). Calculate the all-day efficiency :",
+"options": [
+"94.7%",
+"97.1%",
+"94.5%",
+"96.5%"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-33",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement/s is/are correct for short circuit test of a transformer?\n(i) Can be used to determine the R 0, X 0, I 0 of the transformer\n(ii) SC test alone is required to predetermine the voltage regulation of transformer\n(iii) Can be used to determine the R 01 or R 02 and Z 01 or Z 02\n(iv) Full load copper loss can be determined",
+"options": [
+"Option (i), (iii) and (iv) are correct",
+"Option (ii), (iii) and (iv) are correct",
+"Option (iii) and (iv) are correct",
+"Option (i) and (ii) only correct"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-35",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "K-factor of a transformer is the measure of :",
+"options": [
+"Ability of a transformer to handle non-linear loads",
+"Maximum capacity of the transformer",
+"Ratio of output to input voltage",
+"Ratio of change in output voltage from no load to full load"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-36",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A 11 kV/230 V, 150 kVA, single phase 50 Hz transformer has a core loss of 1.62 kW and half load copper loss of 0.5 kW, Determine the kVA load for maximum efficiency?",
+"options": [
+"135 kVA",
+"150 kVA",
+"166.66 kVA",
+"140 kVA"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-37",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Parallel operation of two or more single phase transformer which of the following conditions must be satisfied?\n(i) The voltage ratings of both the primary and secondary should be identical\n(ii) The percentage impedances should be equal in magnitude\n(iii) With transformers having different kVA rating, the equivalent impedances should be directly proportional to the individual kVA rating to avoid circulating current\n(iv) With transformers having different kVA rating, the equivalent impedances should be inversely proportional to the individual kVA rating to avoid circulating current",
+"options": [
+"Option (i), (ii) and (iii) are correct",
+"Option (i) and (ii) are correct",
+"Option (ii) and (iii) are correct",
+"Option (i), (ii) and (iv) are correct"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-38",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The relative polarity of the primary and secondary at any instant must be known ___________.",
+"options": [
+"To operates the transformer in parallel connection",
+"To separates the eddy current loss form core loss",
+"To calculate voltage regulation",
+"To find the breakdown voltage of the transformer"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-39",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is correct about the phasing out test on three phase transformer?\n(i) The phasing out test on three phase transformer is conducted at the same supply voltage and frequency.\n(ii) This test is conducted to find the rated output voltage of the transformer.\n(iii) A small direct current is circulated in the primary winding with making and breaking arrangement.\n(iv) This test cannot be possible with three phase transformer with inner connected star.",
+"options": [
+"Option (i), (ii) and (iv) are correct",
+"Option (iii) and (iv) are correct",
+"Option (i), (iii) and (iv) are correct",
+"Option (i) and (iii) are correct"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-40",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following are the causes of third harmonics in a transformer?\n(i) Balanced connected load in the transformer\n(ii) High saturation of transformer core\n(iii) The B-H curve of the core in transformer\n(iv) Rate of change of frequency of applied voltage",
+"options": [
+"Option (i), (ii) and (iii) only correct",
+"Option (iii) and (iv) only correct",
+"Option (ii) and (iii) only correct",
+"Option (i), (ii) and (iv) only correct"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-41",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A tunnel diode is :",
+"options": [
+"a very heavily doped PN junction diode",
+"a high resistivity PN junction diode",
+"a slow switching device",
+"used with reverse bias"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-42",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The working of SMPS is based on :",
+"options": [
+"Frequency control principle",
+"Integral control principle",
+"Phase control principle",
+"Chopper control principle"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-43",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The ripple factor of a bridge rectifier is :",
+"options": [
+"0.482",
+"0.812",
+"1.11",
+"1.21"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-44",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In a Zener diode shunt voltage regulator the diode regulates so long as it is kept in __________ condition.",
+"options": [
+"forward",
+"reverse",
+"loaded",
+"unloaded"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-45",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "When emitter bypass capacitor in common-emitter amplifier is removed, its ________ considerably reduced.",
+"options": [
+"input resistance",
+"output load resistance",
+"emitter current",
+"voltage gain"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-46",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Heartily oscillator uses :",
+"options": [
+"resistive feedback",
+"inductive feedback",
+"capacitive feedback",
+"none of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-47",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "An op-amp possess :",
+"options": [
+"very large input resistance and very large output",
+"very large input resistance and very small output resistances",
+"very small input resistance very small output resistances",
+"very small input resistance and very large output resistance"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-48",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Closed loop gain of a feedback amplifier is the gain obtained when :",
+"options": [
+"its output terminals are closed",
+"negative feedback is applied",
+"feedback loop is closed",
+"feedback of factor exceeds unity"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-49",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "MOSFET is a :",
+"options": [
+"voltage controlled device",
+"current controlled device",
+"temperature controlled device",
+"frequency controlled device"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-50",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In which configuration (s) voltage gain of transistor amplifier is lowest __________.",
+"options": [
+"common emitter",
+"common base",
+"common collector",
+"common emitter and base"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-51",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "How many status flag are there in a flag register of 8085 microprocessor?",
+"options": [
+"8",
+"3",
+"4",
+"16"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-52",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "INTEL 8085 is a ___________ bit microprocessor.",
+"options": [
+"4",
+"8",
+"16",
+"32"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-53",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "How many select lines are required for 8 : 1 multiplexer?",
+"options": [
+"8",
+"2",
+"3",
+"5"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-54",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which part of the CRT contains cathode?",
+"options": [
+"Focusing system",
+"Electron Gun",
+"Screen",
+"Control Electrode"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-55",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the full form of IIL in logic family?",
+"options": [
+"Injection integrated circuit",
+"Integrated injection circuit",
+"Integrated input circuit",
+"None"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-57",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A flip flop can store",
+"options": [
+"One bit of data",
+"Two bits of data",
+"Three bits of data",
+"8 bits of data"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-58",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is not an analog-to-digital convertor?",
+"options": [
+"Dual slope convertor",
+"Successive approximation convertor",
+"Counter type",
+"R-2R Ladder"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-59",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Recording on CD is done by using :",
+"options": [
+"Magnetic method",
+"Optical method",
+"Electrical method",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-60",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The LCD digital display that is based on :",
+"options": [
+"Radiation of light",
+"Reflection of light",
+"Emission of light",
+"Transmission of light"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-61",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the statements is correct regarding the Reynolds number?",
+"options": [
+"Decreases with an increase in the average velocity of a flowing liquid",
+"Increases with an increase in the absolute viscosity of a flowing liquid",
+"Increases with an increase in the density of a flowing liquid",
+"Remains constant regardless of temperature changes in the flowing liquid"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-63",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Rotating vane flowmeters are most suitable for measuring flow in which of the following industries?",
+"options": [
+"The steel industry",
+"The chemical industry",
+"The food processing industry",
+"The petroleum industry"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-64",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Identify the flowmeter that is not classified as an inferential type :",
+"options": [
+"Coriolis flowmeters",
+"Differential pressure flowmeters",
+"Vortex flowmeters",
+"Turbine flowmeters"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-65",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Match the following :\nP. Variable head flow meters | W. Swirl meter\nQ. Variable area flow meters | X. Flow nozzle\nR. Vortex flow meters | Y. Lobed impeller meter\nS. Positive displacement meters Z. Rotameter",
+"options": [
+"P – W, Q – X, R – Y, S – Z",
+"P – X, Q – Z, R – W, S – Y",
+"P – Z, Q – X, R – W, S – Y",
+"P – Z, Q – Y, R – X, S – W"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-66",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Identify the odd one out among the following level measurement systems :",
+"options": [
+"Float based system",
+"Air purge system",
+"Liquid purge system",
+"Air bellows"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-67",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Mercury U-tube manometers are best suited for measuring :",
+"options": [
+"small changes in liquid level",
+"large changes in liquid level",
+"very paid changes in liquid level",
+"any type of liquid level variation"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-68",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "An air purge system is typically used for measuring the level of :",
+"options": [
+"Viscous liquids",
+"Corrosive liquids",
+"Volatile liquids",
+"Cryogenic liquids"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-69",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements is true regarding the hydrostatic pressure method for measuring liquid level in a closed tank?",
+"options": [
+"The method does not depend on the density of the liquid.",
+"The accuracy of this method is not affected by temperature variations in the liquid during measurement.",
+"The measured level is proportional to the height of the liquid column above the measurement point.",
+"The method is only suitable for open tanks and cannot be used in closed tanks."
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-70",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Contaminant buildup primarily affects the performance of a capacitance level indicator by altering the :",
+"options": [
+"Conductivity of the liquid",
+"Distance between the sensor plates",
+"Dielectric constant between the sensor plates",
+"Area of the sensor plates"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-71",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Among the following statement, which is/are correct about A Feed Forward controller?\n(i) It can be used when there is a defined source of routine disturbances.\n(ii) It can be used when there is a known source of routine disturbances.\n(iii) It can be used to minimize the negative effects of the disturbance.",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (i) and (iii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-72",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Among the following statement, which is/are correct about the Rangeability of a control Valve?\n(i) which expresses the ratio between the maximum flow rate through a fully open valve and the minimum controlled flow through the valve at the same differential pressure across the valve.\n(ii) calculated as the percentage of the valve fully open divided by the percentage open position of the valve to give minimum controllable flow.\n(iii) is independent of Valve Characteristic.",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"All of the above (i), (ii) and (iii)",
+"Only (ii) and (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-73",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are wrong?\n(i) Measured variable is indicated with the letter “r”.\n(ii) Controlled variable is indicated with the letter “b”.\n(iii) Setpoint is indicated with the letter “c”.",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"All of the above (i), (ii) and (iii)",
+"Only (ii) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-74",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Reset rate is measured as",
+"options": [
+"Repeats per second",
+"Repeats per minute",
+"Resetting Speed",
+"Integral Time"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-75",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The controller which anticipates error is :",
+"options": [
+"Derivative control",
+"Proportional control",
+"Integral control",
+"Proportional +integral control"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-76",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are wrong?\n(i) Offset error can be eliminated by derivative control\n(ii) Offset error can be eliminated by proportional control\n(iii) Offset error cannot be eliminated by integral control",
+"options": [
+"Only (i) and (iii)",
+"Only (ii) and (iii)",
+"All of the above (i), (ii) and (iii)",
+"Only (i) and (ii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-77",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The output of pneumatic controller is",
+"options": [
+"3-15 psia",
+"4-20 psig",
+"4-20 psia",
+"3-15 psig"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-78",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements are true regarding cascade control?",
+"options": [
+"the controller output of one loop is determined by the set point of another loop",
+"the set point of one loop is determined by the controller output of another loop",
+"the set point of one loop is determined by the set point of another loop",
+"the set point of one loop is determined by the controller output of same loop"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-79",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Two position control mode is best adapted to :",
+"options": [
+"Large scale system with Fast process rates",
+"Large scale system with Slow process rates",
+"Small scale system with Fast process rates",
+"Small scale system with Slow process rates"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-80",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements are true regarding flashing?",
+"options": [
+"Valve outlet pressure is less than or equal to the vapour pressure of the process liquid",
+"Valve outlet pressure is greater than the vapour pressure of the process liquid",
+"Independent of vapour pressure",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-81",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The temperature at which the celsius scale reading is equal to Fahrenheit :",
+"options": [
+"+40",
+"32",
+"–32",
+"–40"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-82",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Pyrometer is a technique for measuring temperature ___________ the medium.",
+"options": [
+"Without contacting",
+"With contacting",
+"Using both methods",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-84",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are true in the case of vapour pressure thermometer?\n(i) The boiling point of the liquid must be below the lowest temperature to be measured.\n(ii) The boiling point of the liquid must be above the lowest temperature to be measured.\n(iii) The highest temperature to be measured must be above the critical pressure of the liquid.\n(iv) The highest temperature to be measured must be below the critical pressure of the liquid.",
+"options": [
+"Only (i) and (iii)",
+"Only (ii) and (iii)",
+"Only (i) and (iv)",
+"Only (ii) and (iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-85",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The ratio of the amount of water vapour present in air/gas and the amount of water vapour in a saturated mixture at equal volume, temperature and pressure :",
+"options": [
+"Humidity",
+"Dew Point",
+"Latent heat",
+"Relative humidity"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-88",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "For a Black body radiation, the total emitted radiation energy per second for all wavelengths increases with the ___________ power of the temperature.",
+"options": [
+"Third",
+"Second",
+"Fourth",
+"Fifth"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-90",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements are true regarding the HART protocol?\n(i) can use Analog devices\n(ii) can use Digital devices\n(iii) can use devices manufactured by specific vendors",
+"options": [
+"Only (i) and (iii)",
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"All of the above (i), (ii) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-91",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is not true with respect to switch (bridge) and router?",
+"options": [
+"Switches have to understand the network layer protocol being used to switch packets, whereas routers do not have to",
+"With a switch (bridge), the entire frame is transported on the basis of its MAC address, whereas with a router, the packet is extracted from the frame and the address in the packet is used for deciding where to send it.",
+"With a switch (bridge) network is segmented into different subnets with unique IP address range whereas router does not create subnets.",
+"Switch (bridge) manage traffic at the Medium Access Control address level whereas router manage traffic at the Internet Protocol Address level."
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-92",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A PWM (Pulse Width Modulation) signal has a frequency of 1 kHz and a duty cycle of 50%. How much time does the signal remain high in one period?",
+"options": [
+"0.2 ms",
+"0.25 ms",
+"0.5 ms",
+"0.1 ms"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-93",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In binary FSK-(Frequency Shift Keying) (BFSK), if “0” is represented by a frequency of 3000 Hz, and “1” by a frequency of 4000 Hz, what is the bandwidth of the signal approximately, given a data rate of 1000 bps?",
+"options": [
+"4000 Hz",
+"3000 Hz",
+"2000 Hz",
+"1000 Hz"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-94",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is true about the maintenance of memory blade cartridges in a server environment?",
+"options": [
+"They are permanently fixed and cannot be replaced",
+"They can be hot-swapped in some configurations",
+"They don’t require any cooling",
+"They should be replaced every year"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-96",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which statement is true regarding the scalability of a star topology in a computer network?",
+"options": [
+"Adding devices does not affect network performance",
+"It is difficult to add devices without impacting the network",
+"Adding devices only requires connecting them to the central hub",
+"Devices must be connected in a sequential order"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-98",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In SCADA (Supervisory Control and Data Acquisition) systems, RTUs (Remote Transmitting Unit) often operate on a “store and forward” basis. What is the primary\nreason for this functionality?",
+"options": [
+"To increase the RTU’s memory capacity",
+"To allow data to be temporarily stored and forwarded to other RTUs if the network is down",
+"To reduce data acquisition time",
+"To improve data security through delayed transmission"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-662-2023-99",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "When an RTP (Remote Transmission Panel) loses connection with the central SCADA system, what commonly used feature helps retain critical data for transmission once the connection is restored?",
+"options": [
+"Temporary power supply",
+"Data encryption",
+"Direct device control",
+"Local storage (Buffering)"
+],
+"answer": 3,
+"explanation": ""
+}
+]

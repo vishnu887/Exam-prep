@@ -1,0 +1,1247 @@
+[
+{
+"id": "psc-job1310-2023-8",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which cache replacement policy keeps track of the page usage in the last clock interval?",
+"options": [
+"LRU",
+"NRU",
+"NFU",
+"LFU"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-9",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the least dense, and fastest type of cell technology used in flash modules for SSDs?",
+"options": [
+"SLC",
+"MLC",
+"TLC",
+"QLC"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-10",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is Intelligent Platform Management Interface?",
+"options": [
+"A parallel interface used to diagnose system errors",
+"A serial video output port for servers",
+"An interface that allows remote management and monitoring of servers",
+"A protocol used for quicker memory access"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-11",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following sorting algorithms is stable? P . Merge sort Q . Quicksort R . Heapsort S . Insertion sort",
+"options": [
+"P Only",
+"P and Q",
+"P and R",
+"P and S"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-12",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A hash table implemented using an array contains 10 buckets and uses linear probing to resolve collisions. The key values are integers, and the hash function used is key % 10. If the values 100, 23, 45, 2, 13, 33 are inserted in the table, in what location would the key value 33 be inserted?",
+"options": [
+"3",
+"4",
+"5",
+"6"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-13",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For a Binary Search Tree, the result of postorder traversal is: 2, 1, 4, 3, 6, 8, 7, 5. The label of the node which is farthest from the root is",
+"options": [
+"2",
+"4",
+"5",
+"8"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-14",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statements about symbols table and two-pass assembler is true?",
+"options": [
+"A symbol table is generated in the first pass",
+"A symbol table is generated in the second pass",
+"Only single-pass assemblers require a symbol table",
+"Only compilers require a symbol table and not assemblers"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-16",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following C library functions will not invoke a system call when executed from a process in a UNIX/Linux operating system? P . exit Q . malloc R . strlen",
+"options": [
+"All of the above",
+"R only",
+"Q and R",
+"P and R"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-17",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What does the term “Compaction” in Operating Systems refers to?",
+"options": [
+"A technique for arranging processes in ready state for execution",
+"A technique for dealing with external fragmentation problem in memory",
+"A technique for dealing with internal fragmentation problem in memory",
+"A technique for reducing the size of memory pages"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-18",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the maximum file size limit for the FAT32 file system?",
+"options": [
+"2 GB",
+"4 GB",
+"16 GB",
+"32 GB"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-19",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the difference between a hard link and a symbolic link with respect to a file?",
+"options": [
+"A hard link is a pointer to a file, while a symbolic link is a copy of a file",
+"A hard link can be created for directories, while a symbolic link cannot be created for directories",
+"A hard link can only point to files on the same volume, while a symbolic link can point to files on any volume",
+"All of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-20",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which platform allows for the development of cross-platform mobile applications?",
+"options": [
+"AndroidX",
+"RubyCross",
+"React Native",
+"Swift"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-21",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "SQL query for finding the Cartesian product of relations R and S :",
+"options": [
+"Select all column from R, S",
+"Select * from R, S",
+"Select all columns from R natural join B",
+"Select * from R full outer join S"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-22",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "–––––––––– is the minimal super key.",
+"options": [
+"Primary key",
+"Candidate key",
+"Super key",
+"Foreign key"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-23",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one is not a DDL Command?",
+"options": [
+"UPDATE",
+"CREATE",
+"ALTER",
+"DROP"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-26",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Dirty Read problem also known as",
+"options": [
+"W-R Conflict",
+"W-W Conflict",
+"R-R Conflict",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-27",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If a schedule S can be transformed into a schedule S ' by a series of swaps of non-conflicting instructions, then S and S ' are",
+"options": [
+"Conflict equivalent",
+"Non conflict equivalent",
+"Equal",
+"Isolation equivalent"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-28",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one is not a recovery technique?",
+"options": [
+"Deferred Update",
+"Immediate update",
+"Two Phase commit",
+"Caching"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-29",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Check points Serve as",
+"options": [
+"Partitions",
+"Bookmarks",
+"Books",
+"Pages"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-30",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which feature is not belonging to NOSQL?",
+"options": [
+"Highly Distributable",
+"Schema Agnostic",
+"ACID transaction support",
+"Non relational"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-33",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is ‘VSAT’ in Wireless satellite technology?",
+"options": [
+"Virtual Satellite Technology",
+"Very Small Access Terminal",
+"Very Small Aperture Terminal",
+"Very Smart Astro Technology"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-34",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which generation of network is supposed to enable streaming multimedia, HDTV content, Digital Video Broadcasting and ultra-broadband in Internet access?",
+"options": [
+"5G",
+"4G",
+"3G",
+"2G"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-35",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which frame is used in IEEE 802.11 standard to determine whether the station knows the secret key of the authentication scheme being used?",
+"options": [
+"Challenge frame",
+"Super frames",
+"Beacon frames",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-36",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How many channels do Bluetooth radio layer consists of?",
+"options": [
+"89 channels",
+"79 channels",
+"99 channels",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statements is / are correct about Bluetooth technology?\n(i) Bluetooth network configuration called a piconet, consists of a master device and up to 7 slave devices.\n(ii) Only the master can start to transmit in even-numbered slots and slave can start to transmit in an odd-numbered slots.\n(iii) A slave device can be parked; All parked slaves have a 16-bit Parked Member Address (PMA).\n(iv) Bluetooth operates in an unlicensed radio band at 2.45 GHz in a Time Division Multiplexing manner.",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (iv)",
+"All of the above (i), (ii), (iii) and (iv)",
+"Only (i) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-38",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The Global Positioning system (24 GPS) is an example for which orbit satellite?",
+"options": [
+"Geostationary satellite",
+"Low-Earth Orbit satellite",
+"Medium-Earth Orbit satellite",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-39",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In multimode stepped index fiber, the dispersion can be reduced by using :",
+"options": [
+"A core material that has a constant refractive index",
+"A core material that has a variable refractive index",
+"A cladding material that has a constant refractive index",
+"A cladding material that has a variable refractive index"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-40",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "To increase the capacity of 5G base stations, they need to consider the factors such as a large number of base stations, more spectrum and an increased spectral efficiency per cell; meaning it has the principle of massive MIMO. The MIMO stands for",
+"options": [
+"Massive In Massive Out",
+"Many Input Many Output",
+"Multiple In Multiple Out",
+"Multiple Input Multiple Output"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-41",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Poor performance of a machine learning model on both training and testing data indicates which of the following?",
+"options": [
+"Overfitting",
+"Variance",
+"Underfitting",
+"Regularization"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-42",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is not true about Gradient Descent technique in machine learning?",
+"options": [
+"It is used when there is no analytical solution",
+"It is used to reach the maximum of the cost function",
+"It is used when the hypothesis space contains continuously parameterized hypotheses",
+"It is an iterative optimization algorithm"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-43",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is a statistical measure of the effectiveness of an attribute in classifying the training data?",
+"options": [
+"Entropy",
+"Information Gain",
+"Gini index",
+"ID3"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following are true about Principal Component Analysis (PCA)?\n(i) PCA minimizes the sum of squares of projection errors\n(ii) It is an unsupervised method\n(iii) It is a feature extraction method\n(iv) PCA works when the data lies in a linear subspace",
+"options": [
+"(i), (ii) and (iii)",
+"(i), (iii) and (iv)",
+"(ii) and (iii)",
+"(i), (ii), (iii) and (iv)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Find the odd one out :",
+"options": [
+"Agglomerative",
+"k-Means",
+"Apriori",
+"DBSCAN"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the purpose of pooling layer in CNN?",
+"options": [
+"Generate a feature map",
+"Filter the image",
+"Extract features",
+"Downsample the feature map"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-48",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is a residual in linear regression?",
+"options": [
+"The vertical distance between data points",
+"The difference between the actual y values and the predicted y values",
+"The square root of the slope",
+"The difference between the actual y values and the mean of y ."
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is Tensor in Tensor Flow?",
+"options": [
+"Hierarchical data structure",
+"Series",
+"Multi dimensional array",
+"Template model"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-50",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Who among the following created the large language model PaLM2?",
+"options": [
+"Google",
+"OpenAI",
+"Microsoft",
+"Meta"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-51",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "–––––––––––– is not a primary purpose of MIME in email communication.",
+"options": [
+"Enabling the use of multimedia content in emails",
+"Facilitating the exchange of non-text data in emails.",
+"Ensuring the confidentiality of email messages",
+"Standardizing the encoding of email messages"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-52",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The streaming protocol designed for real-time communication and commonly used for video conferencing and VoIP applications :",
+"options": [
+"SIP",
+"HTTP",
+"RTSP",
+"HLS"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-53",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "–––––––––––– is the port number associated with SSH.",
+"options": [
+"20",
+"22",
+"21",
+"23"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-54",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The purpose of bind operation in LDAP is to :",
+"options": [
+"To add a new entry to the directory",
+"To initiate a TLS/SSL connection",
+"To modify directory schema",
+"To authenticate a client to the directory server"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-55",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For an organization that has been allocated the IP address range 12.0.0.0/8 and intends to establish 100 subnets, what subnet mask is required for this division?",
+"options": [
+"255.0.0.0",
+"255.100.0.0",
+"255.254.0.0",
+"255.240.0.0"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-56",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which wireless communication protocol is commonly employed for short-distance communication in IoT devices?",
+"options": [
+"4G LTE",
+"LoRaWAN",
+"LDAP",
+"ZigBee"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-57",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The primary purpose of supernetting in IP addressing is to :",
+"options": [
+"Increase the number of available IP addresses",
+"Simplify routing by aggregating multiple smaller subnets into a larger one",
+"Improve network security by hiding subnets",
+"Enable multicast communication"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-58",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The primary function of a network repeater is to :",
+"options": [
+"Amplify and regenerate network signals",
+"Connect two different types of networks",
+"Provide security for a network",
+"Filter and control network traffic"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-59",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What does the term “CIDR” stand for",
+"options": [
+"Classful Internet Domain Routing",
+"Classless Inter-Domain Routing",
+"Complex Internet Domain Routing",
+"Current Internet Domain Resolution"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-60",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The WAN technology that is known for its use of a permanent, dedicated connection, typically offering consistent bandwidth and low latency",
+"options": [
+"DHCP",
+"VPN",
+"Leased Line",
+"MPLS"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-61",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which HTML tag is used to create a hyperlink?",
+"options": [
+"<url>",
+"<link>",
+"<href>",
+"<a>"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-62",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the purpose of the <iframe> element in HTML?",
+"options": [
+"To display a video",
+"To create a clickable button",
+"To embed content from another website",
+"To define a table"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-63",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the purpose of the ‘box-model’ in CSS?",
+"options": [
+"To define the overall layout of the webpage",
+"To create 3D shapes in CSS",
+"To describe the structure of a document",
+"To describe how elements are displayed and spaced within a document"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-64",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which CSS property is used to make text appear in uppercase letters?",
+"options": [
+"‘transform: uppercase;’",
+"‘text-transform: uppercase;’",
+"‘text-case: uppercase;’",
+"‘uppercase: true;’"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which built-in method is used to display a dialog box with a specified message and an “OK” button in JavaScript?",
+"options": [
+"alert( )",
+"prompt( )",
+"confirm( )",
+"display()"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-66",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How can one include an external JavaScript file in an HTML document?",
+"options": [
+"Using the ‘<style>’ tag",
+"Using the ‘<script>’ tag with the ‘src’ attribute",
+"Using the ‘<link>’ tag",
+"Using the ‘<external>’ tag"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the primary use of JSON?",
+"options": [
+"To define HTML structure",
+"To create dynamic web pages",
+"To exchange data between a server and a client",
+"To add interactivity to a webpage"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is a well-formed XML document?",
+"options": [
+"<book>Title = “XML Basics” >Learning XML</book>",
+"<book><Title>XML Basics </Title>Learning XML</book>",
+"<book><Title>XMLBasics</Title><Author>John Doe</Author></book>",
+"<book><Title = “XML Basics’ >Learning XML</Title></book>"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-69",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which HTTP method is idempotent, meaning that multiple identical requests have the same effect as a single request?",
+"options": [
+"GET",
+"POST",
+"PUT",
+"DELETE"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-70",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What status code does a web server typically respond with when a requested resource is not found?",
+"options": [
+"200 OK",
+"302 Found",
+"404 Not Found",
+"500 Internal Server Error"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-71",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which network security principle focuses on ensuring that each user is granted only the permissions and access needed to perform their job functions?",
+"options": [
+"Least privilege",
+"Defense in depth",
+"Redundancy",
+"Encryption"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-72",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In risk analysis, which of the following factors is considered in the assessment phase?",
+"options": [
+"Vulnerabilities and threats",
+"Security policies and procedures",
+"Network topology and architecture",
+"Incident response plan"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-73",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which type of firewall operates at the application layer of the OSI model, making filtering decisions based on the content of the traffic?",
+"options": [
+"Packet filtering firewall",
+"Stateful firewall",
+"Application layer firewall",
+"Proxy firewall"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Why is Unified Threat Management (UTM) considered a comprehensive security solution for modern networks?",
+"options": [
+"Because UTM devices integrate various security features like firewall, antivirus, intrusion detection, VPN, and more into a single device, simplifying management and improving security posture",
+"Because UTM devices have faster processing capabilities than other firewall types, allowing them to handle higher traffic loads",
+"Because UTM devices offer specialized protection for specific applications, making them highly targeted and effective against advanced threats",
+"Because UTM devices are standalone security appliances that do not require regular updates or maintenance"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-75",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is a imitation of signature-based Intrusion Detection Systems (IDS)?",
+"options": [
+"They can detect zero-day attacks effectively",
+"They may generate a high number of false positives",
+"They are less resource-intensive compared to anomaly-based IDS",
+"They are not suitable for detecting known attack patterns"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-76",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a site-to-site VPN, what is the purpose of the tunneling protocol?",
+"options": [
+"To encrypt the data for secure transmission",
+"To establish a secure connection between the VPN clients",
+"To manage key exchange between VPN devices",
+"To authenticate users accessing the VPN"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-77",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "When conducting a forensic investigation, which step is typically performed first?",
+"options": [
+"Collection of evidence",
+"Preservation of evidence",
+"Analysis of evidence",
+"Identification of potential digital evidence sources"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-78",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Why is regular patch management crucial in server hardening?",
+"options": [
+"To increase system complexity",
+"To fix vulnerabilities and bugs",
+"To lower security awareness",
+"To decrease system stability"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-79",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How does an application layer firewall differ from a packet filtering firewall in terms of functionality and security?",
+"options": [
+"Application layer firewalls operate at a higher layer of the OSI model and analyze traffic content, while packet filtering firewalls operate at lower layers and filter based on headers",
+"Application layer firewalls primarily filter based on packet headers, while packet filtering firewalls inspect packet contents for security decisions",
+"Application layer firewalls provide faster performance compared to packet filtering firewalls due to their specialized hardware",
+"Application layer firewalls are less secure than packet filtering firewalls due to their limited access control capabilities"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-80",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is a key feature of an effective endpoint security solution?",
+"options": [
+"Centralized management and monitoring",
+"Biometric authentication only",
+"External device blocking without exceptions",
+"Limited scalability for small organizations"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-81",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is not an essential characteristic defined by the NIST model of cloud computing?",
+"options": [
+"Measured Usage",
+"Resiliency",
+"Ubiquitous Access",
+"Elasticity"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-84",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The –––––––––––– model provides all hardware components in virtual mode, such as a virtual processor, virtual storage, virtual switches, etc.",
+"options": [
+"IaaS",
+"PaaS",
+"SaaS",
+"Desktop-as-a-Service"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-86",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following virtualization techniques provides a high level of security?",
+"options": [
+"Hardware-Assisted Virtualization",
+"Full Virtualization",
+"Para-Virtualization",
+"OS-Assisted Virtualization"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-87",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The guest operating system plays an important role in which of the following virtualization techniques?",
+"options": [
+"Hardware-Assisted Virtualization",
+"Full Virtualization",
+"Para-Virtualization",
+"Native Virtualization"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-88",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is not a Database-as-a-Service (DBaaS) offered by Amazon Web Services (AWS)?",
+"options": [
+"SimpleDB",
+"Amazon RDS",
+"DocumentDB",
+"DynamoDB"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-89",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Identify the correct pair of big data analytics tools.\n(i) HDInsight | (1) Amazon Web Services\n(ii) BigQuery | (2) Microsoft Azure\n(iii) Elastic Map Reduce | (3) Google Cloud",
+"options": [
+"(i)-(1), (ii)-(2), (iii)-(3)",
+"(i)-(3), (ii)-(1), (iii)-(2)",
+"(i)-(3), (ii)-(2), (iii)-(1)",
+"(i)-(2), (ii)-(3), (iii)-(1)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-90",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Identify the correct service offerings on Google Cloud.\n(i) IaaS | (1) Google App Engine\n(ii) PaaS | (2) Google Drive\n(iii) SaaS | (3) Google Compute Engine",
+"options": [
+"(i)-(1), (ii)-(3), (iii)-(2)",
+"(i)-(3), (ii)-(1), (iii)-(2)",
+"(i)-(3), (ii)-(2), (iii)-(1)",
+"(i)-(2), (ii)-(3), (iii)-(1)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-91",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "AEPS is the abbreviation of",
+"options": [
+"Advanced Enterprise Payment Solution",
+"Aadhaar Encrypted Paid Service",
+"Advanced Encrypted Payment Service",
+"Aadhaar Enabled Payment Service"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-92",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which among the following is not a mobile wallet?",
+"options": [
+"BHIM",
+"Google Pay",
+"PhonePe",
+"Credit Card"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-93",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is e-RUPI?",
+"options": [
+"Contactless, cashless voucher-based mode of payment without card, digital payments app, or internet banking access",
+"Contactless, cashless digital payment app works with internet banking access",
+"Credit Card",
+"Internet banking"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-94",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which among the following is not true about Hard Fork in Ethereum?",
+"options": [
+"A hard fork is creating new rules to improve the existing protocol",
+"All Ethereum clients need not upgrade during hard work",
+"A hard fork which makes previously invalid blocks/transactions valid, or vice-versa",
+"A hard fork is not backwards compatible"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-95",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is Bitcoin Mining?",
+"options": [
+"Validating the bitcoin transactions over the Bitcoin network",
+"Collecting bitcoin transactions over the Bitcon network",
+"Adding bitcoin to your account over the Bitcoin network",
+"Accessing bitcoin transactions over the Bitcoin network"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-96",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The primary objective of e-governance is",
+"options": [
+"To advertise the government policies",
+"To bring public services closer home to citizens",
+"To give extra governance knowledge to citizens",
+"To support business to grow in the country"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-97",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is MSDG?",
+"options": [
+"Mobile Service Data Gateway",
+"Mobile Service Development Gateway",
+"Mobile Service Delivery Gateway",
+"Mobile Satellite Development Gateway"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-98",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which among the following is not true about Apache Hadoop?",
+"options": [
+"Open source software",
+"Supports distributed computing",
+"Supports centralized computing",
+"Reliable and Scalable"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1310-2023-99",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is the duty of Spark RDD?",
+"options": [
+"Takes RDD as input and produces one or more RDD as output",
+"The ways to send result from executors to the driver",
+"Creates one or many new RDDs",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+}
+]

@@ -1,0 +1,1292 @@
+[
+{
+"id": "psc-160-2025-1",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Match the following and choose the correct combination given below :\nColumn – I | Column – II\n(Name of joint) | (Type of synovial joint)\n(a) Interphalangeal joint | (i) Plane joint\n(b) Superior radio-ulnar joint | (ii) Ball and socket joint\n(c) Sternoclavicular joint | (iii) Pivot joint\n(d) Costovertebral joint | (iv) Saddle joint\n(v) Hinge joint",
+"options": [
+"(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+"(a)-(ii), (b)-(v), (c)-(iv), (d)-(i)",
+"(a)-(v), (b)-(iii), (c)-(iv), (d)-(i)",
+"(a)-(v), (b)-(iii), (c)-(i), (d)-(iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-2",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Example for circumpennate muscle is :",
+"options": [
+"Deltoid muscle",
+"Gluteus maximus muscle",
+"Adductor magnus muscle",
+"Tibialis anterior muscle"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-3",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Valves are absent in the following veins except :",
+"options": [
+"Testicular vein",
+"Superior vena cava",
+"Superior mesenteric vein",
+"Umbilical vein"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-4",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "True statement about sesamoid bone is/are :\n(i) It is composed of woven bone.\n(ii) It is nourished through the vessels in the Haversian canals.\n(iii) It ossifies after birth.\n(iv) It does not have periosteum.",
+"options": [
+"Only (i) and (iv)",
+"Only (ii), (iii) and (iv)",
+"Only (i), (ii) and (iii)",
+"Only (i), (iii) and (iv)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-5",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Superficial fascia contains all except :\n(i) Lymph nodes.\n(ii) Mammary gland.\n(iii) Sebaceous gland.\n(iv) Muscles.",
+"options": [
+"Only (i)",
+"Only (i), (ii) and (iii)",
+"Only (i), (ii) and (iv)",
+"Only (i) and (iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-6",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Assertion : Sympathetic nervous system is known as thoracolumbar outflow.\nReason | : Cell bodies of preganglionic neurons of sympathetic system are located in the ventral horns of all thoracic segments and upper two lumbar segments of spinal cord.",
+"options": [
+"Both Assertion and Reason are true and Reason is the correct explanation of Assertion.",
+"Both Assertion and Reason are true but Reason is not the correct explanation of Assertion.",
+"Assertion is true and Reason is false.",
+"Assertion is false and Reason is true."
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-7",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about apoptosis?\n(i) It is a process of programmed cell death\n(ii) Also called as cell suicide\n(iii) Abnormal apoptosis occurs in autoimmune diseases and cancer",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above (i, ii, iii)",
+"Only (i) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-8",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about sodium-potassium ATPase pump?\n(i) It is an electrogenic pump\n(ii) Accounts for a large part of the basal metabolism\n(iii) Needed for generation of achon potential",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above (i, ii, iii)",
+"Only (i) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-9",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about facilitated diffusion?\n(i) Occurs in the direction of concentration gradient\n(ii) Occurs in the direction opposite to electrical gradient\n(iii) Does not require energy",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above (i, ii, iii)",
+"Only (i) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-11",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about mitochondria?\n(i) Provides ATP by oxidative phosphorylation\n(ii) Mitochondrial inheritance is maternal\n(iii) Mutation rate for mitochondrial DNA is 10 times the rate for nuclear DNA",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above (i, ii, iii)",
+"Only (i) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-12",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about gap junctions?\n(i) It permits rapid propagation of electrical activity from cell to cell\n(ii) It is traversed by a channel that connects the two cells\n(iii) Are simply passive and non-specific conduits",
+"options": [
+"Only (ii) and (iii)",
+"Only (i) and (ii)",
+"All of the above (i, ii, iii)",
+"Only (i) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-13",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is a proapoptotic agent?",
+"options": [
+"BAX",
+"BCL 2",
+"BAL",
+"BAD"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-15",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A venous embolus passing through interarterial defect and gaining access to systemic arterial circulation is called :",
+"options": [
+"Saddle Embolus",
+"Paradoxical Embolus",
+"Retrograde Embolus",
+"Venous Embolus"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-16",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Prostaglandin D2 is produced in mast cells by :",
+"options": [
+"Caspase pathway",
+"Lipoxygenase pathway",
+"Notch signalling pathway",
+"Cyclooxygenase pathway"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-17",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Anaplasia refers to :",
+"options": [
+"Lack of Differentiation",
+"Disproportionately large nucleus",
+"Replacement of one cell type by another",
+"Disordered Growth"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-19",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Calculate the volume of distribution of a drug if the total drug in the body is 500 mg and plasma concentration is 10 mg/L :",
+"options": [
+"10 L",
+"50 L",
+"25 L",
+"20 L"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-20",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A drug which has high plasma protein binding will have the following properties except :",
+"options": [
+"High volume of distribution",
+"Long acting",
+"Bound fraction not available for action",
+"Difficult to be removed by hemodialysis"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-22",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Choose the drug which is a CYP3A4 enzyme inhibitor :",
+"options": [
+"Rifampicin",
+"Phenobarbitone",
+"Erythromycin",
+"Phenytoin"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-23",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Amount of drug needed to produce a certain response is :",
+"options": [
+"Efficacy",
+"Efficiency",
+"Potency",
+"Bioavailability"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-24",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Histamine and Adrenaline are :",
+"options": [
+"Physical antagonist",
+"Chemical antagonist",
+"Physiological antagonist",
+"Receptor antagonist"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-25",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following are true regarding Abetalipoproteinemia?\n(i) Spinocerebellar ataxia is seen.\n(ii) Mutation in the MTTP gene.\n(iii) Urinary 17 keto steroid excretion is increased.\n(iv) Acanthosis nigricans is seen.",
+"options": [
+"Only (i), (ii) and (iv) are correct",
+"Only (ii) and (iv) are correct",
+"Only (i) and (iii) are correct",
+"Only (i) and (ii) are correct"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-26",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which is the LDH isoenzyme in brain?",
+"options": [
+"LDH 1",
+"LDH 2",
+"LDH 3",
+"LDH 4"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-27",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Lab findings of Acute Intermittent Porphyria include :",
+"options": [
+"Urine Amino levulinic acid and Porphobilinogen normal, plasma porphyrin normal",
+"Urine Amino levulinic acid and Porphobilinogen increased, plasma porphyrin increased",
+"Urine Amino levulinic acid and Porphobilinogen increased, plasma porphyrin normal",
+"Urine Amino levulinic acid and Porphobilinogen normal, plasma porphyrin increased"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-28",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements are true about Polyamines?\n(i) Requires methionine and citrulline for its synthesis\n(ii) Requires SAM decarboxylase as key enzyme\n(iii) Concentration is increased in cancer tissue\n(iv) They are important for biosynthesis of proteins",
+"options": [
+"Only (i), (ii) and (iii) are correct",
+"Only (ii), (iii) and (iv) are correct",
+"Only (i), (ii) and (iv) are correct",
+"Only (iii) and (iv) are correct"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-29",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements are true about Wolman’s disease?\n(i) It is a cholesterol ester storage disorder\n(ii) Hypohidrosis is an important clinical feature\n(iii) X-ray shows Erlenmeyer-flask deformity\n(iv) Presents with vomiting and diarrhoea",
+"options": [
+"Only (i) and (ii) are correct",
+"Only (i) and (iv) are correct",
+"Only (i), (iii) and (iv) are correct",
+"Only (ii) and (iv) are correct"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-30",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A 7-year-old boy presents with recurrent episodes of Meningococcal meningitis. He was evaluated for immune functions and his immunoglobulin levels. Total WBC count and neutrophil function were found to be within normal limits. Flow cytometric analysis reveals normal expression of CD55 and CD59 on erythrocytes. However, complement activity testing shows normal C3 levels but markedly reduced CH50 (classical pathway) and AH50 (alternative pathway) assays. Which of the following complement component deficiencies best explains his condition?",
+"options": [
+"C2 deficiency",
+"C5-C9 deficiency",
+"C1 inhibitor deficiency",
+"Factor H deficiency"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-31",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A 30 year old male with cystic fibrosis is presented to medicine OPD with complaints of chronic productive cough. Sputum culture isolated Pseudomonas aeruginosa. The possible biofilm formation was suspected by the clinician and he was started on low dose Azithromycin as long term therapy. Which of the following best explains the mechanism by which azithromycin benefits this patient?",
+"options": [
+"It acts as inhibitor to type III secretion system, preventing toxin release",
+"It blocks biofilm adherence by competitively binding to bacterial pili receptors",
+"It inhibits peptidoglycan synthesis in P aeruginosa",
+"It interferes with bacterial quorum sensing by suppressing regulator genes"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-33",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a competitive ELISA, increasing concentration of antigen in the test sample will lead to :",
+"options": [
+"Increased color intensity due to more enzyme conjugate binding",
+"Decreased color intensity due to inhibition of conjugate binding",
+"Unchanged color intensity because antigen does not affect enzyme binding",
+"Increased color intensity due to cross-reactivity of antibodies"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-34",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Rheumatoid factor (RF) is commonly detected by agglutination or ELISA methods as part of rheumatoid arthritis diagnosis. Which of the following statements best describes the immunologic nature and diagnostic significance of RF?",
+"options": [
+"It is an IgM autoantibody directed against the Fc portion of IgG and its presence is specific for rheumatoid arthritis.",
+"It is an IgG autoantibody directed against the Fab portion of IgM, found in autoimmune diseases and other chronic infections.",
+"Anti CCP (anti-cyclic citrullinated peptide) antibody appear before RF in Rheumatoid arthritis.",
+"Anti CCP test give more false positive results compared to RF test."
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-35",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The safety muscle of tongue is :",
+"options": [
+"Palatoglossus",
+"Styloglossus",
+"Genioglossus",
+"Hyoglossus"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-36",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The epithelium lining palatine tonsil is :",
+"options": [
+"Simple columnar",
+"Stratified cuboidal",
+"Stratified squamous non keratinised",
+"Simple squamous"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-37",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which muscle forms the boundary of tonsillar bed?",
+"options": [
+"Middle constrictor",
+"Superior constrictor",
+"Palatopharyngeus",
+"Tensor palati"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-38",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The thin layer of tissue that covers the root of the tooth and attaches it to the surrounding bone is :",
+"options": [
+"Periodical ligament",
+"Cementum",
+"Dentin",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-39",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The parotid duct opens :",
+"options": [
+"Opposite second upper molar tooth",
+"Opposite second lower molar tooth",
+"Floor of mouth",
+"Lateral border of tongue"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-40",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The dental pulp consists of :",
+"options": [
+"Nerve fibres",
+"Odontoblasts",
+"Fibroblasts",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-43",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "During root canal preparation of a curved canal, the clinician fails to establish a glide path. Which procedural error is most likely?",
+"options": [
+"Apical zipping",
+"Ledge formation",
+"Transportation",
+"Over-enlargement of the apex"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-44",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A Class II composite restoration develops postoperative sensitivity even though margins and occlusion are satisfactory. What is the most likely cause?",
+"options": [
+"Polymerization shrinkage stress",
+"Over-etching of enamel",
+"Excess bonding agent",
+"Over-curing of resin"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-45",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "An endodontically treated molar requires full-coverage restoration. A post is avoided because 3 mm of sound coronal dentin remains circumferentially above the finish line. Which biomechanical principle justifies this?",
+"options": [
+"Need for additional retention",
+"Presence of ferrule effect",
+"Prevention of coronal leakage",
+"Avoidance of secondary caries"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-46",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a tooth with necrotic pulp and immature apex, regenerative endodontic treatment is chosen over traditional apexification primarily because it :",
+"options": [
+"Creates a calcified apical barrier",
+"Allows continued root maturation",
+"Requires fewer appointments",
+"Eliminates need for intracanal medicament"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-47",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "During crown preparation for a tooth with extensive Class II amalgam restoration, the dentist notes undermined enamel and secondary caries. The ideal management is to :",
+"options": [
+"Place a new amalgam restoration and delay crown",
+"Proceed with crown using existing amalgam as core",
+"Remove amalgam, evaluate dentin and place bonded core buildup",
+"Reinforce amalgam with a post before crown"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-49",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Macroglossia is a characteristic feature of which among the following syndromes?\n(i) Down syndrome\n(ii) Beckwith-Wiedemann syndrome\n(iii) Parry-Romberg syndrome\n(iv) Apert syndrome",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"Only (i), (ii) and (iii)",
+"All of the above (i), (ii), (iii) and (iv)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-50",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "San Diego criteria for primary Sjogren syndrome include :\n(i) Positive Rose Bengal Staining of cornea or conjunctiva\n(ii) Abnormal finding from biopsy of minor salivary gland\n(iii) Serologic evidence of systemic autoimmunity\n(iv) Clinical features of rheumatoid arthritis",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"Only (i), (ii) and (iii)",
+"All of the above (i), (ii), (iii) and (iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-51",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Patients with Plummer-Vinson Syndrome may exhibits which of the following conditions?\n(i) Microcytic normochromic anemia\n(ii) Glossitis\n(iii) Esophageal webs\n(iv) Koilonychia",
+"options": [
+"Only (i) and (ii)",
+"Only (i), (ii) and (iii)",
+"Only (ii), (iii) and (iv)",
+"All of the above (i, ii, iii and iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-52",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following oral manifestations are strongly associated with HIV infection?\n(i) Candidiasis\n(ii) Necrotizing ulcerative periodontitis\n(iii) Kaposi sarcoma\n(iv) Aphthous stomatitis",
+"options": [
+"Only (i), (ii) and (iii)",
+"Only (i), (iii) and (iv)",
+"Only (i), (ii) and (iv)",
+"All of the above (i, ii, iii and iv)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-54",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Cafe-au-lait pigmentation is seen in which of the following conditions?\n(i) McCune – Albright syndrome\n(ii) Jaffe-Lichtenstein syndrome\n(iii) Multiple Endocrine Neoplasia syndromes\n(iv) Von Recklinghausen’s disease of the skin",
+"options": [
+"Only (i), (ii) and (iii)",
+"Only (ii), (iii) and (iv)",
+"Only (i), (ii) and (iv)",
+"All of the above (i, ii, iii and iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-55",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The most commonly affected tooth in Primary Failure of Eruption (PFE) is :",
+"options": [
+"Permanent first molars",
+"Permanent first premolars",
+"Permanent maxillary canines",
+"Permanent maxillary lateral incisors"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-56",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The Total Rotation of the mandible during growth is best represented as :",
+"options": [
+"Total Rotation = Matrix Rotation – Intramatrix Rotation",
+"Total Rotation = Backward Rotation – Angular Rotation",
+"Total Rotation = Actual Rotation – Apparent Rotation",
+"Total Rotation = Internal Rotation – External Rotation"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-57",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In the surgical orthodontic management of skeletal malocclusions, which orthognathic Surgical Procedure is the most stable?",
+"options": [
+"Mandible forward",
+"Mandible back",
+"Maxilla up",
+"Maxilla down"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-58",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is not a goal of adjunctive orthodontic treatment in adults?",
+"options": [
+"To improve periodontal health",
+"To establish a favorable crown-to-root ratio",
+"To facilitate restorative treatment for optimal esthetics",
+"To improve occlusion in patients with temporomandibular disorders (TMD)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-59",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The Artistic Positioning bends given during the finishing phase of treatment with standard edgewise appliance are :",
+"options": [
+"Zero-order bends",
+"First-order bends",
+"Second-order bends",
+"Third-order bends"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-60",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "If heavy and sustained pressure is applied by the labial bow of a removable appliance, the undermining resorption typically begins after :",
+"options": [
+"4-6 hours",
+"1-2 days",
+"3-5 days",
+"7-14 days"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-61",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The phase of very slow eruption that occurs after the post emergent spurt, once the tooth has reached the occlusal level of adjacent teeth and is in full function, is known as :",
+"options": [
+"Continuous Occlusal Equilibrium",
+"Juvenile Occlusal Equilibrium",
+"Adult Occlusal Equilibrium",
+"Attritional Occlusal Equilibrium"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-62",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which among the following statements regarding caries and pulpal inflammation in primary teeth are correct?\n(i) The primary pulp mounts a different response to occlusal caries progression as that of a permanent tooth.\n(ii) Deep proximal caries produces a more widespread inflammation than an occlusal lesion of similar size\n(iii) The extent of breakdown of the marginal ridge gives an indication of how much of the pulp will be inflamed",
+"options": [
+"Only (i) and (iii) are correct",
+"Only (i) and (ii) are correct",
+"Only (ii) and (iii) are correct",
+"(i), (ii) and (iii) are correct"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-63",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Sodium Fluoride is:",
+"options": [
+"Used in Pesticides",
+"Used in water fluoridation",
+"An industrial waste product",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-66",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The best method of caries management in a very young and uncooperative child presenting with multiple teeth with dentinal caries but with no signs and symptoms of pulpal inflammation is :",
+"options": [
+"Remineralization using ACP-CCP application",
+"Non restorative caries control by SDF application",
+"Atraumatic restorative treatment using GIC",
+"SS crown placement by Hall technique"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-67",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements is/are wrong about severe tongue thrusting habit?\n(i) Abnormal masseteric activity and temporalis contraction can be seen\n(ii) Increased lower anterior facial height and anterior open bite\n(iii) Can be managed by three alarm system",
+"options": [
+"Only (i) and (iii) are wrong",
+"Only (i) and (ii) are wrong",
+"Only (ii) and (iii) are wrong",
+"(i), (ii) and (iii) are wrong"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-68",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "As per International Association of Dental Traumatology 2020 guidelines, the endodontic treatment guidelines for an avulsed permanent tooth with an open apex that was not stored in a physiologic or osmolality-based storage media and with an extra oral dry time longer than 60 minutes is :",
+"options": [
+"Replant the tooth, passive and flexible splinting for 1 week, pulp revascularization/apexification if pulp necrosis or infection is identified during follow up.",
+"Replant the tooth, passive and flexible splinting for 2 weeks, pulp revascularization/apexification or root canal treatment as soon as pulp necrosis or infection is identified during follow up.",
+"Replant the tooth, passive and flexible splinting for 1 week, pulp revascularization/apexification within 7 days of replantation.",
+"Replant the tooth, passive and flexible splinting for 2 weeks, pulp revascularization/apexification before removal of splint."
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-69",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "When condyle is translated forward, which structure retracts the disc posteriorly?",
+"options": [
+"Posterior fibers of temporalis muscle",
+"Superior retrodiscal lamina",
+"Superior fibers of lateral pterygoid muscle",
+"Inferior retrodiscal lamina"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-70",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Thermoluminescent Dosimeter (TLDS) contains :",
+"options": [
+"Aluminium oxide detector",
+"Energy activated silicon diode",
+"Lithium fluorides",
+"Different Metal filters and small radiographic film"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-72",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Adherent white plaque that resembles “Cottage Cheese” appearance in oral mucosa :",
+"options": [
+"White coated tongue",
+"Morsicatio",
+"Thrush",
+"Cotton roll burn"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-73",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "SOAP note concept was initially proposed by Dr. Lawrence Weed in 1960s. Which of the following is a component of SOAP note?",
+"options": [
+"Prognosis",
+"Progress",
+"Plan",
+"Post"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-74",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Self rectified dental X-ray machines have :",
+"options": [
+"Alternating current X-ray generation Power Supply",
+"Constant potential (Direct Current) X-ray generation power supply",
+"X-ray production is limited to full of AC cycle",
+"X-ray production limited to half of DC cycle"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-75",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The Framework Convention on Tobacco Control (FCTC) is considered a landmark in global public health governance because it :",
+"options": [
+"mandates all member states to ban tobacco production",
+"introduces binding international legal obligations to reduce tobacco demand and supply",
+"recommends voluntary national programs for tobacco cessation",
+"establishes a global fund for tobacco-related disease treatment"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-76",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "During a study on tobacco and oral cancer, age was found to be associated with both smoking and cancer. Which of the following best describes age in this context?",
+"options": [
+"Confounder",
+"Exposure",
+"Effect modifier",
+"Outcome"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-77",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A Cohort study investigated cholera among villagers drinking treated vs. untreated water. Out of 500 people drinking untreated water, 50 developed cholera; among 500 drinking treated water, 10 developed cholera. What is the Relative Risk (RR)?",
+"options": [
+"1.5",
+"3.0",
+"5.0",
+"0.2"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-78",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which vector-borne disease is most commonly linked to poor housing and overcrowding?",
+"options": [
+"Cholera",
+"Malaria",
+"Hepatitis A",
+"Tuberculosis"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-79",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which study design is best suited to estimate the incidence of dental caries in a population over time?",
+"options": [
+"Prospective cohort",
+"Case-control",
+"Cross-sectional",
+"Ecological"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-80",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The critical period for susceptibility to dental fluorosis is :",
+"options": [
+"First 3 months after birth",
+"During eruption of primary teeth",
+"During enamel formation of permanent teeth",
+"After permanent teeth have erupted"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-81",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Application of silver diamine fluoride on a carious deciduous tooth for the purpose of arresting caries is best described as which level of prevention of dental caries?",
+"options": [
+"Primordial prevention",
+"Primary prevention",
+"Secondary prevention",
+"Tertiary prevention"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-82",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which fibers have the tendency to recreate as alveolar bone destruction progresses in periodontitis?",
+"options": [
+"Alveolar crest group of fibers",
+"Horizontal group of fibers",
+"Interradicular group of fibers",
+"Transseptal group of fibers"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-83",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "“Rotten apple smell” type of breath is observed in :",
+"options": [
+"Diabetes mellitus",
+"Hepatocellular failure",
+"Chronic glomerulonephritis",
+"Chronic bronchitis"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-85",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is/are True for Bacterial Replacement Therapy?\n(i) Produces minimal effect on immune response\n(ii) Bacteria are incorporated in toothpastes or dietary supplements\n(iii) Produces long-term and dramatic change in periodontal microbiota",
+"options": [
+"Only (i)",
+"Only (ii)",
+"Only (i) and (iii)",
+"All of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-86",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following periodontal graft material becomes coated with hydroxyl- carbonate apatite when it comes in contact with tissue fluids?",
+"options": [
+"Tricalcium phosphate",
+"Bioactive glass",
+"Hydroxyapatite",
+"Coral-derived material"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-87",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements are True for Trauma from occlusion?\n(i) Funnel-shaped widening of the crestal portion of periodontal ligament\n(ii) Increased tooth mobility\n(iii) Initiates gingivitis",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (i) and (iii)",
+"All of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-88",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A 14-week-old, otherwise healthy male infant, weighing 5.5 kg, is scheduled for an elective unilateral cleft lip repair (Millard rotation-advancement technique). The surgical team anticipates the procedure will last approximately 90 minutes and require the surgeon to work extensively around the oral cavity, lips and philtrum. Which of the following is the most appropriate combination of tube size, type and orientation for securing the airway in this specific clinical context?",
+"options": [
+"3.5 mm uncuffed Flexometallic (Armored) Endotracheal tube, nasally placed.",
+"3.5 mm uncuffed South Facing RAE (Ring-Adair-Elwyn) Endotracheal tube, orally placed.",
+"4.0 mm uncuffed South Facing RAE (Ring-Adair-Elwyn) Endotracheal tube, orally placed.",
+"4.0 mm uncuffed North Facing RAE (Ring-Adair-Elwyn) Endotracheal tube, orally placed."
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-89",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A 45-year-old male patient reports developing facial flushing and beads of sweat over his left cheek and temporal area immediately after he starts chewing or tastes food. This condition developed three months following a parotidectomy and is strongly suggestive of Frey’s Syndrome. Which of the following diagnostic procedures is the most definitive and objective method used to confirm and precisely map the anatomical extent of this condition?",
+"options": [
+"Schirmer tear test",
+"Administration of phentolamine mesylate to the affected area to demonstrate sympathetic nerve involvement",
+"Minor startch-iodine test",
+"Sialography with contrast medium to visualize the parotid ductal system"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-90",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A 25-year-old male has reported with a complaint of a protruding chin and difficulty in biting food with incisors. Intraoral examination shows a reverse overjet of 5mm with a normal overbite. He also exhibits a gummy smile and mild flattening of the nasolabial region. Cephalometric analysis shows SNA-78°, SNB-84°, FMA-30°. Upper incisor to SN 100°. The most appropriate surgical treatment to address these dentofacial deformities to achieve a stable class I occlusion would be :",
+"options": [
+"Lefort 1 Maxillary Advancement and Impaction combined with BSSO Mandibular Setback",
+"Lefort 1 Maxillary Advancement and Posterior bone graft with BSSO Mandibular Setback combined with Interpositional genioplasty.",
+"Lefort 1 Maxillary Advancement combined with reduction genioplasty.",
+"High Lefort 1 osteotomy with BSSO Mandibular Setback"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-91",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "You have been monitoring a patient for the past 4 months for recovery of nerve function following iatrogenic lingual nerve injury after third molar surgery. You observe that the patient has a painful tingling response to crude stimuli. This is suggestive of a diagnosis of :",
+"options": [
+"Sensory deafferentation",
+"Hyperalgesia",
+"Allodynia",
+"Hyperpathia"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-92",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A 60-year-old female patient, with a history of an uncontrolled odontogenic infection in the maxillary posterior region, presents to the dental department. She reports the sudden onset of a severe, unilateral headache and pain localized behind her left eye. Which of the following is the earliest, localized neurological deficit typically observed that strongly indicates the infection has progressed to involve the cavernous sinus?",
+"options": [
+"Lateral squint of the left eye",
+"Numbness of the left forehead and upper eyelid",
+"Medial squint of the left eye",
+"Dilated sluggish pupil of the left eye"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-93",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of these cardiac conditions require prophylactic antibiotics prior to oral surgery to prevent infective endocarditis?",
+"options": [
+"Tricuspid Atresia",
+"Pre-existing cardiac pacemaker",
+"Post Coronary Artery Bypass Grafting",
+"Rheumatic Heart Disease"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-94",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Cephalosporins are prescribed for odontogenic infections involving the fascial spaces. The main difference between the antibiotics ‘cefazolin’ and ‘ceftriaxone’ is the :",
+"options": [
+"Increased activity of ceftriaxone against gram positive organisms in comparison to cefazolin",
+"Increased activity of cefazolin against gram negative organisms in comparison to ceftriaxone",
+"Increased activity of ceftriaxone against gram negative organisms in comparison to cefazolin",
+"Increased activity of ceftriaxone against anaerobic organisms in comparison to cefazolin"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-95",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Tissue conditioners used for treatment of traumatized denture-bearing mucosa should generally be replaced :",
+"options": [
+"Every 24 hours to prevent fungal growth",
+"Every 3 to 7 days, depending on oral conditions",
+"Once every month after routine denture cleaning",
+"Every 2 weeks to maintain viscoelasticity"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-96",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The carborundum stripping technique for occlusal equilibration in removable prosthodontics is primarily employed for :",
+"options": [
+"Anatomic teeth",
+"Semi-anatomic teeth",
+"Non-anatomic teeth",
+"Balanced monoplane teeth to create compensating curve"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-97",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In removable partial dentures (RPD), tissue stops are primarily incorporated to :",
+"options": [
+"Prevent displacement of abutment teeth during function",
+"Aid in indirect retention",
+"Prevent framework distortion",
+"Reduce connector size"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-98",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Stress breakers in distal extension RPDs primarily permit :",
+"options": [
+"Horizontal movement",
+"Vertical movement",
+"Rotational movement around the fulcrum line",
+"No movement"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-160-2025-99",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A canine replacement bridge is considered biomechanically complex primarily because :",
+"options": [
+"The span length between abutments is longer than in other anterior bridges",
+"The canine often lies outside the interabutment axis",
+"The abutment teeth usually have inadequate crown height",
+"The cement film thickness is greater due to path of insertion discrepancy."
+],
+"answer": 1,
+"explanation": ""
+}
+]

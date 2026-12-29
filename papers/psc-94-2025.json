@@ -1,0 +1,917 @@
+[
+{
+"id": "psc-94-2025-2",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The knee voltages of silicon and germanium diodes are respectively :",
+"options": [
+"0.3 V and 0.7 V",
+"1.1 V and 0.3 V",
+"0.3 V and 1.1 V",
+"0.7 V and 0.3 V"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-3",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The material used for the blue colour LED is :",
+"options": [
+"InGaN",
+"AlGaAs",
+"AlInGap",
+"INVAR"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-5",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which one is the best true statement in case of semiconductor diode breakdown mechanisms?",
+"options": [
+"Zener breakdown occurs due to a strong electric field",
+"Avalanche breakdown is caused by collisions between free electrons and atoms",
+"Both are false statements",
+"Both are true statements"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-7",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which among the below is a wrong statement in the case of a MOSFET?",
+"options": [
+"Gate Oxide is a thin insulating layer separating the gate electrode from the channel",
+"Enhancement mode MOSFETs require a voltage applied to the gate to create a channel for current flow",
+"Depletion mode MOSFETs have a built-in channel",
+"MOSFET channel is the region between the gate and drain where current flows"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-10",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which one is the best true statement in the power electronics?",
+"options": [
+"DIAC acts as an uncontrolled bidirectional switch",
+"TRIAC acts as a controlled bidirectional switch",
+"Both are false statements",
+"Both are true statements"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-20",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A system employs of a four-stage cascade amplifier, where each stage is designed with a lower 3 dB cutoff frequency of 40 Hz and an upper 3 dB cutoff frequency of 2 MHz. Assuming all stages are identical and cascaded without additional filtering or feedback, what is the effective 3 dB bandwidth of the complete amplifier chain?",
+"options": [
+"50 Hz to 1.5 MHz",
+"40 Hz to 2 MHz",
+"100 Hz to 950 kHz",
+"91.96 Hz to 869.96 kHz"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-22",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Conversion of the excess-3 code to BCD is not possible using :",
+"options": [
+"Look up table",
+"A 4 bit half adder",
+"4:16 demultiplexer with external logic gates",
+"A 4 bit full adder with subtraction logic"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-23",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The Sum of Products (SOP) format for logical expressions is particularly well-suited for the design of logic circuits that utilize only :",
+"options": [
+"XOR gates",
+"AND gates",
+"NAND gates",
+"NOR gates"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-24",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "According to De Morgan’s theorem, the NOR gate is equivalent to :",
+"options": [
+"Bubbled AND",
+"Bubbled NOR",
+"Bubbled NAND",
+"Bubbled OR"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-26",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A 16:1 multiplexer is constructed using 5:1 multiplexers (each 5:1 MUX has 5 data inputs, 3 select lines, and 1 Output). What is the minimum number of 5:1 multiplexers required to build this 16:1 MUX? :",
+"options": [
+"4",
+"6",
+"5",
+"7"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-28",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A 4-bit Johnson counter starts at 0000. After receiving 6 clock pulses, what will the output state of the counter be?",
+"options": [
+"0011",
+"0000",
+"1111",
+"1100"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-29",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "TTL circuits featuring active pull-up configurations are favored due to their appropriateness for:",
+"options": [
+"Wired-AND operation",
+"Bus operated system",
+"Wired logic operation",
+"Reasonable dissipation and speed of operation"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-30",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following does not represent a characteristic of CMOS configuration?",
+"options": [
+"CMOS devices dissipate much lower static power than bipolar devices",
+"CMOS devices have a high noise margin",
+"CMOS devices have low input impedance",
+"CMOS devices have much lower transconductance than bipolar devices"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-31",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "With respect to a microprocessor which one of the following is FALSE?",
+"options": [
+"An instruction cycle comprises of several machine cycles",
+"A machine cycle comprises of several instruction cycles",
+"A machine cycle comprises of several clock cycles",
+"An instruction cycle comprises of several clock cycles"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-32",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Cache memory in a microprocessor is a :",
+"options": [
+"Dynamic memory",
+"Static memory",
+"Read only memory",
+"Non Volatile memory"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-33",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The addressing mode of MOV A, B instruction in a microprocessor is :",
+"options": [
+"Register addressing since A and B are registers",
+"Adjacent addressing since A and B are adjacent registers",
+"Immediate addressing since register B is immediate to register A",
+"Implicit addressing since contents of A and B registers are implied"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-34",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "DMA in a microprocessor based system refers to :",
+"options": [
+"Direct Memory Allocation",
+"Dynamic Memory Access",
+"Direct Memory Access",
+"Dynamic Multiple Access"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-35",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements is TRUE?",
+"options": [
+"DRAMS are used as primary memory",
+"SRAMS are used as secondary memory",
+"DRAMS are used as secondary memory",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-36",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Stack Pointer in a microprocessor points at :",
+"options": [
+"First filled location of a stack",
+"First location where a non-zero value appears in a stack",
+"Last filled location of a stack",
+"Location adjacent to last filled location of a stack"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-37",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a CISC processor, the number of machine cycles in an instruction fetch will :",
+"options": [
+"Depend on clock frequency",
+"Be always one",
+"Be always more than one",
+"Depend on the type of instruction"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-38",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "SHIFT and ADD algorithm can be used for :",
+"options": [
+"Binary Addition",
+"Iterative Addition",
+"BCD Addition",
+"Binary Multiplication"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-39",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a 4 kilobyte memory chip, the number of address lines needed are :",
+"options": [
+"8",
+"10",
+"12",
+"14"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-40",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "CISC processors have :",
+"options": [
+"Fixed instruction size and fixed data size",
+"Variable instruction size and fixed data size",
+"Fixed instruction size and variable data size",
+"Variable instruction size and variable data size"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-47",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A function which has the same Fourier transform and Laplace transform is :",
+"options": [
+"Exponential function",
+"Logarithmic function",
+"Unit step function",
+"Unit impulse function"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-51",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the most appropriate coordinate system to use for analyzing a point charge placed at the origin?",
+"options": [
+"Rectangular",
+"Cylindrical",
+"Spherical",
+"Parabolic"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-52",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Biot-Savart’s Law is used to calculate which of the following?",
+"options": [
+"Electric field intensity due to a charge distribution",
+"Magnetic field intensity due to a current distribution",
+"Electric potential",
+"Magnetic flux density due to a moving charge"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-53",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Ampere’s Circuital Law relates the line integral of the magnetic field intensity around a closed loop to the :",
+"options": [
+"Magnetic flux passing through the loop",
+"Total current enclosed by the loop",
+"Electric field intensity",
+"Magnetic vector potential"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-54",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The phenomenon where an electromagnetic wave’s amplitude decreases as it propagates through a lossy medium is characterized by the :",
+"options": [
+"Attenuation constant",
+"Wavelength",
+"Phase constant",
+"Intrinsic impedance"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-55",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which physical concept is best described by the curl of a vector field?",
+"options": [
+"The net outward flux from a volume",
+"The potential difference between two points",
+"The source strength of the field",
+"The rotational tendency or circulation of the field"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-56",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The electric potential gradient is equal to which of the following?",
+"options": [
+"Negative of the electric field intensity",
+"Curl of the electric field intensity",
+"Divergence of the electric flux density",
+"Positive of the electric field intensity"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-57",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What happens to the phase velocity of a uniform plane wave in a good conductor as the frequency increases?",
+"options": [
+"Decreases linearly with frequency",
+"Remains constant",
+"Increases with increasing frequency",
+"Becomes independent of the medium"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-58",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What does a Standing Wave Ratio (SWR) of 1 indicate on a transmission line?",
+"options": [
+"Perfect mismatch",
+"Complete reflection",
+"High losses",
+"Perfect impedance matching"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-59",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "For a uniform plane wave propagating in free space, the ratio of the magnitudes of the electric field intensity to the magnetic field intensity (|E|/|H|) is equal to :",
+"options": [
+"The speed of light",
+"The intrinsic impedance of free space",
+"The permeability of free space",
+"The permittivity of free space"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-60",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Poynting’s Theorem relates the rate of change of electromagnetic energy density to :",
+"options": [
+"The power flow and ohmic losses",
+"The magnetic flux density and electric field",
+"The displacement current and conduction current",
+"The impedance of the medium"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-62",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements is/are true in Amplitude Modulation (AM)?\n(i) AM is simple and more power efficient than angle modulation.\n(ii) DSB needs less bandwidth and power compared to AM.\n(iii) SSB needs less bandwidth and power compared to DSB.\n(iv) Modulation index of AM cannot exceed 1.",
+"options": [
+"Only (iv)",
+"Only (iii) and (iv)",
+"Only (i), (ii) and (iv)",
+"Only (i), (iii) and (iv)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-64",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "For an FM modulator with frequency deviation 50 kHz and modulating signal frequency of 10 kHz, the approximate bandwidth is :",
+"options": [
+"100 kHz",
+"20 kHz",
+"80 kHz",
+"120 kHz"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-67",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which among the following for Delta modulation is false?\n(i) It is a 1 bit DPCM\n(ii) It uses a two level quantizer\n(iii) It is preferred for highly correlated input signals\n(iv) The bandwidth required is lower than that of PCM and DPCM.",
+"options": [
+"Only (iii)",
+"Only (iii) and (iv)",
+"Only (iv)",
+"None of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-68",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which is NOT the property of manchester code?",
+"options": [
+"It is a self clocking code",
+"It avoids channel inversion problem",
+"It avoids static data problem",
+"It has zero DC content"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-70",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "For a Hamming code with 10 parity bits, what are the total bits and data bits possible in a codeword?",
+"options": [
+"(1024,1014)",
+"(512, 412)",
+"(1023, 1013)",
+"(511, 411)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-71",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "English",
+"question": "During a live recording session in a state-of-the-art studio, a premium condenser microphone exhibits a narrow dip in its frequency response around 8 kHz. After confirming that the preamplifier is functioning correctly and that both the diaphragm and backplate are undamaged, which of the following is the most likely cause of the observed issue?",
+"options": [
+"A disruptive proximity effect leading to unintended phase cancellation",
+"An improperly regulated phantom power supply that adversely affects high frequencies",
+"Diaphragm wear resulting in increased compliance and altered sonic characteristics",
+"A resonance anomaly within the microphone’s internal acoustic impedance network"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-73",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A Venturi-meter is used to measure the flow rate of water in a pipe. The diameter of the pipe is 0.4 m and the diameter of the throat is 0.2 m. If the pressure difference is 8000 Pa, what is the ratio of the fluid velocity in the pipe to the fluid velocity in the throat? Assume ideal flow conditions :",
+"options": [
+"0.125",
+"0.25",
+"0.5",
+"0.1"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-74",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following velocity sensors offers a non-contact method for measuring rotational speed? This option is especially effective for very high RPMs, where physical contact is either undesirable or impractical?",
+"options": [
+"DC Tachogenerator",
+"Eddy current proximity sensor",
+"Stroboscope",
+"Incremental rotary encoder"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-76",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In optical range sensors, the main limitation of structured light (2D) systems compared to laser range finders is :",
+"options": [
+"Higher cost per unit distance measured",
+"Inability to measure distance",
+"Susceptibility to variations in ambient lighting",
+"Limited resolution in well-lit environments"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-77",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A CCD camera sensor offers benefits compared to a CMOS camera primarily in :",
+"options": [
+"Higher dynamic range and uniformity",
+"Decreased power usage",
+"Lower manufacturing cost",
+"On-chip signal processing capability"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-78",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a capacitive displacement sensor, if the separation between the plates is halved while the dielectric constant is increased two fold, the capacitance will :",
+"options": [
+"Stay the same",
+"Double",
+"Quadruple",
+"Halve"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-79",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which factors are responsible for hysteresis error in a resistive strain gauge measurement system?",
+"options": [
+"Nonlinearity of bridge output",
+"Residual mechanical strain after unloading",
+"Temperature fluctuations only",
+"Insufficient gauge factor"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-80",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a Public Address (PA) system, feedback noise is mainly generated by :",
+"options": [
+"Inadequate frequency response of the microphone",
+"An overly extensive dynamic range of the loudspeakers",
+"Insufficient power output from the amplifiers",
+"Over-amplification of the audio signal"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-82",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In an inductive proximity sensor, the detection distance increases with :",
+"options": [
+"Lower coil inductance",
+"Higher excitation frequency",
+"Lower target permeability",
+"Lower supply voltage"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-84",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "An accelerometer has a natural frequency of 500 Hz. For accurate dynamic measurement, what should be the minimum frequency of the signal to be measured to avoid resonance and ensure linearity?",
+"options": [
+"5 Hz",
+"50 Hz",
+"500 Hz",
+"5000 Hz"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-85",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Two sensors A and B have time constants of 2 ms and 5 ms respectively. If both are subjected to a step input simultaneously, which sensor reaches 63.2% of its final value faster and by how much time difference?",
+"options": [
+"Sensor A, 3 ms faster",
+"Sensor B, 3 ms faster",
+"Sensor A, 5 ms faster",
+"Sensor A, 2 ms faster"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-86",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The main component in a Hall-effect sensor responds to :",
+"options": [
+"Temperature",
+"Magnetic field",
+"Vibration",
+"Electric field"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-87",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the options listed is not considered a dynamic characteristic of a sensor?",
+"options": [
+"Response time",
+"Rise time",
+"Accuracy",
+"Fidelity"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-88",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The main limitation of using a U-tube manometer for rapid pressure transients is :",
+"options": [
+"Poor accuracy",
+"Poor dynamic response",
+"Excessive sensitivity",
+"Large temperature drift"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-89",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a torque sensor that utilizes a resistive strain gauge, why a Wheatstone bridge is favoured instead of a simple voltage divider?",
+"options": [
+"It amplifies small strain signals better",
+"It reduces power consumption",
+"It eliminates temperature effects and improves linearity",
+"It allows operation without a power supply"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-90",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A measurement system uses a transducer that generates its own voltage output in direct proportion to the rate of change of a magnetic field. This transducer, which does not require an external power source for its operation, is best classified as :",
+"options": [
+"A passive, primary and analog transducer",
+"An active, primary and analog transducer",
+"A passive, secondary and digital transducer",
+"An active, secondary and digital transducer"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-91",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Assertion [A] : The skin effect is much smaller with stranded conductors than with solid conductors.\nReason [R] : Skin effect depends upon the type of material and supply frequency.",
+"options": [
+"Both [A] and [R] are individually true but [R] is not the correct explanation of [A]",
+"Both [A] and [R] are true and [R] is the correct explanation of [A]",
+"[A] is true, [R] is false",
+"[A] is false, [R] is true"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-92",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "How does the rise in voltage at the receiving end of an open-circuited line depend on the length of the line and the system operating voltage?",
+"options": [
+"Varies directly in proportion to the line length and operating voltage of the system",
+"Varies directly in proportion to the length of the line and is independent of the system operating voltage",
+"Proportional to the square of the length of the line and varies directly in proportion to the system operating voltage",
+"Proportional to the square of the length of the line and is independent of the system operating voltage"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-93",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The sag of a transmission line is least affected owing to :",
+"options": [
+"Current through the conductor",
+"Weight of the conductor per unit length",
+"Atmospheric temperature",
+"Tension in the conductors"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-94",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Assertion [A] : A layer of bedding is provided over the metallic sheath in underground cables.\nReason [R] : The bedding is provided over the metallic sheath to provide high insulation resistivity.",
+"options": [
+"Both [A] and [R] are individually true but [R] is not the correct explanation of [A]",
+"Both [A] and [R] are true and [R] is the correct explanation of [A]",
+"[A] is true, [R] is false",
+"[A] is false, [R] is true"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-95",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The quality of a protective relay, by which it can discriminate between a fault in the protected section and the normal condition, is termed :",
+"options": [
+"Sensitivity",
+"Selectivity",
+"Reliability",
+"Stability"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-94-2025-99",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements regarding the Gauss-Seidel load flow method is incorrect?",
+"options": [
+"Slow convergence",
+"Convergence characteristics of the Gauss-Siedel method are not affected by the selection of the slack bus",
+"A good initial guess for bus voltages is often critical for ensuring convergence",
+"Convergence is guaranteed if the coefficient matrix is symmetric and positive definite"
+],
+"answer": 1,
+"explanation": ""
+}
+]

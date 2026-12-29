@@ -1,0 +1,782 @@
+[
+{
+"id": "psc-job2048-2022-8",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which among the following is not a molecular mechanics force field?",
+"options": [
+"AMBER",
+"CHARMM",
+"GROMOS",
+"PM3"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-9",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Select the correct statement regarding Langmuir adsorption isotherm :",
+"options": [
+"Adsorption takes place in multilayer",
+"Adsorption sites are equivalent and the surface is uniform",
+"Adsorbed molecules interact with each other",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-12",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The entropy change involved when volume of 1 mol of any perfect gas is tripled at constant temperature is :",
+"options": [
+"2.303 R log 3",
+"R log1 / 3",
+"2.303 R log1 / 3",
+"2.303 R log 3 / 2"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-14",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Using Debye Huckel Onsagar equation deduce the factor responsible for increasing the conductance ratio of a strong electrolyte :",
+"options": [
+"decreasing concentration",
+"increasing temperature",
+"small dielectric constant of the solvent",
+"increasing valence of the ions"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-15",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "ESR spectra of benzene radical anion gives :",
+"options": [
+"doublet lines",
+"quartet lines",
+"septet lines",
+"triplet lines"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-16",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The number of degrees of freedom at the eutectic point of a two component system is :",
+"options": [
+"1",
+"0",
+"2",
+"3"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-17",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The source of error encountered in ab-initio calculations include :",
+"options": [
+"Born – Oppenheimer approximation",
+"Omission of relativistic effects",
+"Use of incomplete basis set",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-28",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is the intermediate in Wolff’s reaction?",
+"options": [
+"Ketene",
+"Carbene",
+"Carbocation",
+"Free radical"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-32",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which is the highest energy conformation of cyclohexane?",
+"options": [
+"Chair",
+"Twist boat",
+"Half-chair",
+"Boat"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-34",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following will be correct if a reaction going in 80% enantiomeric excess?",
+"options": [
+"The product contains 80% R enantiomer and 20% S enantiomer",
+"The product contains 50% R enantiomer and 30% S enantiomer",
+"The product contains 90% R enantiomer and 10% S enantiomer",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-41",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Nuclei having both atomic number and mass number even have ____________ spin.",
+"options": [
+"Integral spin",
+"Half integral spin",
+"Zero spin",
+"Positive spin"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-45",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The precursor of lanosterol is :",
+"options": [
+"Homoserine",
+"Asparagines",
+"Squalene",
+"Tryptophan"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-50",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Organo zinc compounds are involved in the reaction :",
+"options": [
+"Reformatsky reaction",
+"Gattermann reaction",
+"Friedel-Crafts reaction",
+"Knovenagel reaction"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-51",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which is the organometallic compound capable of adding on to a Carbon-Carbon Double bond is :",
+"options": [
+"R Zn X",
+"Rz Zn",
+"R Li",
+"R Mg X"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-53",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following acts as a quenching gas in Geiger Muller Counter?",
+"options": [
+"Argon gas",
+"Krypton gas",
+"Hydrogen gas",
+"Alcohol"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-54",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following material is used as the insulation between inner and outer electrodes of the ion Chamber?",
+"options": [
+"Poly acryl amide",
+"Polytetrafluoroethylene",
+"Ceramic",
+"Plastic"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-55",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Liquid samples must be counted using ionisation Chamber by placing them in which of the following?",
+"options": [
+"Test tube",
+"Cuvette",
+"Ampoules",
+"Faraday Cup"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-56",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Neutron activation analysis is used to estimate the amount of an element in samples of :",
+"options": [
+"Jewels",
+"Precious stones",
+"Ancient Coins",
+"All of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-59",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which Physical property is not used in thermal methods of analysis of the samples?",
+"options": [
+"Mass",
+"Temperature",
+"Volume",
+"Pressure"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-61",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "English",
+"question": "Assume the accepted value to be 1.45, which of the following options correctly describes the students experimental data? Trial 1 measurement 1.29, Trial 2 measurement 1.93, Trial 3 measurement 0.88 :",
+"options": [
+"Accurate but not precise",
+"Precise but not accurate",
+"Both accurate and precise",
+"Neither accurate nor precise"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-66",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The degree of ____________ between the metal ion and the ligand directly influences the stability of the complex in solution.",
+"options": [
+"Association",
+"Dissociation",
+"Ionisation",
+"Freedom"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-67",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Actinides have higher tendancy to form complexes than lanthanides, due to :",
+"options": [
+"Smaller charge and larger size",
+"Higher charge and smaller size",
+"They are radioactive",
+"They are electropositive"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-68",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "____________ is a Z diamensional nanomaterial.",
+"options": [
+"Quantum dot",
+"Quantum wire",
+"Quantum well",
+"Carbon nanotube"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-70",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is an example of top down approach of synthesis of the nanomaterials?",
+"options": [
+"Physical Vapour Deposition",
+"Chemical Vapour Deposition",
+"Sputtering",
+"None of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-71",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Nanosized polymer built from branched units are called :",
+"options": [
+"Dendrimers",
+"Composites",
+"Carbon based materials",
+"Metal based materials"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-72",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Regarding nanomaterials, consider the following statements :\n(1) They have reduced imperfection compared to the bulk material\n(2) They are used in fuel cells\n(3) They have high surface energy\n(4) They have a large fraction of surface atoms Out of these statements",
+"options": [
+"(1), (2), (3), (4) are correct",
+"(1), (2), (3) are correct",
+"(1), (2), (4) are correct",
+"(2), (3), (4) are correct"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-73",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Nanoscale titanium Oxide increases the :",
+"options": [
+"Resistance",
+"Stability",
+"Conductivity",
+"Ductility"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-74",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The green synthesis methods should have :",
+"options": [
+"Low atom efficiency",
+"High efficiency",
+"High energy requirements",
+"High harmful products"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-75",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In green Chemistry, we must use feed stock derived from annually renewable resources or from :",
+"options": [
+"Plants",
+"Chemicals",
+"Organic Compounds",
+"Abundant wastes"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-76",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "An ideal solvent facilitates the :",
+"options": [
+"Dissolving property",
+"Mass transfer",
+"Titration",
+"Combustion"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-77",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "IUPAC name of repeating unit of crown ethers is :",
+"options": [
+"Ethyleneoxy",
+"Dimethyl eneoxy",
+"Ethoxy",
+"Diethylether"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-78",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not true about Cyclodextrins?",
+"options": [
+"They are polysaccharides",
+"They have a hydrophilic outer surface",
+"They are useful for formulating hydrophilic APIs",
+"They are useful for formulating hydrophobic APIs"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-79",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "____________ are macropolycyclic poly aza – poly ethers.",
+"options": [
+"Cyclophanes",
+"Cryptands",
+"Rotaxanes",
+"Crown ethers"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-80",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A Calixarene is a cyclic oligomer based on a methylene-linked :",
+"options": [
+"Acids",
+"Phenols",
+"Aldehyde",
+"Ketones"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-81",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Read the following literary works in Malayalam. Select the book not written by Lalithambika Antharjanam :",
+"options": [
+"Agnisakshi",
+"Athma Kadhakkoru Aamugham",
+"Ambalamani",
+"Seethamuthal Sathyavathi Vare"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-82",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Choose the correct pairs :\n1. Kumaran Asan | (a) Nair Service Society\n2. K. Kelappan | (b) Sree Narayana Dharma Paripalana Yogam\n3. Swami Vagbhatananda (c) Sudharma Suryodaya Sabha\n4. Pandit K.P. Karuppan (d) Athma Vidhya Sangam",
+"options": [
+"1-(d), 2-(b), 3-(c), 4-(a)",
+"1-(a), 2-(c), 3-(b), 4-(d)",
+"1-(b), 2-(a), 3-(d), 4-(c)",
+"1-(a), 2-(d), 3-(c), 4-(b)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-84",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Who among the following is not a winner of Jyan Preed Puraskar?",
+"options": [
+"Vaikom Muhammed Basheer",
+"Thakazhi Siva Sankara Pillai",
+"S.K. Pottakadu",
+"G. Sankara Kuruppu"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-85",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Choose leader associated with Ezhava Memorial?",
+"options": [
+"K. Kelappan",
+"Dr. Palpu",
+"Chattambi Swamikal",
+"T.K. Madhavan"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-86",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Assertion : The Election and Electoral College for the President of India is same as that of the Vice President of India.\nReason (R) : Vice President of India is the highest dignitary of India next after the President.",
+"options": [
+"Both assertion and reason are true and R is the correct explanation of Assertion",
+"Both assertion and reason are true but the reason given is not the correct explanation of Assertion",
+"Assertion is true but reason is false",
+"Assertion is false but reason is true"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-87",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Assertion : In a parliamentary democracy the President cannot function without the aid and advice of the cabinet Headed by the Prime Minister.\nReason (R) : Parliamentary system of government represents the whole Nation.",
+"options": [
+"Both assertion and reason are true and R is the correct explanation of Assertion",
+"Both assertion and reason are true but the reason given is not the correct explanation of Assertion",
+"Assertion is true but reason is false",
+"Assertion is false but reason is true"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-88",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Assertion : ‘Preventive Detention’ is included in the chapter on Fundamental Rights mentioned in the Indian Constitution.\nReason (R) : Preventive Detention without trial can subsist only as long as the legislature permits.",
+"options": [
+"Both assertion and reason are true and R is the correct explanation of Assertion",
+"Both assertion and reason are true but the reason given is not the correct explanation of Assertion",
+"Assertion is true but reason is false",
+"Assertion is false but reason is true"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-89",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Assertion : The people of India enjoy the Fundamental Rights of Equality, Liberty Religion and Right to Education and Culture.\nReason (R) : The Judiciary cannot enforce the state to implement fundamental rights.",
+"options": [
+"Both assertion and reason are true and R is the correct explanation of Assertion",
+"Both assertion and reason are true but the reason given is not the correct explanation of Assertion",
+"Assertion is true but reason is false",
+"Assertion is false but reason is true"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-90",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Assertion : The normal tenure of Lok Sabha is 5 years but it may be dissolved earlier by the president of India.\nReason (R) : The Parliament shall meet at least once a year and the interval between two consecutive sessions shall be 5 months.",
+"options": [
+"Both assertion and reason are true and R is the correct explanation of Assertion",
+"Both assertion and reason are true but the reason given is not the correct explanation of Assertion",
+"Assertion is true but reason is false",
+"Assertion is false but reason is true"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-91",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Assertion : Article 312 of the constitution provides that any proposal to create an All India Service should finanate from the Council of States ( Rajya Sabha)\nReason (R) : Rajya Sabha is the upper chamber of the Parliament.",
+"options": [
+"Both assertion and reason are true and R is the correct explanation of Assertion",
+"Both assertion and reason are true but the reason given is not the correct explanation of Assertion",
+"Assertion is true but reason is false",
+"Assertion is false but reason is true"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-92",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Assertion : No minimum age is prescribed for the appointment as a judge of the supreme court.\nReason (R) : The original jurisdiction of the supreme court is mentioned in article 149 of the Constitution.",
+"options": [
+"Both assertion and reason are true and R is the correct explanation of Assertion",
+"Both assertion and reason are true but the reason given is not the correct explanation of Assertion",
+"Assertion is true but reason is false",
+"Assertion is false but reason is true"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-93",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Assertion : The President of India can declare National Emergency under article 352 of the Indian Constitution due to war or external aggression or armed rebellion.\nReason (R) : National Emergency is imposed in India in 1962, 1971, 1975 and in 1999.",
+"options": [
+"Both assertion and reason are true and R is the correct explanation of Assertion",
+"Both assertion and reason are true but the reason given is not the correct explanation of Assertion",
+"Assertion is true but reason is false",
+"Assertion is false but reason is true"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-94",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Assertion : The Governor consults High Court and Public Service Commission before posting District judges in the judicial service of the state.\nReason (R) : Direct control over district courts are vested in the supreme court.",
+"options": [
+"Both assertion and reason are true and R is the correct explanation of Assertion",
+"Both assertion and reason are true but the reason given is not the correct explanation of Assertion",
+"Assertion is true but reason is false",
+"Assertion is false but reason is true"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-95",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Assertion : Amendment procedure of Indian constitution is mentioned in Article 362 of the constitution.\nReason (R) : There are three methods for the Amendment of the Indian Constitution.",
+"options": [
+"Both assertion and reason are true and R is the correct explanation of Assertion",
+"Both assertion and reason are true but the reason given is not the correct explanation of Assertion",
+"Assertion is true but reason is false",
+"Assertion is false but reason is true"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-96",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Assertion : The Right to Information Bill was passed by the Parliament of India on 15th June 2005 and came into force with effect from 12th October 2005.\nReason (R) : Offices of the Governors and Chief Ministers of states are not legally obliged under the RTI Act.",
+"options": [
+"Both assertion and reason are true and R is the correct explanation of Assertion",
+"Both assertion and reason are true but the reason given is not the correct explanation of Assertion",
+"Assertion is true but reason is false",
+"Assertion is false but reason is true"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-97",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statement about the Fundamental Duties mentioned in the Indian constitute is not correct?",
+"options": [
+"Fundamental Duties are recommended by the Swaran Singh committee",
+"Fundamental duties are mentioned in the part 4 of the constitution",
+"Fundamental duties can be enforced through the writ jurisdiction under Article 32 of the constitution",
+"Fundamental duties are incorporated in the Indian Constitution by the 42nd Amendment Act of the constitution"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-98",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Find out the correct sequence in which the given terms are mentioned in the Preamble of the Indian Constitution :",
+"options": [
+"Sovereign, Democratic, Secular, Socialist, Republic",
+"Sovereign, Socialist, Secular, Democratic, Republic",
+"Secular, Sovereign, Democratic, Socialist, Republic",
+"Socialist, Secular, Sovereign, Democratic, Republic"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job2048-2022-99",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Find out the extremists in the Indian National Movement :\n(a) Bal Gangadhar Tilak\n(b) Lala Lajpat Rai\n(c) Bipin Chandra Pal\n(d) Gopala Krishna Gokhale",
+"options": [
+"(a), (b) and (c)",
+"(a), (c) and (d)",
+"(a), (b) and",
+"None"
+],
+"answer": 0,
+"explanation": ""
+}
+]

@@ -1,0 +1,512 @@
+[
+{
+"id": "psc-job72-2026-5",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A turbine works at 60 m head and 400 rpm speed. Its 1 : 2 scale model to be tested under a head of 15 m should have a rotational speed of",
+"options": [
+"400 rpm",
+"800 rpm",
+"200 rpm",
+"300 rpm"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job72-2026-6",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "If 20% of the reservoir capacity is earmarked for dead storage in a storage reservoir of 40 m cum; and the average annual silt deposition in the reservoir is 0.1 m- cum, then the useful life of the reservoir will start reducing after",
+"options": [
+"400 years",
+"80 years",
+"2000 years",
+"200 years"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job72-2026-8",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "An irrigation canal is to be designed to deliver 6 cumecs to meet the peak Rabu demand of a total of 6400 hectares of cropped area. The estimated canal losses are 25% of the head discharge. The duty on capacity of this canal in hectares/cumecs will be",
+"options": [
+"1066.7",
+"266.67",
+"800",
+"480"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job72-2026-10",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Station A has coordinates Easting, E = 400 m, Northing, N = 300 m, while station B has coordinates E = 500 m, N = 200 m. The whole-circle bearing of line AB is",
+"options": [
+"45°",
+"135°",
+"225°",
+"315°"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job72-2026-11",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Two contractors submitted quotations for a concrete work. Contractor A quoted a material cost of ₹ 72,000 and proposed 2 masons at ₹ 900/day and 3 helpers at ₹ 600/day. Contractor B quoted a material cost of ₹ 71,000 and proposed 3 masons at ₹ 800/day and 2 helpers at ₹ 700/day. If the work is to be completed in 2 days and both contractors charge 8% profit on the total material and labour cost, the contract should be awarded to",
+"options": [
+"Contractor A",
+"Contractor B",
+"Both have the same quoted amount",
+"Cannot be determined"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job72-2026-13",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Segregation in cement concrete occur due to\ni. Lack of sufficient quantity of finer aggregates\nii. dropping of concrete from greater height\niii. Over vibration",
+"options": [
+"Only ii and iii",
+"Only ii",
+"Only i and iii",
+"All of the above i, ii, iii"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job72-2026-14",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A truss with two vertical posts is termed as",
+"options": [
+"Queen post truss",
+"King post truss",
+"Bel fast truss",
+"Bow string truss"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job72-2026-15",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statements are correct in the case of bleeding in concrete ?\ni. Rich mixes are less prone to bleeding.\nii. Bleeding decreases with increase in fineness of cement.\niii. Rate of bleeding increases with increase in temperature.\niv. mineral admixtures reduce bleeding.",
+"options": [
+"Only i and iii",
+"Only ii and iv",
+"None of the above",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job72-2026-16",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "As per IS 456 : 2000, in the limit state method of design, the partial safety factor for the material strength of concrete is",
+"options": [
+"1.0",
+"1.15",
+"1.5",
+"1.75"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job72-2026-18",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A rectangular reinforced concrete slab supported on all four sides is designed as a ONE-WAy slab when the ratio of the longer span to the shorter span is",
+"options": [
+"less than 1",
+"equal to 1",
+"less than 2",
+"greater than 2"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job72-2026-25",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which planning principle is primarily aimed at minimizing urban sprawl while ensuring efficient utilization of infrastructure ?",
+"options": [
+"Ribbon development",
+"leapfrog development",
+"linear settlement",
+"Compact city development"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job72-2026-26",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statements are correct ?\ni. The necessary condition for equilibrium of three forces is that they must be concurrent.\nii. The principle of transmissibility can be applied in situations where only the state of the system is considered and not the deformation.\niii. The moment of the resultant of a system of forces about an axis is equal to the algebraic sum of the moments of its components.",
+"options": [
+"i and ii",
+"ii and iii",
+"i and iii",
+"i, ii and iii"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job72-2026-31",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following crystal structures have the same coordination number ?\ni. FCC\nii. BCC\niii. HCP",
+"options": [
+"i and ii",
+"ii and iii",
+"i and iii",
+"all of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job72-2026-32",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "match the different elastic constants against their significance.\ni. modulus of elasticity | a. deformation orthogonal to the direction of the applied force\nii. Bulk modulus | b. behaviour under shear\niii. Rigidity modulus | c. characteristic under pressure\niv. Poisson’s Ratio | d. strength of the material",
+"options": [
+"i-d; ii-a; iii-b; iv-c",
+"i-c; ii-d; iii-b; iv-a",
+"i-b; ii-c; iii-d; iv-a",
+"i-d; ii-c; iii-b; iv-a"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job72-2026-34",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A mass of 1 kg is attached to the end of a spring with a stiffness of 0.9 N/mm. The critical damping coefficient in N/(m/s) of this system will be",
+"options": [
+"60",
+"30",
+"120",
+"90"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job72-2026-40",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In steady state conduction with variable thermal conductivity if the conductivity decreases along the flow direction, then the temperature gradient along the flow direction will become",
+"options": [
+"steeper",
+"flatter",
+"remain constant",
+"either of the three depending on heat flow rate"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job72-2026-42",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Whenever a plate is held immersed at some angle with the direction of flow of the liquid, it is subjected to some pressure. The component of this pressure, in the direction of flow of the liquid, is called",
+"options": [
+"drag",
+"lift",
+"bulk modulus",
+"none of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job72-2026-45",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which specific corporate ethics reporting mechanism allows employees to report ethical concerns anonymously ?",
+"options": [
+"Compliance portal",
+"Whistleblower hotline",
+"Formal grievance committee",
+"Ombuds person program"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job72-2026-46",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "An organizational structure that shows a unique combination of strategy, structure and management process through a flat decentralized system of internal and external relationship is",
+"options": [
+"Virtual organization",
+"Horizontal organization",
+"Network organization",
+"Free form organization"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job72-2026-47",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is an expendable mold casting ?",
+"options": [
+"Centrifugal casting",
+"die casting",
+"Investment casting",
+"Vacuum casting"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job72-2026-48",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In a casting process a spherical drop of molten metal of diameter 4 mm was found to solidify in 12 seconds. If another spherical drop of the molten metal of diameter ‘d’ is found to be solidify in 1 minute 48 seconds, then what is the value of ‘d’ in mm.",
+"options": [
+"18",
+"6",
+"9",
+"12"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job72-2026-51",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "most suitable conveyor for transportation of bulk loose materials",
+"options": [
+"screw conveyor",
+"pneumatic conveyor",
+"belt conveyor",
+"forklifts"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job72-2026-52",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Choose the correct option for the following screens in the order of their highest capacity.\ni. Grizzlies\nii. Shaking screen\niii. Vibrating screen",
+"options": [
+"i > ii > iii",
+"ii > iii > i",
+"i > iii > ii",
+"iii > ii > i"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job72-2026-53",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In constant pressure filtration the rate of filtration is",
+"options": [
+"proportional to square of the filtrate volume",
+"directly proportional to filtrate volume",
+"inversely proportional to the filtrate volume",
+"does not depend on the filtrate volume"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job72-2026-54",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following size reduction equipment’s are used as intermediate grinders ?\ni. Gyratory crushers\nii. Rod mills\niii. Attrition mills\niv. Hammer mills",
+"options": [
+"i and ii",
+"ii and iii",
+"ii, iii and iv",
+"i, ii and iii"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job72-2026-56",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A gas occupies 5 l at 2 atm and 300 K. It is compressed to 2 l and heated to 600 K. The final pressure is approximately",
+"options": [
+"2 atm",
+"10 atm",
+"11.25 atm",
+"15 atm"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job72-2026-59",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What metal combination is used to construct a Type K thermocouple ?",
+"options": [
+"Iron/Constantan",
+"Copper/Constantan",
+"Chromel/Alumel",
+"Platinum/Rhodium"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job72-2026-61",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following processes is followed by unsaturated air (with dry bulb temperature 12°C and relative humidity 47%) passing through water spray washer (temperature of water being constant at 40°C) ?",
+"options": [
+"Humidification only",
+"Heating only",
+"Both heating and humidification",
+"Evaporative cooling"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job72-2026-69",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "At the minimum reflux ratio, the distillation column requires",
+"options": [
+"Minimum number of trays, and consequently the fixed cost and the operating costs are least.",
+"Finite number of trays, and consequently the fixed cost is finite but the operating costs are least.",
+"Infinite number of trays, and consequently the fixed cost is infinite but the operating costs are least.",
+"Maximum number of trays, and consequently the fixed cost and the operating cost are maximum."
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job72-2026-70",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The sugar beets are cut into thin, wedge-shaped slices called ____________ before leaching in order to reduce the time required for the solvent water to reach the individual plant cells.",
+"options": [
+"Cane sugar bits",
+"Sugar slice",
+"Sugar beats",
+"Cossettes"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job72-2026-71",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Nylon-6,6 is produced from the following raw material.",
+"options": [
+"Cellulose",
+"Adipic acid",
+"Caprolactam",
+"Polyols"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job72-2026-75",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which polymer exhibits highest glass transition temperature ?",
+"options": [
+"Polyethylene",
+"Polystyrene",
+"Polyisoprene",
+"Nylon-6,6"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job72-2026-86",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which component in a pumping system is primarily responsible for controlling water hammer damage ?",
+"options": [
+"Surge Tank",
+"Check Valve",
+"Gate Valve",
+"Foot Valve"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job72-2026-92",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the primary disadvantage of using trickling filters ?",
+"options": [
+"High energy consumption",
+"Requires continuous chemical dosing",
+"Inefficient in removing nitrogen compounds",
+"Clogging and biofilm build-up"
+],
+"answer": 3,
+"explanation": ""
+}
+]

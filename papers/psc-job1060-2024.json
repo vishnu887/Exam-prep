@@ -1,0 +1,827 @@
+[
+{
+"id": "psc-job1060-2024-11",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The magnetic flux through a coil of wire can be increased by :",
+"options": [
+"increasing the number of turns in the coil",
+"decreasing the current in the coil",
+"reducing the magnetic permeability of the core",
+"increasing the resistance of the wire"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-12",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The mutual inductance between two coils depends on their :",
+"options": [
+"resistance",
+"capacitance",
+"length",
+"coupling co-efficient"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-13",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The magnetic field around a current carrying conductor is :",
+"options": [
+"circular",
+"linear",
+"elliptical",
+"spherical"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-14",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "An inductor is connected in series with a resistor in an ac circuit. The phase difference between current and voltage across the resistor is :",
+"options": [
+"0 degree",
+"45 degree",
+"90 degree",
+"180 degree"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-15",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which material is commonly used for the core of an inductor or transformer due to its high permeability?",
+"options": [
+"Aluminium",
+"Copper",
+"Silicon",
+"Iron"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-16",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The power factor of an inductive circuit can be improved by connecting a :",
+"options": [
+"capacitor in series",
+"capacitor in parallel",
+"inductor in series",
+"resistor in parallel"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-17",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The magnetic reluctance of a material is directly proportional to :",
+"options": [
+"Magnetic flux",
+"Permeability",
+"Cross-sectional area",
+"Magnetic field intensity"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-18",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is a magnetic insulator?",
+"options": [
+"air",
+"copper",
+"iron",
+"none of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-19",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Calculate the ratio of inductance of a ring shaped coil with mean diameter 200 mm containing 500 turns is wound on a wooden core and iron core of diameter 200 mm. The current is 5 A and the relative permeability of iron is 600 :",
+"options": [
+"1 : 3",
+"1 : 600",
+"2 : 5",
+"2 : 600"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-21",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Polarity of a DC generator can be reversed by :",
+"options": [
+"Reversing the field current",
+"Reversing the direction of rotation",
+"Reversing the field current or reversing the direction of rotation",
+"Reversing the field current and reversing the direction of rotation simultaneously"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-22",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Hysteresis loss in a DC machine depend on :",
+"options": [
+"Maximum value of flux density",
+"Volume and grade of iron used",
+"Frequency of magnetic reversal",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-23",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "If the direction of power flow changes, a cumulative compound motor becomes :",
+"options": [
+"Cumulatively compound generator",
+"Shunt generator",
+"Series generator",
+"Differentially compound generator"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-24",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "If the terminal voltage of a DC generator remains the same as the no load terminal voltage, it is a :",
+"options": [
+"Separately excited DC generator",
+"Shunt generator",
+"Cumulatively compound generator",
+"Differentially compound generator"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-25",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A 230 V, 100 W bulb is connected in series with the primary of a 230/115 V, 5 kVA transformer. If the primary is energised from 230 V supply and the secondary is open, the lamp will have :",
+"options": [
+"Full brightness",
+"Poor brightness",
+"Little less than full brightness",
+"Flicker"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-26",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In a transformer, maximum voltage regulation occur when the power factor is :",
+"options": [
+"Zero",
+"Unity",
+"Leading",
+"Lagging"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-27",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The relative speed between stator and rotor fluxes in a three phase induction motor while running. (Ns-synchronous speed, Nr-rotor speed) :",
+"options": [
+"Ns rpm",
+"(Ns – Nr) rpm",
+"(Ns + Nr) rpm",
+"0"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-28",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "If the mechanical load on a three phase induction motor is increased, its power factor :",
+"options": [
+"Increases",
+"Decreases",
+"Remains Constant",
+"Becomes zero"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-32",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "___________ code is used in digital measuring devices because it reduces the likelihood of errors.",
+"options": [
+"Gray code",
+"Binary code",
+"Excess-3 code",
+"Octal code"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-33",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following properties are available in a universal shift register?\n(1) Shift Left\n(2) Shift Right\n(3) Parallel load\n(4) Serial load",
+"options": [
+"(2) and (4)",
+"(1), (2) and (3)",
+"(1), (3) and (4)",
+"(1), (2) and (4)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-35",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The resolution of a 4-bit DAC with a range of output voltage from 0-5 V is :",
+"options": [
+"0.33 V",
+"0.22 V",
+"0.11 V",
+"0.44 V"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-37",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which interrupt has highest priority in 8085?",
+"options": [
+"TRAP",
+"RST7.5",
+"RST6.5",
+"INTR"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-38",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In 8085 microprocessors, which of the following statement is FALSE?",
+"options": [
+"No. of hardware interrupt present in 8085 microprocessor is five",
+"8085 microprocessor has bidirectional address bus",
+"8085 microprocessor has bidirectional data bus",
+"Program counter in 8085 microprocessor always holds the address of the next instruction to be fetched"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-39",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In 8085 microprocessor, let the accumulator contain the value 0AH and register C contain the value 05H. After CMP C instruction is executed :",
+"options": [
+"Zero flag will be set and Carry flag will be reset",
+"Zero flag and Carry flag will be set",
+"Zero flag and Carry flag will be reset",
+"Zero flag will be reset and Carry flag will be set"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-40",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What operation is performed during the first T state of every machine cycle in 8085?",
+"options": [
+"INTR interrupt is recognized",
+"Deactivate the chip select signal from memory devices",
+"Low byte address is latched into an external latch using ALE signal",
+"The interrupting source supplies the branch information to the processor through an interrupt vector"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-41",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A power system experiences a corona loss of 1 kW/km/ph at a frequency of 50 Hz. If the frequency is increased to 100 Hz while keeping everything else constant, how much will the corona loss change?",
+"options": [
+"1.133 kW/km/ph",
+"2 kW/km/ph",
+"0.5 kW/km/ph",
+"1.667 kW/km/ph"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-42",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "For a transmission line experiencing severe power surges, what type of relay offers the most accurate and reliable fault detection and isolation?",
+"options": [
+"Mho relay",
+"Reluctance relay",
+"Impedance relay",
+"Reactance Relay"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-43",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A synchronous machine has a per unit impedance of 0.4 at a specific base voltage. If we select a new base voltage that is 2 times higher, what will the new per unit impedance of the machine?",
+"options": [
+"0.16",
+"0.1",
+"0.2",
+"0.8"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-44",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The Ferranti effect describes a phenomenon in long overhead transmission lines. When is the Ferranti effect most likely to occur?",
+"options": [
+"When the line is heavily loaded",
+"When the line is loaded at upf",
+"When the line is lightly loaded or at no load",
+"When the sending end voltage is much higher than the receiving end voltage"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-45",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A line-to-ground fault occurs on a power system. The current in the faulted phase is measured at 300 A. What will be the zero sequence current in this scenario?",
+"options": [
+"600 A",
+"150 A",
+"0 A",
+"100"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-47",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the critical factor that determines the stability of a power system under small disturbances?",
+"options": [
+"Load power factor",
+"Fault duration",
+"System inertia",
+"Frequency deviation"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-48",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Why does the voltage across the discs of a string of suspension insulators with identical discs differ, even though they are connected in series?",
+"options": [
+"surface leakage current",
+"shunt capacitance to ground",
+"series capacitances",
+"series and shunt capacitances"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-49",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "String efficiency is an important consideration for designing transmission lines. Why is it important to have a high string efficiency?",
+"options": [
+"It ensures a more uniform distribution of voltage stress across the discs",
+"It minimizes the leakage current to ground",
+"It reduces the overall cost of the transmission line",
+"It increases the maximum voltage that the line can handle"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-53",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The following statements represent the transient performance of two systems : System A has a settling time of 4 seconds and a peak overshoot of 15%. System B has a 2 second settling time and a 25% peak overshoot. Then which of the following statements is true.",
+"options": [
+"System A exhibits faster response and better relative stability",
+"System A exhibits faster response and poorer relative stability",
+"System A exhibits slower response and poorer relative stability",
+"System A exhibits slower response and better relative stability"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-55",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The steady state error of a system to a step input is 0.2. The system is now cascaded with an integrator. Then the steady state error to a ramp input will be :",
+"options": [
+"0.2",
+"0.25",
+"0.5",
+"1.2"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-56",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A negative feedback closed loop system is being applied with a voltage of 10 V. The system has a forward gain of 5 and a feedback gain of 0.2. The output voltage and the error voltage are :",
+"options": [
+"50 V, 25 V",
+"50 V, 10 V",
+"25 V, 10 V",
+"25 V, 5 V"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-59",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following has the advantage of converting the multiplication of gains into addition?",
+"options": [
+"Bode plot",
+"Nyquist plot",
+"Nichols plot",
+"Nichol’s chart"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-60",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The elements of first columns of a Routh’s table are 1, 3, –0.5, 6, 0.2. It means that :",
+"options": [
+"All the roots are on the right half of s-plane",
+"Only one root is on the right half of s-plane",
+"Two roots are on right half of s-plane",
+"Three roots are on the right half of s-plane"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-61",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The following statements refer to the conditions for successful turn on of an SCR when given a single triggering pulse, when the SCR is connected to an RL load :\n(i) SCR should be forward biased.\n(ii) SCR should be reverse biased.\n(iii) Gate pulse should be applied across Gate and Cathode.\n(iv) Gate pulse should be applied across Gate and Anode.\n(v) Gate pulse should be present for a minimum time such that the anode current reaches the latching current within that time.\n(vi) Gate pulse should be present for a minimum time such that the anode current reaches the holding current within that time. Choose the correct combination of statements.",
+"options": [
+"(i), (iv) and (v)",
+"(i), (iii) and (vi)",
+"(ii), (iv) and (v)",
+"(i), (iii) and (v)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-63",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The configuration of a three-phase half-controlled converter has :",
+"options": [
+"4 SCRs and 1 diode",
+"2 SCRs and 2 diodes",
+"3 SCRs and 3 diodes",
+"3 SCRs and 2 diodes"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-65",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements is correct with reference to a Voltage Source Inverter (VSI)?",
+"options": [
+"The DC voltage is unipolar and DC current could be bipolar",
+"The DC voltage could be bipolar and DC current is unipolar",
+"The DC voltage and DC current could be bipolar",
+"The DC voltage and DC current are unipolar"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-66",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The output rms voltage of a single-phase bridge inverter with square wave output requirement, can be varied with :",
+"options": [
+"Variation of DC voltage only",
+"Variation of output pulse width",
+"Variation of both output pulse width and dc voltage",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-71",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The ratio of difference between measured value and true value to the true value of a value under measurement is?",
+"options": [
+"Percentage limiting error",
+"Percentage error",
+"Absolute error",
+"Relative static error"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-72",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is the fixed coil in an electrodynamometer type wattmeter?",
+"options": [
+"Current coil",
+"Pressure coil",
+"Voltage coil",
+"Both current and voltage coils"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-73",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "An energy meter can be best categorized as an instrument of :",
+"options": [
+"Indicating type",
+"Primary type",
+"Recording type",
+"Integrating type"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-74",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What value is typically expected while measuring a quantity using a PMMC instrument?",
+"options": [
+"Average value",
+"RMS value",
+"Mean square value",
+"Square value"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-75",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The pressure coil of a wattmeter should be connected on the supply side and current coil is connected on the load side, when?",
+"options": [
+"Load impedance is high",
+"Load impedance is low",
+"Low supply voltage",
+"Load current is high"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-77",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following instrument has the least loading effect on the circuit under measurement?",
+"options": [
+"PMML",
+"CRO",
+"Electrostatic",
+"Electrodynamometer"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-79",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The constant load current for a 230 V single phase energy meter is 10 A at unity power factor. If the meter makes 2300 revolutions in 2 hours. What will be the meter constant?",
+"options": [
+"250 revolutions/kWh",
+"500 revolutions/kWh",
+"2300 revolutions/kWh",
+"1150 revolutions/kWh"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-81",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement best defines a signal?",
+"options": [
+"Signal is a physical quantity that varies with time",
+"Signal is a physical quantity that varies with time and space",
+"Signal is a physical quantity that varies with time, space or any other independent variables",
+"Signal is a physical quantity that varies with time, space or any other independent or dependent variables"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-89",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In a sample and hold circuit the time required for conversion of analog to digital is ___________ to the duration of hold mode.",
+"options": [
+"Greater",
+"Less than",
+"Equal",
+"Greater than or equal to"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-91",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Calculate the illuminance on a surface 5 meters away from a lamp emitting 1500 lumens.",
+"options": [
+"60",
+"12",
+"300",
+"120"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-92",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A point source of light emits 500 lumens. What is the luminous intensity of the source?",
+"options": [
+"125 candela",
+"40 candela",
+"100 candela",
+"50 candela"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-93",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "If two 12V batteries each with a capacity of 150 Ah are connected in parallel, what is the total capacity in Ah?",
+"options": [
+"150 Ah",
+"75 Ah",
+"300 Ah",
+"200 Ah"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-96",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A Hall effect transducer is used to measure a magnetic field. If the Hall voltage generated is 2.5 mV when the magnetic field strength is 0.5 T and the current flowing through the sensor is 10 mA, what is the sensitivity of the Hall effect transducer?",
+"options": [
+"1 mV/T",
+"0.5 mV/T",
+"25 mV/T",
+"1.25 mV/T"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1060-2024-97",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which type of earthing is commonly used in homes?",
+"options": [
+"Plate earthing",
+"Earthing mat",
+"Rod earthing",
+"Strip earthing"
+],
+"answer": 2,
+"explanation": ""
+}
+]

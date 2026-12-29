@@ -1,0 +1,1247 @@
+[
+{
+"id": "psc-65-2026-1",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statements is correct about Cohesion?\n1) Cohesion means intermolecular attraction between molecules of the same liquid\n2) Cohesion enables a liquid to resist small amount of tensile stresses\n3) Cohesion is a tendency of the liquid to remain as one assemblage of particles",
+"options": [
+"1 and 2",
+"1 and 3",
+"2 and 3",
+"1, 2 and 3"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-2",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The law which states “The rate of increase of pressure in a vertical direction is equal to weight density of the fluid at that point” is",
+"options": [
+"Hydrostatic law",
+"Pascal’s law",
+"Newton’s law of viscosity",
+"Kirchhoff’s law"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-3",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "If a body, when given a small angular displacement, occupies a new position and remains at rest in this new position, it is said to possess",
+"options": [
+"Stable Equilibrium",
+"Unstable Equilibrium",
+"Neutral Equilibrium",
+"Mechanical Equilibrium"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-4",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which among the following conditions is not an assumption for deriving Bernoulli’s equation?",
+"options": [
+"Ideal fluid and incompressible flow",
+"Real fluid and incompressible flow",
+"Steady and incompressible flow",
+"Ideal fluid and steady flow"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-5",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following equations is derived based on the Law of Conservation of Mass?",
+"options": [
+"Continuity Equation",
+"Bernoulli’s Equation",
+"Reynold’s Equation",
+"Darcy-Weisbach Equation"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-6",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The pressure distribution in a plane source flow can be obtained with the help of",
+"options": [
+"Continuity Equation",
+"Euler’s Equation",
+"Bernoulli’s Equation",
+"Darcy-Weisbach Equation"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-7",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following devices is not used for measuring rate of flow in pipeline?",
+"options": [
+"Venturimeter",
+"Orifice meter",
+"Rotameter",
+"Pitot tube"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-8",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The cross-sectional area of the jet at the vena contracta is",
+"options": [
+"More than that at the orifice",
+"Less than that of the orifice",
+"Equal to that of the orifice",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-9",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "For a suppressed weir,",
+"options": [
+"The crest length is equal to the width of channel",
+"The crest length is more than the width of channel",
+"The crest length is less than the width of channel",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-10",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In the phenomenon of cavitation, the characteristic fluid property involved is",
+"options": [
+"Surface tension",
+"Viscosity",
+"Bulk modulus of elasticity",
+"Vapour pressure"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-11",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "When a flat plate moving with velocity ‘u’ held normal to the fluid jet of velocity ‘V’, the component of the leaving jet normal to the plane will be",
+"options": [
+"V – u",
+"V",
+"0",
+"u"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-13",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In a hydraulic turbine, the ratio of power developed by the runner to the net power supplied by the water at the entrance to the turbine is",
+"options": [
+"Hydraulic efficiency",
+"Mechanical efficiency",
+"Volumetric efficiency",
+"Overall efficiency"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-14",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Specific speed between 260 to 860 that indicates the hydraulic turbine is",
+"options": [
+"Pelton wheel",
+"Francis turbine",
+"Kaplan turbine",
+"Turbo wheel"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-15",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In a Francis turbine, the value of speed ratio varies between",
+"options": [
+"0.10 to 0.15",
+"0.15 to 0.30",
+"0.6 to 0.9",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-16",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Run away speed for a Kaplan turbine normally ranges from",
+"options": [
+"1.8 to 1.9 times normal speed",
+"2 to 2.2 times normal speed",
+"2.5 to 3 times normal speed",
+"3.5 to 5 times normal speed"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-17",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Constant head characteristics of Kaplan turbine for different gate openings shows",
+"options": [
+"Unit discharge decrease with unit speed",
+"Unit discharge increase with unit speed",
+"Unit discharge does not vary with unit speed",
+"Unit discharge first increase and then decrease with unit speed"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-18",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A hydraulic turbine has an output of 6500 kW when it works under a head of 25 m and runs at 100 rpm. Specific speed of the turbine is",
+"options": [
+"86.25",
+"144.22",
+"250.36",
+"365.28"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-19",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Favourable conditions for negative slip in a reciprocating pump are",
+"options": [
+"High speed, short suction pipe, low delivery head",
+"Low speed, short suction pipe, low delivery head",
+"High speed, long suction pipe, low delivery head",
+"High speed, long suction pipe, high delivery head"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-20",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In a centrifugal pump, the ratio of output of the pump to the power imparted by the impeller is called",
+"options": [
+"Manometric efficiency",
+"Volumetric efficiency",
+"Mechanical efficiency",
+"Overall efficiency"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-21",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The heating and expanding of a gas is called",
+"options": [
+"Thermodynamic system",
+"Thermodynamic cycle",
+"Thermodynamic process",
+"Thermodynamic law"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-22",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In a Carnot cycle, the process carried at extremely high speed is",
+"options": [
+"Isothermal expansion",
+"Adiabatic expansion",
+"Isothermal compression",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-23",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which one of the following pairs best expresses a relationship similar to that expressed in the pair ‘pressure-volume’ for a thermodynamic system undergoing a process?",
+"options": [
+"Enthalpy-entropy",
+"Pressure-entropy",
+"Pressure-temperature",
+"Temperature-entropy"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-24",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The law which indicates the limit of converting heat into work is",
+"options": [
+"First law of thermodynamics",
+"Second law of thermodynamics",
+"Third law of thermodynamics",
+"Zeroth law of thermodynamics"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-26",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In an extensive property of a thermodynamic system,",
+"options": [
+"Extensive heat is transferred",
+"Extensive work is done",
+"Extensive energy is utilized",
+"None of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-27",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In an irreversible process, there is a",
+"options": [
+"Loss of heat",
+"No loss of heat",
+"Gain of heat",
+"No gain of heat"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-28",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The work output of theoretical Otto cycle",
+"options": [
+"Increases with increase in compression ratio",
+"Increases with increase in pressure ratio",
+"Increases with increase in adiabatic index",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-29",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The property of a working substance, which increases or decreases according to the heat supplied or removed in a reversible manner is called",
+"options": [
+"Enthalpy",
+"Entropy",
+"Internal energy",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-30",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The efficiency of diesel cycle approaches Otto cycle efficiency with",
+"options": [
+"Increase in cut-off",
+"Decrease in cut-off",
+"Zero cut-off",
+"Constant cut-off"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-31",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Calorific value of solid fuel is expressed in terms of",
+"options": [
+"KJ/Kg",
+"J/Kg",
+"Kg/°C",
+"KN/Kg"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-32",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which instrument is used for finding higher calorific value of solid and liquid fuels?",
+"options": [
+"Boy’s gas calorimeter",
+"Bomb calorimeter",
+"Junker’s calorimeter",
+"Separating calorimeter"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-34",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The dryness fraction of dry steam is",
+"options": [
+"Less than one",
+"Greater than one",
+"One",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-35",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which steam cycle comprises two isobaric and two isentropic?",
+"options": [
+"Carnot cycle",
+"Regenerative cycle",
+"Rankine cycle",
+"Otto cycle"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-36",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In which steam turbine, the steam is expanded in nozzles only and there is a pressure drop and heat drop?",
+"options": [
+"De-laval turbine",
+"Parson’s turbine",
+"Impulse turbine",
+"Kaplan turbine"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-37",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A closed-cycle gas turbine works on",
+"options": [
+"Joule cycle",
+"Ericsson cycle",
+"Carnot cycle",
+"Rankin cycle"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-38",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In a tandem type compound steam engine, the high pressure and low pressure cylinder",
+"options": [
+"Is set at 90°",
+"Have a separate piston rod",
+"Have a common piston rod",
+"Is set in V arrangement"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-40",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The compounding of turbine is done in order to",
+"options": [
+"Improve efficiency",
+"Reduce exit loss",
+"Reduce speed of rotor",
+"All of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-42",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In the stress-strain curve of a ductile material, the Hooke’s law is valid at",
+"options": [
+"Necking region",
+"Elastic region",
+"Rupture point",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-44",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In a composite section subjected to tensile load,",
+"options": [
+"The load carried by the individual sections is same as external load",
+"Extension of individual sections are different",
+"Deformations of individual sections are equal",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-46",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The ratio of the moment of inertia about the neutral axis to the distance to the extreme point of the section from the neutral axis is called",
+"options": [
+"Polar moment of inertia",
+"Section modulus",
+"Modulus of rigidity",
+"Centroid"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-47",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Torsional rigidity of a shaft is defined as the torque required to produce",
+"options": [
+"Maximum twist in the shaft",
+"Maximum shear stress in the shaft",
+"Minimum twist in the shaft",
+"A twist of one radian per unit length of the shaft"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-50",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The ratio of lateral strain to longitudinal strain is termed as",
+"options": [
+"Poisson’s ratio",
+"Bulk modulus",
+"Modulus of rigidity",
+"Modulus of elasticity"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-51",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "All iron and steel products are derived originally from",
+"options": [
+"Pig iron",
+"Cast iron",
+"Wrought iron",
+"White cast iron"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-52",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Rimmed steel is represented by the symbol",
+"options": [
+"K",
+"Q",
+"R",
+"S"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-53",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Normalizing produces a homogeneous structure consisting of only pearlite for",
+"options": [
+"Hypoeutectoid steel",
+"Eutectoid steel",
+"Hypereutectoid steel",
+"Alloy steel"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-54",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Interrupted quenching operation produces",
+"options": [
+"Austenite",
+"Bainite",
+"Martensite",
+"All of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-55",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "NIMONICS is an alloy of",
+"options": [
+"Zinc",
+"Copper",
+"Copper, Tin and Antimony",
+"Nickel"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-56",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Identify surface hardening process from the following.",
+"options": [
+"Process annealing",
+"Isothermal quenching",
+"Normalizing",
+"Nitriding"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-57",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Identify Chromium, Tungsten and Vanadium content in 18-4-1 HSS.",
+"options": [
+"1%, 18%, 4%",
+"1%, 4%, 18%",
+"18%, 4%, 1%",
+"4%, 18%, 1%"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-58",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The melting point of pure iron is",
+"options": [
+"1535 °C",
+"1400 °C",
+"910 °C",
+"768 °C"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-59",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Steel is an alloy of iron and carbon with carbon content varying up to",
+"options": [
+"0.5%",
+"1%",
+"1.5%",
+"2%"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-60",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Alloying element suitable to improve corrosion resistance is",
+"options": [
+"Chromium",
+"Boron",
+"Molybdenum",
+"Silicon"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-61",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is Tenoning?",
+"options": [
+"Tenoning is a production of blind holes",
+"Tenoning is the recess along a workpiece",
+"Tenoning is a wood finishing operation",
+"Tenoning is the projection on a wood piece to fit inside a mortise"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-62",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the use of riddle?",
+"options": [
+"It is used for mixing the moulding sand",
+"It is used for holding the cope and drag",
+"It is used to remove small metals and foreign materials",
+"It is used for separating cope and drag"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-63",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In sheet metal section, sheet means",
+"options": [
+"Less than 6 mm",
+"Less than 10 mm",
+"Less than 2 mm",
+"Less than 20 mm"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-64",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The function of rectifier in Welding is",
+"options": [
+"Reducing voltage",
+"Converting AC to DC",
+"Reducing ampire",
+"Converting DC to AC"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-65",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The material of the double cut file is",
+"options": [
+"High carbon steel",
+"High speed steel",
+"Low carbon steel",
+"Cast iron"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-68",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In lathe, the pitch of a leadscrew id 4 mm and the pitch of the thread to be cut 2 mm. Find change gear ratio.",
+"options": [
+"1/3",
+"1/2",
+"1/4",
+"1/6"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-69",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "English",
+"question": "Which of the following correctly defines the function of planer?",
+"options": [
+"The tool moving across the work",
+"The tool moving on the work in horizontal direction",
+"The work is supported on the table and tool in stationary",
+"The tool moving in rotational direction clockwise and anticlockwise"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-70",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the twist drill cutting angle for general work?",
+"options": [
+"116 degree",
+"118 degree",
+"110 degree",
+"90 degree"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-72",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A hyperbola has",
+"options": [
+"One focus and one directrix",
+"Two foci and two directrices",
+"Two foci and one directrix",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-74",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The method of development of surfaces are used for pyramids and cones.",
+"options": [
+"Parallel-line development",
+"Triangulation development",
+"Radial-line development",
+"Approximate method"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-77",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In longitudinal fillet-welded joint, the mode of failure is due to",
+"options": [
+"Shear",
+"Tensile force",
+"Compressive force",
+"Eccentric load"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-78",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In a belt drive, the ratio of the tangential force to twice the initial tension is called the",
+"options": [
+"Slip factor",
+"Transmission efficiency",
+"Pull factor",
+"Service factor"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-80",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The Woodruff key is used to transmit",
+"options": [
+"High values of torque",
+"Heavy duty load",
+"Tangential force",
+"Small values of torque"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-81",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Ignition lag in SI engines is reduced, if",
+"options": [
+"Initial temperature is decreased",
+"Initial pressure is decreased",
+"Initial temperature is increased",
+"Initial temperature and pressure are decreased"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-82",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Detonation can be controlled by",
+"options": [
+"Decreasing engine r.p.m",
+"Retarding spark",
+"Advancing spark",
+"Use of low octane fuel"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-83",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Too high pressure in diesel injectors is due to",
+"options": [
+"Spring rate too low",
+"Scoring or pitting on needle seat",
+"Needle valve seized in almost closed position",
+"Spring broken"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-84",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Lower delay period is obtained by",
+"options": [
+"Use of higher cetane number fuel",
+"Using lower cetane fuel",
+"Higher self-ignition temperature fuel",
+"Decrease in injection pressure"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-85",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The best economy fuel-air ratio is",
+"options": [
+"Increase with engine speed",
+"Decrease with engine speed",
+"Proportional to engine speed",
+"Independent of engine speed"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-86",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is not an accessory in steam boilers?",
+"options": [
+"Economizer",
+"Superheater",
+"Feed pump",
+"Heating surface"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-87",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Identify the high pressure water tube steam boiler working on forced circulation.",
+"options": [
+"LaMont Boilers",
+"Cochran Boilers",
+"Babcock and Wilcox Boiler",
+"Scotch Marine Boilers"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-88",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The device used to control the flow of steam from the boiler to the main stream pipe is",
+"options": [
+"Blow off cock",
+"Steam stop valve",
+"Feed check valve",
+"Spring loaded safety valve"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-89",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Name the device used for preheating the feed water by utilizing the heat of waste flue gases.",
+"options": [
+"Economizer",
+"Superheater",
+"Feed pipe",
+"Anti-priming pipe"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-90",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not true in Water-tube boilers?",
+"options": [
+"The working pressure is high",
+"The rate of steam generation and quality of steam is better",
+"Direction of water circulation is well defined",
+"The hot flue gases pass through tubes and water surrounds them"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-91",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In lithium bromide vapor absorption system, the refrigerant and absorbent respectively are",
+"options": [
+"Water, lithium bromide",
+"Lithium bromide, water",
+"Ammonia, lithium bromide",
+"Lithium bromide, ammonia"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-92",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Wet bulb temperature at 100% relative humidity is",
+"options": [
+"More than dew point temperature",
+"Same as dew point temperature",
+"Less than ambient temperature",
+"More than ambient temperature"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-93",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In SI unit, one tonne of refrigeration is equal to",
+"options": [
+"210 kW",
+"3.5 kW",
+"112 kW",
+"335 kW"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-94",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Newton’s law of cooling is related with",
+"options": [
+"Conductive heat transfer",
+"Convective heat transfer",
+"Radiation heat transfer",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-95",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "When the temperature of water in spray washing system is much higher than the temperature of the dry bulb temperature of the air entering the system, the process that takes place is",
+"options": [
+"Heating and humidification",
+"Sensible heating",
+"Humidification",
+"Heating and dehumidification"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-96",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Thermal conductivity of a conducting material depends on its",
+"options": [
+"Length",
+"Thickness",
+"Diameter",
+"Composition"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-97",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "For a perfect black body,",
+"options": [
+"absorptivity = 1, reflectivity = 0, transmissivity = 1",
+"absorptivity = 0, reflectivity = 1, transmissivity = 0",
+"absorptivity = 1, reflectivity = 0, transmissivity = 0",
+"absorptivity = 1, reflectivity = 1, transmissivity = 1"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-98",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Factors affecting comfort air conditioning are",
+"options": [
+"Temperature of air",
+"Humidity of air",
+"Motion of air",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-65-2026-99",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What will be the ratio of the highest temperature to the lowest temperature of a reversed Carnot cycle, if COP is 2?",
+"options": [
+"1",
+"1.5",
+"2",
+"4"
+],
+"answer": 1,
+"explanation": ""
+}
+]

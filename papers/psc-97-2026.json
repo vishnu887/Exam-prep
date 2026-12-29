@@ -1,0 +1,1337 @@
+[
+{
+"id": "psc-97-2026-1",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "During a machine operation, a sudden power failure occurs and, almost simultaneously, smoke is noticed near the electrical control panel. Which sequence of actions is most appropriate?",
+"options": [
+"Continue working because the power failure has already stopped the machine",
+"Immediately restart the machine using the main switch, then investigate the smoke",
+"Raise the alarm, isolate the electrical supply if it is safe to do so, evacuate the area, and use the appropriate fire extinguisher only if trained and conditions permit",
+"Pour water on the control panel to prevent the fire from spreading"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-2",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which fire extinguisher is suitable for extinguish CLASS “D” fire?",
+"options": [
+"Pure Water",
+"Dry powder extinguisher",
+"AFFF extinguishers",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-3",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is not a cut of file?",
+"options": [
+"Second cut file",
+"Single cut file",
+"Curved cut",
+"Rasp cut"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-4",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which type of chisel is very suitable for cut metal after chain drilling?",
+"options": [
+"Flat chisel",
+"Round nose chisel",
+"Diamond point chisel",
+"Web chisel"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-5",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the name of holes at the two ends of hacksaw blade, which is help to hold the blade to hacksaw frame?",
+"options": [
+"End hole",
+"Round hole",
+"Adapter hole",
+"Pin hole"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-6",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In a ball peen hammer, which portion the weight of the hammer is stamped?",
+"options": [
+"Ball Portion",
+"Head portion",
+"Cheek portion",
+"Peen Portion"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-8",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the working principle of Lever type Dial test indicator?",
+"options": [
+"Lever and Scroll",
+"Lever and road",
+"Lever and Gear",
+"Lever and Ball"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-9",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "To specify a reamer, which of the following data is using?",
+"options": [
+"Type and size",
+"Flute",
+"Shank end",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-11",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is an example of an insulator ?",
+"options": [
+"Nichrome",
+"Germanium",
+"Eureka",
+"Porcelain"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-13",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which defect in a lead - acid cell is defined as the bending of electrodes due to overcharging, overdischarging or improper temperature ?",
+"options": [
+"Hard Sulphation",
+"Local action",
+"Polarization",
+"Buckling"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-14",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The amount of demagnetizing - force required to completely reduce residual magnetism of a magnetic material to zero is known as :",
+"options": [
+"Inductive reactance",
+"Permeance",
+"Coercivity",
+"Reluctivity"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-15",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the form factor for a sinusoidal alternating current ?",
+"options": [
+"0.637",
+"0.707",
+"1.11",
+"1.414"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-16",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "According to Fleming’s Right Hand Rule, which finger indicates the direction of the induced current (or induced EMF) ?",
+"options": [
+"Thumb",
+"Fore finger",
+"Middle finger",
+"Little finger"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-17",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which type of starter is commonly used for a DC series motor ?",
+"options": [
+"Two-point",
+"Three-point",
+"Four-point",
+"Star-delta"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-18",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which type of motor converts electrical command pulses directly into discrete mechanical angular movements ?",
+"options": [
+"Shaded - pole",
+"Stepper",
+"Repulsion",
+"Universal"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-19",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which protective device is connected between the transformer main tank & the conservator tank to detect internal incipient faults ?",
+"options": [
+"Silica gel breather",
+"Explosion vent",
+"Buchholz relay",
+"Tap changer"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-20",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A transformer has a no-load secondary terminal voltage of 426 V and a full-load voltage of 410 V. What is its percentage voltage regulation ?",
+"options": [
+"1.5 %",
+"2.6 %",
+"3.9 %",
+"4.2 %"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-21",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The most efficient form of damping employed in electrical instruments is",
+"options": [
+"Air friction damping",
+"Fluid friction damping",
+"Eddy currents damping",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-22",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The force required for moving the pointer in an indicating instruments is",
+"options": [
+"Controlling force",
+"Deflecting force",
+"Eddy current damping force",
+"Air friction damping force"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-23",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Why the moving coil meter is having uniform scale?",
+"options": [
+"Deflecting force is directly proportional to the current",
+"Deflecting force is inversely proportional to the current",
+"Deflecting force is directly proportional to the square of the current",
+"Deflecting force is inversely proportional to the square of the current"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-24",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which one of the following statements is true about the internal resistance of an ammeter and a voltmeter?",
+"options": [
+"The internal resistance of an ammeter should be very high and that of a voltmeter should be very low",
+"The internal resistance of an ammeter should be very low and that of a voltmeter should be very high",
+"The internal resistance of an ammeter and a voltmeter should be very low",
+"The internal resistance of an ammeter and a voltmeter should be very high"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-25",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A current measuring instrument can be modified to measure voltages by",
+"options": [
+"Using a high resistance shunt",
+"Adding resistance in parallel",
+"Using thicker wire in the coil",
+"Adding resistance in series"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-26",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which is the position to use the instrument provided with spring control?",
+"options": [
+"Horizontal position only",
+"Vertical position only",
+"Inclined position only",
+"Any position"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-27",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The meter that is suitable only for direct current measurements is:",
+"options": [
+"Moving-iron type",
+"Permanent-magnet moving coil type",
+"Electro dynamo meter type",
+"Hot-wire type"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-28",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Megger is used to measure",
+"options": [
+"Insulation resistance",
+"Earth resistance",
+"Breakdown voltage of insulation",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-30",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Consider the following statements and select the most appropriate option for them (if only one element in the circuit).\n1. If an ammeter is connected across a circuit element, it will get damaged.\n2. If a voltmeter is connected in series with a circuit element, it will get damaged.",
+"options": [
+"Both the statements are True",
+"Both the statements are False.",
+"2 is True, but 1 is False",
+"1 is True, but 2 is False"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-32",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The battery capacity of the UPS is measured in ____________.",
+"options": [
+"Ampere",
+"Watt",
+"Volt",
+"Ampere-Hour"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-33",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In a centre-tap full wave rectifier, Vm is the peak voltage between the centre- tap and one end of the secondary. The maximum voltage across the reverse biased diode is?",
+"options": [
+"Vm",
+"2 Vm",
+"1/2 Vm",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-37",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which one of the following is used as the main switching element in a switched mode power supply operating in 20 KHZ to 100 KHZ range ____________.",
+"options": [
+"Thyristor",
+"MOSFET",
+"TRIAC",
+"UJT"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-38",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A full adder can be made of ____________.",
+"options": [
+"Two half adders",
+"Two half adders and one OR gate",
+"Two half and a NOR gate",
+"Two half adders and a AND gate"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-39",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the purpose of flux in soldering electronic circuit components ____________?",
+"options": [
+"Form the oxide layer",
+"Reduce the solder cooling time",
+"Increase the melting temperature of solder",
+"Dissolve the oxide layer on the metal surface"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-40",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In a 100 % amplitude modulated signal, if the total transmitted power is P, then carrier power will be __________.",
+"options": [
+"2/3P",
+"1/2 P",
+"1/3 P",
+"1/4 P"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-41",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which type of memory normally loses its stored data when the power supply is switched off?",
+"options": [
+"RAM",
+"ROM",
+"Hard disk",
+"DVD-ROM"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-42",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which printer produces characters by striking an inked ribbon against paper?",
+"options": [
+"Laser printer",
+"Inkjet printer",
+"Dot-matrix printer",
+"Thermal printer"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-43",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which Windows application is primarily used to browse and manage files and folders?",
+"options": [
+"Calculator",
+"File Explorer",
+"Paint",
+"Sound Recorder"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-44",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which device forwards IP packets between different networks?",
+"options": [
+"Hub",
+"Repeater",
+"Patch panel",
+"Router"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-45",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statements about HDDs and DVDs are correct?\n(i) An HDD stores data magnetically on rotating platters.\n(ii) A DVD is an optical storage medium.\n(iii) Both an HDD and a DVD lose their stored data when power is switched off.",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (i) and (iii)",
+"All three statements"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-46",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A desktop computer needs a single digital connection to a compatible monitor that carries both video and audio. Which port is suitable?",
+"options": [
+"VGA",
+"PS/2",
+"HDMI",
+"Serial RS-232"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-47",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In a star network with a central switch, the cable connecting one computer to the switch fails. Assuming all other equipment operates normally, what happens?",
+"options": [
+"Every computer loses network connectivity.",
+"The switch automatically becomes a router.",
+"Only the computer connected through the failed cable loses connectivity to the switch.",
+"All computers must be assigned new IP addresses."
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-48",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Cell C2 in Excel contains the formula =$A2*B$1. The formula is copied to cell D3. What formula will appear in D3?",
+"options": [
+"=$B3*C$1",
+"=$A3*C$1",
+"=$A2*B$1",
+"=A$3*$C1"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-49",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A laboratory has the following requirements:\n(i) Connect computers using twisted-pair copper Ethernet cabling.\n(ii) Use a cable that includes shielding against electromagnetic interference.\n(iii) Use the conventional modular connector commonly called RJ-45. Which combination satisfies these requirements?",
+"options": [
+"UTP cable with a BNC connector",
+"Coaxial cable with an RJ-45 connector",
+"STP cable with an RJ-45 connector",
+"Optical fibre cable with a BNC connector"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-50",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statements about PCs and servers are correct?\n(i) A server can provide shared files or other services to multiple client computers.\n(ii) A computer must have a special physical form factor to function as a server.\n(iii) A desktop PC can act as a server when suitable software and configuration are provided.",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"All three statements",
+"Only (i) and (iii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-51",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "An error tolerance of +/- 0.5% is for a 4-20 mA instrument signal is ____________",
+"options": [
+"+/-0.04 mA",
+"+/-0.08 mA",
+"+/-0.064 mA",
+"+/-0.4 mA"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-52",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A pressure transmitter has a calibrated measurement range of 200 to 300 PSIG, and an output range of 4-20 mA. What is the expected output if the input pressure is 236 PSIG?",
+"options": [
+"15mA",
+"11.2 mA",
+"4.6mA",
+"9.6 mA"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-53",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The ratio of output signal or response of the instrument” to a change in input or measured variable is called :",
+"options": [
+"Accuracy",
+"Precision",
+"Resolution",
+"Sensitivity"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-54",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which component of an instrument responds directly to the measured variable and produces a corresponding motion?",
+"options": [
+"Sensing element",
+"Indicator",
+"Transducer",
+"Transmitter"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-55",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The thrust on unit area is known as",
+"options": [
+"Volume",
+"Force",
+"Pressure",
+"Mass"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-56",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The standard pneumatic transmission signal most generally used in the industries is:",
+"options": [
+"3 to 27 psi",
+"3 to 15 psi",
+"3 to 50 psi",
+"2 to 12 psi"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-57",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which parameter determines the sensitivity of a strain gauge pressure transducer?",
+"options": [
+"Gauge factor of the strain element",
+"Supply voltage level",
+"Ambient temperature",
+"Material of the housing"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-58",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "One Torr is approximately equal to ____________",
+"options": [
+"One mm Hg",
+"One inch Hg",
+"One atmosphere",
+"One kilopascal"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-59",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What principle does a dead weight tester use to create a known pressure?",
+"options": [
+"Thermal expansion of fluids",
+"Gravitational force on calibrated masses",
+"Magnetic flux variation",
+"Electrical resistance change"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-60",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Set point of a pressure switch refers to :",
+"options": [
+"The maximum flow rate",
+"The electrical voltage",
+"The operating temperature",
+"The pressure at which the switch activates"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-61",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Full form of IPTS is __________",
+"options": [
+"International practical temperature scale",
+"Informative Practical temperature scale",
+"International proffessional Temperature System",
+"Industrial Practical Temperature System"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-62",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In temperature measuring scales which are known as absolute scales :",
+"options": [
+"Celcuis and kelvin",
+"Rankine and Raumor",
+"Rankine and kelvin",
+"Farenheit and kelvin"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-64",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In a T type thermocouple which is the +ve material used :",
+"options": [
+"Copper",
+"Constantan",
+"Aluminium",
+"Chromel"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-65",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "“When an electric current flows through the junction of two dissimilar conductive materials, heat is either absorbed or released at the junction. The direction of heat absorption or release depends on the direction of current flow.” Which theory is this?",
+"options": [
+"Peltier effect",
+"Seebeck effect",
+"Thomson effect",
+"Newton's effect"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-66",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which type of instrument used to measure temperature of moving target?",
+"options": [
+"Radiation pyrometer",
+"Optical pyrmeter",
+"Thermometer",
+"Thermocouple"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-67",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A pt100 RTD indicates 138.8 ohm at 100°C, this indicates",
+"options": [
+"It has no temperature co efficient of resistance",
+"Positive temperature co efficient of resistance",
+"Negative temperature co efficient of resistance",
+"Very low temperature co efficient of resistance"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-68",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which liquid is commonly used in thermometers for temperatures below the freezing point of mercury?",
+"options": [
+"Water",
+"Alcohol",
+"Glycerin",
+"Kerosene"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-69",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which is commonly used as the sensing element in a solid expansion thermometer?",
+"options": [
+"Bimetallic strip",
+"Thermocouple",
+"RTD",
+"Mercury bulb"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-70",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A temperature transmitter is calibrated for a range of 0–200 °C with a linear 4–20 mA output. What will be the output current when the measured temperature is 50°C?",
+"options": [
+"6 mA",
+"8 mA",
+"10 mA",
+"12 mA"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-71",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is a property of a fluid?",
+"options": [
+"Hardness",
+"Brittleness",
+"Viscosity",
+"Magnetic polarity"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-72",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which instrument uses a float inside a tapered tube to measure flow?",
+"options": [
+"Bourdon tube",
+"Rotameter",
+"Thermocouple",
+"Tachometer"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-73",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Reynold's number (Re) is defined fundamentally as the ratio of which two forces?",
+"options": [
+"Pressure force to Viscous force",
+"Inertia force to Viscous force",
+"Gravitational force to Inertia force",
+"Viscous force to Surface tension force"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-74",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which type of flowmeter contains a converging section and a throat?",
+"options": [
+"Rotameter",
+"Venturi tube",
+"Pitot tube",
+"Bourdon gauge"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-75",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The volumetric flow rate through a pipe is calculated by which equation?",
+"options": [
+"Q = A/V",
+"Q = AV",
+"Q = A + V",
+"Q = V/A"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-76",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The operating principle of a Pitot Tube is based primarily on measuring the difference between which two pressure points?",
+"options": [
+"Static pressure and Atmospheric pressure",
+"Upsteam pressure and downstream permanent loss pressure",
+"Impact (stagnation) pressure and static pressure",
+"Vapour pressure and Total line head pressure"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-77",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "When the flow rate increases, the rotor speed of a turbine flow meter generally:",
+"options": [
+"Decreases to zero",
+"Increases",
+"Remains constant in all conditions",
+"Becomes independent of flow"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-78",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is a major advantage of a Coriolis mass flow meter?",
+"options": [
+"Direct measurement of mass flow rate",
+"No electronic components are required",
+"It works only with non-conductive liquids",
+"It measures only static pressure"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-79",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "If Vortex-shedding frequency is directly proportional to fluid velocity, what happens when velocity doubles?",
+"options": [
+"Frequency halves",
+"Frequency remains constant",
+"Frequency doubles",
+"Frequency becomes four times"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-80",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Why is an electromagnetic flow meter generally unsuitable for non-conductive liquids?",
+"options": [
+"They rotate the turbine too quickly",
+"They cannot produce the required measurable induced electrode voltage",
+"They always freeze inside the pipe",
+"They produce excessive tube twisting"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-81",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The direct method of measurement of liquid level is",
+"options": [
+"Purge system method",
+"Sight glass",
+"Ultrasonic level gauge",
+"Capacitance probe"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-82",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The liquid level gauge works on the principle of reflection of an acoustic wave from a liquid surface",
+"options": [
+"Diaphragm box method",
+"Bouyant head method",
+"Electrical level gauge",
+"Ultrasonic level gauge"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-83",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A Vibrating fork switch is mainly used for",
+"options": [
+"Pressure measurement",
+"Temperature measurement",
+"Point level detection",
+"Flow measurement"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-84",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A load cell based system can determine the amount of solid level by measuring",
+"options": [
+"Flow",
+"Vibration",
+"Weight",
+"Pressure"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-85",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which principle is used in a float-type level indicator?",
+"options": [
+"Thermal expansion",
+"Electromagnetic induction",
+"Capacitance",
+"Buoyancy"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-86",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which condition is most likely to cause attenuation of an ultrasonic signal?",
+"options": [
+"Thermal stability",
+"Heavy vapour or foam",
+"Stable viscosity",
+"Transducer alignment"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-87",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which electromagnetic waves are commonly used in radar level measurement?",
+"options": [
+"Microwaves",
+"Infrared waves",
+"Ultraviolet waves",
+"X-rays"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-88",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A solid silo has a high-level alarm using a capacitance probe. The alarm remains ON even after the powder level falls. The most common problem maybe:",
+"options": [
+"High tank pressure",
+"High temperature",
+"Powder coated on probe",
+"High density"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-90",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "English",
+"question": "A closed tank contains a liquid under pressure. If the pressure in the vapour space increases equally on both sides of a correctly connected DP transmitter, the indicated level should ideally",
+"options": [
+"Increase",
+"Decrease",
+"Become zero",
+"Remain unchanged"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-91",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A HART communicator is used with a HART-enabled process instrument mainly for which calibration-related purpose ?",
+"options": [
+"Only to provide mechanical support",
+"To view process values, configure the transmitter and calibrate it",
+"Only to measure pipe diameter",
+"Only to operate a pneumatic compressor"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-92",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A plant needs several HART instruments connected on the same pair of wires, with the analog loop current fixed at a minimum value and Communication carried out digitally. Which HART network mode is appropriate ?",
+"options": [
+"Point-to-point mode",
+"Multi-drop mode",
+"Star-only mode",
+"Ring-only mode"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-93",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A mechanical switch is operated by the movement of a machine part or the presence of an object and may be used as a safety interlock, which device is described ?",
+"options": [
+"Limit switch",
+"HART communicator",
+"Valve positioner",
+"Universal calibrator"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-94",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In a pneumatic piping system, the safety factor is defined as the ratio of which two quantities ?",
+"options": [
+"Operating pressure to pipe diameter",
+"Bursting pressure to operating pressure",
+"Flow rate to pipe length",
+"Temperature to pressure drop"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-95",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which type of actuator converts the energy of compressed air or gas into mechanical motion ?",
+"options": [
+"Hydraulic actuator",
+"Pneumatic actuator",
+"Electrical actuator",
+"Thermal actuator"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-96",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the main purpose of a valve positioner in a control valve assembly ?",
+"options": [
+"To measure the process temperature",
+"To supply electrical power to the controller",
+"To detect valve travel and adjust actuator air pressure so the commanded position is maintained",
+"To replace the valve body and trim"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-97",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A temperature-control process has large changes in pressure drop across the control valve. Which flow characteristic is generally the better choice?",
+"options": [
+"Quick opening",
+"Equal percentage",
+"Linear",
+"On-off only"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-98",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In a boiler feedwater control example, a pneumatic feedwater valve receives a signal from the controller. Which device is required to convert the controller’s current output so that it can operate the pneumatic valve?",
+"options": [
+"Current-to-pressure (I/P) converter",
+"Pressure-to-current (P/I) converter",
+"Thermocouple",
+"Rotameter"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-97-2026-99",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the main function of a paperless recorder?",
+"options": [
+"to record collected process data in internal storage and display it",
+"to convert 4-20 mA to 3-15 psi",
+"to generate pneumatic pressure",
+"to operate a proximity sensor"
+],
+"answer": 0,
+"explanation": ""
+}
+]

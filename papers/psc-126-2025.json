@@ -1,0 +1,1112 @@
+[
+{
+"id": "psc-126-2025-1",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the following statements about projections of a line\n1. If a line is parallel to both HP and VP, its projections are parallel to Xy line.\n2. If a line is perpendicular to VP, its front view is a point.\n3. If a line is perpendicular to HP, its top view is a point. Which of the above statements are correct ?",
+"options": [
+"1 and 2 only",
+"1 and 3 only",
+"2 and 3 only",
+"1, 2 and 3"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-2",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The Indian Standard Code for general principles of dimensioning on technical drawings is",
+"options": [
+"IS 11669",
+"IS 10714",
+"IS 11664",
+"IS 11065"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-5",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A drawing is made to a scale of 1 : 50. If the actual length of the object is 2500 mm, the length on the drawing will be",
+"options": [
+"25 mm",
+"100 mm",
+"50 mm",
+"125 mm"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-6",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "If a diagonal scale has 5 main divisions and 10 subdivisions, each small division represents",
+"options": [
+"1/50 of unit",
+"1/5 of unit",
+"1/10 of unit",
+"1/100 of unit"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-8",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "For lettering A type, the height of the capital letter is divided equally into",
+"options": [
+"8 parts",
+"14 parts",
+"12 parts",
+"10 parts"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-9",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "To construct a regular hexagon inscribed in a circle, the side of the hexagon is equal to",
+"options": [
+"diameter of the circle",
+"Radius of the circle",
+"Half the radius",
+"Twice the radius"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-15",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A plot was surveyed using a 30 m chain and the area was found to be 20 hectares. Find the actual area if the chain is too long by 30 mm.",
+"options": [
+"20.04 hectare",
+"20.02 hectare",
+"19.98 hectare",
+"19.96 hectare"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-16",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A length AB was measured to be 200 m using a defective 20 m chain. If the true length of AB is 199.8 m, what is the defect of the chain ?",
+"options": [
+"The chain is 20 cm long",
+"The chain is 20 cm short",
+"The chain is 20 mm short",
+"The chain is 20 mm long"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-17",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which is the longest instrument among the following ?",
+"options": [
+"Ranging rod",
+"Offset rod",
+"Ranging pole",
+"lath"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-20",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The interior angles of a well conditioned triangle should not be less than _________ nor more than __________ respectively.",
+"options": [
+"20°, 100°",
+"30°, 120°",
+"90°, 100°",
+"60°, 120°"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-21",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The line joining subsidiary stations is called",
+"options": [
+"Base line",
+"Check line",
+"main line",
+"Tie line"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-23",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In which compass the reading is taken with the help of a prism provided with eye vane ?",
+"options": [
+"magnetic compass",
+"Trough compass",
+"Prismatic compass",
+"Surveyors compass"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-24",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the name of quadrant if the bearing of a line lies between 180° and 270° ?",
+"options": [
+"NE",
+"NW",
+"SE",
+"SW"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-25",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The inclination of the magnetic needle with horizontal in a prismatic compass is termed as",
+"options": [
+"dip",
+"declination",
+"Variation",
+"local attraction"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-26",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The difference between forebearing and backbearing in case where there is no local attraction will be equal to",
+"options": [
+"90°",
+"180°",
+"270°",
+"45°"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-27",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the rule for converting W.C.B. to R.B. if a line lies between 90° and 180° ?",
+"options": [
+"RB = 180° + WCB",
+"RB = 180° – WCB",
+"RB = WCB – 180°",
+"RB = 360° – WCB"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-28",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the rule for converting R.B. to W.C.B. if a line lies between 180° and 270° ?",
+"options": [
+"WCB = 180° – RB",
+"WCB = 180° + RB",
+"WCB = RB – 180°",
+"WCB = 360° – RB"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-29",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Calculate the backbearing of a line AB, if forebearing of line AB is 166°.",
+"options": [
+"244°",
+"246°",
+"346°",
+"347°"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-35",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which accessory is used for levelling the table over the station occupied by the plane table ?",
+"options": [
+"Plumbing fork",
+"Trough compass",
+"Spirit level",
+"Plumb bob"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-36",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which method is used only for locating station point in plane tabling ?",
+"options": [
+"Radiation",
+"Intersection",
+"Traversing",
+"Resection"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-37",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is another name of tracing paper method in plane tabling ?",
+"options": [
+"Bessels method",
+"Graphical method",
+"mechanical method",
+"Trial and error method"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-38",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which method of plane tabling is used for plotting inaccessible objects, broken boundaries, river, etc. ?",
+"options": [
+"Radiation",
+"Intersection",
+"Traversing",
+"Resection"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-39",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the back ray method in plane table survey ?",
+"options": [
+"Radiation",
+"Intersection",
+"Traversing",
+"Resection"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-40",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "An imaginary line tangential to the longitudinal curve of the bubble tube at its middle point is called",
+"options": [
+"Axis of bubble tube",
+"level line",
+"Axis of telescope",
+"line of collimation"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-41",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The curvature correction is always considered as",
+"options": [
+"Positive",
+"multiplicative",
+"Additive",
+"Negative"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-42",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The operation of setting the eyepiece and the object glass at a proper distance apart is known as",
+"options": [
+"Parallax",
+"Change point",
+"Focussing",
+"Fore sight"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-43",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the length of invar levelling staff ?",
+"options": [
+"1",
+"3",
+"2",
+"4"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-44",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "levelling which is done to connect the Bm to the starting point of the alignment of any project is called",
+"options": [
+"Check levelling",
+"Fly levelling",
+"Simple levelling",
+"Fore sight"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-45",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In dumpy level how many permanent adjustments are required ?",
+"options": [
+"1",
+"3",
+"4",
+"2"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-46",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The error due to the instrument may not be levelled properly is an error of",
+"options": [
+"Instrumental error",
+"Natural error",
+"Personal error",
+"Curvature error"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-47",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Contour lines meeting at a point indicate a",
+"options": [
+"Vertical cliff",
+"Overhanging cliff",
+"Summit",
+"Valley"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-48",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which contour interpolation method is used for small scale map preparation ?",
+"options": [
+"By estimation",
+"By arithmetic calculation",
+"By graphical method",
+"By direct method"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-49",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In direct method of contouring the process of locating the vertical height of points lying on a contour is called",
+"options": [
+"Ranging",
+"Centering",
+"Horizontal control",
+"Vertical control"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-50",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Abony level is an improved form of",
+"options": [
+"Planimeter",
+"Wye level",
+"Clinometer",
+"dumpy level"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-51",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "To obtain the correct volume, the prismoidal correction should always be",
+"options": [
+"Added",
+"multiplied",
+"divided",
+"Subtracted"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-52",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which levelling is conducted to establish the GTS bench mark ?",
+"options": [
+"differential levelling",
+"Check levelling",
+"Precise levelling",
+"Reciprocal levelling"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-53",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Square method of indirect contouring in nearly flat area for the location of __________ site is commonly used.",
+"options": [
+"Building",
+"Road",
+"River",
+"Hill"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-54",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The common value of the contour interval adopted for location surveys are",
+"options": [
+"1 to 2 m",
+"2 to 3 m",
+"3 to 4 m",
+"0.5 to 1 m"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-55",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "For triangulation survey work the size of theodolite used is",
+"options": [
+"14-25 cm",
+"20-30 cm",
+"6-8 cm",
+"8-14 cm"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-56",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The top of T-frame of theodolite is fitted with a",
+"options": [
+"Compass",
+"Bubble tube",
+"Arm",
+"Screw"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-57",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "mainly the fundamental lines of a transit theodolite are _________ in number.",
+"options": [
+"3",
+"2",
+"4",
+"6"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-58",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The only advantage of retrograde vernier theodolite than direct one is",
+"options": [
+"Can read in same direction",
+"Can read in opposite direction",
+"Bigger graduations",
+"larger diameter"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-59",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "According to Gale’s Traverse Table the whole traverse may lie in the __________ quadrant.",
+"options": [
+"First",
+"Second",
+"Fourth",
+"Third"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-60",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The stadia markings are made on which part of the theodolite ?",
+"options": [
+"Eye piece",
+"diaphragm",
+"Object glass",
+"Screws"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-62",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The radius of an one degree curve is",
+"options": [
+"1760 m",
+"1719 m",
+"2000 m",
+"1791 m"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-63",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In railway curves the unit chords are generally taken between",
+"options": [
+"10-30 m",
+"20-40 m",
+"30-50 m",
+"10-20 m"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-64",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The transition curves are provided in railways on both sides of a circular curve to minimise",
+"options": [
+"Radius",
+"degree of curve",
+"Super elevation",
+"length"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-65",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the use of the shortcut key ‘m’ Text ?",
+"options": [
+"modify text",
+"move text",
+"multi text",
+"menu text"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-66",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following shortcut keys gives quick calc ?",
+"options": [
+"Ctrl + 6",
+"Ctrl + 7",
+"Ctrl + 8",
+"Ctrl + 9"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-67",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the full form of UCS ?",
+"options": [
+"User CAd System",
+"User CAdd System",
+"User Co-ordinate System",
+"User Circle System"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-68",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the use of function key F3 ?",
+"options": [
+"OSNAP",
+"TABlET",
+"ISOPlANE",
+"SAVE AS"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-69",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the full form of GUI ?",
+"options": [
+"Golden User Installation",
+"Graphical User Installation",
+"Graphical User Interface",
+"Geometrical User Interface"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-70",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following software is limited for AutoCAd installation ?",
+"options": [
+"Windows dOS",
+"Windows 98",
+"Windows 03",
+"Windows 10"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-71",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which shortcut key does the work of ortho ?",
+"options": [
+"F6",
+"F7",
+"F8",
+"F9"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-72",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following pointing device is cheaper while comparing the digitalizer ?",
+"options": [
+"Keyboard",
+"Puck",
+"mouse",
+"Enter key"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-73",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which country developed the GPS ?",
+"options": [
+"USA",
+"India",
+"Russia",
+"Italy"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-74",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the orbital height of GPS ?",
+"options": [
+"1000 km",
+"15000 km",
+"20180 km",
+"24000 km"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-75",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which is an application of GPS for visually impaired ?",
+"options": [
+"mOBIC",
+"GIS",
+"Ramchers",
+"Navigation"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-76",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which segment of GPS consist of Satellite ?",
+"options": [
+"Control",
+"Space",
+"User",
+"Navigation"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-77",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which instrument is a combination of Edm, Electronic Theodolite and microprocessor ?",
+"options": [
+"Tacheometer",
+"distomite",
+"Tellurometer",
+"Total station"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-79",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the shape of single reflector prism of total station ?",
+"options": [
+"Cube corner",
+"Cuboid corner",
+"Circular",
+"Triangular corner"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-80",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In which conditions the lCd screen does not work ?",
+"options": [
+"Cold",
+"Hot",
+"Warm",
+"Wind"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-82",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the square root of the decimal number 1.21 ?",
+"options": [
+"1.2",
+"1.1",
+"1.3",
+"1.4"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-83",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "If A : B = 2 : 3 and B : C = 4 : 5, find the ratio of A : B : C.",
+"options": [
+"8 : 12 : 15",
+"8 : 10 : 12",
+"8 : 11 : 15",
+"8 : 12 : 11"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-85",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "sin14 = 0.25, then the value of cosec14 is",
+"options": [
+"4",
+"5",
+"6",
+"7"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-88",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The heat gained or given by the substance during a change of state is called",
+"options": [
+"Sensible heat",
+"Specific heat",
+"latent heat",
+"All of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-89",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Brass is an alloy of",
+"options": [
+"Copper and aluminium",
+"Copper and lead",
+"Copper and tin",
+"Copper and zinc"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-91",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Ratio of mechanical advantage to velocity ratio is",
+"options": [
+"Work done",
+"Efficiency",
+"Output",
+"Input"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-93",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which test is used to determine toughness of a stone ?",
+"options": [
+"Hardness test",
+"Crushing test",
+"Impact test",
+"Attrition test"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-95",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "For converting quick lime into hydrated lime required quantity of water is added to quick lime, this process is known as",
+"options": [
+"Calcination",
+"Slaking",
+"Quenching",
+"Hydration"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-96",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "match the correct answer from Group B for the statement given in Group A.\nA | B\na. The foundation most suitable for bridge is | I. Combined footing\nb. Raft foundation is also called | II. Strap footing\nc. When two or more footings are connected by III. Pile foundation a beam\nd. When two columns are spaced close to | IV. mat foundation each other",
+"options": [
+"a – III, b – IV, c – II, d – I",
+"a – IV, b – III, c – II, d – I",
+"a – II, b – IV, c – III, d – I",
+"a – I, b – IV, c – II, d – III"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-97",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The inward tilt given to the cross section of the road surface throughout the length of horizontal curve is",
+"options": [
+"Camber",
+"Gradient",
+"Widening",
+"Super elevation"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-98",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The ratio between the area of crop irrigated and the quantity of water required during the entire growth period of crop is called",
+"options": [
+"duty",
+"Base period",
+"Crop period",
+"delta"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-126-2025-99",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the minimum lift for earth work excavation ?",
+"options": [
+"4.0 m",
+"3.0 m",
+"2.5 m",
+"1.5 m"
+],
+"answer": 3,
+"explanation": ""
+}
+]

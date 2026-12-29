@@ -1,0 +1,947 @@
+[
+{
+"id": "psc-job1384-2023-1",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which device is used for print quality and register control in web offset machine ?",
+"options": [
+"Synchroscope",
+"densitometer",
+"Eye glass",
+"Front lay"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-2",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A wheel shaped device containing 36 wedge shaped spokes which radiate from the centre.",
+"options": [
+"Sensitivity guide",
+"Slur gauge",
+"Star Target",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-3",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Cross marks used for",
+"options": [
+"Registration",
+"Colour correction",
+"dot gain",
+"Pressure checking"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-4",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Name the base of (actual) colour given below.",
+"options": [
+"Saturation",
+"Humidity",
+"Hue",
+"Value"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-5",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In visible spectrum wavelength 1/3 absorb and 2/3 reflect. Mention the reflected colour.",
+"options": [
+"Hi Fi colour",
+"Secondary colour",
+"Primary colour",
+"Tertiary colour"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-6",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Electromagnetic radiation’s wavelength from 400 millimicrons-700 millimicrons called",
+"options": [
+"Radio wave",
+"TV signals",
+"Short wave",
+"light"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-7",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which colour get from mixing equal amount of Cym ?",
+"options": [
+"Black",
+"yellow gray",
+"Neutral gray",
+"Bluish gray"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-8",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In process colour printing which colour is key colour ?",
+"options": [
+"Cyan",
+"magenta",
+"yellow",
+"Black"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-10",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which type organization of a firm established a press to print their own works ?",
+"options": [
+"In plant printing",
+"Trade shop",
+"Nip printing",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-11",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Name the type of press which have only two cylinders ie, plate and impression cylinders.",
+"options": [
+"digital press",
+"Platen press",
+"Flatbed cylinder press",
+"Rotary press"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-12",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "mention the example of rotary relief printing given below.",
+"options": [
+"Flexography",
+"Flex printing",
+"Nip printing",
+"Xerography"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-14",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Prepare the press for printing is known as",
+"options": [
+"Feeder settings",
+"Washing off",
+"Setting register control",
+"make ready"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-17",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which alcohol is used for alcohol dampening solution ?",
+"options": [
+"Iso propyl",
+"Iso propelene",
+"Iso benzyl",
+"Iso benzyl propyl"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-18",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "mention the chemical ingredient used in blanket cleaner.",
+"options": [
+"methelene",
+"methyl Benzene Ketone",
+"methyl Benzene",
+"methyl Ethyl Ketone"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-19",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Name the equipment take paper from the front lay to the impression cylinder.",
+"options": [
+"Grippers",
+"Forwarding roller",
+"Feed board",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-21",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "mention which type of printing wants, ‘Kiss’ impression.",
+"options": [
+"lithographic",
+"Nip printing",
+"Intaglio",
+"Flexography"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-24",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In process colour printing which filter is used to produce black plate.",
+"options": [
+"lens",
+"Red",
+"Blue",
+"Green"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-26",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Wipe-on plates are",
+"options": [
+"Subsurface plate",
+"deep etch plate",
+"Surface plate",
+"Biometal plate"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-27",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Brain of the computer is",
+"options": [
+"CPU",
+"Arithmetic and logic unit",
+"UPS",
+"Hard disk"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-28",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The list of books or sources which the author consulted for writing a book is",
+"options": [
+"Glossary",
+"Bibliography",
+"Appendix",
+"Preface"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-29",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A large single sheet is frequently passed through a printing press and then folded and trimmed to form a portion of a magazine or book. This process is called",
+"options": [
+"Signature imposition",
+"Ganged imposition",
+"One side imposition",
+"Work and Tumble imposition"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-30",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Example for System Software (OS)",
+"options": [
+"GImP",
+"AutoCAd",
+"Photoshop",
+"UNIX"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-31",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Example for Word Processing Software",
+"options": [
+"Quark Xpress word",
+"Solid Works Writer",
+"Open Office Writer",
+"Lightwave word"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-32",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Full form of Cmm is",
+"options": [
+"Computer multimedia monitor",
+"Colour management module",
+"Computerized machine maintenance",
+"Colour monitoring module"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-33",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a book, the page presents the full title including the subtitle, author's name, publishers name, logo etc, is called",
+"options": [
+"Copy Right",
+"Preface",
+"Frontispiece",
+"Forword"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-35",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "_____________ is the non printable area of the paper held by the mechanical fingers that pulls the sheet through the printing unit.",
+"options": [
+"Gripper margin",
+"Clamp margin",
+"Gutter margin",
+"For Edge margin"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-36",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "There are two types of sensors in digital camera, one is CCd sensor, and the other is",
+"options": [
+"lVd Sensor",
+"mCOS Sensor",
+"CmOS Sensor",
+"CVd Sensor"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Telecommunication network usually used for connecting computers through public networks such as telephone, leased lines or satellites, is",
+"options": [
+"lAN",
+"PAS",
+"mAN",
+"WAN"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-39",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a type, the curve between the main stroke and serif stroke is",
+"options": [
+"Fillet",
+"Sanserif",
+"Stress",
+"millet"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-40",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "large sheets of paper printed at both sides and folded, which form a part of book is",
+"options": [
+"Flats",
+"Style sheets",
+"dummy",
+"Signatures"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-41",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "machine used to exposing the PS plate with high intensity light is",
+"options": [
+"Printing On Frame",
+"light Table",
+"Printing down Frame",
+"lining Up Table"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-43",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In type point system, 6 picas equal to",
+"options": [
+"1 inch",
+"72/1 inch",
+"1/72 inch",
+"1 cm"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a section, ___________ is the distance pages need to move from the spine to accommodate paper thickness and folding.",
+"options": [
+"Gutter",
+"Cross over",
+"Spine gap",
+"Creep"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-48",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Roller wash is used for removing __________ from paper.",
+"options": [
+"Ink",
+"Water",
+"dirt",
+"Alcohol"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-52",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The idea of planning and working with tools that help the manufacturer to get the most output of your idea",
+"options": [
+"Work procedure",
+"Work management",
+"Work handling",
+"Work flow"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-53",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The printing press that offers high quality prints at a lower cost per page is known as",
+"options": [
+"Offset",
+"lithography",
+"Intaglio",
+"Flexography"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-54",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "From the following please select the organic pigments used in making printing ink.",
+"options": [
+"Soy-based",
+"Carbon based",
+"Nickel-based",
+"Chromium based"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-55",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For corrugated cardboard boxes and food package printing ____________ inks is mainly in use.",
+"options": [
+"Flexographic",
+"Synthetic",
+"Organic",
+"Inorganic"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-57",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The coating that adheres to the body of plate cylinder is made up of which metal ?",
+"options": [
+"Chromium",
+"Aluminium",
+"Steel",
+"Iron"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-59",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In paper making machine the water marks in paper are created by which part ?",
+"options": [
+"Headbox",
+"Wire",
+"dandy roller",
+"Cylinder gap"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-63",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The short term for optical character recognition",
+"options": [
+"UdT",
+"Scanner",
+"OCR",
+"TTR"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-64",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The term CTP is abbreviated as",
+"options": [
+"Cathode tube print",
+"Computer to print",
+"Copy to print",
+"Crop to print"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The workflow-based computer program that contains a description of page content and that can be reproduced on paper/plates",
+"options": [
+"laser printer",
+"RIP",
+"Scanner",
+"Java"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-66",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In the ink drying process, the quick solidification of ink is called",
+"options": [
+"Ink flow",
+"Drying",
+"Ghosting",
+"Thixotrophy"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which press can print on both sides at the same time ?",
+"options": [
+"Perfectors",
+"Web-fed",
+"Waterless offset",
+"duplicators"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Screen printing is the most cheaply method of printing. It is widely used in substrates such as",
+"options": [
+"Textiles and ceramics",
+"Electric gadgets",
+"Polyester",
+"Microfiber"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-69",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The pH of dampening solution is in the range of",
+"options": [
+"5 to 6",
+"4.5 to 5.5",
+"5.5 to 6.5",
+"6 to 7"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-70",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Find out an example for Non impact printing",
+"options": [
+"Flexography",
+"Screen printing",
+"digital press",
+"Gravure"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-71",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The blanket that can be used for printing on thick surfaced and heavy coated papers",
+"options": [
+"Hard blanket",
+"medium blanket",
+"Soft blanket",
+"Sandwitch blanket"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-75",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The offset presses that do not use dampening solution",
+"options": [
+"Web offset",
+"Waterless offset",
+"Sheet fed",
+"duplicators"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-76",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Who invented offset printing in 1798 ?",
+"options": [
+"Alois Senefelder",
+"Ira Rubel’",
+"Guttenberg",
+"Tsai lun"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-78",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The automatic control system for register and ink quality and dampening systems and other controls is called",
+"options": [
+"Press console",
+"Festoon",
+"Splicer",
+"Web Break"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-79",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Hiedelberg-is the manufacturer of",
+"options": [
+"Web offset",
+"Festoon",
+"Sheet fed offset",
+"multi color offset"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-83",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is not used for materials for Book Binding ?",
+"options": [
+"Ink agitator",
+"Tape",
+"Egg Albumin",
+"Animal glues"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-85",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "GSm between 150 & 600 is known as",
+"options": [
+"Card",
+"Board",
+"Paper",
+"Crown"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-87",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A series of small cuts or slits in the substrate using various types of blades or wheels are called",
+"options": [
+"Perfecting",
+"Perforating",
+"Slitting",
+"Performing"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-88",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "__________ is a method of transferring a thin layer of metallic tone or colour to a substrate using heat and pressure.",
+"options": [
+"Stamping",
+"Scoring",
+"die-cutting",
+"Creasing"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-89",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The bonding of two or more materials together to become one common unit is called",
+"options": [
+"Varnishing",
+"drilling",
+"laminating",
+"Numbering"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-90",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In the binding department which tool is used for rounding and backing of the Book ?",
+"options": [
+"Bodkin",
+"Brushes",
+"Hammers",
+"Tenon saw"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-91",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is not the basic functions of packaging ?",
+"options": [
+"Containment",
+"Protection",
+"Communication",
+"Artificial Improvement"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-93",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Bubble wrap is used to packing",
+"options": [
+"Electronic items",
+"milk",
+"Semi solid foods",
+"Soft drinks"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-97",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A _____________ amplifies, oscillates or switches the flow of current between two terminals.",
+"options": [
+"Capacitor",
+"diodes",
+"Transformer",
+"Transistor"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1384-2023-98",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is a rigid body capable of rotating on a point on itself ?",
+"options": [
+"Helical gear",
+"Worm gear",
+"lever",
+"Shaft"
+],
+"answer": 2,
+"explanation": ""
+}
+]

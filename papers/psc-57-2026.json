@@ -1,0 +1,617 @@
+[
+{
+"id": "psc-57-2026-3",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In modern cost theory, when marginal cost is less than SAVC, the SAVC curve will",
+"options": [
+"Rise",
+"Remain constant",
+"Fall",
+"Become vertical"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-4",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A monopolist determines equilibrium output at the point where",
+"options": [
+"AR = AC",
+"mR = mC",
+"Price = mC",
+"demand = Supply"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-6",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "If national income increases at a slower rate than the population growth, per capita income will",
+"options": [
+"Increase",
+"decrease",
+"Remain constant",
+"double"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-7",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The fiscal policy in which government expenditure is increased, taxes are reduced, or both are used together with the objective of reducing deflationary gap is called",
+"options": [
+"Expansionary Fiscal Policy",
+"Contractionary Fiscal Policy",
+"Compensatory Fiscal Policy",
+"Neutral Fiscal Policy"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-10",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A household deprived in nutrition, schooling, and sanitation is identified as poor under",
+"options": [
+"Relative poverty approach",
+"mPI approach",
+"Head-Count Ratio only",
+"Sen’s Capability Approach"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-13",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which Article of the Indian Constitution provides for the Consolidated Fund of India ?",
+"options": [
+"352",
+"256",
+"266",
+"370"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-14",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which committee recommended enactment of the FRBm Act ?",
+"options": [
+"Rangarajan Committee",
+"Kelkar Committee",
+"Narasimham Committee",
+"Urjit Patel Committee"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-15",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which economist is best known for developing the theory of fiscal federalism related to vertical fiscal imbalance ?",
+"options": [
+"Ragnar Frisch",
+"Richard musgrave",
+"Arthur lewis",
+"milton Friedman"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-16",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following best describes the primary role of the State Finance Commission in India’s fiscal federal structure ?",
+"options": [
+"Horizontal imbalance among States",
+"Vertical imbalance between Union and States",
+"Vertical imbalance between State Governments and local Bodies",
+"Revenue deficit financing of States"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-17",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In the context of structural adjustment reforms, which one of the following is most closely associated with “market-determined allocation of resources” ?",
+"options": [
+"Import substitution",
+"Centralized economic planning",
+"liberalization",
+"Nationalization"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-18",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following institutions is associated with the concepts of “Team India Hub” and “Knowledge and Innovation Hub” ?",
+"options": [
+"Finance Commission",
+"NITI Aayog",
+"RBI",
+"UPSC"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-19",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Consider the following statements regarding India’s economic structure.\n1. India skipped the classical path of industrialization followed by Western economies.\n2. The manufacturing sector’s share in GdP has remained relatively stagnant.\n3. The service sector growth has been driven partly by information technology and communication services.\nWhich of the statements given above are correct ?",
+"options": [
+"1 and 2 only",
+"2 and 3 only",
+"1 and 3 only",
+"1, 2 and 3"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-20",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Consider the following statements about KIIFB.\n1. It is a statutory body created by the Kerala State legislature.\n2. It mobilises funds through bonds and loans for infrastructure projects.\n3. It finances only centrally sponsored schemes. Which of the statements given above is/are correct ?",
+"options": [
+"1 and 2 only",
+"2 only",
+"2 and 3 only",
+"1, 2 and 3"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-22",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Consider the following statements.\n1. Care economy improves female labour force participation.\n2. Care work has no economic value.\n3. Investing in care infrastructure supports inclusive growth. Which of the statements are correct ?",
+"options": [
+"1 and 3 only",
+"2 and 3 only",
+"1 and 2 only",
+"1, 2 and 3"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-25",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "If a regression model includes an intercept and all category dummies, it leads to",
+"options": [
+"Perfect forecast",
+"multicollinearity",
+"No error period",
+"Decreased efficiency"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-34",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "let G be a group of order 39 such that it has exactly one subgroup of order 3 and exactly one sub-group of order 13. Then, which one of the following statements is true ?",
+"options": [
+"G is necessarily cyclic",
+"G is abelian but need not be cyclic",
+"G need not be abelian",
+"G has 13 elements of order 13"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-35",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Let G be a finite group. Then G is necessarily cyclic if the order of G is",
+"options": [
+"4",
+"7",
+"6",
+"10"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-51",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "If X follows Chi-square distribution with 7 degrees of freedom, then the values of E(X) and V(X) are",
+"options": [
+"7, 14",
+"14, 7",
+"7, 7",
+"6, 13"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-61",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Under SRSWR, if sample size is doubled, the variance of sample mean becomes",
+"options": [
+"double",
+"Half",
+"Four times",
+"Unchanged"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-63",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Variance of estimator in SRSWOR is always",
+"options": [
+"Greater than SRSWR",
+"Equal to SRSWR",
+"Less than SRSWR",
+"Infinite"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-66",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "If a statistic is complete and sufficient, then the UMVU estimator",
+"options": [
+"may not exist",
+"Is unique if it exists",
+"Is always biased",
+"depends on sample size only"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-67",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In hypothesis testing, the probability of rejecting a true null hypothesis is called",
+"options": [
+"Power",
+"Type II error",
+"Significance level",
+"Confidence coefficient"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-74",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Fisher’s Ideal Index satisfies which criteria ?",
+"options": [
+"Time reversal only",
+"Factor reversal only",
+"Both time and factor reversal tests",
+"Circular test only"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-77",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following items would not appear in the Profit and Loss Account of a sole proprietor ?",
+"options": [
+"drawings by the proprietor",
+"depreciation on machinery",
+"Rent expenses",
+"Salaries to Employees"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-78",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A sole proprietor records goods withdrawn for personal use as drawings. Which concept is applied ?",
+"options": [
+"matching concept",
+"Business entity concept",
+"Accrual concept",
+"Prudence concept"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-79",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Under fixed capital method, drawings are recorded in",
+"options": [
+"Capital account",
+"Current account",
+"Revaluation account",
+"Profit and loss account"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-80",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Garner v. murray applies when",
+"options": [
+"Partner dies",
+"Partner retires",
+"Partner becomes insolvent",
+"Firm earns profit"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-81",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A partnership deed is silent on the profit-sharing ratio. The partners did not contribute capital in the ratio of their expected profit shares. Which rule under the Indian Partnership Act will apply regarding the profit-sharing ratio ?",
+"options": [
+"Profits to be shared in the ratio of capital contributed",
+"Profits to be shared equally",
+"Profits to be shared as per interest on capital",
+"Profits to be shared as per drawings"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-82",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "debentures issued at discount result in",
+"options": [
+"Capital profit",
+"Capital loss",
+"Revenue gain",
+"Asset creation"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-84",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Profit earned before incorporation is treated as",
+"options": [
+"Revenue profit",
+"Capital profit",
+"Liability",
+"Expense"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-85",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Recognition of identifiable assets at fair value during acquisition is governed by",
+"options": [
+"AS 2",
+"Ind AS 103",
+"AS 10",
+"AS 26"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-86",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A company values employees as assets. This conflicts with",
+"options": [
+"Going concern concept",
+"money measurement concept",
+"matching concept",
+"dual aspect concept"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-87",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Reduction of share capital to write off accumulated losses is",
+"options": [
+"External reconstruction",
+"Internal reconstruction",
+"Amalgamation",
+"liquidation"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-88",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In a Contract Costing scenario, how is the “Work-in-Progress” (WIP) typically valued for the Balance Sheet ?",
+"options": [
+"At cost of work certified only",
+"At cost of work certified plus cost of work uncertified",
+"At contract price minus progress payments",
+"At cost of work certified plus cost of work uncertified, less any profit taken"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-90",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following best describes “Target Costing” ?",
+"options": [
+"Adding a desired profit margin to the total cost of production",
+"Setting the price based on what competitors are charging",
+"Deducting the required profit margin from the competitive market price to determine allowable cost",
+"Budgeting for the maximum possible cost allowed for a specific department"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-91",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A company has a Break-even Point of Rs. 40,000 and actual sales of Rs. 1,00,000. If the P/V ratio is 40%, what is the actual Profit ?",
+"options": [
+"Rs. 24,000",
+"Rs. 60,000",
+"Rs. 16,000",
+"Rs. 40,000"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-95",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is a mandatory condition for a registered person to claim Input Tax Credit (ITC) ?",
+"options": [
+"The goods must be stored in a government-approved warehouse",
+"The supplier must have actually paid the tax to the government and filed the return",
+"The buyer must have paid the full invoice amount within 30 days",
+"The goods must be exported within the same financial year"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-96",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In a Monopoly market, the Profit Maximization condition occurs where",
+"options": [
+"Price = marginal Cost",
+"marginal Revenue = marginal Cost",
+"Average Revenue = Average Cost",
+"Price = Average Variable Cost"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-97",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following occurs when a firm experiences “Diseconomies of Scale” ?",
+"options": [
+"The Short-run Average Cost curve shifts downward",
+"The long-run Average Cost curve begins to rise as output increases",
+"marginal Revenue exceeds Average Revenue",
+"Total fixed costs begin to decrease"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-98",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A contract where only one party has to perform his promise is known as",
+"options": [
+"Bilateral Contract",
+"Unilateral Contract",
+"Voidable Contract",
+"Executed Contract"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-57-2026-99",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In a Contract of Guarantee, the person in respect of whose default the guarantee is given is called the",
+"options": [
+"Surety",
+"Creditor",
+"Principal debtor",
+"Bailee"
+],
+"answer": 2,
+"explanation": ""
+}
+]

@@ -1,0 +1,1307 @@
+[
+{
+"id": "psc-job322-2025-4",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "At a node, two unknown currents meet along with a known current of 7 A entering. If the two leaving currents are 2 A and 5 A respectively, what is the net current entering or leaving the node?",
+"options": [
+"0 A (balanced)",
+"9 A enters",
+"12 A leaves",
+"14 A enters"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-5",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A 1.5 kW heater operates for 4 hours daily. How many units of electricity does it consume in 30 days?",
+"options": [
+"180 kWh",
+"150 kWh",
+"120 kWh",
+"140 kWh"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-6",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The product of electric field intensity at any point within a dielectric medium and the absolute permittivity at the same point is called :",
+"options": [
+"Electric Potential",
+"Electric Displacement",
+"Electric Potential Gradient",
+"Electric Flux"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-7",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is correct?",
+"options": [
+"The voltage across a capacitor is proportional to current",
+"Current in the capacitor is present only when voltage on it changes with time",
+"Capacitor voltage can change instantaneously",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-8",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The SI unit of magnetic permeance is :",
+"options": [
+"Weber-ampere",
+"Ampere-turns",
+"Henry",
+"Weber per meter"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-10",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Two coils have self-inductances of 100 mH and 150 mH. When connected in series aiding, the total inductance is 250 mH. What is the coefficient of coupling between the coils?",
+"options": [
+"10",
+"0",
+"1",
+"Infinity"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-11",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The resistivity of a semiconductor ___________ with increase in temperature.",
+"options": [
+"Increases",
+"Decreases",
+"Remains same",
+"Becomes zero"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-12",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The process of adding impurities to a pure semiconductor to increase its conductivity is called :",
+"options": [
+"Polarization",
+"Saturation",
+"Oxidation",
+"Doping"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-13",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Zener diode works in which region?",
+"options": [
+"Forward bias region",
+"Reverse breakdown region",
+"Cut-off region",
+"No biasing"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-14",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The efficiency of a half-wave rectifier is approximately :",
+"options": [
+"40.6%",
+"20.2%",
+"81.2%",
+"100%"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-15",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The voltage gain of a common-emitter amplifier is :",
+"options": [
+"High",
+"Low",
+"Unity",
+"Zero"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-16",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Thermal runaway is due to :",
+"options": [
+"Decrease in supply voltage",
+"Decrease in collector current",
+"Increase in base resistance",
+"Increase in leakage current with temperature"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-17",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The gate-to-source voltage that makes the drain current zero is called :",
+"options": [
+"Forward voltage",
+"Pinch-off voltage",
+"Breakdown voltage",
+"Reverse voltage"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-18",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The MOSFET is controlled by :",
+"options": [
+"Current",
+"Voltage",
+"Power",
+"Resistance"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-19",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A 7909 voltage regulator provides an output of :",
+"options": [
+"+5 V",
+"+9 V",
+"–9 V",
+"+12"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-20",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The device that can control power in one direction only is :",
+"options": [
+"DIAC",
+"TRIAC",
+"SCR",
+"MOSFET"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-22",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "If frequency of supply is doubled, the reactance of a pure capacitor will :",
+"options": [
+"Double",
+"Remain unchanged",
+"Become half",
+"Become zero"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-23",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In star connection, each phase has a voltage of 230 V. Then calculate the line voltage.",
+"options": [
+"236.31 V",
+"398.36 V",
+"461.48 V",
+"690.12 V"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-24",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Calculate the RMS value of a sinusoidal current with a peak value of 10 A.",
+"options": [
+"5 A",
+"7.07 A",
+"8.5 A",
+"10 A"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-25",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is the first step in providing first aid for an electric shock victim?",
+"options": [
+"Start CPR immediately",
+"Touch and move the victim to safety",
+"Switch off the power source",
+"Pour water on the victim"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-26",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The form factor of an alternating current waveform is the ratio of :",
+"options": [
+"Average value to RMS value",
+"RMS value to average value",
+"Peak value to RMS value",
+"RMS value to peak value"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-27",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The watt-hour efficiency of a lead-acid cell is generally :",
+"options": [
+"Equal to ampere-hour efficiency",
+"Always 100%",
+"Greater than ampere-hour efficiency",
+"Lower than ampere-hour efficiency"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-28",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the colour code for an earth wire in electrical installations?",
+"options": [
+"Red",
+"Black",
+"Green",
+"Blue"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-29",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The primary purpose of earthing in electrical installations is to :",
+"options": [
+"Reduce power losses",
+"Provide a low-resistance path for fault currents",
+"Increase system voltage",
+"Improve power factor"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-30",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Calculate the total number of cells required in a solar PV system with 48V DC and 300 Ah. Each battery cell is 2 V, 150 Ah :",
+"options": [
+"24",
+"36",
+"48",
+"60"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-31",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which IC can be used a Voltage Controlled Oscillator (VCO)?",
+"options": [
+"IC 741",
+"IC 555",
+"LM 566",
+"IC 7805"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-32",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a practical differentiator, a small resistor is often added in series with the input capacitor to :",
+"options": [
+"Increase the gain",
+"Prevent oscillation and reduce high-frequency noise",
+"Decrease the output impedance",
+"Provide a DC path for the input bias current"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-33",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a Colpitt’s oscillator, the feedback is derived from a :",
+"options": [
+"Tapped inductor",
+"Capacitive voltage divider",
+"Resistive voltage divider",
+"Tuned transformer"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-34",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which ADC type is generally the fastest?",
+"options": [
+"Dual Slope",
+"Successive Approximation",
+"Counter Type",
+"Flash"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-36",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a differential amplifier, a high CMRR is desirable because it means the amplifier :",
+"options": [
+"Has a very high voltage gain",
+"Can reject noise common to both inputs effectively",
+"Has a very wide bandwidth",
+"Consumes very little power"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-37",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The primary function of a Schmitt Trigger is to :",
+"options": [
+"Amplify signals",
+"Generate sine waves",
+"Convert a noisy signal into a clean square wave",
+"Integrate a signal"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-38",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The input bias current of an op-amp is defined as the :",
+"options": [
+"Difference between the two input base currents",
+"Average of the two input base currents",
+"Maximum current that can be sourced from the input",
+"Current required to zero the output offset voltage"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-39",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The primary function of the three op-amp configuration in an instrumentation amplifier is to provide :",
+"options": [
+"High output current",
+"High input impedance and high CMRR",
+"Low output impedance",
+"Oscillation"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-40",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The purpose of a precision rectifier over a standard diode rectifier is to :",
+"options": [
+"Handle higher voltages",
+"Rectify very high-frequency signals",
+"Eliminate the diode forward voltage drop error",
+"Provide electrical isolation"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-41",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement/s is/are true regarding PVC conduit wiring?\n(i) Conduit size is stated in terms of inner diameter.\n(ii) It provides protection against mechanical damage.",
+"options": [
+"Both (i) and (ii) are true",
+"Only (i) is true",
+"Only (ii) is true",
+"Both (i) and (ii) are false"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-42",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the approximate nominal cross sectional area of a multistranded wire with following specifications 3/0.925?",
+"options": [
+"2",
+"3",
+"3.5",
+"2.5"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-43",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement/s is/are true regarding HRC fuse?\n(i) It requires replacement after each operation.\n(ii) Interlocking is possible in these types of fuses.",
+"options": [
+"Both (i) and (ii) are true",
+"Only (i) is true",
+"Only (ii) is true",
+"Both (i) and (ii) are false"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-44",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement/s is/are true regarding plate earthing?\n(i) The advantage of plate earthing is that the discontinuity of earth wire with plate can be observed physically.\n(ii) Earthing plate is surrounded by alternate layers of salt and charcoal to reduce earth resistance.",
+"options": [
+"Both (i) and (ii) are true",
+"Only (i) is true",
+"Only (ii) is true",
+"Both (i) and (ii) are false"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-45",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement/s is/are true regarding MCB?\n(i) MCBs are connected in series with phase wire.\n(ii) The thermal overload protection in a MCB is achieved with a solenoid operating a plunger.",
+"options": [
+"Both (i) and (ii) are false",
+"Only (i) is true",
+"Only (ii) is true",
+"Both (i) and (ii) are true"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-46",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement/s is/are true regarding full wave diode rectifier with centre tapped transformer?\n(i) Peak inverse voltage of diode used is less compared to that of diode used in half wave rectifier.\n(ii) The output voltage has more ripple content compared to half wave rectifier.",
+"options": [
+"Both (i) and (ii) are true",
+"Only (i) is true",
+"Only (ii) is true",
+"Both (i) and (ii) are false"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-47",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement/s is/are true regarding UJT relaxation oscillator employing an RC circuit?\n(i) The discharge time of the capacitor is made larger compared to the charging time.\n(ii) The width of the output pulse can be varied by varying the resistance or capacitance.",
+"options": [
+"Both (i) and (ii) are true",
+"Only (ii) is true",
+"Only (i) is true",
+"Both (i) and (ii) are false"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-48",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement/s is/are true regarding IGBT?\n(i) It has a lower conduction drop like a power transistor.\n(ii) It has a high input impedance like power MOSFET.",
+"options": [
+"Both (i) and (ii) are true",
+"Only (ii) is true",
+"Only (i) is true",
+"Both (i) and (ii) are false"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-49",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement/s is/are true regarding TRIAC?\n(i) It is a bidirectional thyristor.\n(ii) It has three terminals.\n(iii) It is used widely for control of power in AC circuits.",
+"options": [
+"Only (i) and (ii) are true",
+"Only (ii) is true",
+"Only (ii) and (iii) are true",
+"(i), (ii) and (iii) are true"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-50",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Match the following components of a UPS to their functions :\n(1) Battery charger | (i) Converts AC to DC\n(2) Inverter | (ii) Converts DC to AC\n(3) Static contactor | (iii) Connects load from inverter to alternate AC supply",
+"options": [
+"(1)-(ii), (2)-(i), (3)-(iii)",
+"(1)-(iii), (2)-(ii), (3)-(i)",
+"(1)-(i), (2)-(ii), (3)-(iii)",
+"(1)-(i), (2)-(iii), (3)-(ii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-51",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The Gray code equivalent of binary 101 is :",
+"options": [
+"101",
+"111",
+"110",
+"100"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-52",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "How many distinct values can be represented using an 8-bit binary number?",
+"options": [
+"128",
+"255",
+"256",
+"512"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-53",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The binary value 1 represents which logic level?",
+"options": [
+"High",
+"Low",
+"Negative",
+"Undefined"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-55",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "How many flip-flops are required to design a 4-bit counter?",
+"options": [
+"1",
+"2",
+"3",
+"4"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-56",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the size of the program counter in 8051?",
+"options": [
+"8-bit",
+"64-bit",
+"16-bit",
+"32-bit"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-57",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which logic family is most suitable for implementing complex digital systems like microprocessors?",
+"options": [
+"SSI",
+"MSI",
+"LSI",
+"VLSI"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-58",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The fan-out of a TTL gate is usually :",
+"options": [
+"10",
+"5",
+"1",
+"15"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-59",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which logic family generally has the lowest static power dissipation?",
+"options": [
+"TTL",
+"CMOS",
+"ECL",
+"DTL"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-60",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which memory has the fastest access time?",
+"options": [
+"DRAM",
+"SRAM",
+"EEPROM",
+"ROM"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-61",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The armature core of a DC Machine is made of _____________ material.",
+"options": [
+"Carbon",
+"Silicon Steel",
+"Iron",
+"Steel"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-63",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The material used for the commutator :",
+"options": [
+"Iron",
+"Aluminum",
+"Silicon Steel",
+"Copper"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-64",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The front pitch of a 4 pole 24 slots Single Layer Lap Winding of a DC Generator is :",
+"options": [
+"8",
+"6",
+"7",
+"None"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-65",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a Lap Winding, the number of brushes are equal to :",
+"options": [
+"2",
+"Poles",
+"4",
+"Commutator Segments"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-66",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The generating voltage at the generating station in Kerala is :",
+"options": [
+"11 KV",
+"400 V",
+"230 V",
+"440 V"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-67",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "An AC Induction Motor has :",
+"options": [
+"Commutator",
+"Brushes",
+"Slip",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-68",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the frequency of AC supply in most house hold electrical system in India?",
+"options": [
+"40 Hz",
+"50 KHz",
+"50 Hz",
+"70 KHz"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-69",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Why do Single-Phase Induction Motors require an auxiliary winding?",
+"options": [
+"To increase motor weight",
+"To decrease motor heating",
+"To reduce flux density",
+"To create a rotating magnetic field and provide starting torque"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-70",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The motor which can be used in both AC and DC supply is generally known as?",
+"options": [
+"Universal Motor",
+"Repulsion Motor",
+"Synchronous Motor",
+"Induction Motor"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-71",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a TV receiver, the color killer :",
+"options": [
+"cuts off the chroma stages during monochrome reception",
+"ensures that no color is transmitted to monochrome receivers",
+"prevents color overloading",
+"makes, sure that the color burst is not mistaken for sync pulses, by cutting off reception during the back porch"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-72",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In radio broadcasting, rhombic antennas are used for :",
+"options": [
+"short distance broadcasting",
+"long distance directional broadcasting",
+"uniform coverage around an antenna",
+"none of above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-73",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The value of a resistor creating thermal noise is doubled. The noise power generated is therefore :",
+"options": [
+"halved",
+"quadrupled",
+"doubled",
+"unchanged"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-74",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Bandwidth occupied by 100 MHZ carrier, AM modulated by signal frequency of 10 KHZ is :",
+"options": [
+"100 MHZ",
+"20 KHZ",
+"10 KHZ",
+"110 MHZ"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-75",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The positive peak of an AM wave is 16V and the minimum value is 4V. Assuming single tone modulation, the modulation index is :",
+"options": [
+"0.6",
+"0.25",
+"4",
+"0.36"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-78",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which one of the following is non-resonant antenna?",
+"options": [
+"Folded dipole",
+"Broad side array",
+"End fire array",
+"Rhombic antenna"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-79",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In PCM, the quantization noise depends on :",
+"options": [
+"Sampling rate",
+"Signal power",
+"No. of quantization level",
+"Signal energy"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-80",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The modulation technique most affected by noise is :",
+"options": [
+"ASK",
+"PSK",
+"FSK",
+"QAM"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-81",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the following statements :\n(i) Moving iron power factor meters are commonly used rather than electrodynamic type of meters.\n(ii) Moving iron power factor meters are more prone to errors compared to electrodynamic type of meters. Which of the statement is/are CORRECT?",
+"options": [
+"Only (i)",
+"Only (ii)",
+"Both (i) and (ii)",
+"Neither (i) and (ii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-82",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "When the current through the operating coil in a moving iron instrument gets doubled, the initial operating torque :",
+"options": [
+"Remain same",
+"Increases four times",
+"Decreases four times",
+"Increases two times"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-84",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In an electro dynamo meter wattmeter, the pressure coil is :",
+"options": [
+"Highly inductive",
+"Purely inductive",
+"Highly resistive",
+"Purely resistive"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-85",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement/s is/are True about a current transformer?\n(i) The primary winding has few turns.\n(ii) The secondary winding has few turns.\n(iii) The primary winding has large number of turns.\n(iv) The secondary winding has large number of turns.",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iv)",
+"Only (ii) and (iii)",
+"Only (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-86",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In an energy meter copper shading bands are provided to :",
+"options": [
+"Bring flux exactly in quadrature with applied voltage",
+"Increase the speed of the aluminium disc",
+"Balance the system from vibration",
+"Reduce creeping error"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-87",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A multimeter is used for the measurement of which of the following :\n(i) ac voltage and current\n(ii) dc voltage and current\n(iii) energy\n(iv) power",
+"options": [
+"Only (i) and (ii)",
+"Only (iii) and (iv)",
+"Only (i), (ii) and (iii)",
+"Only (i), (iii) and (iv)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-88",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following method is used for the measurement of Medium Resistance?",
+"options": [
+"Kelvins Double bridge",
+"Wheatstone's bridge",
+"Direct-Deflection method",
+"Anderson’s bridge"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-89",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The bridge that is used to measure the inductance of a coil is :",
+"options": [
+"Schering bridge",
+"Kelvins Bridge",
+"Wein’s bridge",
+"Maxwell’s Bridge"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-90",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Arrange the following components in a data acquisition system :\n(1) Amplifier\n(2) Analog to Digital converter\n(3) Filter\n(4) Sensors and Transducers\n(5) Display",
+"options": [
+"(4)-(1)-(3)-(2)-(5)",
+"(4)-(3)-(1)-(2)-(5)",
+"(4)-(2)-(3)-(1)-(5)",
+"(4)-(2)-(1)-(3)-(5)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-91",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "How much on-chip RAM is available in 8051 microcontroller?",
+"options": [
+"64 bytes",
+"128 bytes",
+"2 Kbytes",
+"4 Kbytes"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-92",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which special function register of 8051 microcontroller is used to hold the memory address during a data transfer from external memory?",
+"options": [
+"A Register",
+"B Register",
+"PC",
+"DPTR"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-93",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The initial value in the SP register of 8051 microcontroller after a system reset :",
+"options": [
+"00H",
+"7FH",
+"07H",
+"FFH"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-94",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which port pins of 8051 microcontroller have no alternate functions?",
+"options": [
+"Port 0",
+"Port 1",
+"Port 2",
+"Port 3"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-95",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which bit in the PSW register of 8051 microcontroller functions as the AC flag?",
+"options": [
+"PSW.0",
+"PSW.2",
+"PSW.6",
+"PSW.7"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-96",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which range of addresses in the 8051 microcontroller’s internal RAM is dedicated to bit-addressable memory?",
+"options": [
+"00H to 1FH",
+"80H to FFH",
+"30H to 7FH",
+"20H to 2FH"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-98",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following instructions written for 8051 microcontroller uses direct addressing mode for data transfer?",
+"options": [
+"MOV A, 30h",
+"MOV A, #30h",
+"MOV A, R0",
+"MOV A, @R0"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job322-2025-99",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which part of the following special function register of 8051 microcontroller has control bits and flags for the external interrupts?",
+"options": [
+"Lower nibble of TMOD",
+"Upper nibble of TMOD",
+"Lower nibble of TCON",
+"Upper nibble of TCON"
+],
+"answer": 2,
+"explanation": ""
+}
+]

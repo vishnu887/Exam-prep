@@ -1,0 +1,1232 @@
+[
+{
+"id": "psc-job306-2025-1",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which among the following represent control chart for attributes?\n(i) R chart; | (ii) c chart;\n(iii) p chart; | (iv) X-bar chart",
+"options": [
+"(i) and (iv)",
+"Only (i)",
+"(ii) and (iii)",
+"Only (iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-3",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The length of time by which the completion time of any non-critical activity can be delayed without causing any delay to its immediate successor activities is called :",
+"options": [
+"Total float",
+"Free float",
+"Independent float",
+"Interfering float"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-4",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which among the following are the features of process layout?\n(i) All similar facilities are grouped together.\n(ii) Large quantity production, only a few products.\n(iii) Sequence of facilities located according to the processing sequence of the product.\n(iv) Low quantity production, large range of products.",
+"options": [
+"(i) and (ii)",
+"(ii) and (iii)",
+"(iii) and (iv)",
+"(i) and (iv)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-5",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider a data set, where one of the data point is zero. Its geometric mean is :",
+"options": [
+"Positive",
+"Zero",
+"Negative",
+"Indeterminate"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-6",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is a relative measure of dispersion?",
+"options": [
+"Variance",
+"Range",
+"Coefficient of Variation",
+"Standard Deviation"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-7",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Match the Therbligs indicated in List I with their corresponding color codes indicated in List II :\nList I | List II\n(a) Search | (1) Gray\n(b) Find | (2) Purple\n(c) Position | (3) Black\n(d) Use | (4) Blue",
+"options": [
+"(a)-(1), (b)-(2), (c)-(3), (d)-(4)",
+"(a)-(3), (b)-(2), (c)-(1), (d)-(4)",
+"(a)-(2), (b)-(3), (c)-(4), (d)-(1)",
+"(a)-(3), (b)-(1), (c)-(4), (d)-(2)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-8",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which among the following organizational structures has the feature of dual reporting?",
+"options": [
+"Matrix",
+"Functional",
+"Line",
+"Divisional"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-9",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "When a eutectoid steel is rapidly cooled to a temperature just above the nose of the TTT curve and held isothermally, the microstructure formed is primarily :",
+"options": [
+"Martensite",
+"Bainite",
+"Fine Pearlite",
+"Coarse Pearlite"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-10",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the following statements regarding modern steelmaking processes :\n(i) In the Basic Oxygen Furnace (BOF), the primary purpose of the oxygen jet is to oxidize carbon and impurities.\n(ii) In Electric Arc Furnace (EAF) steelmaking, the chemical energy from oxidation reactions is the major heat source.\n(iii) BOF requires mostly solid scrap, while EAF predominantly uses molten pig iron. Choose the correct answer from the following options:",
+"options": [
+"Only (i)",
+"(i) and (ii)",
+"(ii) and (iii)",
+"(i), (ii) and (iii)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-11",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which milling machine component is primarily responsible for moving the workpiece in the X, Y and sometimes Z directions to control feed?",
+"options": [
+"Spindle",
+"Arbor",
+"Table",
+"Knee"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-12",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A forged steel crankshaft needs to be inspected for internal flaws such as shrinkage cavities or porosity without cutting or sectioning the component. Which NDT method is most appropriate?",
+"options": [
+"Dye penetrant testing",
+"Magnetic particle testing",
+"Ultrasonic testing",
+"Visual inspection"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-13",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the following statements regarding gauges used in inspection :\nStatement (1) : Plug gauges are primarily used to check internal dimensions such as hole sizes.\nStatement (2) : Snap gauges are used to check external dimensions such as shaft diameters.\nStatement (3) : Feeler gauges are used to measure clearance or gap between mating parts.\nWhich of the above statements are correct?",
+"options": [
+"(1) and (2) only",
+"(2) and (3) only",
+"(1) and (3) only",
+"(1), (2) and (3)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-14",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider the following statements about the functions of electrode coatings in arc welding :\nStatement (1) : Electrode coatings supply deoxidizers that help prevent oxygen from entering and weakening the weld metal.\nStatement (2) : The coating forms a slag layer which controls the cooling rate of the weld and improves bead shape.\nStatement (3) : Gases produced from the electrode coatings reduces arc stability during welding.\nWhich of the above statements are correct?",
+"options": [
+"(1) and (2) only",
+"(2) and (3) only",
+"(1) and (3) only",
+"(1), (2) and (3)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-15",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "During a machining operation, the cutting tool begins to produce built-up edge (BUE) on the tool tip. Which corrective action is most likely to reduce or eliminate the built-up edge?",
+"options": [
+"Reducing the cutting speed",
+"Using a tool with a larger rake angle",
+"Increasing the depth of cut significantly",
+"Selecting a tool with lower hot hardness"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-16",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A machinist needs to turn a long, slender shaft that is prone to deflection and vibration during machining. The operation requires the workpiece to be supported away from the chuck to maintain accuracy and prevent chatter. Which lathe accessory should be used?",
+"options": [
+"Three-jaw chuck",
+"Faceplate",
+"Steady rest",
+"Mandrel"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-17",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The property by virtue of which fluids undergo a change in volume under the action of external pressure is known as :",
+"options": [
+"Viscosity",
+"Capillarity",
+"Compressibility",
+"Friction"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-19",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Bernoulli’s equation is derived from the principle of conservation of :",
+"options": [
+"Mass",
+"Momentum",
+"Energy",
+"Angular momentum"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-22",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "If the operating head available is 100 m and specific speed ranging from 80 to 150 rpm which turbine is suitable?",
+"options": [
+"Francis",
+"Kaplan",
+"Propeller",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-23",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The condition for maximum efficiency of a jet of water striking a curved vane when the vane is moving in the direction of jet is :",
+"options": [
+"Vane velocity = jet velocity",
+"Vane velocity = one third of jet velocity",
+"Vane velocity = half of jet velocity",
+"Vane velocity = four third of jet velocity"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-24",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "For a centrifugal pump the ratio of power out of the pump to the power input to the pump is known as :",
+"options": [
+"Manometric efficiency",
+"Volumetric efficiency",
+"Mechanical efficiency",
+"Overall efficiency"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-25",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A bar of circular cross section is subjected to a uniaxial tensile stress, which of the following statements are correct?\n(i) The volumetric strain is zero when Poisson ratio is 0.5.\n(ii) The lateral strain is always positive.\n(iii) A higher Poisson’s ratio indicates greater lateral contraction for the same axial strain.\n(iv) For perfectly incompressible materials, the bulk modulus is zero.",
+"options": [
+"(ii) and (iii) only",
+"(i) and (iii) only",
+"(ii), (iii) and (iv)",
+"(i), (ii) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-26",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "When a body just begins to move on a horizontal rough surface :",
+"options": [
+"The frictional force decreases slightly and remains constant during motion.",
+"The frictional force suddenly becomes zero.",
+"The frictional force increases rapidly with speed.",
+"The frictional force remains equal to the applied force for all velocities."
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-28",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement is correct, for double started square thread?",
+"options": [
+"The lead is equal to the pitch",
+"The pitch is twice the lead",
+"The lead is twice the pitch",
+"The lead angle is smaller than for a single-start thread of the same pitch"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-29",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements are correct regarding mechanisms where Coriolis acceleration appears?\n(i) Coriolis acceleration always acts opposite to the direction of sliding.\n(ii) Coriolis acceleration becomes zero if either the angular velocity of the link or the sliding velocity becomes zero.\n(iii) In a shaper mechanism, Coriolis acceleration may appear when the ram is connected through a rotating slotted link.\n(iv) Coriolis acceleration always acts opposite to centrifugal acceleration.",
+"options": [
+"(ii) and (iii) only",
+"(i) and (iii) only",
+"(i) and (iv) only",
+"(i) and (ii) only"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-30",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Consider two shafts A and B have identical length and are made from the same material. Shaft A is solid of diameter d , while Shaft B is hollow with same outer diameter d and an inner diameter 0.6 d . Both shafts must transmit the same torque but must also satisfy the same angle of twist per unit length. Which shaft requires less material cost while satisfying this conditions?",
+"options": [
+"Both require same weight",
+"Solid shaft A",
+"Hollow shaft B",
+"Cannot be determined without modulus values"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-31",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements are correct?\n(i) For involute gears, the velocity ratio remains constant even if the center distance slightly increases.\n(ii) The velocity ratio changes if the pressure angle is changed while keeping the number of teeth the same.\n(iii) In an involute profile, the path of contact shortens if the addendum is increased.\n(iv) The pressure angle remains constant throughout the meshing action in involute gears.",
+"options": [
+"(ii) and (iii) only",
+"(i) and (iii) only",
+"(i) and (iv) only",
+"(i) and (ii) only"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-32",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statements are correct, bearing characteristics/operation?\n(i) Increasing viscosity of the lubricant always increases load-carrying capacity, regardless of speed.\n(ii) A hydrodynamic bearing can generate a supporting pressure only when there is a relative motion between the journal and the bearing.\n(iii) The basic dynamic load rating of a bearing indicates the load under which it can operate for one million revolutions with 90% reliability.\n(iv) Deep-groove ball bearings are better suited for heavy radial loads than cylindrical roller bearings.",
+"options": [
+"(ii) and (iii) only",
+"(i) and (iii) only",
+"(i) and (iv) only",
+"(i) and (ii) only"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-33",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which one of the following statements is not true for an Air Standard Otto cycle?",
+"options": [
+"An increase in compression ratio will improve the Air standard efficiency.",
+"Consists of four internally as well as externally reversible processes.",
+"Heat addition and heat rejection occurs at constant volume and constant pressure respectively.",
+"Has higher efficiency than a Diesel cycle having the same compression ratio."
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-34",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which one of the following statements is not true about the Morse test?",
+"options": [
+"Is done on multi-cylinder engines",
+"Can be done on both petrol and diesel engines",
+"Is used to find the volumetric efficiency of the engine",
+"Is used to find out the frictional power of the engine"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-35",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which one of the following statements is not true about Prandtl number?",
+"options": [
+"Is a non-dimensional number used in forced convection analysis.",
+"It is the ratio of momentum diffusivity to thermal diffusivity.",
+"It is the ratio of momentum thickness to displacement thickness.",
+"Indicates the ratio of hydrodynamic boundary layer thickness to the thermal boundary layer thickness."
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-36",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The critical radius of insulation (thermal conductivity K, heat transfer coefficient h) of a spherical shell is given by :",
+"options": [
+"K/h",
+"h/K",
+"K/2h",
+"2K/h"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-38",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Governing method used in a diesel engine is :",
+"options": [
+"Quality Governing",
+"Centrifugal Governing",
+"Quantity Governing",
+"Hit and Miss Governing"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-39",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "For air with a relative humidity of 70% :",
+"options": [
+"The dew point and wet bulb temperatures are equal",
+"The dry bulb temperature is less than the wet bulb temperature",
+"Wet bulb temperature is less than dew point temperature",
+"Dew point-temperature is less than wet bulb temperature"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-40",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a vapour compression refrigeration system with Liquid suction heat exchanger, the state of refrigerant before it enters the evaporator is :",
+"options": [
+"Saturated liquid",
+"Sub-cooled liquid",
+"Dry saturated vapour",
+"Wet vapour"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-41",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "_____________ is a secondary tillage implement.",
+"options": [
+"MB plough",
+"Harrow",
+"Disc plough",
+"Seed drill"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-42",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Choose the correct options from the following statement :\n(i) Landside is a part of Disc plough.\n(ii) Landside is a part of MB plough\n(iii) Landside is made of soft centre steel or mild steel or cast iron\n(iv) Landside is made of high carbon steel",
+"options": [
+"(i) alone is correct",
+"(i) and (iii) are correct",
+"(ii) and (iv) are correct",
+"(ii) and (iii) are correct"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-43",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Choose the correct answer :",
+"options": [
+"Better penetration is achieved at higher disc angle and optimum value being 44 degrees.",
+"Draft of the disc plough is not influenced by the speed of operation.",
+"Soil moisture content will not affect the draft.",
+"Increase in tilt angle decrease the draft"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-44",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The main part of a mower is a cutter bar and is to cut crops and separate it from uncut portion. Pick up the correct answer after reading carefully the statements below :\n(i) The knife sections move back and forth and cut plants in both direction.\n(ii) The section of knife should always stop at the centre of the guard on each stroke.\n(iii) Guards are provided with ledger plates on which the knife section move.\n(iv) Knife clips hold the sections down against the ledger plates but allow it to move freely.",
+"options": [
+"All statements are wrong",
+"Only statements (i), (ii) and (iii) are correct",
+"Only statements (iii) and (iv) are correct",
+"All statements are correct"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-45",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The main purpose of which of the following unit is; ‘to work as compensating mechanism, so that when the tractor takes a turn the outer wheel may move faster than the inner one and still share the load equally and to function as a second speed reduction point in the tractor power trains’.",
+"options": [
+"Transmission system",
+"Differential",
+"Final drives",
+"Clutches"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-46",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "‘Toe-in’ of tractors and even of other machines must be provided :\n(i) For smooth steering control and longer front tyre life.\n(ii) For smooth steering and longer back tyre life.\n(iii) For proper ‘toe in’; the spacing of two front wheels should be 3 to 10 mm shorter than that of the rear of the wheels.\n(iv) For proper ‘toe in’; the spacing of two back wheels should be 3 to 10 mm shorter than that of the front of the wheels.",
+"options": [
+"(i) and (iii) are correct",
+"(i) alone is correct",
+"(iii) alone is correct",
+"(ii) and (iv) are correct"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-47",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Read carefully the following statements regarding draft of pull type implements and its measurement :\n(i) Draft is the component of pull in direction of travel.\n(ii) To measure the draft, spring-type of dynamo meter is connected between tractor drawbar and the implement hitch and is read directly.\n(iii) Spring type dynamometer is suitable for accurate measurement of draft.\n(iv) Strain-gage dynamometer is often used for measuring drawbar pull. Choose the correct options :",
+"options": [
+"(i) and (ii) alone are correct",
+"(i), (ii) and (iii) are correct",
+"All are correct",
+"(iii) is incorrect"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-49",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The most common and practical method of calculation of depreciation which gives a constant annual charge of depreciation throughout the life of the machine is :",
+"options": [
+"Declining balance method",
+"Sum - of - the - years - digit method",
+"Estimated value method",
+"Straight line method"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-50",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "High temperature (50 degree celsius) test in laboratory, belt test, track test in field are carried out at testing stations to assess the likely performance in the field transport and stationery job to be performed, is associated with :",
+"options": [
+"Fuel Efficiency test",
+"Combine harvester test",
+"Transplanter test",
+"Tractor test"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-53",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following statement are correct with respect to Betz limit?\nStatement 1 : Theoretical minimum power that may be captured by a wind machine is 59.3% of incoming energy in the wind.\nStatement 2 : The major factor influencing energy in the wind is its velocity\nStatement 3 : Doubling the wind speed will increase the available power eight times\nStatement 4 : The equation for practical output power of a wind turbine is based on betz limit.",
+"options": [
+"Statement (1) and (2) are correct",
+"Statement (1) and (3) are correct",
+"Statement (2), (3) and (4) are correct",
+"Statement (1), (2) and (4) are correct"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-55",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Three stages or process involved in biogas formation are :",
+"options": [
+"Hydrolysis, Fermentation acid formation",
+"Fermentation acid formation, methane generation",
+"Hydrolysis acid formation, methane generation",
+"Pyrolysis, Fermentation, methane generation"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-56",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The lower limit of available moisture range in a soil is called :",
+"options": [
+"Saturation capacity",
+"Permanent wilting point",
+"Field capacity",
+"Wilting Coefficient"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-57",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "_______________ equation of infiltration expresses the decrease of infiltration capacity with time as an exponential decay.",
+"options": [
+"Philips equation",
+"Kostiakov Equation",
+"Green and Ampt equation",
+"Hortons equation"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-59",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The elevation difference between two points is accurately determined when instrument cannot be set between the two points by :",
+"options": [
+"Differential Levelling",
+"Profile Levelling",
+"Cross sectioning",
+"Reciprocal Levelling"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-60",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In Remote Sensing, the smallest size of a feature the sensor is able to identify is called ____________ resolution.",
+"options": [
+"Spatial Resolution",
+"Temporal Resolution",
+"Radiometric Resolution",
+"Spectral Resolution"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-61",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The most efficient rectangular channel section, the condition is :",
+"options": [
+"depth of flow should be twice the base width",
+"Hydraulic radius is twice the depth of flow",
+"Depth of flow should be half the base width",
+"Hydraulic radius should be half the base width"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-62",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Interceptor drain helps to control waterlogging by :",
+"options": [
+"Lowering the water table",
+"Preventing the subsoil water from reaching the area",
+"Draining out excess water to natural drains",
+"Allowing vertical drainage"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-63",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The discharge per unit drawdown of a well is called :",
+"options": [
+"Specific storage",
+"Specific capacity",
+"Specific retention",
+"Storage coefficient"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-64",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "If the speed of the centrifugal pump is doubled, the power required will be increased by :",
+"options": [
+"2 times",
+"4 times",
+"6 times",
+"8 times"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-65",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In the hydraulic design of lateral or submain in Drip irrigation, as the number of outlets increases, the value of outlet factor F",
+"options": [
+"Does not change",
+"Increases",
+"Decreases",
+"Same as no. of outlets"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-66",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The property that describes the micro structure of food and the rate and nature of deformation under stress is :",
+"options": [
+"Petrology",
+"Microbiology",
+"Zoology",
+"Rheology"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-67",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The relationship of Equilibrium RH with the moisture content of grain at a particular temperature is expressed by a curve :",
+"options": [
+"Psychometric chart",
+"Grain Isotherm",
+"Hysterisis curve",
+"Drying curve"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-68",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The recommended air flow rate of LSU type dryer is :",
+"options": [
+"65 cum/min/tonne",
+"70 cum/min/tonne",
+"50 cum/min/tonne",
+"12 cum/min/tonne"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-70",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The process of storing grains or seeds inside sealed compartments to avoid gas changes with the environment is :",
+"options": [
+"Hermetic storage",
+"CAP storage",
+"Bukhari",
+"Kothar"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-71",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In which of the following sequences does the silica content of igneous rocks decrease?",
+"options": [
+"Granite > Diorite > Basalt > Peridotite",
+"Basalt > Peridotite > Granite > Diorite",
+"Peridotite > Granite > Basalt > Diorite",
+"Basalt > Diorite > Peridotite > Granite"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-72",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In an anticline, the rock layers dip :",
+"options": [
+"Vertical",
+"Randomly",
+"Away from the axis",
+"Towards the axis"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-73",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The freezing method in shaft sinking is primarily used for :",
+"options": [
+"Hard rock strata",
+"Water-bearing unconsolidated strata",
+"Coal seams",
+"Ventilation shaft lining"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-74",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "If the advance per round in a shaft sinking operation is 2.4 m and the duration of each cycle is 6 hours, then the daily average sinking rate will be :",
+"options": [
+"5 m",
+"9.6 m",
+"7.2 m",
+"4.8 m"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-75",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The most commonly used method of ventilation during vertical shaft sinking is :",
+"options": [
+"Induced ventilation",
+"Natural ventilation",
+"Recirculation system",
+"Mechanical ventilation by forcing fan"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-76",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The required minimum clear over-run space between the detaching-hook attachment point and the detaching bell or plate when the bucket is at the top landing shall be :",
+"options": [
+"2 m",
+"3 m",
+"3.6 m",
+"4.5 m"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-77",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "How often must every electrical shot-firing apparatus be tested to ensure it is in safe working order?",
+"options": [
+"Once every month",
+"Once every six months",
+"Once every three months",
+"Once every year"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-78",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the maximum quantity of explosives that can be kept in a single case or container?",
+"options": [
+"2 kg",
+"5 kg",
+"10 kg",
+"20 kg"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-79",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Before connecting shot-firing cables, what must be ensured?",
+"options": [
+"Shot-holes are half-filled",
+"All surplus explosives are removed",
+"All workers leave the mine",
+"The detonators are in position"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-80",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The main purpose of a safety beam along the outer edge of a bench in opencast mine is :",
+"options": [
+"To increase the coal production",
+"To prevent trucks and other machineries from backing over",
+"To prevent the dilution of work (mixing of overburden to Coal)",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-82",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is not a reinforcement measure of pit slope stability?",
+"options": [
+"Rock bolting system",
+"Retaining type structure",
+"Buttressing",
+"None of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-83",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is not a laboratory sizing technique?",
+"options": [
+"Hand Screening",
+"Automatic Screening",
+"Sedimentation",
+"None of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-84",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The size of protection pillars does not depend on the one of the factor :",
+"options": [
+"Area to be protected",
+"Depth",
+"Grade of coal",
+"Thickness and type of strata above coal"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-85",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Blasting Gallery (BG) method is applicable for extraction of coal seam :",
+"options": [
+"More than 5.5 m thick",
+"Less than 1 m thick",
+"Less than 2 m thick",
+"Less than 3 m thick"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-86",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following is not a part of the permanent adjustment of the theodolite?",
+"options": [
+"Collimation adjustment",
+"Plate levels",
+"Levelling the instrument",
+"Telescope level"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-87",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which mode of access must be available for Direct Traversing method of correlation survey?",
+"options": [
+"two adits/drifts",
+"One shaft and one adit/drift",
+"two shafts",
+"None of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-89",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of following rock parameter is suggested for the design of the modern support system for permanent and temporary galleries in the underground coal mine of India?",
+"options": [
+"Q-system",
+"RQD (Rock Quality Designation)",
+"RMR (Rock Mass Rating)",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-91",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a bi-cable aerial ropeway system, what is the primary function of the “track rope\"?",
+"options": [
+"It is the moving rope that pulls the carrier (buckets)",
+"It is a stationary, high-strength rope that acts as the “rail” or track on which the carriers run",
+"It is the return rope for the empty carriers only",
+"It is a safety rope than runs parallel to the main haulage rope"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-93",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the primary objective of “stowing” or \"filling\" in underground mining?",
+"options": [
+"To create new roadways for transport",
+"To extinguish underground fires",
+"To dispose of waster rock from development headings only",
+"To fill the extracted void (goaf) to control strata movement, manage subsidence"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-94",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A cyclone separator is a common air pollution control device. On what physical principle does it primarily rely on to remove particulate matter from a gas stream?",
+"options": [
+"Centrifugal force",
+"Filtration (sieving)",
+"Electrostatic attraction",
+"Gravitational settling"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-96",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In mine climate monitoring, the Kata Thermometer (both wet and dry) is an instrument specifically designed to measure :",
+"options": [
+"The “cooling power” of the air on a human body",
+"The barometric pressure and altitude",
+"The wet bulb and dry bulb temperature",
+"The temperature in Kata degrees"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-97",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Under the Mines Rules, 1955, the provision of a “Canteen” is mandatory for every mine where the number of persons ordinarily employed is more than :",
+"options": [
+"100",
+"150",
+"500",
+"250"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-98",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which government body in India is primarily responsible for enforcing the mining safety legislation?",
+"options": [
+"Ministry of Environment, Forest and Climate Change (MoEFCC)",
+"Directorate General of Mines Safety (DGMS)",
+"Central Pollution Control Board (CPCB)",
+"Indian Bureau of Mines (IBM)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job306-2025-99",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "As per the Mines Act, 1952, what is the minimum age for a person to be employed in any part of a mine?",
+"options": [
+"16 years",
+"18 years",
+"20 years",
+"21 years"
+],
+"answer": 1,
+"explanation": ""
+}
+]

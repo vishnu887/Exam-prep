@@ -1,0 +1,1277 @@
+[
+{
+"id": "psc-job1400-2023-9",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Who is the father of C language?",
+"options": [
+"Dennis Ritchie",
+"James Gosling",
+"Sundar Pichai",
+"Tim Cook"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-10",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is not a valid C variable name?",
+"options": [
+"Int a",
+"$a",
+"Float a",
+"Char a"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-11",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is an exit controlled loop?",
+"options": [
+"Do – While Loop",
+"While Loop",
+"For Loop",
+"Next Loop"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-12",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How many types of constructors in C++ are?",
+"options": [
+"1",
+"2",
+"3",
+"4"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-13",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the number of parameters that a default constructor requires?",
+"options": [
+"0",
+"1",
+"2",
+"3"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-14",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Who developed object-oriented programming?",
+"options": [
+"Adele Goldberg",
+"Alan Kay",
+"Dennis Ritchie",
+"Sundar Pichai"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-15",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following shows the Operator overloading feature in C++?",
+"options": [
+"Encapsulation",
+"Abstraction",
+"Polymorphism",
+"Inheritance"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-16",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following operator cannot be overloaded?",
+"options": [
+"Division",
+"Addition",
+"Multiplication",
+"Scope resolution operator"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-17",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is an abstract data type?",
+"options": [
+"String",
+"Int",
+"Class",
+"Double"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-18",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How many keywords are there in C++?",
+"options": [
+"80",
+"85",
+"90",
+"95"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-19",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In MS Office Format Painter is in which group?",
+"options": [
+"Font",
+"Clipboard",
+"Alignment",
+"Styles"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-21",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following is not a template extension in MS Word?",
+"options": [
+".Doc",
+".Dot",
+".Dotm",
+".dotx"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-22",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which is the shortcut key for inserting Macros in MS Word?",
+"options": [
+"Ctrl + F8",
+"Alt + F8",
+"Shift + F8",
+"Ctrl + alt + F8"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-23",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The ghosted text behind the content of a page known as :",
+"options": [
+"Word Art",
+"Clip Art",
+"Watermark",
+"Object"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-24",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following in Excel allows to transform rows into columns and columns to rows and can also make advanced calculations?",
+"options": [
+"Chart",
+"Formulas",
+"Pivot Table",
+"Filter"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-25",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which chart type is the best for comparing multiple values?",
+"options": [
+"Pie",
+"Bar",
+"Column",
+"Line"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-26",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "While using Excel formulas, which reference adjusted automatically as per the corresponding rows and columns?",
+"options": [
+"Absolute cell reference",
+"Mixed cell reference",
+"Unique cell reference",
+"Relative cell reference"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-27",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "PDF stands for :",
+"options": [
+"Printed document format",
+"Portable document format",
+"Portrait document format",
+"Pointed document format"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-28",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which option in Excel will find the right input when you know the result you want?",
+"options": [
+"Goal seek",
+"Data validation",
+"Consolidate",
+"Scenario Manager"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-29",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which option is used for making all content visible within a cell by displaying it on multiple lines?",
+"options": [
+"Merge and Center",
+"Wrap Text",
+"Justified alignment",
+"Center alignment"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-30",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which preview allows you to manually move page breaks and reorganize a worksheet into pages for printing?",
+"options": [
+"Print Preview",
+"Column Break Preview",
+"Page Break Preview",
+"Live Preview"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-31",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In Power Point Slides, Handouts and Notes are included in which view?",
+"options": [
+"Reading View",
+"Master View",
+"Slide show view",
+"Presenter View"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-32",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A text that temporarily hold a place in a document for the purpose of typesetting and layout is called :",
+"options": [
+"Notes",
+"Comment",
+"Text Box",
+"Placeholder"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-34",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "‘Shred’ come under which tab in Power Point?",
+"options": [
+"Animation",
+"Design",
+"Transition",
+"Review"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-36",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Identify the two types of efficiency that are important for computer algorithms :",
+"options": [
+"Time Efficiency and High Power efficiency",
+"High power efficiency and Computational efficiency",
+"Computational efficiency and space efficiency",
+"Space efficiency and Time Efficiency"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following data structure is non linear type?",
+"options": [
+"Graph",
+"Stacks",
+"Lists",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-38",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "There is an extra element at the head of the list called a :",
+"options": [
+"Sentinel",
+"Antinel",
+"List head",
+"List header"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-39",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The property of binary tree is :",
+"options": [
+"The root cannot contain NULL",
+"The first subset is called left subtree",
+"The second subtree is called right subtree",
+"The right subtree can be empty"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-41",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Linear search is also called :",
+"options": [
+"Random search",
+"Sequential search",
+"Perfect search",
+"Common search"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-42",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is not a type of queue?",
+"options": [
+"Priority queue",
+"Circular queue",
+"Ordinary queue",
+"Single ended queue"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The travelling salesman problem can be solved using :",
+"options": [
+"A spanning tree",
+"A minimum spanning tree",
+"Bellman-Ford algorithm",
+"DFS traversal"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following structure represent the entity sets?",
+"options": [
+"Rectangle",
+"Diamond",
+"Ellipse",
+"Circle"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-46",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The number of entities to which another entity can be related through a relationship set is called :",
+"options": [
+"Cardinality",
+"Entity",
+"Schema",
+"Attributes"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In SQL, which of the following is not a data definition language commands?",
+"options": [
+"GRANT",
+"UPDATE",
+"RENAME",
+"REVOKE"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-48",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which command allows the removal of all rows from a table but flushes a table more efficiently since no rollback information is retained?",
+"options": [
+"Create command",
+"TRUNCATE command",
+"Drop table command",
+"Alter table command"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What does SQL stand for?",
+"options": [
+"Simple Query Language",
+"Standard Query Language",
+"Solution Query Language",
+"Structured Query Language"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-50",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which SQL command is used to get data from a table?",
+"options": [
+"GET",
+"SELECT",
+"DELETE",
+"UPDATE"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-51",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which SQL command is used to change data from a table?",
+"options": [
+"GET",
+"SELECT",
+"DELETE",
+"UPDATE"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-52",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In practical applications, how many types of Normal Forms are there?",
+"options": [
+"3",
+"4",
+"5",
+"6"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-53",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In TCP/IP which addressing scheme is used?",
+"options": [
+"128 bit",
+"32 bit",
+"64 bit",
+"256 bit"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-54",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Leaky bucket algorithm can be used for :",
+"options": [
+"Traffic shaping and policing",
+"Enable communication between networks with different protocols",
+"Establish connections between remote networks",
+"Protocol compatibility"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-55",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the key feature of the decentralized channel allocation method?",
+"options": [
+"Optimize network traffic by reducing packet overhead",
+"Time is divided into discrete intervals for transmission",
+"Each machine decides for itself whether to transmit",
+"Enable communication between networks with different protocols"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-56",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the maximum number of slave devices that can be supported in a Bluetooth network?",
+"options": [
+"15",
+"10",
+"Unlimited",
+"7"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-57",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which category of Ethernet cable is suitable only for voice communication?",
+"options": [
+"CAT 6",
+"CAT 5e",
+"CAT 2",
+"CAT 1"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-58",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the role of TCP in the client-server model of communication?",
+"options": [
+"Reliable data delivery",
+"Fragmentation and reassembly",
+"Packet forwarding",
+"Path determination"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-59",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the purpose of a jam signal in the CSMA/CD protocol?",
+"options": [
+"Terminates the Transmission",
+"Synchronize adapter clock signals",
+"Make other adapters aware of collision",
+"Indicates successful transmission"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-60",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which encoding method does Ethernet use to ensure clock synchronization between sending and receiving hosts?",
+"options": [
+"Phase-shift keying",
+"Manchester",
+"Bipolar",
+"Amplitude modulation"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-61",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is the one-way communication system where information is transmitted from one device to another, but the receiving device cannot send information back to the transmitting device?",
+"options": [
+"Half Duplex",
+"Simplex",
+"Full Duplex",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-62",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which modulation scheme uses different tones or frequencies to represent symbols?",
+"options": [
+"Binary Phase Shift Keying (BPSK)",
+"Quadrature Phase Shift Keying (QPSK)",
+"Frequency Shift Keying (FSK)",
+"Amplitude Shift Keying (ASK)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-63",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Where does the Visual Basic MsgBox function belong within the namespace hierarchy?",
+"options": [
+"System.Collections",
+"System.Window.Forms",
+"Microsoft.VisualBasic.Interation",
+"Microsoft.DotNet.Interaction"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-64",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In Visual Basic .NET which category of types minimizes memory overhead and maximizes speed of access?",
+"options": [
+"Value types",
+"Interface types",
+"Primitive types",
+"Reference types"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which keyword is used to write comments in VisualBasic.NET that will not be considered by the compiler?",
+"options": [
+"Optional",
+"REM",
+"RemoveHandler",
+"IsNot"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-66",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How can you declare a variable of type Integer using identifier type character in VisualBasic.NET?",
+"options": [
+"Dim L As Integer Type",
+"Dim L$",
+"Dim L%",
+"Dim L:Integer"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What principle is used to order the items in the stack data structure in VisualBasic.NET?",
+"options": [
+"Last-In, First-Out (LIFO)",
+"First-In, First-Out (FIFO)",
+"Alphabetical order",
+"Last-In, Last-Out (LILO)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which function is used to convert string to numerical value in VisualBasic?",
+"options": [
+"ParseInt( )",
+"Int( )",
+"Val( )",
+"CStr( )"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-69",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How can allocate an array of a specific type using the 'New’ keyword in VisualBasic.NET?",
+"options": [
+"Dim numbers( ) As Integer numbers = New Integer(4) { }",
+"Dim numbers( ) As Integer numbers = NewArray Integer(4) { }",
+"Dim numbers( ) As integer numbers = NewArray Integers(4) { }",
+"Dim numbers( ) As Integer numbers = New ArrayInteger(4) { }"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-70",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How can local declarations store data in VisualBasic.NET programming?",
+"options": [
+"Both constant data using the Static keyword and variable data using Const keyword",
+"Only using the Dim keyword for variable data",
+"Only using the Static keyword for variable data",
+"Both constant data using the Const keyword and variable data using the Dim or Static keyword."
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-71",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which looping construct is most commonly used to iterate through each element or subscript of an array or collection in VisualBasic.NET?",
+"options": [
+"For Each.........Next",
+"Do.........Loop",
+"While.........Wend",
+"For.........Next"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-72",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In VisualBasic.NET which access modifier is used to define a type that is accessible from within the program in which it is declared?",
+"options": [
+"Friend",
+"Protected",
+"Private",
+"Public"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-73",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statement is/are correct about The Waterfall Model?\n(i) The waterfall model is the oldest paradigm for software engineering.\n(ii) The waterfall model, sometimes called the classic life cycle.\n(iii) Work flows from communication through deployment in a reasonably nonlinear fashion.\n(iv) A variation in the representation of the waterfall model is called the V-model.",
+"options": [
+"Only (i), (ii) and (iii)",
+"Only (i), (ii) and (iv)",
+"All of the above (i), (ii), (iii) and (iv)",
+"Only (ii), (iii) and (iv)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which one of the following is not a generic process framework activity?",
+"options": [
+"Planning",
+"Modeling",
+"Measurement",
+"Deployment"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-75",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a requirement analysis phase, use cases and user stories used in which model?",
+"options": [
+"Behavioral models",
+"Class models",
+"Flow models",
+"Scenario-based models"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-76",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In software engineering, MVC means",
+"options": [
+"Model-View-Controller",
+"Model-View-Communication",
+"Model-View-Class",
+"Message-Version-Control"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-77",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "Among the following statements, which one is/are not correct?\n(i) Alpha testing, Beta testing, Acceptance testing are the three different types of user testing.\n(ii) Unit testing should focus on testing component interfaces.\n(iii) System testing checks that components are compatible, interact correctly and transfer the right data at the right time across their interfaces.",
+"options": [
+"Only (i) and (iii)",
+"All of the above (i), (ii) and (iii)",
+"Only (iii)",
+"Only (ii)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-78",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "——————— checking whether new features break or degrade functionality.",
+"options": [
+"Functional testing",
+"Performance testing",
+"Regression testing",
+"Integration testing"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-79",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Find the statement that not related to three core steps in The Six Sigma methodology :\n(i) Improve the process by eliminating the root causes of defects\n(ii) Define customer requirements and deliverables and project goals via well-defined methods of customer communication\n(iii) Measure the existing process and its output to determine current quality performance (collect defect metrics)\n(iv) Analyze defect metrics and determine the vital few causes.",
+"options": [
+"Only (ii)",
+"Only (i)",
+"Only (iii)",
+"Only (ii) and (iv)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-80",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is the correct level of maturity in the Software Engineering Institute’s Capability Maturity Model (CMM)?",
+"options": [
+"Level 4, Managed",
+"Level 4, optimized",
+"Level 4, Defined",
+"Level 4, Repeatable"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-81",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Number of primitive datatypes in Java :",
+"options": [
+"8",
+"7",
+"6",
+"5"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-82",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "int[ ] nums = {4, 2, 5, 3, 1, 0}; How would you access the third element in nums?",
+"options": [
+"nums[4]",
+"nums[3]",
+"nums[2]",
+"nums(3)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-83",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The command used to run a Java program :",
+"options": [
+"javac",
+"cjava",
+"javacc",
+"java"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-84",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Arrays in Java are :",
+"options": [
+"Objects",
+"Primitive datatypes",
+"Object References",
+"None"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-85",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "When is object created with new keyword?",
+"options": [
+"At run time",
+"At compile time",
+"At execution time",
+"Depends on the code"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-86",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "——————— makes a variable belong to a class, rather than being defined for each instance of the class.",
+"options": [
+"Volatile",
+"Final",
+"Static",
+"Abstract"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-87",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In which of the following is toString( ) method defined?",
+"options": [
+"java.lang.util",
+"java.lang.String",
+"java.lang.Object",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-88",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Identify the output of the following String str=”vwxyz” System.out.prinln(str.substring(1,3));",
+"options": [
+"vwx",
+"wxy",
+"wx",
+"xy"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-89",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is a type of polymorphism in Java Programming?",
+"options": [
+"Compile time polymorphism",
+"Multilevel polymorphism",
+"Multiple polymorphism",
+"Execution time polymorphism"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-90",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "——————— method of Thread class is used to find out the priority given to a thread?",
+"options": [
+"ThreadPriority( )",
+"getPriority( )",
+"getThreadPriority( )",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-91",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Who is the father of HTML?",
+"options": [
+"Brendan Eich",
+"Rasmus Lerdorf",
+"Sergey Brin",
+"Tim Berners-Lee"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-92",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In which part of the HTML metadata is contained?",
+"options": [
+"html tag",
+"head tag",
+"title tag",
+"body tag"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-93",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which element is used to get highlighted text in HTML5?",
+"options": [
+"<u>",
+"<b>",
+"highlight",
+"<mark>"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-94",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "HTML is a subset of :",
+"options": [
+"SGML",
+"SGMT",
+"SGME",
+"XHTML"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-95",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which HTML element is used for short quote?",
+"options": [
+"<quote>",
+"<abbr>",
+"<blockquote>",
+"<q>"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-96",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What will be the output, if the javascript code is executed? var a = 5678; var b = new Number(5678); if(a === b) alert(“Yes”); else alert(“No”);",
+"options": [
+"Infinity",
+"Error",
+"No",
+"Yes"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-97",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which method removes the first array element?",
+"options": [
+"Join( )",
+"Pop( )",
+"Push( )",
+"Shift( )"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1400-2023-98",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which single character escape sequence represents “line feed” in javascript?",
+"options": [
+"\\b",
+"\\n",
+"\\f",
+"\\t"
+],
+"answer": 1,
+"explanation": ""
+}
+]

@@ -1,0 +1,1337 @@
+[
+{
+"id": "psc-job1084-2024-6",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A set of statements are given. Choose the best classification:\n(i) Reverberation time is the time required for the intensity of a sound to drop to 1 part of 100000 of its original intensity\n(ii) The size and shape of the room influence the sound in an auditorium\n(iii) To achieve a good focus the reflector must have circular shape.\n(iv) Clarity refers to the amount of reflected sound intensity relative to the intensity of the direct sound.\n(v) To hear a distinct echo the time interval between the original sound and the reflected one must be at least 0.1s.",
+"options": [
+"(i)-True, (ii)- True, (iii)-True, (iv)- False, (v)-False",
+"(i)- True, (ii)- True, (iii)- False, (iv)- True, (v)-False",
+"(i)-True, (ii)- True, (iii)- False, (iv)- True, (v)-True",
+"(i)- False, (ii)- True, (iii)- False, (iv)- False, (v)-True"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-7",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The maximum frequency of sound waves :",
+"options": [
+"12.5 THz",
+"1.25 THz",
+"Infinity",
+"20 kHz"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-8",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Choose the best option for the sound wave in a stretched wire :\n(i) The period is proportional to the square of the length of the wire\n(ii) It requires 4 times as much tension to raise the frequency to twice its original value.\n(iii) The frequency will double if the linear density becomes 2 times greater.\n(iv) The period is proportional to the diameter of the wire",
+"options": [
+"All statements are correct",
+"Both (ii) and (iv) are correct",
+"Both (i) and (ii) are correct",
+"The statement (iv) is incorrect"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-9",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which among the following is not associated with the acoustic suspension speaker?\n(i) Relatively inefficient to convert electrical energy to sound energy\n(ii) Relatively rapid falloff in output level at frequencies below about 60 to 100 Hz\n(iii) Simple and smaller enclosure\n(iv) Interference of the waves from the front and rear of the speaker occurs.",
+"options": [
+"(ii)",
+"(i) and (iv)",
+"(iv)",
+"(i)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-11",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the statements regarding Pressure Gradient microphone are correct?\nStatement 1 : This type of microphones are omni directional\nStatement 2 : Only one side of microphone is exposed to Sound",
+"options": [
+"(1) and (2)",
+"(1) only",
+"(2) only",
+"Neither (1) nor (2)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-12",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Ribbon microphones are :",
+"options": [
+"Bi-directional",
+"Omni-directional",
+"Highly directive in one direction",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-13",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Among the following microphones the one which is least common is :",
+"options": [
+"Moving coil microphone",
+"Ribbon Microphone",
+"Ceramic Microphone",
+"Condensor Microphone"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-15",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the given statements are most correct with respect to Pressure Gradient Microphone converts?",
+"options": [
+"Air pressure variations near the diaphragm is converted to electrical signals",
+"Air pressure difference on one side of diaphragm is converted to electrical signals",
+"Air pressure difference of two sides of diaphragm is converted to electrical signals",
+"Summation of air pressure of both sides of diaphragm are converted to electrical signals"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-16",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Microphone converts :",
+"options": [
+"Electrical signal to sound pressure variation",
+"Sound pressure variation to electrical signals",
+"Sound signals to air pressure variation",
+"Sound pressure variation to air pressure variation"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-17",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Binaural microphones make use of :",
+"options": [
+"Two microphones for recording",
+"Single microphone with stereo capacity for recording",
+"Multiple (more than two) microphones for recording",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-18",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Condenser microphones :",
+"options": [
+"Require external power sources",
+"Does not require external power source",
+"Use self produced electric signals for operation",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-19",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Condenser microphones are also called :\n(1) Capacitor microphone\n(2) Dynamic microphone\n(3) Static microphone\n(4) Dual microphone",
+"options": [
+"Both (1) and (2)",
+"Both (1) and (3)",
+"(1), (2) and (4)",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-20",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which among the following are type of electret microphone?\n(1) Dc-biased microphone\n(2) RF Microphone\n(3) HF Microphone\n(4) LF Microphone",
+"options": [
+"Only (1)",
+"Both (1) and (2)",
+"(1), (2) and (3)",
+"(1), (2), (3) and (4)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-21",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Wired Lavaliere Microphones are called :",
+"options": [
+"Lapel Microphone",
+"Laptop microphone",
+"Dynamic microphone",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-22",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The classed of Power amplifiers :\n(1) Class A\n(2) Class B\n(3) Class C\n(4) Class AB",
+"options": [
+"All the above",
+"(1), (2) and (3)",
+"(1) and (2)",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-23",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the ideal response of headphone?",
+"options": [
+"10 Hz to 10 kHz",
+"20 Hz to 20 kHz",
+"30 Hz to 30 kHz",
+"50 Hz to 50 kHz"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-24",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Signal to Noise ratio of amplifier is supposed to be :",
+"options": [
+"Medium",
+"High",
+"Low",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-25",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following with respect to loudspeakers are correct?",
+"options": [
+"Bass corresponds to high-frequency and treble corresponds to low-frequency",
+"Bass corresponds to low-frequency and treble corresponds to mid-frequency",
+"Bass corresponds to mid-frequency and treble corresponds to high-frequency",
+"Bass corresponds to low-frequency and treble corresponds to high-frequency"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-26",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Headphone converts :",
+"options": [
+"Electrical signal to sound pressure variation",
+"Sound pressure variation to electrical signals",
+"Sound signals to air pressure variation",
+"Sound pressure variation to air pressure variation"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-27",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The type of microphone used for Lecture delivery is :",
+"options": [
+"Dynamic microphone",
+"Lapel Microphone",
+"Ribbon Microphone",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-28",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the microphones are usually used in television interviews and operated by crew?",
+"options": [
+"Shotgun",
+"Condensor",
+"Electret",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-29",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Howling is produced in Speakers due to :\n(1) Audio feedback from Speakers to microphone\n(2) Peaking of audio signals at certain frequencies\n(3) Sinusoidal signals present at input\n(4) Unwanted input noise",
+"options": [
+"(1) and (4)",
+"(2) and (4)",
+"(1), (2), (3) and (4)",
+"(1) and (2)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-30",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Loudspeakers are positioned ideally at :",
+"options": [
+"Middle of the hall",
+"Corners of halt",
+"Positions depending on the possible echos",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-31",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Preamplifiers are :",
+"options": [
+"Used before power amplifier stage",
+"Used prior to audio reception by microphone",
+"Used for Increasing SNR",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-32",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Ohms law states that :",
+"options": [
+"V = Ldi/dt",
+"P = VI",
+"V = IR",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-33",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The theorem that is used for impedance matching is :",
+"options": [
+"Pascal’s Theorem",
+"Maximum power transfer theorem",
+"Minimum error prorogation theorem",
+"Nyquist criterion"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-34",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "As the noise increase the Signal to Noise Ratio (SNR) :",
+"options": [
+"Increases",
+"First increases reaches maximum and then decreases",
+"Decreases",
+"First decreases reaches minimum and then increases"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-35",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Microphones are usually kept away from speakers while operating :",
+"options": [
+"To reduce noise",
+"To reduce magnetic induction",
+"To reduce Feedforward",
+"To reduce signal from Speaker enter the microphone"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-36",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "To generate video game footage the optimum frame rate could be :",
+"options": [
+"24 fps",
+"12 fps",
+"30 fps",
+"60 fps"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-37",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Slow motion videos require a frame rate of :",
+"options": [
+"24 fps",
+"12 fps",
+"30 fps",
+"60 fps"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-38",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Digital tools that are not used for audio post-production are :",
+"options": [
+"Audible",
+"Adobe Audition",
+"Logic Pro",
+"Audacity"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-39",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In DCP (Digital Cinema Package) Video is encrypted in the format :",
+"options": [
+"JPEG",
+"JPEG 2000",
+"JPEG 2020",
+"MPEG"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-40",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In DCP, compression is accomplish using the technology :",
+"options": [
+"Wavelet",
+"STFT",
+"Fourier transform",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-41",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In stereoscopic (3D films) the frame size used is :",
+"options": [
+"12 fps",
+"24 fps",
+"48 fps",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-42",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In DCP, audio and video are encrypted using :",
+"options": [
+"AES",
+"DES",
+"RSA",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-43",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A Nagra Analogue sound recorder uses 24 bit PCM with 96 KHz sampling rate. The bit rate of the system is :",
+"options": [
+"64 Kbps",
+"1.2 Mbps",
+"2.3 Mbps",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-44",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The audio encryption standard used in classical films is :",
+"options": [
+"PSK",
+"DM",
+"ADM",
+"PCM"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-45",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The digital interface used in classical audio workflow is :",
+"options": [
+"DES",
+"AES",
+"YIF",
+"SPDIF"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-46",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Example of flatbed editor is :",
+"options": [
+"Steenbeck",
+"Dolby",
+"Atmos",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-47",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Steenbeck uses AI powered analysis systems for :",
+"options": [
+"Generating low resolution video",
+"Generating high resolution video",
+"Generating digital audio",
+"Generating full length video"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-48",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "PAL stands for :",
+"options": [
+"Phase And Line",
+"Phase Alteration Line",
+"Phase Alternating Line",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-49",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "SECAM uses :",
+"options": [
+"24 fps",
+"30 fps",
+"25 fps",
+"60 fps"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-50",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "NTSC uses :",
+"options": [
+"24 fps",
+"30 fps",
+"25 fps",
+"60 fps"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-51",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In Telecine, 2:3 pull down is used :",
+"options": [
+"Make the aspect ratio 2:3",
+"Increase the frame rate from 25 fps to 30 fps",
+"Change the frame rate from 25 fps to 60 fps",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-52",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In the following the television broadcasting system is :",
+"options": [
+"PAL",
+"PAL-C",
+"NTSC-M",
+"NTSC"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-53",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "PAL plus incorporates :",
+"options": [
+"Encryption",
+"Hidden signalling",
+"Augmented signals",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-54",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "ATSC standards are standards for :",
+"options": [
+"Multimedia recording",
+"Audio recording",
+"Broadcasting",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-55",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The symbols used for broadcasting are :",
+"options": [
+"From A-N",
+"From A-K",
+"A, N and M",
+"A-Z"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-56",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following functions does the PAD switch perform on a typical audio mixer?",
+"options": [
+"Boost the audio signal level by 30 dB",
+"Attenuate the audio signal level by 20 dB",
+"Boost the audio signal level by 10 dB",
+"Attenuate the audio signal level by 5 dB"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-57",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following connectors on an audio mixer has to be necessarily balanced ?",
+"options": [
+"Mic input",
+"Line input",
+"Aux output",
+"Direct output"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-58",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The electrical parameter that corresponds to the audio signal level displayed in the meter of an audio mixer or recorder is :",
+"options": [
+"Current",
+"Power",
+"Resistance",
+"Voltage"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-59",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "If the manual of an audio mixer specifies it as a powered mixer , what does it imply?",
+"options": [
+"The mixer does not require any external power to function",
+"The mixer has a built-in audio amplifier",
+"The mixer provides an enhanced audio output",
+"All the input channels provide phantom power"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-60",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "With what aspect of an audio mixer is the term VCA associated :",
+"options": [
+"Aux output level",
+"Equalization",
+"Pan control",
+"Fader automation"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-61",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "If the audio level meter of a mixer is calibrated in dBu, what is the implied standard reference level ?",
+"options": [
+"0.775 Volts",
+".0775 Volts",
+"1.775 Volts",
+"1 Volt"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-62",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements is not true with respect to a VU meter?",
+"options": [
+"VU meters have a slow rise time and a slow fall time",
+"VU meters denote the average values of an audio signal",
+"VU meters have a fast rise time and a slow fall time",
+"VU meters do not respond to peak signal levels"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-63",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Pick the odd one out from among the following :",
+"options": [
+"Compressors",
+"Limiters",
+"Expanders",
+"Equalizers"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-64",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following parameters of an audio signal is not affected when it passes through an equalizer?",
+"options": [
+"Phase",
+"Frequency response",
+"Dynamic range",
+"Wave shape"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-65",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The audio level meter on a digital audio mixer is calibrated in :",
+"options": [
+"dBV",
+"dBFS",
+"dBm",
+"dBu"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-66",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The digital audio interface that is commonly seen on a digital audio mixer and used for transferring digital audio signals to and from consumer systems is :",
+"options": [
+"AES",
+"SDI",
+"S/PDIF",
+"ADAT"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-67",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The standard impedance of the mic input of an audio console is :",
+"options": [
+"600 ohms",
+"500 ohms",
+"400 ohms",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-68",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "If the compression ratio of a compressor is set at 5 : 1 and the threshold is set at 50 dB. What does it imply?",
+"options": [
+"The compressor will increase the overall signal level by 5 times beyond 50 dB",
+"The compressor will reduce the signal level by 1/5 for every 5 dB increase beyond 50 dB",
+"For every 5 dB increase in signal level beyond 50 dB, there will be an increase of only 1 dB",
+"For every 1 dB increase in signal level beyond 50 dB, there will be an increase of 5 dB"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-69",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The reference clock signal that is used for ensuring synchronization between the electronic components of interconnected digital audio devices is :",
+"options": [
+"SMPTE timecode",
+"Word clock",
+"Black burst",
+"Dante"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-70",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the main requirement for a digital audio mixer to function as a control surface of a DAW?",
+"options": [
+"It must have an AES output",
+"A communication protocol for communicating with the DAW",
+"The same timecode must be fed to both the devices",
+"All the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-71",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The first medium on which an analogue recording was made is :",
+"options": [
+"Gramophone disk",
+"Cylindrical disk",
+"Magnetic tape",
+"Optical sound film"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-72",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is not true with regard to analogue recording?",
+"options": [
+"An analogue signal is discontinuous in time",
+"An analogue signal cannot be recorded randomly",
+"An analogue signal necessarily requires a bias signal to be recorded onto a magnetic tape",
+"The quality of an analogue signal is very much dependent on the nature of the medium"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-73",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Pick out the true statement from among the following :",
+"options": [
+"A bias frequency is an integral part of digital audio recording",
+"A bias frequency is a necessity as far as analogue recording goes",
+"A bias frequency helps in increasing the signal level of an analogue recording",
+"The bias frequency lies within the audible range"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-75",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following terms denotes the alignment of the magnetic head of an analogue tape recorder with the edge of the tape?",
+"options": [
+"Height",
+"Zenith",
+"Azimuth",
+"Wrap"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-76",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is true with regard to the magnetic head of an analogue tape recorder?",
+"options": [
+"The smaller the width of the head gap, the better will be the high frequency response",
+"The bigger the head gap, the better the high frequency response",
+"The recording quality will be better if the head gap is aligned parallel to the direction of motion of the magnetic tape",
+"The head gap has nothing to do with frequency response"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-77",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The pre-amplifier in the mic input circuit of any audio recorder or mixer amplifies the weak mic signal to a level of :",
+"options": [
+"0.3 volts",
+"0.2 volts",
+"1 volt",
+"1 millivolt"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-78",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements is /are TRUE?\n(1) An optical sound track recorded on sound film is inferior in terms of frequency response, to a recording done on magnetic tape\n(2) The high frequency response of an optical film recording is poor, compared to that of a magnetic tape recording\n(3) A magnetic tape recording needs to be processed in a lab if it is to be played back",
+"options": [
+"(1) and (2) only",
+"(2) and (3) only",
+"(2) only",
+"All the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-80",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following aspects of a digital recording has a bearing on its’ dynamic range ?",
+"options": [
+"Sampling Rate",
+"Oversampling rate",
+"Quantization size",
+"Storage space"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-81",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following phenomenon makes it possible to listen to audio continuously from a hard disk based recording system?",
+"options": [
+"Sampling",
+"Buffering",
+"Dithering",
+"Quantization"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-82",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Name the component that is at the heart of real time signal processing in a digital audio workstation (DAW) :",
+"options": [
+"CPU",
+"RAM",
+"DSP",
+"ROM"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-84",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "How many bits are there in one frame of SMPTE timecode?",
+"options": [
+"45",
+"80",
+"75",
+"7"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-85",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the first process that takes place when an analogue audio signal is sampled?",
+"options": [
+"Pulse Amplitude Modulation",
+"Pulse Code Modulation",
+"Dithering",
+"Oversampling"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-86",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the level at which the surround sound loudspeakers in a theatre are calibrated?",
+"options": [
+"85 dB SPL",
+"82 dB SPL",
+"90 dB SPL",
+"95 dB SPL"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-87",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Of the following surround sound formats, pick out the one that has all the channels matrix encoded onto two optical tracks on 35 mm film :",
+"options": [
+"Dolby Stereo",
+"Dolby SR",
+"Dolby Atmos",
+"Dolby Digital"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-88",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "If a viewer is seated at the sweet spot of a 5.1 surround sound theatre, what is the approximate angle subtended at the left ear of the viewer by the left surround speaker?",
+"options": [
+"180 to 185 degrees",
+"60 to 80 degrees",
+"270 to 290 degrees",
+"110 to 120 degrees"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-89",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In which of the following are the 5.1 surround sound tracks stored on a CD?",
+"options": [
+"DTS",
+"Dolby Stereo",
+"Dolby Digital",
+"SDDS"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-90",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Why is the LFE channel of a 5.1 surround system denoted as a 0.1 channel?",
+"options": [
+"Because its output level is the highest of all the five channels",
+"Because it is insignificant compared with the other channels",
+"Because it is designed only to handle one octave in the audible range",
+"Because it requires additional processing"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-91",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the frequency at which the X curve starts deviating from a flat characteristic?",
+"options": [
+"1 KHz",
+"3 KHz",
+"5 KHz",
+"2 KHz"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-92",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is not true with regard to the loudspeakers in a 5.1 surround sound theatre?",
+"options": [
+"All the loudspeakers are full range speakers",
+"The surround sound speakers are not full range speakers",
+"The front speakers are full range speakers",
+"The subwoofer handles only the extreme low frequencies"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-93",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The format which has a 7.1 surround track encoded digitally on both sides of a 35 mm film is :",
+"options": [
+"Dts",
+"Dolby Digital",
+"SDDS",
+"Dolby stereo"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-94",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Why aren’t all the loudspeakers in a 5.1 / 7.1 surround sound theatre calibrated at the same level?",
+"options": [
+"It would increase the overall level",
+"To prevent damage to the speakers",
+"To adhere to sound pollution norms",
+"To prevent the generation of room modes"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-95",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following films has been released in the surround sound format ?",
+"options": [
+"Oklahoma",
+"The Sound of Music",
+"Pather Panchali",
+"Citizen Kane"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-96",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Name the acoustic phenomenon which has a bearing on the way the human ear perceives the direction of sound :",
+"options": [
+"The Haas Effect",
+"Resonance",
+"The Principle of Superposition",
+"Diffraction"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-97",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The visible part of the human ear is called :",
+"options": [
+"Cochlea",
+"Pinna",
+"Tympanic membrane",
+"Stapes"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-98",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which part of the human hearing system works as an ‘impedance matching’ device?",
+"options": [
+"Outer ear",
+"Auditory canal",
+"Basilar membrane",
+"Middle ear"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1084-2024-99",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the name given to the set of equal loudness curves that denote the frequency response of the human ear?",
+"options": [
+"Fletcher-Munsor curves",
+"HRTF curves",
+"NC curves",
+"STC curves"
+],
+"answer": 0,
+"explanation": ""
+}
+]

@@ -1,0 +1,347 @@
+[
+{
+"id": "psc-521-2023-17",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The size of the address bus and data bus of the 8086 microprocessor are respectively",
+"options": [
+"16 and 16",
+"20 and 16",
+"16 and 20",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-521-2023-24",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A user does not have executable permission for a given file. Which of the following commands can be used to update the permission ?",
+"options": [
+"Chown",
+"Chmod",
+"Useradd",
+"Usermod"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-521-2023-29",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The array which contains majority of non-zero elements is",
+"options": [
+"Scalar array",
+"Sparse array",
+"Orthogonal array",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-521-2023-30",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "For the following code, how much memory is allocated ? struct example { int a; float b; char c;\n} ;",
+"options": [
+"4 bytes",
+"7 bytes",
+"8 bytes",
+"9 bytes"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-521-2023-33",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is/are a polish notation ?",
+"options": [
+"Postfix",
+"Infix",
+"Prefix",
+"All of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-521-2023-35",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The linked list is not suitable data structure for",
+"options": [
+"Binary search",
+"linear search",
+"Bubble sort",
+"Circular queue"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-521-2023-36",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "If post-order traversal of some tree produced the sequence PNmyZX, then which element will be the root node of the tree ?",
+"options": [
+"P",
+"y",
+"X",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-521-2023-37",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The vertex with degree one is called",
+"options": [
+"Isolated vertex",
+"Pendant vertex",
+"loop",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-521-2023-39",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The feature which indicates code reusability in Object Oriented Programming is",
+"options": [
+"Abstraction",
+"Inheritance",
+"Encapsulation",
+"Polymorphism"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-521-2023-45",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following are not legitimate thread states in Java ?",
+"options": [
+"NEW",
+"EXECUTING",
+"WAITING",
+"RUNNABlE"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-521-2023-47",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In multiple inheritance, if class C inherits two classes A and B as follows, which class constructor will be called first ? class A{ }; class B{ }; class C : public A, public B{ };",
+"options": [
+"A()",
+"B()",
+"C()",
+"Can’t be determined"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-521-2023-49",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The concept is late binding can be implemented using",
+"options": [
+"Static functions",
+"Operator functions",
+"Constant functions",
+"Virtual functions"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-521-2023-58",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Consider two relations : R1 (A, B, C) with tuples (2, 3, 5) and (3, 6, 7) and R2 (A, D) with tuples (2, 8) and (5, 9). Out of the tuples given below, identify the tuple not belonging to R(A, B, C, d) formed by full outer join of R1 and R2.",
+"options": [
+"(2, 3, 5, Null)",
+"(5, Null, Null, 9)",
+"(2, 3, 5, 8)",
+"(3, 6, 7, Null)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-521-2023-66",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which is the tag to create a list of items with bullets in HTml ?",
+"options": [
+"<ul>",
+"<ol>",
+"<bl>",
+"<il>"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-521-2023-68",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following method is used to refresh a webpage in JavaScript ?",
+"options": [
+"location.reload()",
+"window.refresh()",
+"window.reload()",
+"location.refresh()"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-521-2023-69",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is not a valid Web Server control in ASP.NET ?",
+"options": [
+"AdRotator",
+"Hyperlink",
+"Timeout",
+"Calendar"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-521-2023-70",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In Visual Basic, which of the following window displays the list of projects contained in the current solution ?",
+"options": [
+"Solution Explorer Window",
+"list Window",
+"Catalogue Window",
+"Project Window"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-521-2023-71",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which is the first event triggered when a user requests an ASP.NET page ?",
+"options": [
+"OnPreload",
+"PreInit",
+"Init",
+"InitComplete"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-521-2023-76",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In the TCP/IP model, which protocol is used to transfer web pages from servers to clients ?",
+"options": [
+"FTP",
+"HTTP",
+"SmTP",
+"SNmP"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-521-2023-77",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following IEEE standards is associated with Wireless lANs (Wi-Fi) ?",
+"options": [
+"802.11",
+"802.5",
+"802.3",
+"802.4"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-521-2023-78",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which protocol is commonly used alongside IP to provide error reporting and diagnostic messages ?",
+"options": [
+"dNS",
+"ARP",
+"UdP",
+"ICmP"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-521-2023-80",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "IdEA (International data Encryption Algorithm) operates using which key size ?",
+"options": [
+"128 bits",
+"64 bits",
+"160 bits",
+"56 bits"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-521-2023-84",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "Which of the following correctly describes the role of the backoff algorithm in medium access control ?",
+"options": [
+"It prioritizes stations based on their IP addresses",
+"It guarantees that only one station transmits at a time",
+"It allows stations to retransmit after a random delay following a collision",
+"It ensures that a station always transmits at a fixed interval"
+],
+"answer": 2,
+"explanation": ""
+}
+]

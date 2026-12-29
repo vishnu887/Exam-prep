@@ -1,0 +1,1262 @@
+[
+{
+"id": "psc-job1822-2022-1",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Thermocouple is an example for",
+"options": [
+"Active transducer",
+"Passive transducer",
+"Photo conductive transducer",
+"Photo voltatic transducer"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-2",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Residual voltage in LVDT is due to",
+"options": [
+"Presence of Harmonics in input supply voltage",
+"Presence of Harmonics in output voltage",
+"Stray magnetic field",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-3",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Gauge factor is highest for",
+"options": [
+"Semiconductor strain gauge",
+"Nichrome",
+"Constantan",
+"Foil gauge"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-4",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Piezoelectric transducer is a",
+"options": [
+"Active transducer",
+"Passive transducer",
+"Inductive transducer",
+"Capacitive transducer"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-5",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The change in Magnetic property of certain materials when they are mechanically stressed is known as",
+"options": [
+"Doppler effect",
+"Thomson effect",
+"Coriolis effect",
+"Villari effect"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-6",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Very large value of Hall effect emf is observed in",
+"options": [
+"Metals",
+"Bakelete",
+"Semiconductors",
+"Ceramic"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-7",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Change in resistivity due to strain is known as",
+"options": [
+"Hall effect",
+"Photo electric effect",
+"Piezoelectric effect",
+"None of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-8",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A sensor which is able to detect the presence of nearby objects without any physical contact is called",
+"options": [
+"Proximity sensor",
+"Active sensor",
+"Passive sensor",
+"Smart sensor"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-9",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In a capacitive transducer the capacitance can be increased by",
+"options": [
+"Reducing the distance of separation of parallel plates",
+"Reducing the overlapping area of parallel plates",
+"Reducing the dielectric constant",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-10",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In order to get high sensitivity a potentiometer should have",
+"options": [
+"High input voltage",
+"High value of wire length",
+"Only A",
+"Both A and B"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-11",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The undesirable characteristic for a strain gauge is",
+"options": [
+"Low resistance temperature coefficient",
+"Should have high hysteresis",
+"Good linear characteristics",
+"High frequency response"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-12",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Variable inductance transducer works on",
+"options": [
+"Change in self inductance",
+"Change of mutual inductance",
+"Production of eddy currents",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-13",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which among the following is a synthetic piezoelectric material ?",
+"options": [
+"Quartz",
+"Lithium sulphate",
+"Rochelle salt",
+"Both B and C"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-14",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Hall effect transducer can be used for the measurement of",
+"options": [
+"Current",
+"Flow",
+"Humidity",
+"Capacitance"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-15",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Extremely low levels of luminous intensity can be detected using",
+"options": [
+"Photo diodes",
+"Photo transistors",
+"Photomultiplier tubes",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-16",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is not a unit of pressure ?",
+"options": [
+"bar",
+"psi",
+"Rankine",
+"Torr"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-17",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which one of the following fluid is used in manometer ?",
+"options": [
+"Water",
+"Red oil",
+"Mercury",
+"All the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-18",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Thermal conductivity gauge used for pressure measurement is",
+"options": [
+"McLeod gauge",
+"Pirani gauge",
+"Capsule gauge",
+"Piezoelectric gauge"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-19",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Rapid changes of pressure can be measured using",
+"options": [
+"Barometer",
+"Piezoelectric pressure gauge",
+"Bourdon tube pressure gauge",
+"Diaphragm gauge"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-20",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Displacer type level detector works on",
+"options": [
+"Pascals Law",
+"Archimedes principle",
+"Bernoulli’s principle",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-21",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "For non contact method of level measurement which one of the following is most suited ?",
+"options": [
+"Float type level measurement",
+"Displacer level measurement",
+"Capacitive level measurement",
+"Radiation level measurement"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-22",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which one of the following is not a direct level measuring method ?",
+"options": [
+"Hook-type level measuring instrument",
+"Sight Glass",
+"Float type indicator",
+"Capacitive level measurement"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-23",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "40°C = ________",
+"options": [
+"98°F",
+"110°F",
+"104°F",
+"108°F"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-24",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which one of the following is suitable for non contact temperature measurement ?",
+"options": [
+"Thermocouple",
+"RTD",
+"Radiation Pyrometer",
+"Thermistor"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-25",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The conductor commonly used for the construction of RTD",
+"options": [
+"Copper",
+"Platinum",
+"Silver",
+"Aluminum"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-26",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In electromagnetic flow meters induced voltage is",
+"options": [
+"Directly proportional to flow velocity",
+"Proportional to the square of flow velocity",
+"Inversely proportional to flow velocity",
+"Proportional to the square root of flow velocity"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-27",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Cylinder and Piston type flow meter is a",
+"options": [
+"Variable area flow meter",
+"Magnetic flow meter",
+"Differential pressure flow meter",
+"Thermal flow meter"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-28",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "“Stokes” is the unit of",
+"options": [
+"Density",
+"Kinematic Viscosity",
+"Humidity",
+"Absolute Viscosity"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-29",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Hot Wire Anemometer is used for",
+"options": [
+"Temperature measurement",
+"Humidity measurement",
+"Liquid level measurement",
+"Flow measurement"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-30",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Weirs are used for",
+"options": [
+"Absolute viscosity measurement",
+"Open channel flow measurement",
+"Pressure measurement",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-31",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Compared to open loop system closed loop systems are",
+"options": [
+"Less sensitive to disturbances",
+"Complex and Expensive",
+"A and B both",
+"Only A"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-32",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In force – current analogous system velocity is analogous to",
+"options": [
+"Current",
+"Voltage",
+"Flux",
+"Capacitance"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-34",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The highest power of “s” in the denominator of transfer function is known as",
+"options": [
+"Order of the system",
+"Zeros of the system",
+"Poles of the system",
+"Type of the system"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-35",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The system response during which the output changes from one value to another value is called",
+"options": [
+"Steady state response",
+"Transient response",
+"Damped response",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-36",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The ratio of actual damping to critical damping is called",
+"options": [
+"Gain of the system",
+"Damping ratio",
+"Time constant",
+"Settling time"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-37",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "For a critically damped system, the damping ratio is",
+"options": [
+"1",
+"0",
+"Less than 1",
+"Greater than 1"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-38",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "If each term of the first column of the Routh array are positive the system is",
+"options": [
+"Unstable",
+"Marginally stable",
+"Stable",
+"Conditionally stable"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-39",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Nichols chart can be used to determine",
+"options": [
+"Steady state response",
+"Closed loop frequency response",
+"Time response",
+"Open loop frequency response"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-40",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "State variable approach is applicable to",
+"options": [
+"Linear time invariant systems",
+"Linear time variant systems",
+"Non linear systems",
+"All the above systems"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-41",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "If gain margin of a system is 0 dB, then the system is",
+"options": [
+"Stable",
+"Marginally stable",
+"Conditionally stable",
+"Unstable"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-42",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The root locus originates from",
+"options": [
+"Open loop zeros",
+"Closed loop zeros",
+"Open loop poles",
+"Closed loop poles"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-44",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The standard measuring range of a sensor is 4 – 20 mA. If we have a set point value of 13 mA and a measurement of 12.5 mA, calculate the percent of span error.",
+"options": [
+"3.125",
+"– 3.125",
+"2.5",
+"– 2.5"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-45",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Controller with maximum stabilising time",
+"options": [
+"P",
+"PI",
+"PD",
+"PID"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-46",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In a proportional controller offset can be decreased by",
+"options": [
+"Larger differential gain",
+"Smaller proportional gain",
+"Larger proportional gain",
+"Smaller differential gain"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-47",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following statements are true regarding flashing ?",
+"options": [
+"Valve outlet pressure is greater than the vapour pressure of the process liquid",
+"Valve outlet pressure is less than or equal to the vapour pressure of the process liquid",
+"Independent of vapour pressure",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-48",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In air-to-close pneumatic valve, if the air supply above the diaphragm is lost, the valve will",
+"options": [
+"fail open",
+"fail close",
+"either open or close",
+"none of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-50",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Control system which has more than one controller is",
+"options": [
+"feedback",
+"cascade",
+"ratio",
+"split range"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-51",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Control algorithm with one controlled output and more than one manipulated variable is",
+"options": [
+"ratio control",
+"split range control",
+"cascade",
+"feedback"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-52",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "With increase in proportional gain speed of control system response will",
+"options": [
+"remains the same",
+"decrease",
+"increases",
+"oscillate"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-53",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "PLC can be programmed using",
+"options": [
+"FBD",
+"Ladder logic",
+"Structured text",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-54",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Green colour indicates which wire type in LABVIEW ?",
+"options": [
+"Numeral",
+"Boolean",
+"String",
+"Hardware resource"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-55",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is not true regarding an ideal opamp ?",
+"options": [
+"Infinite gain",
+"Infinite output impedance",
+"Null voltage offset",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-59",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is not true about landline telemetry system ?",
+"options": [
+"is free from transmission link distortions",
+"the effects of thermo-electric emfs are substantial",
+"the frequency response is limited",
+"signal multiplexing tends to be impracticable"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-60",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In long distance telemetry data is transmitted in form of",
+"options": [
+"current",
+"voltage",
+"position",
+"frequency"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-61",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "End devices at telemetry receiver cannot be",
+"options": [
+"detector",
+"recorder",
+"display",
+"controller"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-62",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Force balance system is a type of",
+"options": [
+"position telemetry system",
+"current telemetry system",
+"voltage telemetering systems",
+"radio frequency telemetering systems"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-63",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Beer-Lambert’s law holds good only for",
+"options": [
+"white light",
+"dichromatic light",
+"polychromatic light",
+"monochromatic light"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-64",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In a paramagnetic oxygen analyser highest point for which dry air is used to set the span point.",
+"options": [
+"21 percent",
+"25 percent",
+"12 percent",
+"28.8 percent"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-65",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The material that cannot be used for construction of filament in hot wire thermal conductivity analyser is",
+"options": [
+"Tungsten",
+"Magnanin",
+"Kovar",
+"Platinum"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-68",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Ions of different m/e ratio are separated by the difference in time they take to travel over an identical path from the ion source to the collector. This is the working principle of",
+"options": [
+"Magnetic deflection mass spectrometer",
+"Time-of-flight mass spectrometer",
+"NMR spectrometer",
+"Raman effect spectro photometer"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-69",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In which part of the flame photometer aerosol is produced and fed into the flame",
+"options": [
+"Burner",
+"Atomiser",
+"Flame",
+"Regulator"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-70",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Reference electrode that is used at high temperatures in pH measurement",
+"options": [
+"Ag/AgCl electrode",
+"Mercury/mercurous electrode",
+"Hydrogen electrode",
+"Glass electrode"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-71",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "If identical solutions are placed inside and outside the bulb of the glass electrode, it is found that in spite of the apparent symmetry of the cell so formed, there exists an emf of a few millivolt. This potential difference is called the",
+"options": [
+"Asymmetry potential",
+"Symmetry potential",
+"Acid error",
+"Alkali error"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-72",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Detector used in infrared spectrophotometer when a response time of 0.5 ms is required",
+"options": [
+"Photoconductive cell",
+"Golay cell",
+"Thermocouple",
+"Bolometer"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-73",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In ECG waveform _________ wave represents repolarisation of both ventricles.",
+"options": [
+"QRS complex",
+"P wave",
+"T wave",
+"U wave"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-74",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In EEG m/m number of electrode locations in the 10/20 system is",
+"options": [
+"24",
+"15",
+"5",
+"21"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-75",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "__________ is not a part of emg machine.",
+"options": [
+"Amplifier",
+"CRO",
+"Montage selector",
+"Loud speaker"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-76",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Natural pacemaker of heart is",
+"options": [
+"Sinoatrial node",
+"Atrioventricular node",
+"Bundle of HIS",
+"Purkinje fibre"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-77",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The magnitude of the voltage picked up in an electromagnetic blood flow meter is not directly proportional to the",
+"options": [
+"strength of the magnetic field",
+"the diameter of the blood vessel",
+"the velocity of blood flow",
+"polarity of magnetic field"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-78",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The electrical shock that reaches to the heart directly and is highly concentrated is called",
+"options": [
+"Micro shock",
+"Macro shock",
+"Extracorporeal shock",
+"Cardiogenic shock"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-79",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Process of changing from resting potential to action potential is known as",
+"options": [
+"Repolarisation",
+"Depolarisation",
+"Polarisation",
+"Sodium pump"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-80",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "In CT scanners the impact of an X-ray photon with an electron is accompanied by a transfer of energy and a fall in the X-ray frequency. This is known as",
+"options": [
+"Compton effect",
+"Planks effect",
+"Newton effect",
+"Einsteen effect"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-81",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which phenomenon causes polarization of light ?",
+"options": [
+"Total internal reflection",
+"Interference",
+"Double refraction",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-83",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Match the following :\ni. Photodiode | a. High sensitivity\nii. PIN diode | b. Microwave switch\niii. Avalanche photodiode | c. Low output response\niv. LED | d. Fast output response\nv. Phototransistor",
+"options": [
+"i-c, ii-b, iv-a, v-d",
+"i-d, ii-b, iii-a, v-c",
+"i-d, iii-a, iv-c, v-b",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-84",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is true about Numerical Aperture (NA) ?\ni. NA determines the light gathering ability of fibre\nii. It depends only on the refractive indices of core and cladding\niii. It’s value ranges from 0.5 to 1\niv. It is defined as sine of critical angle",
+"options": [
+"Only i, ii and iv are true",
+"Only i, ii and iii are true",
+"Only i and ii are true",
+"All the above are true"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-85",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Match the following :\ni. Ruby Laser | a. T.H. Maiman\nii. Argon Laser | b. 2 level laser\niii. He-Ne Laser | c. ion laser\niv. Semiconductor laser | d. 632.8 nm",
+"options": [
+"i-a, ii-c, iii-b, iv-d",
+"i-d, ii-a, iii-c, iv-b",
+"i-a, ii-c, iii-d, iv-b",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-86",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is true ?\ni. Oscilloscope is basically a voltmeter\nii. CRO is a fast x-y plotter\niii. Effect of negative voltage to the grid is an attractive force\niv. Focusing and accelerating anodes are cylindrical\nv. During flyback period, voltage is very high",
+"options": [
+"All are true",
+"Only i, ii and iv are true",
+"Only i and ii are true",
+"Only i and iv are true"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-89",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Which of the following is true ?\ni. An ammeter is used for measuring magnitude and direction of current flow\nii. D’ Arsonval galvanometer is used to measure small voltage and current in the circuit\niii. Galvanometer connected with high resistance in series is used as ammeter\niv. A galvanometer also is known as PMMC instrument",
+"options": [
+"Only i, ii and iv are true",
+"Only i and iv are true",
+"Only ii, iii and iv are true",
+"Only ii and iv are true"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-91",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A (0-120)V voltmeter has an accuracy of 1% full scale reading. The voltage is 60 V. The limiting error is",
+"options": [
+"2%",
+"0.2%",
+"1.2%",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-93",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "A stationary closed Lissajous pattern on an oscilloscope has 5 horizontal tangencies and 3 vertical tangencies for a vertical input with frequency 8 kHz. The frequency of horizontal input is",
+"options": [
+"4.8 kHz",
+"13.3 kHz",
+"8 kHz",
+"1 kHz"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-95",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Match the following :\ni. SCR | a. bidirectional switch\nii. Transistor | b. switch\niii. TRIAC | c. bidirectional uncontrolled device\niv. DIAC | d. switch and amplifier",
+"options": [
+"i-a, ii-b, iii-d, iv-c",
+"i-b, ii-d, iii-a, iv-c",
+"i-b, ii-d, iii-c, iv-a",
+"i-d, ii-b, iii-c, iv-a"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-97",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Two passive RC integrator circuits are connected in series. If the input to the first RC integrator circuit is a pulse waveform, what will be the output of secondary RC integrator circuit ?",
+"options": [
+"Triangular wave",
+"Spikes",
+"Sine wave",
+"Square wave"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-98",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "The number of special function registers in 8051 is",
+"options": [
+"20",
+"21",
+"22",
+"23"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1822-2022-99",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Job knowledge",
+"question": "Consider the following program. Let’s assume that internal memory 80 H contains 05 H. ORG00H MOV R3, #80H MOV A, @R3 MOV B, A ADD A, B END Choose the right answer.",
+"options": [
+"Accumulator will contain 10H",
+"Accumulator will contain 0AH",
+"Syntax error",
+"Not able to access internal memory"
+],
+"answer": 2,
+"explanation": ""
+}
+]

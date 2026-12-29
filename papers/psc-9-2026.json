@@ -1,0 +1,1007 @@
+[
+{
+"id": "psc-9-2026-1",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which among the following semiconductor materials exhibits the highest breakdown voltage in a PN junction diode for similar doping levels ?",
+"options": [
+"GaAs",
+"Ge",
+"Si",
+"GaN"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-2",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The dynamic resistance of a forward-biased PN diode increases with",
+"options": [
+"Increasing the forward bias voltage",
+"decreasing the dC bias current",
+"Increasing the doping concentration",
+"Reducing the temperature"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-3",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Zener and Avalanche breakdown phenomena display opposite temperature coefficients because",
+"options": [
+"Zener breakdown has a negative temperature coefficient, while Avalanche breakdown has a positive temperature coefficient",
+"Zener breakdown has a positive temperature coefficient, while Avalanche breakdown has a negative temperature coefficient",
+"Both have positive temperature coefficients",
+"Both have negative temperature coefficients"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-8",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which material is most commonly used in Light Dependent Resistors (LDRs) due to its high photosensitivity in the visible spectrum ?",
+"options": [
+"Cadmium Sulphide (CdS)",
+"Silicon (Si)",
+"Germanium (Ge)",
+"Gallium Arsenide (GaAs)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-9",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Poor voltage regulation in voltage doublers can be improved with",
+"options": [
+"Increasing input frequency",
+"Using smaller capacitors",
+"Reducing diode forward voltage",
+"Using large value capacitors"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-10",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The output current in a phototransistor depends on",
+"options": [
+"Temperature",
+"Reverse saturation current",
+"light intensity",
+"Collector-emitter voltage"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-11",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In a transistor amplifier circuit negative feedback __________ amplifier bandwidth.",
+"options": [
+"decreases",
+"Increases",
+"Narrow",
+"No change"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-14",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "An RC coupled amplifier has a voltage gain of 100 in the frequency range of 500 – 20 KHz. Calculate gain in dB.",
+"options": [
+"10",
+"100",
+"40",
+"80"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-15",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Field Effect Transistor (FET) is a ________ device.",
+"options": [
+"Voltage Control",
+"Current Control",
+"Voltage and Current Control",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-16",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following oscillator provides high accuracy of oscillation ?",
+"options": [
+"Wein Bridge Oscillator",
+"Colpits Oscillator",
+"Hartley Oscillator",
+"Crystal Oscillator"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-17",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Change in Gate to Source voltage of FET is 1 Volt and Change in drain current is 1.5 mA. determine the magnitude of transconductance.",
+"options": [
+"1.5 mS",
+"0.5 mS",
+"2 mS",
+"2.5 mS"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-18",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "mOSFET’s have an important property that they can be used as",
+"options": [
+"A Resistor",
+"A Capacitor",
+"An Amplifier",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-19",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "When emitter terminal of a Unijunction Transistor (UJT) is open the resistance of the base terminal is",
+"options": [
+"Very low",
+"Very high",
+"low",
+"moderate"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-20",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "VI Characteristics of a Unijunction Transistor (UJT), the region between the peak point and valley point is called",
+"options": [
+"Saturation Region",
+"Cut-off Region",
+"Negative Resistance Region",
+"Peak Point Voltage"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-21",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Slew rate limits the op-amp’s performance at",
+"options": [
+"dC",
+"low frequency",
+"High frequency",
+"Zero"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-24",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In an op-amp differentiator circuit, the input element is",
+"options": [
+"diode",
+"Transistor",
+"Capacitor",
+"Inductor"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-25",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "lm317 has how many pins ?",
+"options": [
+"2",
+"3",
+"4",
+"8"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-27",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The output impedance of an ideal R – 2R ladder dAC is",
+"options": [
+"R",
+"2R",
+"R/2",
+"Infinite"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-28",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The accuracy of ramp-type AdC mainly depends on",
+"options": [
+"Clock frequency and ramp linearity",
+"Comparator gain",
+"Input resistance",
+"Counter type"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-29",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A higher number of bits in an AdC gives",
+"options": [
+"lower resolution",
+"Higher resolution",
+"Slower conversion",
+"lower accuracy"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-30",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The conversion time of a successive approximation AdC depends on",
+"options": [
+"Input voltage magnitude",
+"Step size",
+"Number of bits and clock frequency",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-31",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which impedance is defined as the impedance seen looking into the network with the other end terminated by the same impedance ?",
+"options": [
+"Iterative impedance",
+"Characteristic impedance",
+"Input impedance",
+"Output impedance"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-35",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which parameter is critical for designing attenuator resistor values in T and Pi networks ?",
+"options": [
+"Voltage swing",
+"Frequency of operation",
+"Characteristic impedance and attenuation level",
+"Temperature coefficient"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-36",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the benefit of a Pi-pad attenuator over a T-pad attenuator ?",
+"options": [
+"Uses fewer components",
+"Better impedance matching at high frequencies",
+"Simpler design",
+"Higher power amplification"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-37",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A filter designed to eliminate frequencies in a specific range while allowing others to pass is called",
+"options": [
+"Band-pass filter",
+"Band-stop filter",
+"Low-pass filter",
+"High-pass filter"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-38",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Standing waves occur on a transmission line due to",
+"options": [
+"Perfectly matched load",
+"Reflections caused by load mismatch",
+"High voltage at the source",
+"Infinite line length"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-40",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which waveguide type typically supports guided light waves at optical frequencies ?",
+"options": [
+"Rectangular waveguide",
+"Circular waveguide",
+"dielectric waveguide",
+"Coaxial cable"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-41",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following microphone works using the principle of capacitance variation with sound ?",
+"options": [
+"Carbon microphone",
+"moving Coil microphone",
+"Ribbon microphone",
+"Condenser microphone"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-43",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is true about the diaphragm in a dynamic cone type loudspeaker ?\nI. made of paper, plastic or light metal.\nII. Converts the motion of the voice coil into sound waves by vibrating air.\nIII. The narrow end (apex) of the cone is attached to the speaker frame.",
+"options": [
+"I and II",
+"I, II and III",
+"II and III",
+"I and III"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-44",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statements are true ?\nI. diaphragm of woofer is larger than midrange.\nII. Powerful bass sounds are produced by tweeter.\nIII. The crossover network divides the signal into three frequency bands.",
+"options": [
+"I and II",
+"I, II and III",
+"II and III",
+"I and III"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-45",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following statements are true ?\nI. Rotation speed of a Cd changes because it uses Constant linear Velocity.\nII. A Cd uses a blue laser with wavelength of 700 nm.\nIII. CDs store digital data as tiny indentations (pits) and flat areas (lands) on the disc surface.\nIV. The laser used in a dVd player has a wavelength of about 650 nm.",
+"options": [
+"I and III only",
+"I, II and IV only",
+"II and IV only",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-46",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the gain of antenna with directivity of 10 and efficiency of 0.8 ?",
+"options": [
+"8",
+"12.5",
+"10",
+"0.8"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-47",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following antenna that gives unidirectional radiation pattern ?",
+"options": [
+"End-fire array antenna",
+"Broadside array antenna",
+"Isotropic antenna",
+"loop antenna"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-49",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is skip distance in ionospheric propagation ?",
+"options": [
+"maximum possible range of sky wave",
+"minimum distance from transmitter where sky wave is received",
+"distance between two ionospheric layers",
+"Distance of ground reflection"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-50",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "What is the mUF if the critical frequency of the F2 layer is 5 mHz and the angle of incidence is 60° ?",
+"options": [
+"2.5 mHz",
+"5 mHz",
+"7.5 mHz",
+"10 mHz"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-51",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Maximum transmission efficiency of amplitude modulation is",
+"options": [
+"33.33%",
+"67.88%",
+"73%",
+"54.03%"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-56",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A single tone 5 KHz message signal is sampled with 9 KHz, 7 KHz and 12 KHz. Aliasing effect will be seen in the reconstructed signal when signal is sampled at",
+"options": [
+"7 KHz only",
+"7 KHz and 9 KHz",
+"12 KHz only",
+"7 KHz and 12 KHz"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-57",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Indirect method of Fm generation\ni. does not require the carrier oscillator to respond directly to the modulating signal.\nii. Use frequency multiplication.\niii. Generate stable Fm signal.\niv. It involves a crystal oscillator, a phase modulator and frequency multiplier.",
+"options": [
+"Only i",
+"Only i and ii",
+"Only i, ii and iii",
+"All of the above (i, ii, iii and iv)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-59",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A PAm signal can be detected using",
+"options": [
+"High pass filter",
+"Low pass filter",
+"Band pass filter",
+"All pass filter"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-60",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In Pulse Code modulation if the number of quantization level is increased from 16 to 256 then the bandwidth requirement will approximately be",
+"options": [
+"2 times",
+"4 times",
+"3 times",
+"16 times"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-61",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which modulation scheme is used in transmitting sound in the monochrome television transmission method ?",
+"options": [
+"Am",
+"Fm",
+"Pm",
+"QAm"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-62",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In a television transmission, which bandwidth-saving method is used in video modulation ?",
+"options": [
+"SSB",
+"VSB",
+"dSBSC",
+"dSBFC"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-63",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Colour-killer, kills the colour when",
+"options": [
+"Colour burst signal is present",
+"Colour burst signal is absent",
+"Colour is excessive",
+"monochrome receiver is used"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-64",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which stages of the colour TV receiver controls contrast and brightness ?",
+"options": [
+"Video detector",
+"Comb filter",
+"Colour killer circuit",
+"Luminance amplifier"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-65",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Sound intermediate frequency in monochrome TV receivers in India is",
+"options": [
+"38.9 mHz",
+"38.9 KHz",
+"33.4 mHz",
+"33.4 KHz"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-66",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Blind speed problem in radar is avoided using",
+"options": [
+"Use of mono pulse",
+"Increase the gain",
+"Vary the pulse repetition frequency",
+"Change the doppler frequency"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-67",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "If the peak power of the radar is increased 16 times and other parameters are constant, the range of the radar is",
+"options": [
+"Increased by 2 times",
+"Increased by 4 times",
+"Increased by 8 times",
+"Increased by 16 times"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-68",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Plan Position Indicator (PPI) displays",
+"options": [
+"Amplitude of received echoes",
+"map of the target area",
+"The target range, but not position",
+"The target position, but not range"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-70",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which optical detector provides internal amplification using impact ionisation ?",
+"options": [
+"Photo transistor",
+"PIN diode",
+"Avalanche photo diode",
+"Photo detector"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-71",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In an ISDN Basic Rate Interface (BRI), signalling information between the user and network is managed through",
+"options": [
+"B-channel",
+"d-channel",
+"Both B-channels alternately",
+"External control line"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-73",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which recording method in a facsimile receiver gives high-quality reproduction and is often used in commercial fax machines ?",
+"options": [
+"Thermal recording",
+"direct current recording",
+"Photographic recording",
+"magnetic recording"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-74",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A system transmits at a bit rate of 4 Mbps using raised cosine filtering with a roll-off factor of 0.25. The required minimum transmission bandwidth is approximately",
+"options": [
+"2 mHz",
+"2.5 mHz",
+"3 mHz",
+"4 mHz"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-77",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "match the following digital codes with their descriptions :\nColumn A | Column B\na. Baudot code | 1. Text 7-bit code\nb. ASCII | 2. Error correction code\nc. EBCdIC | 3. Teleprinter 5-bit code\nd. Hamming code | 4. IBm 8-bit code\nCode :",
+"options": [
+"a – 3, b – 1, c – 4, d – 2",
+"a – 1, b – 4, c – 3, d – 2",
+"a – 4, b – 1, c – 3, d – 2",
+"a – 3, b – 2, c – 1, d – 4"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-78",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The minimum hamming distance required to correct two errors and detect three is",
+"options": [
+"3",
+"4",
+"5",
+"6"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-81",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Geostationary satellites are located approximately",
+"options": [
+"3600 kilometers above the earth",
+"36000 kilometers above the earth",
+"600 kilometers above the earth",
+"400 kilometers above the earth"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-83",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The orbit which is below 1000 kilometer distance from the sea level is called",
+"options": [
+"Medium Earth Orbit (MEO)",
+"High Earth Orbit (HEO)",
+"Low Earth Orbit (LEO)",
+"Geosynchronous Earth Orbit (GEO)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-84",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Closest distance of the satellite orbit to earth is",
+"options": [
+"Perigee",
+"Apogee",
+"Skip distance",
+"Focal length"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-85",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Active satellites have",
+"options": [
+"Power source",
+"Transponders",
+"Signal Processing Unit",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-86",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The sub system in satellite communication responsible for collecting data from on-board sensors to monitor the health and performance of a satellite is",
+"options": [
+"Tracking sub system",
+"Command sub system",
+"Telemetry sub system",
+"Earth station"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-89",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Which of the following is a satellite earth station antenna ?",
+"options": [
+"Helical antenna",
+"Toroidal antenna",
+"yagi-Uda antenna",
+"Cassagrain antenna"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-90",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "The unit which detects the satellite signal relayed from the feed and converts it to an electric current, amplifies and lower its frequency is",
+"options": [
+"Satellite receiver",
+"lNA",
+"Horn Antenna",
+"dish"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-91",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "A simplified cellular telephone system primarily aims to",
+"options": [
+"Increase base station size",
+"Enable frequency reuse across cells",
+"Eliminate all interference",
+"Use only wired connections"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-92",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "CdmA allows multiple users on the same frequency using",
+"options": [
+"Unique codes",
+"Time slots",
+"Sectors",
+"Guard bands"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-94",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "Improving coverage and capacity in cellular systems includes techniques like",
+"options": [
+"Reducing frequency reuse",
+"Increasing tower height",
+"Cell splitting and sectoring",
+"Eliminating handoff"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-95",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In GSm, radio subsystem uses",
+"options": [
+"Quadrature Phase Shift Keying (QPSK)",
+"Amplitude Shift Keying (ASK)",
+"CdmA",
+"Gaussian Minimum Shift Keying (GMSK)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-96",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "For a cellular system with cluster size N = 7, if the total available channels are 395 and each cell is allocated the same number of channels, how many channels are available per cell ?",
+"options": [
+"50",
+"56",
+"65",
+"70"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-9-2026-98",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Job knowledge",
+"question": "In a hexagonal cellular system with a frequency reuse cluster size of 7, what is the co-channel reuse ratio (Q) ?",
+"options": [
+"3.65",
+"4.0",
+"4.58",
+"5.34"
+],
+"answer": 2,
+"explanation": ""
+}
+]

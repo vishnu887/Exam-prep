@@ -1,0 +1,1112 @@
+[
+{
+"id": "psc-job1750-2023-10",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A capacitor that stores a charge of 0.2 Coulombs at 10 volts has a capacitance of:",
+"options": [
+"2 Farad",
+"0.02 Farad",
+"50 Farad",
+"10 Farad"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-11",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Permeability in a magnetic circuit corresponds to ———————— in an Electric Circuit.",
+"options": [
+"Reluctivity",
+"Resistivity",
+"Conductivity",
+"Susceptibility"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-13",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following instruments are equally accurate on dc as well as ac circuits?",
+"options": [
+"Dynamometer wattmeter",
+"Moving iron ammeter",
+"Induction wattmeter",
+"PMMC voltmeter"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-14",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Induction watt hour meters are free from:",
+"options": [
+"Phase error",
+"Creeping error",
+"Temperature error",
+"Frequency error"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-17",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is NOT considered a fixed cost while calculating the cost of electric power generation?",
+"options": [
+"Salaries of high officials",
+"Interest on capital cost",
+"Repair and maintenance",
+"Taxes and Insurance"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-20",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In an ac circuit, the ratio of KW/KVA represents:",
+"options": [
+"Power factor",
+"Peak factor",
+"Load factor",
+"Demand factor"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-21",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Speed/time curve for electric trains for city service does not have:",
+"options": [
+"Coasting period",
+"Free running period",
+"Constant acceleration period",
+"Braking period"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-22",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "While considering train movement crest speed is the:",
+"options": [
+"Maximum speed attained by a train during the run",
+"Average speed attained by a train during the run",
+"Ratio of distance between the stops and actual time of run",
+"Ratio of distance between the stops and sum of actual time of run and stop time"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-23",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Magnetic materials are heated with the help of:",
+"options": [
+"Radiation",
+"Electric Arc",
+"By Convection",
+"Hysteresis loss"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-24",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "During regenerative braking of electric motors:",
+"options": [
+"It’s field is disconnected from the supply",
+"It’s armature is reverse connected",
+"It’s field is reverse connected",
+"They are made to run as generators"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-25",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The advantage of corona effect in transmission line is that:",
+"options": [
+"It works as a safety valve for electrical surges",
+"It generates ozone",
+"The overall efficiency of the transmission line is increased",
+"Makes line current non sinusoidal"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-26",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The sag of transmission line is least affected by:",
+"options": [
+"Temperature",
+"Weight of the conductor per unit length",
+"Length of the conductor",
+"Current passes through the conductor"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-27",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An interconnector between two generating stations facilitates to:",
+"options": [
+"Keep their voltages constant",
+"Run them in parallel",
+"Transfer of power in one particular direction only",
+"Reduce losses in the transmission line"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-29",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Volume of copper required for an ac transmission line is inversely proportional to:",
+"options": [
+"Line current",
+"Length of line conductor",
+"Transmitted power",
+"Power factor"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-30",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Sheaths are used in underground cables to:",
+"options": [
+"Provide insulation to the conductor",
+"Protects from moisture and gases",
+"Provide mechanical strength",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-31",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following expressions depicts the diversity factor?",
+"options": [
+"Ratio of maximum demand on the power station to the rated capacity of the power station",
+"Ratio of maximum demand on the power station to its connected load",
+"Ratio of sum of individual maximum demands to the maximum demand on the power station",
+"Ratio of average load in the power station to the maximum demand during a given period"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-32",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is NOT a Non Conventional energy source?",
+"options": [
+"Magneto hydro dynamics generator",
+"Natural gas",
+"Fuel cell",
+"Bio mass"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-33",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following methods is an electrical storage method of solar energy?",
+"options": [
+"Inductor storage",
+"Thermo-Chemical storage",
+"Pebble bed storage",
+"Flywheel storage"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-34",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Impedance relay is used for the protection of:",
+"options": [
+"Medium transmission lines",
+"Short transmission lines",
+"Long transmission lines",
+"Any of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-35",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "On which of the following effects of electric current, a fuse operates?",
+"options": [
+"Photovoltaic effect",
+"Electrostatic effect",
+"Heating effect",
+"Magnetic effect"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-36",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following circuit breakers are most suitable for the voltage 765 KV?",
+"options": [
+"Vacuum circuit breakers",
+"Air blast circuit breakers",
+"SF6 circuit breakers",
+"Air break circuit breakers"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-38",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Due to phase error energy meter will read:",
+"options": [
+"Active power",
+"Reactive power",
+"Power factor",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-39",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The scale of a ammeter is uniform. Its type is:",
+"options": [
+"Moving iron",
+"Permanent magnet moving coil",
+"Induction type",
+"Dynamometer type"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-40",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following bridge is used for the measurement of dielectric loss?",
+"options": [
+"Maxwell’s bridge",
+"Anderson bridge",
+"Schering bridge",
+"De Sautty’s bridge"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a digital voltmeter, the oscillator frequency is 500 KHz. The ramp voltage falls from 8V to V in 25ms. What is the number of pulses counted by the counter?",
+"options": [
+"20",
+"12500",
+"5000",
+"2500"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Hall effect transducers are used for measuring:",
+"options": [
+"Current",
+"Electric field",
+"Magnetic field",
+"Pressure"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-46",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "As per the recommendation of ISI the number of outlets are permitted in a power circuit:",
+"options": [
+"10 points",
+"5 points",
+"2 points",
+"1 point"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-48",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A source of light of 1000 Candelas is situated 5 m above a working surface. Calculate the illuminance directly below the source in Lux:",
+"options": [
+"25",
+"200",
+"500",
+"40"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A fluorescent tube can be operated on:",
+"options": [
+"AC only",
+"DC only",
+"Both AC as well as DC",
+"None"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-50",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In which type of wiring vulcanized Indian rubber and polyvinyl chloride insulated wires are used as conductor?",
+"options": [
+"CTS wiring",
+"Cleat wiring",
+"Lead sheathed wiring",
+"Conduit wiring"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-51",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The loop earth wire shall be of size less than:",
+"options": [
+"8 SWG",
+"10 SWG",
+"20 SWG",
+"14 SWG"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-52",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the maximum length of the flexible conduit in the motor installation?",
+"options": [
+"Less than 1.25 m",
+"Less than 3 m",
+"Less than 3.5 m",
+"Maximum upto 5 m"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-54",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In three point starter, the overload release coil operate, if ———————— current increases beyond set limit.",
+"options": [
+"Field",
+"Armature",
+"Line",
+"Neutral"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-55",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the shape of armature flux in DC machine due to armature reaction?",
+"options": [
+"Flat topped",
+"Saddle",
+"Peaky",
+"Triangular"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-56",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A DC series motor is running at rated speed. If the field winding is short circuited then the motor will",
+"options": [
+"Stop",
+"Run at dangerously high speed",
+"Damage",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-57",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A transformer is a",
+"options": [
+"Constant flux device",
+"Phase shifting device",
+"Negative feedback circuit",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-58",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which winding structure require more insulation?",
+"options": [
+"Concentric winding",
+"Interleaved winding",
+"Sandwiched winding",
+"All of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-59",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If the load power factor of transformer is 0.85 lagging, then its primary power factor is:",
+"options": [
+"0.8 lag",
+"0.95 lag",
+"0.85 lag",
+"Unity pf"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-60",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The ratio error of a current transformer mainly depends on:",
+"options": [
+"Types of transformer used on secondary",
+"Eddy current loss of the core",
+"Power factor of the load",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-61",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Skewing of squirrel cage rotor bars does not eliminate:",
+"options": [
+"Space harmonics",
+"Cogging",
+"Magnetic hum",
+"Crawling"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-62",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Slip ring induction motor has ———————— excitation current and ———————— full load power factor as compared to squirrel cage induction motor.",
+"options": [
+"High, High",
+"High, Low",
+"Low, High",
+"Low, Low"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-63",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The supply voltage to a induction motor is 192V instead of 240V. Determine reduction in starting current in percentage:",
+"options": [
+"40%",
+"50%",
+"10%",
+"20%"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-64",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Two identical alternators each are rated for 25 MVA, 11 KV having a sub transient reactance of 10% are connected in parallel. The short circuit level at the bus bar is:",
+"options": [
+"500 MVA",
+"400 MVA",
+"125 MVA",
+"100 MVA"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a synchronous generator ratio of short circuit current to open circuit voltage is:",
+"options": [
+"Synchronous reactance",
+"Synchronous impedance",
+"Synchronous admittance",
+"Synchronous resistance"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-66",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A Synchronous motor is said to be over excited when it is operated at ———————— power factor.",
+"options": [
+"Unity",
+"Leading",
+"Lagging",
+"Leading or Lagging"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Reluctance motor is basically:",
+"options": [
+"DC shunt motor",
+"DC series motor",
+"Single phase induction motor",
+"Single phase synchronous motor"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-69",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "When a UJT is used for triggering an SCR, the wave shape of the voltage obtained from the UJT circuit is a:",
+"options": [
+"Square wave",
+"Sine wave",
+"Trapezoidal wave",
+"Saw-tooth wave"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-70",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "TRIAC is a:",
+"options": [
+"2 terminal bilateral switch",
+"2 terminal switch",
+"3 terminal bi-directional switch",
+"3 terminal unilateral switch"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-71",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Choose the correct statement:",
+"options": [
+"MOSFET is a uncontrolled device",
+"MOSFET is a current controlled device",
+"MOSFET is a voltage controlled device",
+"MOSFET is a temperature controlled device"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-72",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An SCR is turned off by:",
+"options": [
+"Reducing gate voltage to zero",
+"Reducing anode voltage to zero",
+"Reverse biasing the gate",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-73",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The load voltage of a chopper can be controlled by varying the :",
+"options": [
+"Firing angle",
+"Extinction angle",
+"Reactor position",
+"Duty cycle"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the device converts the AC supply of one frequency into an AC supply of a different frequency?",
+"options": [
+"Pulse converter",
+"Controller",
+"Cycloconverter",
+"Inverter"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-75",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The SMPS working is based on:",
+"options": [
+"Chopper principle",
+"Integral control principle",
+"Frequency control principle",
+"Phase control principle"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-76",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "One of the basic requirements of servo motor is that it must produce high torque at all:",
+"options": [
+"Loads",
+"Speeds",
+"Frequencies",
+"Voltages"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-77",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Register of microprocessor which keeps track of the execution of program and which contain the memory address of next instruction to be executed is called:",
+"options": [
+"Index register",
+"Program counter",
+"Memory address register",
+"Instruction register"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-78",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the size of RAM and ROM in 8051 microcontroller?",
+"options": [
+"128 byte RAM and 4 byte ROM",
+"128 kB RAM and 4 kB ROM",
+"128 byte RAM and 4 kB ROM",
+"128 kB RAM and 4 byte ROM"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-79",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the timer can operate in the 16 bit condition?",
+"options": [
+"Timer 0",
+"Timer 1",
+"Timer 2",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-80",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The programmable logic controller is classified into:",
+"options": [
+"Two",
+"Three",
+"Four",
+"Five"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-81",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following are the components of process automation?",
+"options": [
+"Sensors",
+"Controllers",
+"Actuators",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-82",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Distributed control system is ———————— system.",
+"options": [
+"Computerized control",
+"Component control",
+"Compromise control",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-84",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How many levels are present in Distributed Control System manufacturing?",
+"options": [
+"3",
+"4",
+"5",
+"6"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-85",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The band gap of Silicon at room temperature is:",
+"options": [
+"1.4 eV",
+"0.7 eV",
+"1.1 eV",
+"1.3 eV"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-86",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The emitter of a transistor is generally heavily doped because it:",
+"options": [
+"Must possess low resistance",
+"Is the first region of the transistor",
+"Has to supply the charge carriers",
+"Has to dissipate maximum power"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-87",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Ripple frequency of the output wave form of a full-wave rectifier when fed with a 50 Hz sine wave is:",
+"options": [
+"25 Hz",
+"200 Hz",
+"50 Hz",
+"100 Hz"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-88",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A zener diode, when used in voltage stabilization circuits, it is biased in:",
+"options": [
+"Reverse breakdown region",
+"Reverse bias region below the breakdown voltage",
+"Forward bias region",
+"Forward bias constant current mode"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-89",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Regulator IC 7905 provides regulated output voltage equal to:",
+"options": [
+"18 V",
+"– 12 V",
+"9 V",
+"– 5 V"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-90",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A network that shifts a waveform to a different DC level, without changing the appearance of the applied signal:",
+"options": [
+"Voltage divider",
+"Clamper",
+"Clipper",
+"Rectifier"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-93",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Two amplifiers are connected in series (cascaded). The first amplifier has a voltage gain of 12 and the second has a voltage gain of 15. Find the output ac signal if the input signal is 0.05 volt:",
+"options": [
+"180 V",
+"1.8 V",
+"9 V",
+"90 V"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-94",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How many types of coupling methods are there in a single stage transistor amplifier?",
+"options": [
+"Three",
+"Two",
+"Four",
+"One"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-95",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Consider the following statements:\n1. A schmitt trigger circuit can be emitter-coupled-bi-stable circuit.\n2. Schmitt trigger circuit exhibits hysteresis phenomenon.\n3. The output of a Schmitt trigger will be triangular if the input is square wave. Which of these statements are correct?",
+"options": [
+"1, 2 and 3",
+"2 and 3 only",
+"1 and 2 only",
+"1 and 3 only"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-96",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Op-Amp performs which type of mathematical operations?",
+"options": [
+"Frequency dependent",
+"Linear",
+"Non-linear",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-97",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the value is to be considered for a don’t care condition?",
+"options": [
+"1",
+"0",
+"Any number except 0 and 1",
+"Either 0 or 1"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-98",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a J-K flip-flop, if J=K the resulting flip-flop is known as:",
+"options": [
+"T flip-flop",
+"D flip-flop",
+"S-R flip-flop",
+"S-K flip-flop"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1750-2023-99",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Ripple counter also called:",
+"options": [
+"VLSI counter",
+"Synchronous counter",
+"Asynchronous counter",
+"SSI counter"
+],
+"answer": 2,
+"explanation": ""
+}
+]

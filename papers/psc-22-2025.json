@@ -1,0 +1,1112 @@
+[
+{
+"id": "psc-22-2025-9",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In the absence of protractor, the following scale is used to construct angle :",
+"options": [
+"Diagonal scale",
+"Scale of chords",
+"Vernier scale",
+"Plain scale"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-10",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The angle between plane of projection and Line of protection in cabinet oblique projection is :",
+"options": [
+"63°26’",
+"45°",
+"33°50’",
+"90°"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-11",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Isometric view will be larger than isometric projection by :",
+"options": [
+"63.28",
+"128.5",
+"81.6",
+"122.5"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-12",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Method for drawing the isometric projection is :",
+"options": [
+"Parallel method",
+"Coordinated method",
+"Oblique method",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-13",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Three-point perspective view are used to draw :",
+"options": [
+"Building in architectural drawing",
+"Lamp post on the road side",
+"Tall building",
+"Long verandah"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-14",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which one of the following metals will readily fracture if hit with hammer?",
+"options": [
+"Mild steel",
+"Nickel silver",
+"Brass",
+"Cast iron"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-15",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Stiffness of a metal is characterized by its :",
+"options": [
+"Modulus of elasticity",
+"Yield strength",
+"Ultimate tensile strength",
+"Elongation"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-16",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Total area under stress strain curve of mild steel specimen tested up to failure under tension is measure of :",
+"options": [
+"Ductility",
+"Ultimate strength",
+"Stiffness",
+"Toughness"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-17",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Heat treatment process for hardening of high carbon steel is :",
+"options": [
+"Tempering",
+"Hardening",
+"Normalizing",
+"annealing"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-19",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "When a washer is positioned underneath a nut to tighten it, the bolt will be subjected to :",
+"options": [
+"shear stress",
+"compression stress",
+"tensile stress",
+"none of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-22",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Weld spatter defects in welding are typically caused by :",
+"options": [
+"low current during welding",
+"low voltage during welding",
+"too high current during welding",
+"too high voltage during welding"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-23",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "How are the base metals to be welded connected in spot welding?",
+"options": [
+"Electric contact",
+"Mechanical pressure",
+"Magnetic field",
+"Direct contact"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-24",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following materials is not used in alloy steels?",
+"options": [
+"Molybdenum",
+"Nickel",
+"Chromium",
+"Sodium"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-25",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Pinch effect in welding is caused by :",
+"options": [
+"Electric forces",
+"Electrostatic forces",
+"Magnetic forces",
+"Electromagnetic forces"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-26",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The distance from the centre of the face to the root of the weld is known :",
+"options": [
+"Root",
+"Toe",
+"Throat",
+"Puddle"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-27",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following defects occur due to melting or burning away of parent metal?",
+"options": [
+"Undercut",
+"Spatter",
+"Cracking in weld metal",
+"Cold cracking"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-28",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following defects occur when the deposited metal is not focused on the root of the weld?",
+"options": [
+"Inclusion of slag",
+"Porosity",
+"Incomplete fusion",
+"Inadequate penetration"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-29",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In which of the following operation jigs are preferred over fixtures?",
+"options": [
+"Grinding",
+"Turning",
+"Milling",
+"Drilling"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-30",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Upon annealing, eutectoid steel changed to which of the following?",
+"options": [
+"Perlite",
+"Cementite",
+"Martensite",
+"Austenite"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-31",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A taper provided on the pattern for its easy removal from the mould is known as :",
+"options": [
+"Rapping allowance",
+"Draft allowance",
+"Finish allowance",
+"Contraction allowance"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-32",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A gimlet is a hand tool used for which of the following manufacturing process?",
+"options": [
+"Reaming",
+"Marking",
+"Drilling",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-33",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the combustion in a spark ignition engine?",
+"options": [
+"heterogeneous",
+"laminar",
+"homogeneous",
+"none of the mentioned"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-34",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In a micrometre, the anvil is made of :",
+"options": [
+"Carbon steel",
+"Cast iron",
+"Mild steel",
+"Alloy steel"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-35",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What function is M06 code in part programming?",
+"options": [
+"Coolant on",
+"Tool change",
+"Programme end",
+"Spindle stop"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-36",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Iso-octane is characterised by :",
+"options": [
+"It has an octane number of 0",
+"It has an octane number of 50",
+"It has an octane number of 100",
+"None of the mentioned"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-38",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Shafts A and B are made of same material. If the radius of shaft A is one-third that of shaft B, the ratio of torque transmitted by shaft B to that of shaft A is :",
+"options": [
+"3 : 1",
+"9 : 1",
+"27 : 1",
+"81 : 1"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-39",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which one of the following keys is semi-circular in shape?",
+"options": [
+"Feather key",
+"Flat saddle key",
+"Gibb head key",
+"Woodruff key"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-40",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which among the following statement/statements is/are true?\n(i) Flexible couplings are used where the axes of the shafts are laterally misaligned.\n(ii) Rigid coupling is used where there is a perfect alignment of shafts to be joined.\n(iii) Oldham coupling is an example for rigid couplings.",
+"options": [
+"(i) only",
+"(ii) only",
+"(i) and (ii) only",
+"(i), (ii) and (iii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-41",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which among the following statement/statements is/ are true about journal bearings?\n(i) Journal bearing is an anti-friction bearing.\n(ii) In journal bearing, the loading is parallel to the bearing axis.\n(iii) In journal bearing, the bearing pressure acts normal to the shaft axis.\n(iv) Journal bearings rotate along with the shaft.",
+"options": [
+"(i) and (iii) only",
+"(ii) only",
+"(iii) only",
+"(i), (ii), (iii) and (iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-44",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which among the following statement/statements is/are true?\n(i) An idler pulley is used to maintain constant tension on the belt.\n(ii) Belt drive is a positive drive.\n(iii) ‘V’ belt drives are used when the distance between the driver and driven pulleys is more.\n(iv) Crowning of pulley is done to avoid the belt from slipping.",
+"options": [
+"(i) and (iv) only",
+"(i) and (ii) only",
+"(iii) and (iv) only",
+"(i) and (iii) only"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-48",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The heat absorbed by a substance without changing its Physical state is :",
+"options": [
+"Sensible heat",
+"Latent heat",
+"Specific heat",
+"Heat capacity"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-50",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Very high temperatures are measured using :",
+"options": [
+"Bolometer",
+"Pyrometer",
+"Rotameter",
+"Anemometer"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-51",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The power generated by the engine is called :",
+"options": [
+"Brake power",
+"Indicated power",
+"Mechanical power",
+"Real power"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-52",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The process in which the sheet metal is cut through part of its length and the cut portion is then bend to form tabs and louvers is called :",
+"options": [
+"Parting",
+"Slitting",
+"Lancing",
+"Blanking"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-53",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The associated state of stress in blanking is :",
+"options": [
+"Tension",
+"Compression",
+"Shear",
+"Tension and shear"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-56",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The heights and base perimeters of two right circular cones are in the ratios 1:10 and 10:5 respectively. The ratio of their volumes is :",
+"options": [
+"1:10",
+"1:100",
+"2:5",
+"2:25"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-57",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "If the length of a rectangle is increased by 10% and breadth decreased by 10%, then the new area of the rectangle :",
+"options": [
+"increases by 1%",
+"decreases by 1%",
+"increases by 10%",
+"decreases by 10%"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-60",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In order to block the pipe at one end, which of the following is used :",
+"options": [
+"Coupling",
+"Plug",
+"Bend",
+"Cross"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-61",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Once through boilers are :",
+"options": [
+"Water tube boilers",
+"Fire tube boilers",
+"Super critical boilers",
+"Combination of fire tube and water tube boilers"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-62",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Pipe fitting used to connect a branch right angle to the main pipe :",
+"options": [
+"Coupling",
+"Elbow",
+"Tee",
+"Union"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-63",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following type of actuators is most commonly used in control valves?",
+"options": [
+"Manual",
+"Hydraulic",
+"Electric",
+"Pneumatic"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-64",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "If the ratio of inner diameter to wall thickness of a cylinder is more than 15, it is called :",
+"options": [
+"Moderate cylinder",
+"Thin cylinder",
+"Thick cylinder",
+"Long cylinder"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-65",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Choose a boiler accessory from the following :",
+"options": [
+"Air preheater",
+"Pressure gauge",
+"Blow down cock",
+"Fusible plug"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-66",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The pressure switch is used to :",
+"options": [
+"Start a motor",
+"Energize a solenoid",
+"Stop a motor",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-67",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The compressed air flows to the actuator through",
+"options": [
+"Shafts",
+"Motor",
+"Flow control valve",
+"Pipes and valves"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-68",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The boiler accessories used to recover some of the heat carried away in the flue gases up the chimney and to heat the feed water :",
+"options": [
+"Economizer",
+"Air preheater",
+"Inter cooler",
+"Super heater"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-69",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Selection of a compressor is based on the following factor :",
+"options": [
+"Viscosity of the liquids used",
+"Volumetric efficiency",
+"Type of oil filter required",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-70",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The instrument not used for measuring angles :",
+"options": [
+"Bevel protractor",
+"Clinometer",
+"Optical flat",
+"Protractor head"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-71",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Distance of the centre of gravity of a right circular cone from its base :",
+"options": [
+"h/4",
+"h/3",
+"h/5",
+"h/2"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-72",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The instrument used for measuring the hole of diameter 1.5 mm :",
+"options": [
+"Ring gauge",
+"Go and No-go gauge",
+"Slip gauge",
+"Pin gauge"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-73",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the direction of frictional force against a moving object?",
+"options": [
+"Inclined to the object",
+"Opposite to the object",
+"Parallel to the object",
+"Perpendicular to the object"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-74",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Find out the length of an arc of a sector, whose perimeter is 64.8 cm and radius is 12.4 cm :",
+"options": [
+"42 cm",
+"40 cm",
+"45 cm",
+"41 cm"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-75",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the ratio of change in length to original length?",
+"options": [
+"Volumetric strain",
+"Poisson’s ratio",
+"Linear strain",
+"Lateral strain"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-78",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "______________ tool is used for laying out large circles.",
+"options": [
+"Divider",
+"Scriber",
+"Try square",
+"Trammel"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-79",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the primary objective of designing a machine foundation?",
+"options": [
+"To support the machine’s weight",
+"To absorb machine vibrations",
+"To maximize machine efficiency",
+"To enhance aesthetics"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-80",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which material is commonly used for machine foundations due to its high resistance to vibrations?",
+"options": [
+"Steel",
+"Wood",
+"Concrete",
+"Aluminum"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-81",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "The goal of optimizing process paths in a production system is to :",
+"options": [
+"Maximize machine idle time",
+"Improve product aesthetics",
+"Increase work-in-progress inventory",
+"Minimize production cost and time"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-82",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of the following processes involves heating a metal to a high temperature and then cooling it rapidly in water or oil?",
+"options": [
+"Quenching",
+"Annealing",
+"Normalizing",
+"Tempering"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-83",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which heat treatment process involves heating the material to a specific temperature and then cooling it slowly in air?",
+"options": [
+"Quenching",
+"Annealing",
+"Normalizing",
+"Case hardening"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-84",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which component of the computer is responsible for temporary data storage while the computer is running?",
+"options": [
+"RAM",
+"Hard Drive",
+"ROM",
+"Cache"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-85",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the purpose of the OFFSET command in AutoCAD?",
+"options": [
+"To move objects",
+"To create parallel lines",
+"To change object properties",
+"To measure distances"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-86",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which AutoCAD command is used to trim unwanted parts of an object?",
+"options": [
+"CUT",
+"EXTEND",
+"TRIM",
+"ERASE"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-87",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which of these commands is used to join two objects in AutoCAD?",
+"options": [
+"UNION",
+"JOIN",
+"GROUP",
+"MERGE"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-88",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In 3D modeling, which axis is added to define depth?",
+"options": [
+"X-axis",
+"Y-axis",
+"Z-axis",
+"W-axis"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-89",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What does the EXTRUDE command do in AutoCAD?",
+"options": [
+"Creates a 3D solid from a 2D shape",
+"Moves objects along the Z-axis",
+"Rotates a 3D object",
+"Splits a 3D solid"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-90",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which command is used to create a hollow space within a solid object in AutoCAD?",
+"options": [
+"OFFSET",
+"HOLLOW",
+"CHAMFER",
+"SHELL"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-91",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In AutoCAD, what does the PURGE command do?",
+"options": [
+"Exports the file to a different format",
+"Cleans up the drawing area",
+"Compresses the file size",
+"Deletes unused layers, blocks and styles"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-92",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "What is the purpose of the POLYLINE command in AutoCAD?",
+"options": [
+"To draw a single straight line",
+"To create a connected sequence of line and arc segments",
+"To join multiple objects",
+"To erase multiple lines"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-94",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In assembly drawings, which symbol represents a threaded hole?",
+"options": [
+"A circle with diagonal lines",
+"A circle with a cross inside",
+"A circle with a single dashed line",
+"A hexagonal outline"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-95",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "A shopkeeper buys an item for Rs. 400 and sells it for Rs. 500. What is the profit percentage?",
+"options": [
+"20%",
+"25%",
+"15%",
+"10%"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-96",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which geometric constraint in Solid Works ensures that two lines lie along the same infinite line?",
+"options": [
+"Parallel",
+"Coincident",
+"Collinear",
+"Perpendicular"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-97",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In Autodesk Inventor, which feature ensures that a sketch entity is tangent to a curve or circle?",
+"options": [
+"Coincident",
+"Tangent",
+"Perpendicular",
+"Concentric"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-98",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "In AutoCAD Inventor, which operation is used to create a solid body from a closed sketch by adding material perpendicular to the sketch?",
+"options": [
+"Extrude",
+"Sweep",
+"Revolve",
+"Loft"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-22-2025-99",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Job knowledge",
+"question": "Which Solid Works feature is used to create a feature by adding material along a guide curve?",
+"options": [
+"Extrude",
+"Loft",
+"Revolve",
+"Sweep"
+],
+"answer": 3,
+"explanation": ""
+}
+]

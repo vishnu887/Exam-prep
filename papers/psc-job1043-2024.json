@@ -1,0 +1,1322 @@
+[
+{
+"id": "psc-job1043-2024-8",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the purpose of using a selective medium in microbiological culture?",
+"options": [
+"To differentiate between organisms based on biochemical properties",
+"To grow all types of organisms",
+"To support the growth of fastidious organisms",
+"To inhibit the growth of certain organisms while allowing others to grow"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-9",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which medium is specifically designed for the isolation of Gram-positive bacteria, inhibiting Gram-negative bacteria?",
+"options": [
+"MacConkey agar",
+"Mannitol salt agar",
+"Eosin methylene blue agar",
+"Blood agar"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-10",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which type of wastewater treatment involves the use of microorganisms to decompose organic matter?",
+"options": [
+"Primary treatment",
+"Secondary treatment",
+"Tertiary treatment",
+"Quaternary treatment"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-11",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is the most effective method to prevent the spread of many infectious diseases?",
+"options": [
+"Regular use of antibiotics",
+"Quarantine of infected individuals",
+"Vaccination",
+"Handwashing with soap and water"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-12",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is an example of a vector-borne disease?",
+"options": [
+"Tuberculosis",
+"Influenza",
+"Malaria",
+"Hepatitis A"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-13",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which waterborne disease is caused by a protozoan parasite and can lead to severe diarrhoea?",
+"options": [
+"Cholera",
+"Typhoid fever",
+"Giardiasis",
+"Legionellosis"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-14",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following antibiotics is effective against a wide range of both Gram-positive and Gram-negative bacteria?",
+"options": [
+"Isoniazid",
+"Rifampin",
+"Ciprofloxacin",
+"Vancomycin"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-15",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is a mechanism by which bacteria develop resistance to antibiotics?",
+"options": [
+"Increased membrane permeability",
+"Efflux pumps that remove the antibiotic from the cell",
+"Decreased expression of efflux pumps",
+"Reduced production of enzymes that degrade the antibiotic"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-16",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which class of antibiotics inhibits bacterial protein synthesis by binding to the 50S ribosomal subunit?",
+"options": [
+"Penicillins",
+"Aminoglycosides",
+"Macrolides",
+"Tetracyclines"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-17",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In fluorescence microscopy, the fluorescent dyes used are excited by which type of light?",
+"options": [
+"Infrared light",
+"Ultraviolet light",
+"Visible light",
+"X-rays"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-18",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The Gram staining technique differentiates bacteria based on the composition of their :",
+"options": [
+"Cytoplasm",
+"Ribosomes",
+"Cell wall",
+"Capsule"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-19",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which class of antibiotics inhibits bacterial protein synthesis by binding to the 50S ribosomal subunit?",
+"options": [
+"Penicillins",
+"Aminoglycosides",
+"Macrolides",
+"Tetracyclines"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-20",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which method is used to increase the contrast of specimens in TEM?",
+"options": [
+"Coating with heavy metals",
+"Using phase contrast",
+"Staining with fluorescent dyes",
+"Immersion in oil"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-21",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is used in cold sterilisation?",
+"options": [
+"Ultrasonic waves",
+"Ultraviolet rays",
+"Infrared ray",
+"Gamma rays"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-22",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Toxins are produced by bacteria in :",
+"options": [
+"Lag phase",
+"Log phase",
+"Stationary phase",
+"Phase of decline"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-23",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Organelle involved in bacterial respiration is :",
+"options": [
+"Plasma membrane",
+"Pili",
+"Mesosome",
+"Flagella"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-24",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The enzyme which is absent in anaerobes is :",
+"options": [
+"Oxidase",
+"Catalase",
+"Urease",
+"Nitrate reductase"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-25",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Enhancement of virulence in bacteria is called :",
+"options": [
+"Attentuation",
+"Extrapolation",
+"Exaltation",
+"Pathogenicity"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-26",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A population of bacteria derived by binary fission from a single cell is called :",
+"options": [
+"Strain",
+"Clone",
+"Species",
+"Biotype"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-27",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Organisms which prefer cold environments with optimum growth temperature of 15°C or below are :",
+"options": [
+"Mesophilic",
+"Thermophilic",
+"Psychrophilic",
+"Hyperthermophilic"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-28",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Culture Media used for Anaerobic organisms :",
+"options": [
+"Nutrient broth",
+"Robertson’s Cooked meat broth",
+"Selenite F broth",
+"Peptone water"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-29",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Capnophilic bacteria require –––––––––––– for growth and multiplication.",
+"options": [
+"Nitrous oxide",
+"Cadmium",
+"Selenium sulphate",
+"Carbon dioxide"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-30",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Total energy production from One Glucose molecule is :",
+"options": [
+"34 ATP",
+"36 ATP",
+"38 ATP",
+"40 ATP"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-31",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "T lymphocytes are identified by :",
+"options": [
+"Rosette formation with sheep RBC",
+"Immunoglobulin on its surface",
+"EAC rosette with sheep RBC",
+"Have filamentous projections on its surface"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-32",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The immunoglobulin class is determined by :",
+"options": [
+"Heavy chain isotype",
+"Light chain isotype",
+"Variable portion of Ig molecule",
+"Constant region of Ig molecule"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-33",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Type of immune response in transplant rejection is :",
+"options": [
+"Type I",
+"Type II",
+"Type III",
+"Type IV"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-34",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Grafts transplanted between identical twins :",
+"options": [
+"Autograft",
+"Homograft",
+"Isograft",
+"Allograft"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-35",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which one of the following could function both as central and peripheral lymphoid organ?",
+"options": [
+"Liver",
+"Bone marrow",
+"Thymus",
+"Lymph nodes"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-36",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Antigen recognition on the surface of the Antigen presenting cell is by :",
+"options": [
+"T cell recognition Antigen",
+"Fc part of immunoglobulin",
+"Fab part of immunoglobulin",
+"B cell recognition Antigen"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-37",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "When a soluble antigen combines with its antibody in the presence of electrolytes at suitable temperature and pH, the reaction is :",
+"options": [
+"Agglutination",
+"Precipitation",
+"Passive agglutination",
+"Reverse passive agglutination"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-38",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which blood group antibody is IgG class?",
+"options": [
+"Anti A1",
+"Anti B",
+"Anti A2",
+"Anti Rh"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-40",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A substance reacts with an antibody but no antibody formation in its native state is called :",
+"options": [
+"Antigen",
+"Allergen",
+"Adjuvant",
+"Hapten"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-41",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A method of horizontal gene transfer among prokaryotes in which DNA is transferred from one cell to another via a replicating virus :",
+"options": [
+"Transduction",
+"Transformation",
+"Transcription",
+"Conjugation"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-42",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A DNA gene synthesized from an RNA template is :",
+"options": [
+"Complementary DNA",
+"Reverse transcription",
+"Recombinant DNA",
+"Probe DNA"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-43",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A type of electrophoresis which is extensively used for the quantification and analysis of proteins?",
+"options": [
+"Immunoelectrophoresis",
+"Gel electrophoresis",
+"2D electrophoresis",
+"All of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-44",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Auxotrophic mutants are referred to as :",
+"options": [
+"Revertant",
+"Wild type",
+"Nutritional",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-45",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Beer Lambert’s law gives the relation between which of the following?",
+"options": [
+"Reflected radiation and concentration",
+"Energy absorption and reflected radiation",
+"Scattered radiation and concentration",
+"Energy absorption and concentration"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-46",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Choose the false statement concerning vectors in recombinant DNA technology :",
+"options": [
+"Vectors must contain genes for self-replication",
+"Vectors are small enough to manipulate outside a cell",
+"Vectors contain a recognizable genetic marker",
+"Vectors survive inside cells"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-47",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "DNA repair system that is used to remove pyrimidine dimers formed by UV radiation :",
+"options": [
+"Nucleotide excision Repair",
+"Base excision Repair",
+"Mismatch repair",
+"SOS response"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-48",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "–––––––––––– is used as a media for density gradient.",
+"options": [
+"Agarose",
+"Ficoll",
+"Luria broth",
+"Propylene glycol"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-49",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Ethidium bromide is used in gel electrophoresis :",
+"options": [
+"Stain DNA and make it visible under UV light",
+"Color the gel",
+"Enhance the conductivity of the gel",
+"Increase viscosity of the gel"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-50",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In a native PAGE, proteins are separated on the basis of :",
+"options": [
+"Net positive charges size",
+"Net negative charge",
+"Net positive charge",
+"Net charge and size"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-51",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Light source used in Uv-Vis spectroscopy :",
+"options": [
+"LASER",
+"Xenon lamp",
+"Sodium vapour lamp",
+"Tungsten lamp"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-53",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "One cell takes DNA from the other and inserts it into its chromosome despite the fact that the two cells are completely unrelated. The procedure is :",
+"options": [
+"Horizontal gene transfer",
+"Transposition",
+"Crossing over of DNA from the two cells",
+"Vertical gene transfer"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-54",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Plasmids are :",
+"options": [
+"Transposons",
+"Chromosome",
+"Accessory genetic information",
+"RNA found in bacterial cells"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-55",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The study of genomes recovered from natural samples without first isolating members of the microbial community and growing them in pure cultures :",
+"options": [
+"Phenomics",
+"Proteomics",
+"Metabolomics",
+"Metagenomics"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-56",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The process used in the laboratory to produce millions of copies of DNA is :",
+"options": [
+"In situ polymerization",
+"Fluctuation test",
+"Polymerase Chain Reaction (PCR)",
+"Reverse transcriptase"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-57",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Transposons are :",
+"options": [
+"Jumping genes",
+"Inverted repeat",
+"Insertion sequences",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-58",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is not a type of centrifugation?",
+"options": [
+"Disk stack separator",
+"Microfiltration",
+"Tubular centrifuge",
+"Hydro cyclone"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-59",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "DNA fingerprinting consists of identifying individuals or organisms by their unique :",
+"options": [
+"A series of clones containing the entire genome of a microbe",
+"Recombinant microbial cells",
+"Restriction enzyme fragments of DNA molecules",
+"Single-stranded DNA localized on a substrate"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-60",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which statement is not true regarding difference between prokaryotes and eukaryotes?",
+"options": [
+"Chromosomes in prokaryotes are circular while linear in eukaryotes",
+"Polyribosomes are present in prokaryotes but not by eukaryotes",
+"Cytoplasm is the site of transcription and translation occur in prokaryotes but not in eukaryotes",
+"Prokaryotes have one copy of each gene while eukaryotes have two copies of each gene"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-61",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Growth of culture without the presence of added free water is :",
+"options": [
+"Fluidized bed reactor",
+"Solid state fermentation",
+"Dialysis culture unit",
+"Fixed bed reactor"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-62",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Phenylacetic acid is added as a precursor to maximize the production of antibiotic :",
+"options": [
+"Penicillin G",
+"Streptomycin",
+"Both",
+"None"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-63",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The amino acids lysine and –––––––––– are used in the food industry as nutritional supplements in bread products and as flavor enhancing compounds such as monosodium glutamate.",
+"options": [
+"Glutamic acid",
+"Methionine",
+"Valine",
+"Phenyl alanine"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-64",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Citric acid is produced by the microorganism :",
+"options": [
+"Rhizopus nigricans",
+"Aspergillus niger",
+"Acetobacter",
+"Lactobacillus"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-65",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Antibiotics and mycotoxins falls under which category of microbial products :",
+"options": [
+"Primary metabolites",
+"Secondary metabolites",
+"Both",
+"None"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-66",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In continuous culture techniques using chemostat, cell output is improved by maintain microorganisms in –––––––––– phase.",
+"options": [
+"Lag",
+"Logarithmic",
+"Stationary",
+"Decline"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-68",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "An industrial strain or microorganism should ideally exhibit :",
+"options": [
+"Genetic stability",
+"Safety, non-pathogenicity",
+"Efficient production",
+"All of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-69",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "–––––––––– are used as nitrogen source in fermentation media.",
+"options": [
+"Corn steep liquor",
+"Yeast extracts",
+"Soya meal",
+"All of these"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-70",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "–––––––––– have been particularly useful for biomass production for animal feed.",
+"options": [
+"Tray fermenters",
+"Column bioreactors",
+"Fluidized bed reactor",
+"None"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-71",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Benzoate shows greatest antimicrobial activity at –––––––––– pH.",
+"options": [
+"4",
+"6",
+"8",
+"10"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-72",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Homofermentative lactic acid bacteria lacks the enzyme :",
+"options": [
+"Aldolase",
+"Phosphoketolase",
+"Hexose isomerase",
+"All of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-73",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Yoghurt is produced using a mixed culture of Streptococcus thermophiles and Lactobacillus bulgaricus in the ratio :",
+"options": [
+"2 : 1",
+"2 : 3",
+"1 : 1",
+"1 : 2"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-74",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Propionibacterium shermanii is added to –––––––––– cheese for flavour development and eye formation.",
+"options": [
+"Camembert",
+"Blue",
+"Feta",
+"Swiss"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-75",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "–––––––––– is a staple food of West Africa prepared by fermenting root of cassava plant.",
+"options": [
+"Gari",
+"Tempeh",
+"Ogi",
+"Miso"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-76",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Sake is an alcoholic beverage prepared from :",
+"options": [
+"Steamed rice",
+"Coffee beans",
+"Apple juice",
+"Palm sap"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-77",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "‘Black leg’ in potatoes is caused by –––––––––– sp.",
+"options": [
+"Erwinia",
+"Bacillus",
+"Xanthomonas",
+"Pseudomonas"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-78",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Cereolysin is a thiol activated toxin produced by :",
+"options": [
+"Clostridium perfringens",
+"Bacillus cereus",
+"Staphylococcus aureus",
+"Campylobacter"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-79",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Food borne outbreaks associated with egg and poultry products are generally caused by :",
+"options": [
+"Salmonella",
+"Listeria",
+"Bacillus",
+"Clostridium"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-80",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Alarm water content is the water content that should not be exceeded if –––––––––– is to be avoided.",
+"options": [
+"Bacterial growth",
+"Mold growth",
+"Viral growth",
+"None"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-81",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Bacillus anthracis was isolated by :",
+"options": [
+"Louis Pasteur",
+"Robert Koch",
+"Antonie von Leeuwenhoek",
+"Joseph Lister"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-82",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In which organ does Salmonella Typhi exist in carriers?",
+"options": [
+"Lungs",
+"Pancreas",
+"Gall bladder",
+"Spleen"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-83",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Warthin-Starry silver staining is used for demonstration of :",
+"options": [
+"Leptospira",
+"Staphylococci",
+"Haemophilus",
+"Brucella"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-84",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Urea breath test is used to diagnose :",
+"options": [
+"Actinomycetes",
+"Yersinia enterocolitica",
+"Helicobacter pylori",
+"Plesiomonas"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-85",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Toxin produced by certain strains of both E.coli and Shigella :",
+"options": [
+"Heat labile toxin",
+"Heat stable toxin",
+"Shiga toxin",
+"Cholera toxin"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-86",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In its action, Diphtheria toxin resembles the toxin of :",
+"options": [
+"Staphylococcus aureus",
+"Bacillus cereus",
+"Clostridium perfringes",
+"Pseudomonas aeruginosa"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-87",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The most common agent causing respiratory infection in cystic fibrosis patients :",
+"options": [
+"Pseudomonas aeruginosa",
+"E.coli",
+"Staphylococcus aureus",
+"Bordetella"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-88",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Appearance of Bordetella in Gram’s smear resembles :",
+"options": [
+"Palisading",
+"Cuneiform",
+"Thumb print",
+"Boxcar"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-89",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following pneumococcal vaccine is not recommended for children under 2 years of age?",
+"options": [
+"7 valent conjugate vaccine",
+"23 valent polysaccharide vaccine",
+"13 valent conjugate vaccine",
+"All of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-90",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Reduction of disease incidence, prevalence, morbidity or mortality to a locally acceptable level as a result of deliberate efforts is known as :",
+"options": [
+"Eradication",
+"Elimination",
+"Control",
+"Source reduction"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-92",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Trickling filter method is used in which of the following :",
+"options": [
+"Primary sewage treatment",
+"Sewage effluent disposal",
+"Secondary sewage treatment",
+"Screening of sewage"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-93",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Ground water include all except :",
+"options": [
+"Shallow wells",
+"Deep wells",
+"Spring",
+"Lakes"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-94",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Chlorine demand is measured by :",
+"options": [
+"Horrock’s apparatus",
+"Chlorimeter",
+"Double pot",
+"Berkfeld filter"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-95",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Evaluation of the quality of air can be performed by all the following method except :",
+"options": [
+"Settle plate",
+"Slit sampler",
+"Particle count",
+"Sweep plate method"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-96",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following method is used for detection of endotoxin in water?",
+"options": [
+"Multiple tube method",
+"Membrane filtration method",
+"Limulus amebocyte lysate assay",
+"Slit sampler method"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-97",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "HEPA filter used in biosafety cabinet is :",
+"options": [
+"High energy particulate air",
+"Highly equipped particulate air",
+"High effective particulate air",
+"High efficiency particulate air"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-98",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is the heart of the activated sludge process?",
+"options": [
+"Primary sedimentation tank",
+"Aeration tank",
+"Sludge digestion tank",
+"Secondary sedimentation tank"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1043-2024-99",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is not used to express the strength of sewage?",
+"options": [
+"E.coli count",
+"Biochemical oxygen demand",
+"Suspended solids",
+"Chemical oxygen demand"
+],
+"answer": 0,
+"explanation": ""
+}
+]

@@ -1,0 +1,977 @@
+[
+{
+"id": "psc-159-2024-1",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which among the following steel rule is used to be measure the depth of a key way and smaller dia holes where the ordinary steel rule cannot reach ?",
+"options": [
+"Short steel rule",
+"Narrow steel rule",
+"Hook rule",
+"Plain steel rule"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-2",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which among the following hammer is used to spread the metal in one direction ?",
+"options": [
+"Straight pein hammer",
+"Ball pein hammer",
+"Sledge hammer",
+"Cross pein hammer"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-3",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "According to the grade which file is used for heavy reduction of materials ?",
+"options": [
+"Rough file",
+"Second cut file",
+"Bastard file",
+"Smooth file"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-4",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The accuracy of measurement by a Try square is about ________ per 10 mm length.",
+"options": [
+"2 mm",
+"0.2 mm",
+"0.02 mm",
+"0.002 mm"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-6",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which punch is used to make light punching marks for position dividers ?",
+"options": [
+"Prick punch",
+"dot punch",
+"Centre punch",
+"Hollow punch"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-7",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Narrow surface along the groove of the twist drill which keep the drill aligned is called",
+"options": [
+"Heel",
+"margin",
+"Body",
+"Flute"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-8",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "According to the Rake angles, machine Taps are classified into",
+"options": [
+"1",
+"2",
+"3",
+"4"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-9",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is not to be used for cutting new threads ?",
+"options": [
+"die nut",
+"Button die",
+"Circular split die",
+"Adjustable screw plate die"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-10",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is used for removing broken Tap ?",
+"options": [
+"Tap extractor",
+"Use of punch",
+"Use of Tac welding",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-11",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which property of tool material to prevent breakage or bending of cutting tool when sudden load or impact applied ?",
+"options": [
+"Tenacity",
+"Hardness",
+"Toughness",
+"Brittleness"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-12",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the recommended cutting speed for Turning Aluminium ?",
+"options": [
+"70 – 100",
+"90 – 115",
+"35 – 65",
+"55 – 80"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-14",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which mechanism is used in a spring pole lathe to rotate the workpiece ?",
+"options": [
+"By motor",
+"By pedal",
+"By clutch",
+"By lever"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-16",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which type of thread is provided in a four jaw chuck screw shaft ?",
+"options": [
+"Right hand acme",
+"Right hand BSW",
+"left hand BSW",
+"left hand square"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-17",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which part is ‘H’ shaped iron casting on lathe bed ways ?",
+"options": [
+"Apron",
+"Cross slide",
+"Saddle",
+"Compound rest"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-18",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which accessory is used along with the bent type carrier to transfer the drive from spindle to workpiece ?",
+"options": [
+"driving plate",
+"Angle plate",
+"Scroll plate",
+"Catch plate"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-19",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "To avoid over hanging problems while turning lengthy job ; which work holding method is suitable from following ?",
+"options": [
+"In between centres",
+"By using magnetic chuck",
+"By using four jaw chuck",
+"By using collet chuck"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-20",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which is the function of tumbler gear ?",
+"options": [
+"To change spindle speed",
+"To change direction of spindle",
+"To change direction of lead screw",
+"To transmit drive from carriage"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-22",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the name of machining operation ‘Beveling the end of previously drilled hole’ ?",
+"options": [
+"Boring",
+"Counter boring",
+"Spot facing",
+"Counter sinking"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-23",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which part of micrometer ensures uniform pressure between measuring faces ?",
+"options": [
+"Sleeve",
+"Ratchet Stop",
+"Spindle lock",
+"Thimble"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-24",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which part of drill is used for measuring the drill diameter ?",
+"options": [
+"margin",
+"Point",
+"Flute",
+"Helix"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-25",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which type of hand reamer used for reaming internal morse tapered holes ?",
+"options": [
+"Socket reamer",
+"Taper pin reamer",
+"Taper shank helical fluted reamer",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-26",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In the letter series drill, what is the diameter of letter ‘A’ drill ?",
+"options": [
+"10.490 mm",
+"5.120 mm",
+"5.944 mm",
+"10.262 mm"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-27",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which is the angle formed by cutting edges of taper and reamer axis ?",
+"options": [
+"Bevel angle",
+"Taper lead angle",
+"Cutting edge angle",
+"Taper clearance angle"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-29",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the least count of commonly used metric three point internal micrometer ?",
+"options": [
+"0.001 mm",
+"0.005 mm",
+"0.05 mm",
+"0.0001 mm"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-31",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The name of beveled surface of the outside micrometer, in which the graduation is marked fitting ?",
+"options": [
+"Barrel",
+"Thimple",
+"Sleeve",
+"Vernier block"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-32",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which are correct statement in the case of digital micrometer ?\nI. The lCd displays measuring data and makes direct read out with resolution of 0.001 mm.\nII. lCd displays measuring data and makes direct read out with resolution of 0.005 mm.\nIII. Measuring faces are made out of alloy steel and finished to a perfectly flat surface.\nIV. It’s provided with Carbide tipped measuring faces.",
+"options": [
+"I and II",
+"II and III",
+"I and IV",
+"I and III"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-33",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which are correct statement in the case of outside micrometer ?\nI. The circumference of the bevel edge of the thimble is graduated into 50 divisions.\nII. The circumference of the bevel edge of the thimble is graduated into 25 divisions.\nIII. In metric micrometers the pitch of the spindle thread is 0.5 mm.\nIV. In metric micrometers the pitch of the spindle thread is 0.01 mm.",
+"options": [
+"I and II",
+"II and III",
+"III and IV",
+"I and III"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-39",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The scale graduations or divisions are marked on the beam of Vernier Calliper is known as",
+"options": [
+"Vernier scale",
+"main scale",
+"Pitch scale",
+"Barrel reading"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-40",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The micrometer is a precision instrument, which is works on the principle of",
+"options": [
+"Acme thread mechanism",
+"Crown and spindle",
+"Screw and nut",
+"Rack and pinion"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-41",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which one is the example of gravity feed method in lubrication ?",
+"options": [
+"Wick feed method",
+"Ring oiling",
+"Grease cup",
+"Stauffer screw down method"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-42",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which one of the following is not the property of a good lubricant ?",
+"options": [
+"Low pour point",
+"High fire point",
+"Low flash point",
+"High viscosity"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-43",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The selection of a coolant does not depend on",
+"options": [
+"The type of operation",
+"Surface finish required",
+"The type of workpiece material",
+"The density of coolant"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-44",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the pitch of medium knurling ?",
+"options": [
+"1.5 mm",
+"1.25 mm",
+"0.75 mm",
+"1.75 mm"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-45",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The device is used to hold machining outside diameter of a job with reference to their bore accurately is",
+"options": [
+"Face plate",
+"Catch plate",
+"mandrel",
+"Collet"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-46",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In BIS system of limits and fits, the difference between maximum limit of size and minimum limit of size of a component is called",
+"options": [
+"lower deviation",
+"Allowance",
+"Tolerance",
+"Upper deviation"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-47",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Expression 20 H7/p6 represent a type of Fit. In this letter “H” denotes",
+"options": [
+"Upper deviation of hole",
+"Fundamental deviation of hole",
+"Fundamental deviation of shaft",
+"Actual deviation hole"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-48",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In a clearance fit, the difference between the minimum size of hole and maximum size of shaft is",
+"options": [
+"maximum clearance",
+"minimum interference",
+"minimum clearance",
+"maximum allowance"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-49",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The device used to drive the work during turning in between centre is",
+"options": [
+"driving plate",
+"lathe carrier",
+"Face plate",
+"Chuck"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-50",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which lathe centre is used while facing the job without disturbing the setting ?",
+"options": [
+"Half centre",
+"Ball centre",
+"Swivel V centre",
+"Tipped centre"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-51",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The follower rest is fixed on",
+"options": [
+"The backend of carriage",
+"Inner guide ways of lathe bed",
+"Outer guideways of lathe bed",
+"Over the tool post"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-52",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The plunger type dial indicator working on principle of",
+"options": [
+"lever and scroll mechanism",
+"Rack and pinion mechanism",
+"Worm and worm wheel mechanism",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-53",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The tool centre height can be adjusted in a four bolt tool post by using",
+"options": [
+"Parallel packing",
+"Adjusting rocker",
+"Set screws",
+"Tool post adgusting lever"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-54",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Expression 25 H7/p6 is clearance fit from the chart, deviation for 25 H7 is – 0 and + 0.021 and for 25p6 is + 0.022 and + 0.035. What is the maximum interference of this fit ?",
+"options": [
+"– 0.001",
+"+ 0.056",
+"– 0.035",
+"– 0.014"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-55",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Callipers along with steel rule can measure the diameter of a job to an accuracy of",
+"options": [
+"1 mm",
+"0.5 mm",
+"0.1 mm",
+"0.005 mm"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-56",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "metric tapers are expressed in which unit ?",
+"options": [
+"Number",
+"Ratio",
+"degree",
+"Taper parameter"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-58",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which letter is indicated conicity of taper ?",
+"options": [
+"T",
+"A",
+"K",
+"C"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-59",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In assembled parts which one provides self alignment ?",
+"options": [
+"Split pin",
+"Bolt and nut",
+"Taper",
+"Rivet"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-60",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Tapers can be expressed by",
+"options": [
+"Small dia and length",
+"Big dia, small dia, length",
+"Big dia, length",
+"Small dia, big dia"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-61",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The ratio between the opposite side to the adjacent side of a right angled triangle is",
+"options": [
+"tan value",
+"sine value",
+"cos value",
+"cot value"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-63",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The diameter of taper pin is specified by",
+"options": [
+"Big diameter",
+"length of taper",
+"Big dia length",
+"Small diameter"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-65",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Using compound slide method which one is not produced ?",
+"options": [
+"Taper turning external",
+"Plain boring",
+"Taper thread cutting",
+"Taper turning internal"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-67",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the taper ratio of British standard pin taper ?",
+"options": [
+"1 : 30",
+"1 : 20",
+"1 : 48",
+"1 : 50"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-69",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "morse standard taper is available in",
+"options": [
+"16 Nos.",
+"12 Nos.",
+"10 Nos.",
+"8 Nos."
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-71",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is false ?",
+"options": [
+"Threads are used for transmission of motion",
+"Pitch and lead of a single start thread is equal",
+"If the tightening force on the screw thread is applied in anti-clockwise direction the thread is said to be right hand thread",
+"Thread angle is the included angle between two flanks of the thread"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-73",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Name the type of thread whose one flank is perpendicular to the axis of the thread and the other flank is inclined.",
+"options": [
+"Acme thread",
+"Knuckle thread",
+"Buttress thread",
+"Worm thread"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-79",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which driver gear is used to cut 3 mm pitch thread on a 6 mm pitch lead screw lathe, if the driven gear have 120 teeth ?",
+"options": [
+"60 teeth",
+"80 teeth",
+"90 teeth",
+"100 teeth"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-82",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following criteria is used for the selection of interchangeable anvil of a screw thread micrometer ?",
+"options": [
+"Angle of thread",
+"major diameter of thread",
+"Root diameter of thread",
+"Pitch and profile of thread"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-85",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following thread is used in railway carriage coupling ?",
+"options": [
+"Square thread",
+"Acme thread",
+"Knuckle thread",
+"Buttress thread"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-87",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A point to point control system is suitable only for",
+"options": [
+"milling operation",
+"Turning operation",
+"Thread cutting operation",
+"drilling operation"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-88",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which G code is used for data input in mm ?",
+"options": [
+"G28",
+"G20",
+"G21",
+"G90"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-89",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is used to get drives to CNC machines ?",
+"options": [
+"Sensors and Encoders",
+"Hydraulic system",
+"Axis motors",
+"Power distribution unit"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-91",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "What is the meaning of the given program line ? N006 G00 Z60",
+"options": [
+"Tool retracts from the workpiece",
+"Plain turning operation",
+"Facing operation",
+"Chamfering operation"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-92",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the meaning of W0.5 in the given program line ? G71 P10 Q20 U1.0 W0.5 F0.3",
+"options": [
+"depth of cut per pass in X axis",
+"depth of cut per pass in Z axis",
+"Finishing Allowance in X axis",
+"Finishing Allowance in Z axis"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-93",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following G code is not used for thread cutting ?",
+"options": [
+"G32",
+"G75",
+"G76",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-159-2024-97",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The letter ‘P’ in the ISO designation for lathe tool holders PClNl2525m – 12 indicates",
+"options": [
+"Clamping of insert",
+"Holder style",
+"Shape of insert",
+"length of holder"
+],
+"answer": 0,
+"explanation": ""
+}
+]

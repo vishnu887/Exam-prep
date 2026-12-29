@@ -1,0 +1,1097 @@
+[
+{
+"id": "psc-job1078-2024-8",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the width of the address bus in a 8086 processor?",
+"options": [
+"16 bit",
+"8 bit",
+"20 bit",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-10",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Binary equivalent of the octal number 13.54 is :",
+"options": [
+"1011.1110",
+"1011.1011",
+"1101.1110",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-11",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Next address generator is present in which control memory organization?",
+"options": [
+"Micro-Programmed Control",
+"PLA Control",
+"Sequence Register and Decoder",
+"All the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-13",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The word ‘BEAUTIFUL’ is stored in a memory location with a starting of 1500 in little endian notation. If the processor is a 16 bit and it wants to fetch a word from the memory 1502, what is the word?",
+"options": [
+"BE",
+"LU",
+"AU",
+"FI"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-14",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "8086 is a CISC Processor :",
+"options": [
+"Yes",
+"No",
+"Neither Yes nor No",
+"None"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-15",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Register which is hold the stating address information of a segment in segmented memory organization :",
+"options": [
+"Index register",
+"Off_set register",
+"Segment register",
+"Pointer register"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-16",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is also known as half adder?",
+"options": [
+"EXCLUSIVE OR",
+"EXCLUSIVE AND",
+"NAND circuit",
+"INCLUSIVE OR"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-17",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "From which processor onwards the segmented memory concept implemented :",
+"options": [
+"8088",
+"8085",
+"80286",
+"8086"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-19",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "RISC stands for :",
+"options": [
+"Reuse Instructions Set Computing",
+"Reduced Instruction Set Computing",
+"Reusable Instruction Set Computing",
+"Reduced Instruction Set Computer"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-20",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which pointer can produce carbon copy of printed data?",
+"options": [
+"Thermal printer",
+"Dot matrix",
+"Laser printer",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-21",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In order to transfer huge amount of data which data transfer scheme is suitable :",
+"options": [
+"Program driven",
+"Interrupt Driven",
+"DMA",
+"Synchronous"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-23",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is a Universal Gate?",
+"options": [
+"AND",
+"OR",
+"NAND",
+"EX–OR"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-24",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A positive AND gate is also a negative :",
+"options": [
+"NAND gate",
+"NOR gate",
+"OR gate",
+"AND gate"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-25",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "_________ is the fastest logic family, it’s used in high speed applications.",
+"options": [
+"DCL",
+"TTL",
+"ECL",
+"MOS"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-26",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is NOT a valid deadlock prevention scheme?",
+"options": [
+"Release all resources before requesting a new resource",
+"Number the resources uniquely and never request a lower numbered resource than the last one requested.",
+"Never request a resource after releasing any resource",
+"Request that all required resources be allocated before execution"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-27",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Consider the following statements about process state transitions for a system using pre-emptive scheduling :\nI. A running process can move to ready state.\nII. A ready process can move to running state.\nIII. A blocked process can move to running state.\nIV. A blocked process can move to ready state. Which of the above statements are TRUE?",
+"options": [
+"I, II and III only",
+"II and III only",
+"I, II and IV only",
+"I, II, III and IV only"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-28",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In the context of operating systems, which of the following statements is/are correct with respect to paging?\nI. Paging helps solve the issue of external fragmentation\nII. Page size has no impact on internal fragmentation\nIII. Paging incurs memory overheads\nIV. Multi-level paging is necessary to support pages of different sizes",
+"options": [
+"I and II only",
+"II and III only",
+"I and III only",
+"III and IV only"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-29",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Consider six memory partitions of size 200 KB, 400 KB, 600 KB, 500 KB, 300 KB, and 250 KB, where KB refers to kilobyte. These partitions need to be allotted to four processes of sizes 357 KB, 210 KB, 468 KB and 491 KB in that order. If the best fit algorithm is used, which partitions are NOT allotted to any process?",
+"options": [
+"200 KB and 300 KB",
+"200 KB and 250 KB",
+"250 KB and 300 KB",
+"300 KB and 400 KB"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-30",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A process executes the code: fork ( ); fork ( ); fork ( ); The total number of child processes created is",
+"options": [
+"3",
+"4",
+"7",
+"8"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-31",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A common issue that needs to be avoided while using binary semaphores:",
+"options": [
+"stack overflow",
+"buffer overflow",
+"infinite loops",
+"deadlock"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-32",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following stage triggers the CPU switch from user program to interrupt processing?",
+"options": [
+"I/O request",
+"transfer done",
+"interrupt signalled",
+"interrupt handled"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-33",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In the context of fork ( ), what does the term “orphan process” refer to?",
+"options": [
+"A process that has terminated but still occupies space in the process table",
+"A process that has been killed by the parent process",
+"A child process whose parent has terminated",
+"A process that has no parent processes"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-34",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following instructions should be privileged?",
+"options": [
+"Issue a trap instruction",
+"Set value of timer",
+"Read the clock",
+"Switch from user to kernel mode"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-35",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is true?",
+"options": [
+"Physical address is generated by Memory Management Unit (MMU)",
+"Logical address refer to an actual existing address in memory",
+"Physical address is generated by CPU",
+"Physical address refers to an abstract address"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-36",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement is false about critical section problems?",
+"options": [
+"Semaphore is used to solve critical section problem",
+"Dekker’s algorithm can handle more than two processes efficiently",
+"Progress is a necessary condition for solving critical section problem",
+"Binary semaphores (mutexes) can be used to ensure mutual exclusion"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-37",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In a timeshare operating system, when the time slot assigned to a process is completed, the process switches from the current state to?",
+"options": [
+"Suspended state",
+"Terminated state",
+"Ready state",
+"Blocked state"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-38",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following scheduling reduces process flow time?",
+"options": [
+"FCFS",
+"LIFO",
+"SJF",
+"All of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-39",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "If a page number is not found in the translation lookaside buffer, then it is known as :",
+"options": [
+"Translation Lookaside Buffer miss",
+"Buffer miss",
+"Translation Lookaside Buffer hit",
+"All of the mentioned"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-41",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "An object that groups operations that are all used by some superior level of control, or operations that all use some junior–level set of operations, is a kind of :",
+"options": [
+"Entity abstraction",
+"Action abstraction",
+"Virtual Machine abstraction",
+"Coincidental abstraction"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-42",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statements are correct about Class in JAVA programming?\nI. You can put the two classes into one file, but only one class in the file can be a public class.\nII. The public class must have the same name as the file name.\nIII. Each class in the source code is compiled into a .exe file.",
+"options": [
+"I and II",
+"I and III",
+"I, II and III",
+"II and III"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-43",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In lazy initialization, object reference can be initialized :",
+"options": [
+"at the point the objects are defined",
+"in the constructor for that class",
+"right before you actually need to use that object",
+"using instance initialization"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-44",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Abstract classes can be used to:",
+"options": [
+"instantiate objects",
+"create object reference",
+"initialize objects",
+"copy objects"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-45",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Variables can be declared inside interface declaration. Following are the statements regarding the variables in an interface in JAVA :\nI. They are static.\nII. They cannot be changed by the implementing class.\nIII. Variables are implicitly public. Which of the statements are true?",
+"options": [
+"I and II",
+"II and III",
+"I and III",
+"I, II and III"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-46",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Exception is a subclass of :",
+"options": [
+"Throwable class",
+"Error class",
+"IO class",
+"ClassCast Exception"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-47",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The use of Thread.yield() inside run () is :",
+"options": [
+"synchronize the thread",
+"switch to another task",
+"abort the thread execution",
+"determines if the currently running thread has permission to modify this thread"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-48",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Version control or version management is a task of :",
+"options": [
+"Project Management Process",
+"Inspection Process",
+"Software configuration Management Process",
+"Requirement Change Management Process"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-52",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The McCabe Cyclomatic number for a given set of code is : 0. {\n1. | i = 1;\n2. | while (i <= n) {\n3. | j = 1;\n4. | while (j <= i) {\n5. | if (A[i] < A[j])\n6. | swap (A[i], A[j]);\n7. | j = j+1; }\n8. | i = i+1; }\n9. }",
+"options": [
+"4",
+"5",
+"3",
+"6"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-53",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "There is a set of code : char*foo(int s) { char*output; if (s>0) output = (char*)malloc(size); if(s= =1) return NULL; return (output);\n} This is an example of",
+"options": [
+"Freeing an already freed resource",
+"Memory leaks error",
+"NULL dereferencing",
+"Lack of unique addresses"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-54",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Test Oracle is a mechanism used to :",
+"options": [
+"Instrument the program with probes",
+"Analyze the results of the probe data",
+"Create test cases by making simple changes in programs",
+"Check the correctness of the output of the program for the test case"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-55",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The Jelinski-Maranda model is known reliability model. The reference procedure for Jelinski-Maranda model is called",
+"options": [
+"Maximum likelihood estimation",
+"Hazard rate estimation",
+"Uncertainty rate estimation",
+"Fault removal rate estimation"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-56",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which data structure is having the feature “First In Last Out” ?",
+"options": [
+"stack",
+"queue",
+"tree",
+"graph"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-57",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "How many items will be there in a circular queue implemented using array (of maximum size 7) with front = 5 and rear = 2?",
+"options": [
+"3",
+"2",
+"5",
+"Empty"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-58",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the postfix representation of the expression P+Q*M–N ?",
+"options": [
+"PQMN+*–",
+"PQM*+N–",
+"PQ+M*N–",
+"None"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-59",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Write the inorder traversal of a binary search tree whose preorder traversal is 8, 4, 3, 6, 10, 9, 15 :",
+"options": [
+"3,4,6,8,9,10,15",
+"3,6,4,9, 15, 10,8",
+"15, 10, 9, 8, 6, 4, 3",
+"None"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-61",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the number of leaf nodes in a full binary tree, if number of internal nodes is N?",
+"options": [
+"2N",
+"2N+1",
+"2^N–1",
+"N+1"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-62",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "If a node having two children is to be deleted from binary search tree then it will be replaced by its :",
+"options": [
+"Preorder successor",
+"Inorder successor",
+"Postorder predecessor",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-64",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In case of linked list, which of the following is true?",
+"options": [
+"only random access",
+"only sequential access",
+"both sequential and random access",
+"none"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-65",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which data structure is used for implementing recursion?",
+"options": [
+"stack",
+"queue",
+"binary tree",
+"none"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-68",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is false with respect to weak entity sets?",
+"options": [
+"Weak entity set do not have key attributes of their own",
+"The strong entity set which the weak entity set depends upon is identifying entity set",
+"The relationship set between weak entity set and strong entity set is identifying entity set",
+"The relationship set between weak entity set and strong entity set is identifying relationship set"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-72",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is not the functions of Query processor in database system architecture?",
+"options": [
+"Interprets DDL statements and records definitions in data dictionary",
+"Manages allocation of space on disk, data structures used to represent information",
+"Translates DML into several alternate evaluation plans",
+"Execute low level instructions generated by DML compiler"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-73",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The relation schema R has attributes name A, B, C, D and E. If R has the following functional dependencies, then find the most appropriate normal form? ABC –> E DB –> E CD –> A",
+"options": [
+"1NF",
+"2NF",
+"3NF",
+"4NF"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-74",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "For the relational schema R (A, B, C), and the functional dependencies A –>B, B –>C, find the number of nontrivial functional dependencies :",
+"options": [
+"1",
+"2",
+"3",
+"4"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-75",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What does numeric (4, 2) allows to store in SQL?",
+"options": [
+"44.44",
+"4444.44",
+"444.44",
+"4444.4"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-76",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The Accounts Department in a University has 10 employees, and each has a desktop computer to run the financial software. All 10 desktop computers are connected to a single printer to optimize operational expenses. What type of network would you recommend to this department?",
+"options": [
+"SAN",
+"LAN",
+"WAN",
+"MAN"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-77",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is one of the key differences between features of ISO/OSI and TCP/IP network models?",
+"options": [
+"Describe logical ways of networking and the processing of information using a layered approach.",
+"More number of layers in OSI model makes better troubleshooting and improving network performance more straightforward.",
+"Uses the concept of encapsulation, in which data is packaged into a series of headers and trailers that contain information about the data being transmitted and how it should be handled by the receiver node.",
+"Framework is designed to encompass various network communication methods with naming the protocols used in each layer."
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-78",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In a sliding window protocol, the receiver window ––––––––– in size when new frames are received and the receiver window ––––––––– in size when the acknowledgments are sent.\n(1) increases\n(2) decreases\n(3) remains the same",
+"options": [
+"1 and 2 respectively",
+"2 and 1 respectively",
+"3 and 3 respectively",
+"2 and 2 respectively"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-79",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Automatic Repeat Request (ARQ) protocols and piggybacking are used for improving ––––––– and ––––––––– respectively.\n(1) Link utilization\n(2) Error detection\n(3) Error control\n(4) Connection establishment",
+"options": [
+"2 and 1",
+"3 and 1",
+"4 and 1",
+"2 and 3"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-80",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following delays are faced when a sender host sends data to a receiver host through the internet when using packet switching?\n(1) path establishment\n(2) transmission\n(3) propagation\n(4) queuing\n(5) processing",
+"options": [
+"1, 2, 3 and 4",
+"1, 3, 4 and 5",
+"2, 3, 4 and 5",
+"all of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-81",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is false concerning to radio waves?",
+"options": [
+"Frequency range is from 3 kHz to 1 GHz regulated by authorities",
+"Radio waves can travel long distances, suitable for long-distance broadcasting",
+"The sender and receiver antennas need to be aligned",
+"Antenna transmissions are susceptible to interference from each other"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-83",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "If a node in a network transmits 4000 frames per second, and each node has 8-bits multiplexing slot, then which multiplexing technique is used in this case?",
+"options": [
+"Frequency Division Multiplexing (FDM)",
+"Wavelength Division Multiplexing (WDM)",
+"Time Division Multiplexing (TDM)",
+"Code Division Multiplexing (CDM)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-85",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In the Asynchronous Transfer Mode (ATM) network, the cells follow the same path and the cells do not usually arrive out of order because ATM:",
+"options": [
+"is asynchronous",
+"uses virtual circuit routing",
+"is multiplexed",
+"is a network"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-86",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following are features of IPv6?\n(1) Checksum field is available\n(2) Fragmentation is performed only by the sender\n(3) Broadcast Message Transmission Scheme\n(4) Any cast message transmission scheme\n(5) Autoconfiguration of addresses\n(6) Network Address Translation (NAT) is required",
+"options": [
+"2, 3, 6",
+"1, 2, 4",
+"2, 4, 6",
+"2, 4, 5"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-88",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A small organization has a class C address (196.125.56.0) and needs 5 sub-networks, each with 25 hosts. What is the subnet mask?",
+"options": [
+"255.255.255.224",
+"196.125.56.192",
+"196.125.56.224",
+"255.255.255.192"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-89",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In Additive Increase Multiplicative Decrease (AIMD) congestion control of TCP/IP network, if rwnd is the flow control’s receiver window size and cwnd is the congestion control’s window size, what is the flow control’s sender window size?",
+"options": [
+"sum(rwnd, cwnd",
+"diff((rwnd, cwnd))",
+"max(rwnd, cwnd)",
+"min(rwnd, cwnd)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-90",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "With respect to OSPF routing protocol, select the feature it has:",
+"options": [
+"Each router exchanges routing tables with only its neighbors",
+"Utilizes event-triggered updates",
+"Used to route between autonomous systems",
+"Provides high network overhead due to flooding"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-91",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which devices receive packets from the network layer and transmit them into the datalink layer after the formation of frames?\n(1) Gateway\n(2) Hub\n(3) Router\n(4) Switch\n(5) Bridge\n(6) Modem\n(7) NIC\n(8) Repeater",
+"options": [
+"1, 4, 7",
+"2, 4, 8",
+"3, 5, 6",
+"4, 5, 7"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-92",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Routing of data through the Internet is done based on:",
+"options": [
+"the destination port number in the TCP segment",
+"the destination IP address in the IP packet",
+"the destination MAC address in the Ethernet frame",
+"the hostname of the destination"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-93",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "A certificate authority (CA) is a trusted entity that issues digital certificates. From the certificate, the certificate authority authenticates the:",
+"options": [
+"Signature of the certificate holder",
+"Private key of a certificate holder",
+"Public key of a certificate holder",
+"Secret key used by RSA"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-94",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "nslookup command queries the ––––––––– in order to find the IP address for a given fully qualified domain name.",
+"options": [
+"Address Resolution Protocol (ARP)",
+"Network Address Translation (NAT)",
+"Domain Name Service (DNS)",
+"Media Access Control (MAC)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-95",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "––––––––– HTTP request method performs a message loop-back test along the path to the target resource and returns a copy of the complete HTTP request message, including start line, header fields and body, received by the server.",
+"options": [
+"GET",
+"POST",
+"PUT",
+"TRACE"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-96",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Consider the following Cascading Style Sheets (CSS) rules:\n1. Style 1: <HEAD> <LINK REL = “STYLE SHEET” TYPE = “TEXT/CSS” HREF = “FILE.CSS” > </HEAD>\nThe contents of file.css are h3 { font.family : Arial ; color : red; } p { font.family : Times New Roman ; color : blue ; }\n2. Style 2: <h3 style = “font.family = Arial ; color = red”>\n3. Style 3: <HEAD> <STYLE TYPE = “TEXT/CSS”> h3 { font.family : Arial ; color : red ; } </STYLE> </HEAD>\nThe CSS styles used in these 3 are respectively:",
+"options": [
+"Internal, External, Inline",
+"External, Internal, Inline",
+"Inline, External, Internal",
+"External, Inline, Internal"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-97",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Multiple Style Sheets can be defined on one HTML page. What is the order in which style sheets precedence is defined?",
+"options": [
+"Important > Inline > Internal > External",
+"External > Inline > Important > Internal",
+"External > Important > Internal > Inline",
+"Inline > Important > External > Internal"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1078-2024-98",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which one of the following functions is used to kill only the specified session variable in PHP?",
+"options": [
+"session_destroy()",
+"unset()",
+"session_kill()",
+"session_set()"
+],
+"answer": 1,
+"explanation": ""
+}
+]

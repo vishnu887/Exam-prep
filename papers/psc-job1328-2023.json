@@ -1,0 +1,1142 @@
+[
+{
+"id": "psc-job1328-2023-6",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The sheet of water flowing through a notch is called :",
+"options": [
+"Crest",
+"Sill",
+"Nappe",
+"Weir"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-7",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statements are correct for the frictional resistance for turbulent flow?\n(i) Proportional to density of fluid\n(ii) Inversely Proportional to area of surface in contact\n(iii) Independent of pressure\n(iv) Inversely proportional to square of velocity",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"Only (ii) and (iv)",
+"All the above (i), (ii), (iii) and (iv)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-8",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The coefficient of bend ‘k’ depends on :\n(i) Angle of bend\n(ii) Radius of curvature of bend\n(iii) Diameter of pipe\n(iv) Length of bend",
+"options": [
+"All the above (i), (ii), (iii) and (iv)",
+"Only (ii), (iii) and (iv)",
+"Only (i), (ii) and (iii)",
+"Only (i), (iii) and (iv)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-9",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The pressure rise due to water hammer in pipes depends on :\n(i) The length of the pipe\n(ii) Velocity of flow of water in pipe\n(iii) Time taken to close the valve\n(iv) Elastic property of the material of the pipe",
+"options": [
+"Only (i), (ii) and (iii)",
+"Only (i), (iii) and (iv)",
+"Only (ii), (iii) and (iv)",
+"All the above (i), (ii), (iii) and (iv)"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-10",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In an fluid flow if the force due to compressibility is negligible then the equations of motions are called :",
+"options": [
+"Reynold’s equation of motion",
+"Navier- Stokes equation of motion",
+"Euler’s equation of motion",
+"Bernoulli’s equation of motion"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-12",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An adjustable propeller turbine is called :",
+"options": [
+"Pelton turbine",
+"Francis turbine",
+"Banki turbine",
+"Kaplan turbine"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-13",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following water turbine does not require draft tube?",
+"options": [
+"Pelton turbine",
+"Propeller turbine",
+"Francis turbine",
+"Kaplan turbine"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-14",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Air vessel is used in reciprocating pump to obtain :",
+"options": [
+"Reduction in suction head",
+"Continuous supply of water at uniform rate",
+"Rise in delivery head",
+"Save pump from cavitation"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-15",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The specific speed of a hydraulic turbine depends upon :",
+"options": [
+"Speed and power developed",
+"Speed and discharge",
+"Speed, discharge and head of water",
+"Speed, power developed and head of water"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-16",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Hydraulic efficiency of a hydraulic turbine is the ratio of the :",
+"options": [
+"Runner power to water power",
+"Shaft power to the water power",
+"Shaft power to the runner power",
+"Water power to the shaft power"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-17",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The function of governor in a hydraulic turbine is to :",
+"options": [
+"Maintain the discharge constant under all conditions",
+"Maintain the power constant under all conditions",
+"Maintain the speed constant under all conditions",
+"Maintain the head constant under all conditions"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-18",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Slip of reciprocating pump becomes negative when :",
+"options": [
+"Theoretical discharge is equal to actual discharge",
+"Actual discharge is more than theoretical discharge",
+"Theoretical discharge is more than actual discharge",
+"Pump is running at high head"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-19",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Cavitation in centrifugal pumps can be reduced by :",
+"options": [
+"Reducing the suction head",
+"Throttling the discharge",
+"Increasing the flow velocity",
+"Reducing the discharge"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-21",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In the resistance thermometer the charge in resistance of a metal wire due to its changes in temperature :",
+"options": [
+"Physical Property",
+"Thermometric Property",
+"Chemical Property",
+"Thermal Property"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-22",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "As mixing is also a irreversible process it also decreases availability and increases unavailability of the system. The loss of availability energy is always associated with never increase :",
+"options": [
+"Enthalpy",
+"Entropy",
+"Thermal Resistance",
+"Physical Property"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-23",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Heat pump is a device which working in a cycle delivers energy from low temperature system usually work or energy as required as input :",
+"options": [
+"Latent Heat",
+"High Specific Heat",
+"Lower Enthalpy",
+"Higher Temperature"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-24",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "We have defined the criterion of reversibility and discussed some factors that render a process irreversible we have also started that it is impossible to have an engine of 100% efficiency but we have not answered the question. What is the maximum value of thermal efficiency if not?",
+"options": [
+"75%",
+"65%",
+"85%",
+"100%"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-26",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In the process occurs on account of a finite temperature gradient is called :",
+"options": [
+"Thermal irreversibility",
+"Chemical irreversibility",
+"Mechanical Irreversibility",
+"External Irreversibility"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-27",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Steady flow means that the rates of flow of mass and change across the control surface are :",
+"options": [
+"Constant",
+"Steady",
+"Equal",
+"Safety"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-29",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Consider a reversible and an irreversible engine to operate between same limit :",
+"options": [
+"Temperature",
+"Volume",
+"Mass",
+"Entropy"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-30",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The changes of the entropy of the principle of increase of entropy of the system it is loosing heat :",
+"options": [
+"Latent heat",
+"Pressure",
+"Temperature",
+"Thermal"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-31",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A good fuel is one which has :",
+"options": [
+"Low ignition point and low calorific value",
+"High ignition point and low calorific value",
+"Low ignition point and high calorific value",
+"High ignition point and high calorific value"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-33",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Bomb calorimeter is used to determine :",
+"options": [
+"Higher calorific value of solid and liquid fuels at high pressure",
+"Lower calorific value of gaseous fuel at high pressure",
+"Higher calorific value of solid and liquid fuels at constant pressure",
+"Lower calorific value of gaseous fuel at constant pressure"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-34",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "To calculate net calorific value, product of combustion are :",
+"options": [
+"Cooled to room temperature",
+"Allowed to escape",
+"Collected",
+"Heated"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-36",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Steam at 8 bar has a sensible heat of 720 kJ/kg and latent heat of 2045 kJ /kg. If the steam is 80% dry, then the total enthalpy is :",
+"options": [
+"2765 kJ/kg",
+"2356 kJ/kg",
+"2621 kJ/kg",
+"2945 kJ/kg"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The critical pressure ratio for initially super heated steam is :",
+"options": [
+"0.528",
+"0.546",
+"0.577",
+"0.582"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-38",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "To reduce the speed of impulse turbines to practical limits, the method used is :",
+"options": [
+"Velocity compounding",
+"Pressure compounding",
+"Pressure-velocity compounding",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-39",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The cycle generally used for gas turbine is :",
+"options": [
+"Rankine cycle",
+"Otto cycle",
+"Carnot cycle",
+"Brayton cycle"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-40",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In case of reaction steam turbine :",
+"options": [
+"The steam is expanded in nozzle only",
+"The steam is expanded in moving blades only",
+"The steam is expanded both in fixed and moving blades continuously",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-43",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For the bars of composite section, which is true :",
+"options": [
+"The load carried by different materials is the same as total extension load",
+"The young’s modulus of different materials is same",
+"The total external load is not equal to the total sum of the load carried by different materials",
+"None of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The point of contraflexure will occurs when :",
+"options": [
+"Bending Moment changes its sign",
+"Shear force reduces to zero",
+"Shear force changes its sign",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The torsional rigidity of a shaft is equal to :",
+"options": [
+"Product of modulus of elasticity and polar moment of inertia",
+"Product of Young’s modulus and polar moment of inertia",
+"Product of modulus of rigidity and polar moment of inertia",
+"Product of Bulk modulus and polar moment of inertia"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Mohr’s circle reduces to a point :",
+"options": [
+"Equal and opposite axial stresses on two mutually perpendicular planes, the planes being free of shear",
+"Uniaxial stress only",
+"For a point in hydrostatic fluid",
+"Pure shear"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-50",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The ratio of thickness to internal diameter of a cylindrical shell is less than ––––––––––––, the shell is called a thin cylinder.",
+"options": [
+"1/10",
+"1/20",
+"2/10",
+"10/1"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-51",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following represent the engineering requirements of materials?",
+"options": [
+"Fabrication requirement",
+"Service requirement",
+"Economic requirement",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-52",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Effect of adding phosphorous to cast iron :",
+"options": [
+"Reduce graphitisation",
+"Aids fusibility and fluidity",
+"Increase toughness",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-53",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Special kind of annealing process used for wire, spring etc to prevent them from fracture and to improve strength and toughness is:",
+"options": [
+"Process annealing",
+"Spherodise annealing",
+"Patenting annealing",
+"Isothermal annealing"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-54",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Normalizing of hypoeutectoid steel is done :",
+"options": [
+"Above upper critical temperature (A3)",
+"Below upper critical temperature (A3)",
+"Above lower critical temperature (A1)",
+"Below lower critical temperature (A1)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-55",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The surface hardening process also known as cementation is :",
+"options": [
+"Cyniding",
+"Carbonitriding",
+"Flame hardening",
+"Carburizing"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-56",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Muntze metal is the combination of :",
+"options": [
+"59% Cu and 41% Sn",
+"70% Cu and 30% Sn",
+"75% Cu and 25% Sn",
+"66% Cu and 34% Sn"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-57",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Addition of silicon to steel increase :",
+"options": [
+"Electrical property",
+"Imparts fatigue, strength and resistance to steel",
+"Increases ductility",
+"All of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-58",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following is a thermoplastic?",
+"options": [
+"Bakelites",
+"Nylons",
+"Alkyds",
+"Aminos"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-59",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "–––––––––––– is an example for hard magnetic material.",
+"options": [
+"Mu Metal",
+"Rho Metal",
+"Rem Alloy",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-61",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the purpose of tongue and groove joint in carpentry work?",
+"options": [
+"To increase breadth",
+"To increase Length",
+"To increase thickness",
+"Angle Joining"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-62",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which gas flame is used in welding of bronze?",
+"options": [
+"Neutral flame",
+"Oxidizing flame",
+"Carburizing flame",
+"All of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-63",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the substance used to dissolve acetylene in a DA cylinder?",
+"options": [
+"Ethylene",
+"Benzene",
+"Ethyl",
+"Liquid acetone"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-64",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which is the folded edge on a sheet metal object?",
+"options": [
+"Seam",
+"Beading",
+"Hem",
+"Clips"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In moulding sand preparation, the ability of sand particles to stick together is known as :",
+"options": [
+"Adhesiveness",
+"Collapsibility",
+"Cohesiveness",
+"Permeability"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-66",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The cutting edge angle of a hot chisel is :",
+"options": [
+"60°",
+"30°",
+"45°",
+"35°"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The relief angle of single point cutting tool varies from :",
+"options": [
+"3° – 5°",
+"5° – 10°",
+"8° – 15°",
+"5° – 15°"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Circumference of a work piece is divided in 6 equal division using index plate of 24 slots, the required indexing ratio is :",
+"options": [
+"12",
+"4",
+"3",
+"2"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-69",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In shaper machine, the stroke Length of ram can be increased by :",
+"options": [
+"Decreasing slotted Lever length",
+"Decreasing radial distance of crank pin",
+"Increasing radial distance between fixed centres",
+"Increasing radial distance of crank pin"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-70",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the distance between two adjacent teeth in a 25 TPI hack saw blade?",
+"options": [
+"0.25 mm",
+"1/25 mm",
+"1 mm",
+"25 mm"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-72",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In the first angle of projection, the top view (TV) and the front view (FV) of the object lie :",
+"options": [
+"TV and FV above xy-line",
+"TV above xy-line and FV below xy-line",
+"TV below xy-line and FV above xy-line",
+"TV and FV below xy-line"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-73",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In isometric projections all the edges parallel to isometric axes are foreshortened such that the ratio of isometric length to true length is equal to :",
+"options": [
+"0.816",
+"0.707",
+"0.577",
+"0.617"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The method used for the development of spheres and paraboloids is :",
+"options": [
+"Parallel line method",
+"Radial line method",
+"Approximate method",
+"Triangulation method"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-77",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The types of threads commonly used in screw mechanisms for industrial machines are :",
+"options": [
+"Knuckle thread",
+"Metric thread",
+"Buttress thread",
+"Acme thread"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-78",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The types of parallel key which transmits turning moment and also permits axial movement between shaft and hub is :",
+"options": [
+"Woodruff key",
+"Gib-head key",
+"Feather key",
+"Square sunk key"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-79",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Power transmitted through a flat belt drive becomes maximum when the ratio of maximum tension to centrifugal tension equals :",
+"options": [
+"3/2",
+"3",
+"2",
+"4/3"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-80",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The angle between the tangent to the thread helix on the picth cylinder and axis of worm in a worm gear is called :",
+"options": [
+"Lead angle",
+"Pressure angle",
+"Pitch angle",
+"Helix angle"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-81",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which among the following boilers are Fire Tube Boilers?\n(i) Lancashire Boiler\n(ii) LaMont Boiler\n(iii) Benson Boiler\n(iv) Cornish Boiler",
+"options": [
+"(i) and (iv)",
+"(ii) and (iii)",
+"(i) and (iii)",
+"(ii) and (iv)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-82",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which among the following are Boiler Mountings?\n(i) Steam Separator\n(ii) Pressure Gauge\n(iii) Steam Stop Valve\n(iv) Economizer",
+"options": [
+"Only (iv)",
+"(ii) and (iii)",
+"(i) and (ii)",
+"(i) and (iii)"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-84",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What is the effect of short ignition delay, in knocking tendency of 4 stroke I.C. Engines?",
+"options": [
+"Reduces the knocking tendency in both petrol and diesel engines",
+"Increases the knocking tendency in diesel engines and reduces the knocking tendency in petrol engines",
+"Reduces the knocking tendency in diesel engines and increases the knocking tendency in petrol engines",
+"Increases the knocking tendency in both the petrol engines and diesel engines"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-85",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statements is correct regarding G.D.I. electronic fuel Injection system?",
+"options": [
+"The fuel is directly injected into the venturi",
+"The fuel is directly injected into the throttle body",
+"The fuel is directly injected into the intake port",
+"The fuel is directly injected into the engine cylinder or combustion chamber"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-86",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which of the following statements are correct regarding Cohran Boilers?\n(i) It is a water tube boiler.\n(ii) It is a horizontal boiler.\n(iii) It is a fire tube boiler.\n(iv) It is a vertical boiler.",
+"options": [
+"(ii) and (iii) are correct",
+"(i) and (ii) are correct",
+"(iii) and (iv) are correct",
+"(i) and (iv) are correct"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-88",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The theoretically correct air – fuel ratio for most effective combustion in petrol engine is :",
+"options": [
+"14.7 : 1 by weight",
+"14.7 : 1 by volume",
+"15.7 : 1 by weight",
+"15.7 : 1 by volume"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-89",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which among the following is not a part of C.R.D.I system?",
+"options": [
+"Cooling water Temperature Sensor",
+"Inlet Air Temperature Sensor",
+"Accelerator Pedal Sensor",
+"Throttle Position sensor"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-90",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Which among the following are Boiler Accessories?\n(i) Steam trap\n(ii) Fusible Plug\n(iii) Water Level Indicator\n(iv) Pressure Reducing Valve",
+"options": [
+"(i) and (iv)",
+"(i) and (ii)",
+"(ii) and (iii)",
+"(ii) and (iv)"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-91",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Heat transfer takes place according to the –––––––––––– law of thermodynamics.",
+"options": [
+"First",
+"Second",
+"Third",
+"Zeroth"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-93",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "According to Fouriers’s law of heat conduction the heat flow (Q) is given by, when the area of flow (A), temperature difference in face (dt), thickness of body (dx) and thermal conductivity (K) :",
+"options": [
+"Q = – K (dt/dx)",
+"Q = KA (dx/dt)",
+"Q = – KA (dt/dx)",
+"Q = – KA (dx/dt)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-94",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The emissive power of black body per unit area per unit time varies :",
+"options": [
+"Directly with the absolute temperature",
+"Directly with square of absolute temperature",
+"Directly with third power of absolute temperature",
+"Directly with fourth power of absolute temperature"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-95",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "One Ton of refrigeration is equivalent to :",
+"options": [
+"1 kW",
+"2.5 kW",
+"3.5 kW",
+"4.5 kW"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-96",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "For the same operating temperature the COP of a heat pump equals :",
+"options": [
+"COP of refrigerator",
+"COP of refrigerator + 1",
+"COP of refrigerator – 1",
+"1 / COP of refrigerator"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-97",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A good refrigerant should have :",
+"options": [
+"High specific volume and low boiling point",
+"High critical pressure and high boiling point",
+"High specific heat of liquid low specific heat of vapour",
+"High latent heat of vaporisation and low freezing point"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-98",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "On a Psychometric chart relative humidity is represented by :",
+"options": [
+"Curved line",
+"Inclined line",
+"Vertical line",
+"Horizontal line"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-job1328-2023-99",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Dew point depression represents the difference between :",
+"options": [
+"Dew point temperature and saturation temperature",
+"Wet bulb temperature and dew point temperature",
+"Dry bulb temperature and wet bulb temperature",
+"Dry bulb temperature and dew point temperature"
+],
+"answer": 3,
+"explanation": ""
+}
+]

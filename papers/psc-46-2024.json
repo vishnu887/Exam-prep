@@ -1,0 +1,1232 @@
+[
+{
+"id": "psc-46-2024-2",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement/s is/are correct regarding soldering ?\ni. The main constituent elements of solder alloy are tin and lead.\nii. Silver based solders are used to carry out soldering at high temperature.\niii. Flux cannot remove dirt or grease but removes the oxide layer.",
+"options": [
+"Only i and ii",
+"Only ii and iii",
+"Only i",
+"i, ii and iii"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-5",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is/are reason/s for widely using copper as conductor than silver ?\ni. Copper has more conductivity than silver.\nii. Copper is cheaper than silver.",
+"options": [
+"Only i",
+"Only ii",
+"Both i and ii",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-6",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is/are desirable characteristic/s of insulation materials ?\ni. High dielectric strength\nii. low dielectric strength\niii. Flexible",
+"options": [
+"Only ii",
+"Only i",
+"Only i and iii",
+"Only ii and iii"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-7",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is/are correct regarding semiconductors ?\ni. Semiconductors have positive temperature coefficient of resistance.\nii. Silicon, germanium and carbon are examples of semiconductor material.\niii. Valence electrons of semiconductor materials are normally 4.",
+"options": [
+"Only ii",
+"Only i and iii",
+"Only iii",
+"Only ii and iii"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-8",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is/are correct regarding resistivity ?\ni. The unit of resistivity is Siemens per metre.\nii. Resistivity does not depend on the size of conductor.",
+"options": [
+"Only i",
+"Only ii",
+"Both i and ii",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-12",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement/s is/are correct regarding Kirchoff’s law ?\ni. Kirchoff’s current law is applicable for closed loops.\nii. Kirchoff’s current law is applicable for junctions or nodes.\niii. Kirchoff’s voltage law is applicable for closed loops.\niv. Kirchoff’s voltage law is applicable for junctions or nodes.",
+"options": [
+"Only ii and iii",
+"Only ii and iv",
+"Only i and iii",
+"Only i and iv"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-13",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following effects of electric current is utilized for electroplating ?",
+"options": [
+"Special rays effect",
+"Gas ionization effect",
+"magnetic effect",
+"Chemical effect"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-14",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement/s is/are correct regarding series and parallel connection of resistance ?\ni. The effective resistance of parallel combination of resistance is smaller than the smallest resistance in the combination.\nii. The effective resistance of parallel combination of resistance is larger than the smallest resistance in the combination.\niii. The effective resistance of series combination of resistance is larger than the largest resistance in the combination.\niv. The effective resistance of series combination of resistance is smaller than the largest resistance in the combination.",
+"options": [
+"Only ii and iii",
+"Only i and iii",
+"Only i and iv",
+"Only ii and iv"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-15",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is/are correct regarding Ohm’s law ?\ni. It is applicable when the temperature and other physical conditions do not change.\nii. It is not applicable to non linear devices like Zener diode.",
+"options": [
+"Only i",
+"Only ii",
+"Both i and ii",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-16",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following properties are correct regarding resistance ?\ni. When temperature increases, resistance of pure metals increases normally.\nii. When temperature increases, resistance of insulating materials decreases normally.\niii. Certain alloys such as constantan shows practically no change in resistance for considerable temperature variation.",
+"options": [
+"Only i and ii",
+"Only i",
+"Only ii",
+"i, ii and iii"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-17",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is/are correct regarding electrochemical cells ?\ni. Wet type cells can be operated in both upright and horizontal position.\nii. Voltaic cell is an example of primary cell.\niii. lead acid battery is an example of secondary cell.",
+"options": [
+"Only ii and iii",
+"Only i and iii",
+"Only iii",
+"i, ii and iii"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-18",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "match the following electrochemical cells with their electrolytes.\n1. Carbon Zinc cell | i. Ammonium chloride\n2. mercury cell | ii. Sulphuric acid\n3. lead acid battery | iii. Potassium Hydroxide",
+"options": [
+"1 – i, 2 – ii, 3 – iii",
+"1 – ii, 2 – i, 3 – iii",
+"1 – i, 2 – iii, 3 – ii",
+"1 – iii, 2 – i, 3 – ii"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-19",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "4 numbers of 12 V, 80 Ah batteries are connected in series. Another 4 numbers of series connected 12 V, 80 Ah batteries are connected parallel to the first set of series connected batteries. What is the effective voltage and Ampere hour rating of the arrangement ?",
+"options": [
+"48 V, 80 Ah",
+"48 V, 160 Ah",
+"24 V, 80 Ah",
+"24 V, 320 Ah"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-20",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement/s is/are correct regarding maintenance of lead acid battery ?\ni. do not overcharge or discharge the battery at high rates as it might cause buckling.\nii. The level of electrolyte should be kept below the plate level.",
+"options": [
+"Only i",
+"Only ii",
+"Both i and ii",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-21",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement/s is/are correct regarding magnetic materials ?\ni. Ferromagnetic substances are strongly attracted by a magnet.\nii. Paramagnetic substances are slightly repelled by a magnet.\niii. diamagnetic substances are slightly attracted by a magnet.",
+"options": [
+"Only i and ii",
+"Only i and iii",
+"Only i",
+"i, ii and iii"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-22",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "match the following magnetic materials and their examples :\n1. Ferromagnetic material | i. Iron\n2. Paramagnetic material | ii. Aluminium\n3. diamagnetic material | iii. Bismuth",
+"options": [
+"1 – i, 2 – ii, 3 – iii",
+"1 – ii, 2 – i, 3 – iii",
+"1 – i, 2 – iii, 3 – ii",
+"1 – ii, 2 – iii, 3 – i"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-23",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement/s is/are correct regarding magnetic effect of electric current ?\ni. Greater the current through the conductor, the stronger is the magnetic field produced.\nii. Right hand grip rule can be used to determine the direction of magnetic field around a conductor.\niii. Magnetic field near the conductor is weak and becomes stronger as the distance from conductor increases.",
+"options": [
+"Only i and iii",
+"Only i and ii",
+"Only i",
+"i, ii and iii"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-25",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement/s is/are correct regarding Fleming’s rule ?\ni. Fleming’s Right Hand rule is used to determine direction of induced EmF.\nii. Fleming’s Right Hand rule is used to determine the direction of the force acting on the current carrying conductor placed in a magnetic field.\niii. Fleming’s left Hand rule is used to determine direction of induced EmF.\niv. Fleming’s left Hand rule is used to determine the direction of the force acting on the current carrying conductor placed in a magnetic field.",
+"options": [
+"Only i and iv",
+"Only i and iii",
+"Only ii and iv",
+"Only ii and iii"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-26",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following statement/s is/are correct regarding reluctance ?\ni. magnetic materials like iron have high reluctance.\nii. Non-magnetic materials have high reluctance.\niii. The reciprocal of reluctance is known as permeance.",
+"options": [
+"Only i and iii",
+"Only i",
+"Only ii and iii",
+"Only ii"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-27",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following is/are correct regarding Faraday’s laws of electromagnetic induction ?\ni. EmF is induced in a conductor when there is a relative motion between conductor and magnetic field.\nii. EmF is induced in a conductor when it moves in a direction parallel to the conductor.\niii. EMF is induced in a conductor when it lies in a magnetic field.",
+"options": [
+"Only ii and iii",
+"Only i",
+"Only i and iii",
+"i, ii and iii"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-28",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which of the following factors affect the current through a capacitor ?\ni. The frequency of applied voltage.\nii. The capacitance of the capacitor.\niii. The amplitude of the applied voltage.",
+"options": [
+"Only i and ii",
+"Only iii",
+"Only ii and iii",
+"i, ii and iii"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-31",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the working principle of earth resistance tester ?",
+"options": [
+"Faraday’s laws of electrolysis",
+"Fall of potential method",
+"Fleming’s right hand rule",
+"Wheatstone bridge"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-32",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The instrument used to measure insulation resistance of a wiring installation",
+"options": [
+"Ohm meter",
+"multimeter",
+"megger",
+"Wheatstone bridge"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-33",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In which wiring installation the system earthing is to be done ?",
+"options": [
+"Generating stations and substations",
+"domestic wiring",
+"Industrial wiring",
+"Tunnel wiring"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-34",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the minimum size of copper plate used in plate earthing ?",
+"options": [
+"600 mm × 600 mm × 3.15 mm",
+"300 mm × 300 mm × 3.15 mm",
+"600 mm × 600 mm × 6.28 mm",
+"300 mm × 300 mm × 6.28 mm"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-35",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What type of lamp holder is commonly used in studios, flood lights and head lights for lamps over 300 watts ?",
+"options": [
+"Edison screw type holder",
+"Goliath Edison screw type holder",
+"Bayonet cap",
+"Pendent lamp holder"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-37",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "As per IE rules the maximum load in a power sub circuit is limited to",
+"options": [
+"1000 watts",
+"2000 watts",
+"3000 watts",
+"5000 watts"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-38",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the maximum leakage current in an installation as per IE rules ?",
+"options": [
+"1/500 of full load current",
+"1/5000 of full load current",
+"1/50000 of full load current",
+"1/50 of full load current"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-39",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What type of circuit breaker is typically used for current ratings above 100 Ampere up to 800 Ampere ?",
+"options": [
+"mCB",
+"ElCB",
+"mCCB",
+"RCCB"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-40",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The minimum area of cross section of copper conductor in power wiring is",
+"options": [
+"1.5 sq. mm",
+"2.5 sq. mm",
+"3.5 sq. mm",
+"4 sq. mm"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-41",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The direction of emf induced in a DC generator can be find out by which of the following rule ?",
+"options": [
+"Fleming’s left hand rule",
+"Right hand grip rule",
+"Right hand palm rule",
+"Fleming’s right hand rule"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-42",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the working principle of a dC generator ?",
+"options": [
+"Faraday’s laws of electrolysis",
+"Fleming’s left hand rule",
+"Fleming’s right hand rule",
+"Faraday’s laws of electromagnetic induction"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-43",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Calculate the emf generated in a 6 pole lap wound dC generator which has 1000 conductors driven at a speed of 1500 rpm, the flux per pole is 3 milliweber.",
+"options": [
+"75 Volts",
+"150 Volts",
+"225 Volts",
+"240 Volts"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-44",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "How many parallel paths in duplex wave winding of an eight pole dC generator ?",
+"options": [
+"2",
+"4",
+"6",
+"8"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-45",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the function of split rings of a dC generator ?",
+"options": [
+"To increase the output voltage",
+"To reduce copper loss",
+"To increase the efficiency",
+"To ensure constant emf direction"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-46",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The purpose of laminating armature of a dC generator is to",
+"options": [
+"Reduce hysteresis loss",
+"Increase efficiency",
+"Reduce fluctuations in load",
+"Reduce eddy current loss"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-47",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "To reverse the direction of rotation of a compound motor without changing its characteristics is to change the direction of current of",
+"options": [
+"Armature",
+"Shunt field",
+"Series field",
+"Both shunt field and armature"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-48",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which speed control method offers below normal speed in dC shunt motor ?",
+"options": [
+"Field control method",
+"Armature control method",
+"Voltage control method",
+"Ward leonard speed control"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-49",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The connection of hold on coil in a three point starter of a dC shunt motor is",
+"options": [
+"In series with armature",
+"In series with shunt field",
+"In parallel with armature",
+"In parallel with supply"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-50",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which speed control method is applied to obtain both below and above normal speed in a dC motor ?",
+"options": [
+"Armature control method",
+"Field control method",
+"Ward Leonard speed control",
+"Tapped field control"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-51",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The displacement of starting and running windings of single phase induction motor is ___________ degree electrical.",
+"options": [
+"45",
+"90",
+"120",
+"180"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-52",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Universal motor is not suitable for the following application",
+"options": [
+"Vacuum cleaner",
+"Food mixer",
+"Portable drilling machine",
+"domestic pump motor"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-53",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The rotor of a squirrel cage induction motor is short circuited by using",
+"options": [
+"Shading rings",
+"End rings",
+"Compensating windings",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-54",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the speed of stator rotating magnetic field of 3 phase squirrel cage induction motor ?",
+"options": [
+"Rotor speed",
+"Slip speed",
+"Synchronous speed",
+"Slightly less than synchronous speed"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-55",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The number of contactors in an automatic star delta starter is",
+"options": [
+"1",
+"2",
+"3",
+"4"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-56",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "__________ starter does not reduces starting current.",
+"options": [
+"direct on line",
+"Star delta",
+"Auto-transformer",
+"Rotor resistance"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-57",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Slip ring induction motor is started by using ________ starter.",
+"options": [
+"direct on line",
+"Star delta",
+"Rotor resistance",
+"All the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-58",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The function of ferrule in panel board is to identify",
+"options": [
+"Panel",
+"Cable",
+"Earth",
+"Switch"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-59",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The accessory used to hold and insulate the cable while passing through drilled holes in a panel is",
+"options": [
+"Wire clip",
+"Sleeve",
+"Thimble",
+"Grommet"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-60",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The direction of rotation of a three phase squirrel cage induction motor is reversed by",
+"options": [
+"Cascade control",
+"Changing applied frequency",
+"Interchanging any two phases",
+"All the above methods"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-61",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Watt meter is a/an _________ instrument.",
+"options": [
+"Indicating",
+"Integrating",
+"Recording",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-62",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Which effect of electric current is utilised in moving iron type instrument to produce deflecting torque ?",
+"options": [
+"Heating",
+"magnetic",
+"Chemical",
+"Ionisation"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-63",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The material used for making springs in spring controlled instruments must have",
+"options": [
+"Low specific resistance",
+"Non-magnetic",
+"Low temp. coefficient of resistance",
+"All the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-64",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The torque required in an indicating instrument to bring the pointer quickly to rest in its deflected position to obtain quick and accurate reading is",
+"options": [
+"Deflecting torque",
+"Controlling torque",
+"damping torque",
+"None of these"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-65",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "________ type instrument measures AC quantities only.",
+"options": [
+"moving coil",
+"moving iron",
+"dynamometer",
+"Induction"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-66",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the working principle of two winding transformer ?",
+"options": [
+"Self induction",
+"mutual induction",
+"Electromagnetic drag",
+"Conduction"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-67",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In a transformer, which factor remains the same when transformer action takes place ?",
+"options": [
+"Current",
+"Voltage",
+"Frequency",
+"Temperature"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-69",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In order to operate two single phase transformers in parallel which factor/factors must be kept same ?",
+"options": [
+"Polarity",
+"Voltage ratios",
+"Percentage impedance",
+"All the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-70",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Transformer oil is filled in the transformer tank for",
+"options": [
+"Cooling the windings",
+"Insulating the windings",
+"Cooling and insulating the windings",
+"Preventing moisture entry into the tank"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-71",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The unit of lamp efficiency is",
+"options": [
+"lumen second",
+"lumen",
+"lumen per watt",
+"lux"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-72",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "If the distance between the surface and the light source is doubled, illumination of the surface becomes",
+"options": [
+"double",
+"Quadruple",
+"Half",
+"One fourth"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-73",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The function of choke in fluorescent tube light is",
+"options": [
+"Surge voltage and limit current",
+"High voltage and increase current",
+"low voltage and limit current",
+"low voltage and increase the current"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-74",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The mercury vapour lamp gives",
+"options": [
+"Red-orange glow",
+"Greenish blue light",
+"yellow light",
+"White light"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-76",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The knee voltage of a silicon diode is",
+"options": [
+"0.2",
+"0.3",
+"0.5",
+"0.7"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-77",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "doping element of N-type semiconductor is",
+"options": [
+"Aluminium",
+"Gallium",
+"Antimony",
+"Indium"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-78",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The ripple factor of a single phase full wave bridge rectifier is",
+"options": [
+"0.482",
+"0.812",
+"1.11",
+"1.21"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-79",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The emitter of a transistor is _________ doped.",
+"options": [
+"Heavily",
+"moderately",
+"lightly",
+"None of these"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-80",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "In a full wave bridge rectifier, the current in each diodes flows for",
+"options": [
+"The complete cycle of the input signal",
+"Half cycle of the input cycle",
+"more than half cycle of the input signal",
+"None of these"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-81",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Identify the non-renewable resource from the following.",
+"options": [
+"Solar",
+"Natural gas",
+"Geothermal",
+"Hydro"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-82",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Solar cells are made of",
+"options": [
+"Aluminum",
+"Germanium",
+"Silicon",
+"Cadmium"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-83",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Fuel used in nuclear reactors are",
+"options": [
+"Co-60",
+"U-235",
+"I-131",
+"U-238"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-84",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The power generation in a windmill depends on",
+"options": [
+"Wind velocity",
+"Height of tower",
+"Thickness of blade",
+"Shape of blade"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-85",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The principle on which solar cell works",
+"options": [
+"Opto coupling",
+"Isolation",
+"Photovoltaic",
+"Black body radiation"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-86",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The use of economizer in thermal power plant is",
+"options": [
+"Heat up feed water",
+"Heat up the fuel",
+"Cool the pulverized fuel",
+"Heat up incoming air"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-88",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "What is the approximate efficiency of a typical thermal power station ?",
+"options": [
+"26 – 36%",
+"45 – 55%",
+"55 – 65%",
+"65 – 75%"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-90",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "For high head low discharge hydel power plant the water turbine used is",
+"options": [
+"Pelton wheel",
+"Fransis turbine",
+"Propeller turbine",
+"Kaplan turbine"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-92",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Guy wire is employed for",
+"options": [
+"Providing protection against surges",
+"Supporting the pole",
+"Providing emergency earth route",
+"None of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-93",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The highest transmission voltage used in India is",
+"options": [
+"132 kV",
+"220 kV",
+"440 kV",
+"765 kV"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-94",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The length of short transmission line is up to",
+"options": [
+"50 km",
+"100 km",
+"120 km",
+"200 km"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-95",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "If the length of a single core underground cable is doubled, its capacitance becomes",
+"options": [
+"doubled",
+"Halved",
+"Quadrupled",
+"No change"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-96",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "Skin effect in an AC transmission system depends on which of the following ?\ni. Nature of material\nii. diameter of wire\niii. Frequency\niv. Shape of wire",
+"options": [
+"i, iii",
+"i, ii, iii",
+"i, iii, iv",
+"i, ii, iii, iv"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-46-2024-99",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Job knowledge",
+"question": "The neutral current of balanced 3 phase 4 wire system is",
+"options": [
+"Zero",
+"Increase with load",
+"decreases with load",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+}
+]

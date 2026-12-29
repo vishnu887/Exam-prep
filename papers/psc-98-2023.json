@@ -1,0 +1,392 @@
+[
+{
+"id": "psc-98-2023-3",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An lC circuit stores a total energy of E and the maximum charge on the capacitor is assumed as Q. What will be the energy stored in the inductor while the charge on the capacitor is Q/2 ?",
+"options": [
+"2E/3",
+"E/3",
+"E",
+"3E/4"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-98-2023-11",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "As the temperature increases beyond the curie temperature, the relative susceptibility of ferromagnetic materials",
+"options": [
+"Increase",
+"Remains constant",
+"Becomes zero",
+"decrease"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-98-2023-12",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If the area of hysteresis loop of a material is large, the hysteresis losses in the material will be",
+"options": [
+"Zero",
+"large",
+"Small",
+"Unchanged"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-98-2023-13",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The total inductance of 2 coils connected in series cumulatively is 1.6 H and connected in differentially is 0.4 H. If the self inductance of one coil is 0.6 H then coupling coefficient will be",
+"options": [
+"0.612",
+"1.2",
+"3",
+"2.5"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-98-2023-14",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The induced emf in a magnetically linked coil when its flux is changed from 1 Wb to 0.1 Wb in 0.1 second is",
+"options": [
+"1 V",
+"0.09 V",
+"0.9 V",
+"9 V"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-98-2023-24",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In a retaration test on a separately excited motor, the induced emf in the armature fall from 220 V to 190 V in 30 seconds on removing the armature from the supply. The same fall take place in 20 seconds if immediately after disconnection the armature is connected to a resistance which takes 10 A during this fall. Then the stray losses of the motor is",
+"options": [
+"1950 W",
+"2750 W",
+"3500 W",
+"4100 W"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-98-2023-26",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A 3 phase 16 pole alternator has 144 slots, then the distribution factor in the machine is",
+"options": [
+"0.959",
+"0.84",
+"0.8",
+"1"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-98-2023-27",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The eddy current loss of a transformer at 150 V, 60 Hz is 175 W. What will be the eddy current loss is frequency has reduced to 30 Hz at 150 V ?",
+"options": [
+"150 W",
+"160 W",
+"175 W",
+"165.5 W"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-98-2023-29",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An alternator has 18 slots/pole and the first coil lies in slots 1 and 16, then the pitch factor for 3rd harmonics is",
+"options": [
+"0.96",
+"0.259",
+"0.289",
+"0.707"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-98-2023-34",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How many outputs are there in the output of a 10 bit d/A converter ?",
+"options": [
+"1000",
+"1023",
+"1024",
+"1224"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-98-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "How many kilobytes of memory will be able to access a microprocessor with 12 bit address bus ?",
+"options": [
+"0.4",
+"2",
+"4",
+"10"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-98-2023-39",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A gate in which all inputs must be high to get a low input is called",
+"options": [
+"NANd",
+"ANd",
+"NOR",
+"INVERTER"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-98-2023-41",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The __________ components consists of three vectors equal in magnitude and phase.",
+"options": [
+"Positive sequence",
+"Negative sequence",
+"Zero sequence",
+"None of the above"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-98-2023-43",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "If the voltage across each disc insulator in a string is equal then calculate the string efficiency.",
+"options": [
+"0.75",
+"1",
+"0.5",
+"0.9"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-98-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "What are the various type of shunt faults ?",
+"options": [
+"line to ground fault",
+"One open conductor fault",
+"Two open conductor fault",
+"None of the above"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-98-2023-46",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Generator emf is 1 p.u. and transient reactance is 25%. Find the transient current.",
+"options": [
+"4 < 90°",
+"0.25 < –90°",
+"5 < –90°",
+"4 < –90°"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-98-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "In which bus real and reactive components of power are specified ?",
+"options": [
+"infinite bus",
+"load bus",
+"generator bus",
+"none of the above"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-98-2023-61",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An SCR is rates 450 V, 75 A. How many SCRs are required to be cascaded to form a circuit of 9 kV, 75 A rating ? let the derating factor is 20%",
+"options": [
+"20",
+"21",
+"25",
+"30"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-98-2023-66",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "An Op-Amp has an output signal of 2 V for an input of 50 mV. The voltage gain in dB is",
+"options": [
+"12 dB",
+"32 dB",
+"19 dB",
+"25 dB"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-98-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Three phase power measurement using two-wattmeter method, the reading of the two wattmeters will be equal and opposite when\ni. Phase angle is 90 ° lagging.\nii. Phase angle is 0 °.\niii. Phase angle is 90 ° leading of these statement.",
+"options": [
+"i, ii and iii are correct",
+"ii only correct",
+"i only correct",
+"i and iii are correct"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-98-2023-78",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "The current through the moving iron instrument has increased by 30%, what is the percentage increase in the deflection torque ?",
+"options": [
+"30",
+"50",
+"69",
+"60"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-98-2023-79",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A single-phase energy meter is measuring the energy consumption of a unity power factor constant load for 2 hours. If the meter disc makes 2300 revolutions for a 230 V, 20 A load current, what will be the meter constant ?",
+"options": [
+"1000",
+"250",
+"125",
+"500"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-98-2023-93",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A suitable value of a fixed resistance is usually connected across a thermistor is to",
+"options": [
+"Increase the sensitivity",
+"Improve the linearity",
+"decrease its resistance",
+"Compensate its self-heating effect"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-98-2023-94",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "Hall sensor is used to measure",
+"options": [
+"Position of shaft",
+"Angular velocity",
+"Strength of magnetic field",
+"All the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-98-2023-97",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "According to the Bureau of Indian Standards, the minimum vertical clearance of low and medium voltage lines from the building shall be",
+"options": [
+"1.2 m",
+"5.5 m",
+"2.0 m",
+"2.5 m"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-98-2023-99",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Job knowledge",
+"question": "A lamp emitting light uniformly in all directions has a mean spherical candle power of 25. What will be the total luminous flux radiated by the lamp in all directions ?",
+"options": [
+"314 lumens",
+"31.4 lumens",
+"157 lumens",
+"15.7 lumens"
+],
+"answer": 0,
+"explanation": ""
+}
+]
