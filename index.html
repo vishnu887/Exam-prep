@@ -92,6 +92,8 @@
 <div class="lg:pl-60"><main id="app" class="max-w-5xl mx-auto px-4 pt-5 pb-28 space-y-6 lg:px-8 lg:pt-8 lg:pb-12"></main></div>
 
 <script src="quant.js"></script>
+<script src="english.js"></script>
+<script src="patterns.js"></script>
 <script>
 'use strict';
 
@@ -134,13 +136,7 @@ const SAMPLE = {
     { id: 'f7', topic: 'Mensuration', title: 'Circle', formula: 'Area = πr²\nCircumference = 2πr', trick: 'If the radius grows x%, the area grows (2x + x²/100) %.', example: 'Radius up 10%: 20 + 1 = 21% more area.' },
     { id: 'f8', topic: 'Mensuration', title: 'Cylinder, cone and sphere', formula: 'Cylinder volume = πr²h\nCone volume = ⅓πr²h\nSphere volume = (4/3)πr³', trick: 'A cone is one-third of the cylinder with the same base and height.', example: 'Cone with r = 7, h = 12: ⅓ × 22/7 × 49 × 12 = 616.' }
   ],
-  grammar: [
-    { id: 'g1', topic: 'Neither / Either / Each', rule: 'These take a singular verb when they are the subject.', wrong: 'Neither of the answers are correct.', right: 'Neither of the answers is correct.' },
-    { id: 'g2', topic: 'Since vs For', rule: 'Use "since" for a starting point and "for" for a length of time.', wrong: 'I have lived here since ten years.', right: 'I have lived here for ten years.' },
-    { id: 'g3', topic: 'Double comparatives', rule: 'Do not use "more" with a word that is already comparative.', wrong: 'This road is more better than that one.', right: 'This road is better than that one.' },
-    { id: 'g4', topic: 'Lest', rule: '"Lest" is already negative. Follow it with "should", never "not".', wrong: 'Run fast lest you should not miss the bus.', right: 'Run fast lest you should miss the bus.' },
-    { id: 'g5', topic: 'One of the', rule: '"One of the" takes a plural noun and a singular verb.', wrong: 'One of my friend are a teacher.', right: 'One of my friends is a teacher.' }
-  ],
+  grammar: [],   // yours only: the lessons are in english.js
   flashcards: [
     { id: 'c1', type: 'One-Word Substitution', front: 'A person who does not believe in God', back: 'Atheist' },
     { id: 'c2', type: 'One-Word Substitution', front: 'Government by the people', back: 'Democracy' },
@@ -148,10 +144,10 @@ const SAMPLE = {
     { id: 'c4', type: 'Idioms & Phrases', front: 'To burn the midnight oil', back: 'To work or study late into the night' },
     { id: 'c5', type: 'Idioms & Phrases', front: 'A white elephant', back: 'Something costly to keep but of little use' },
     { id: 'c6', type: 'Idioms & Phrases', front: 'To let the cat out of the bag', back: 'To reveal a secret by mistake' },
-    { id: 'c7', type: 'Synonyms/Antonyms', front: 'Synonym of "Candid"', back: 'Frank' },
-    { id: 'c8', type: 'Synonyms/Antonyms', front: 'Antonym of "Benevolent"', back: 'Malevolent' },
-    { id: 'c9', type: 'Synonyms/Antonyms', front: 'Synonym of "Diligent"', back: 'Hardworking' },
-    { id: 'c10', type: 'Synonyms/Antonyms', front: 'Antonym of "Transparent"', back: 'Opaque' }
+    { id: 'c7', type: 'Synonyms', front: 'Synonym of "Candid"', back: 'Frank' },
+    { id: 'c8', type: 'Antonyms', front: 'Antonym of "Benevolent"', back: 'Malevolent' },
+    { id: 'c9', type: 'Synonyms', front: 'Synonym of "Diligent"', back: 'Hardworking' },
+    { id: 'c10', type: 'Antonyms', front: 'Antonym of "Transparent"', back: 'Opaque' }
   ]
 };
 
@@ -249,6 +245,8 @@ function suitsCentral(q) {
   return q.subject === EN ? !/legislature|minority interest/i.test(text)
     : q.subject === GK && +number <= GENERAL_PART[paper] && !/computer|software|microsoft|VB\.NET|HTML|SQL|IT Act/i.test(text);
 }
+// Paper questions that suit a Central exam: GK from its own papers if it has any, else all but the much harder Civil Services ones.
+const fitsExam = (q, exam) => suitsCentral(q) && (exam?.papers && q.subject === GK ? exam.papers.test(q.id) : !exam || !/^upsc-csp/.test(q.id));
 // General knowledge by subject, from the wording. The first match wins.
 const RECENT = /\b(recently|in (the )?news|current(ly)? (chairman|president|governor|chief)|summit|joint (military )?exercise|military exercise|nobel prize|padma|bharat ratna|booker|oscar|academy award|grammy|filmfare|film award|jnanpith|dadasaheb|khel ratna|arjuna award|award(ed)?\b.*\b20[12]\d|olympic|paralympic|asian games|commonwealth games|world cup|wimbledon|grand slam|open tennis|IPL|ranji|t20|fifa|world championship|gold medal|brand ambassador|theme of|coach of|will host|new capital|runs did)\b/i;
 const GK_TOPICS = [
@@ -289,6 +287,7 @@ function save() {
   catch (e) { alert('Could not save, phone storage may be full. Export a backup from the Data screen.\n' + e.message); }
 }
 SAMPLE.formulas.push(...QUANT_FORMULAS);
+SAMPLE.flashcards.push(...ENGLISH_CARDS);
 const all = kind => mergeById(SAMPLE[kind], state.custom[kind]);
 const studiedToday = () => { state.streak = nextStreak(state.streak, new Date()); };
 
@@ -310,17 +309,17 @@ const syllabusPct = exam => {
 
 /* ============ 5. SCREENS ============ */
 let view = 'home';
-const ui = { exam: '', subject: '', count: 10, minutes: null, negative: 0, search: '', selfTest: false, revealed: new Set(),
+const ui = { asked: 'state', exam: '', subject: '', count: 10, minutes: null, negative: 0, search: '', selfTest: false, revealed: new Set(),
   open: new Set(), english: 'grammar', deck: '', flipped: false, newAlerts: new Set(), dataMsg: '' };
 let alerts = null, alertsError = '';
 let papers = [], papersError = '';   // papers/index.json
+let repeats = null;   // papers/repeats.json
 const bank = new Map();              // paper id -> its questions, once loaded
 
 const allQuestions = () => [...all('questions'), ...[...bank.values()].flat()];
 const mixed = () => allQuestions().filter(q => inLanguage(q, state.language));
 const official = () => [...bank.values()].flat().filter(q => inLanguage(q, state.language));   // no samples or imports
-// Paper questions that suit a Central exam: its own papers if it has any, else all but the much harder Civil Services ones.
-const centralBank = exam => [...bank.values()].flat().filter(q => suitsCentral(q) && !topicOf(q) && (exam?.papers ? exam.papers.test(q.id) : exam ? !/^upsc-csp/.test(q.id) : true));
+const centralBank = exam => [...bank.values()].flat().filter(q => fitsExam(q, exam) && !topicOf(q));
 const pscPapers = () => papers.filter(p => p.id.startsWith('psc-')), jobPapers = () => papers.filter(p => p.job), upscPapers = () => papers.filter(p => p.id.startsWith('upsc-'));
 const paperGroups = list => [...new Set(list.map(p => p.exam))].map(exam => { const some = list.filter(p => p.exam === exam); return `
         <details data-open="${esc(exam)}" ${ui.open.has(exam) ? 'open' : ''}><summary class="row"><span class="font-medium">${esc(exam)}</span><span class="muted ml-auto whitespace-nowrap">${plural(some.length, 'paper')}</span>${icon('chev', 'chev w-4 h-4')}</summary>
@@ -340,6 +339,24 @@ function gkQuestions(topic, n) {
   const list = centralBank().filter(q => topic ? q.gk === topic : q.gk);
   return topic === 'Current affairs' ? pick(pick(list, list.length).sort((a, b) => b.year - a.year).slice(0, n * 3), n) : pick(list, n);
 }
+// What the papers repeat. repeats.json is made by find_repeats.py; the topics are in patterns.js.
+const ASKED = {
+  state: { title: 'Most asked in Kerala PSC', patterns: STATE_PATTERNS, prefix: 'psc-', papers: () => pscPapers().filter(p => !p.job) },
+  central: { title: 'Most asked in UPSC papers', patterns: CENTRAL_PATTERNS, prefix: 'upsc-', papers: upscPapers }
+};
+let patternCache = {};   // counting reads every question, so once is enough
+function askedTopics(kind) {
+  const a = ASKED[kind], list = [...bank.values()].flat().filter(q => q.id.startsWith(a.prefix) && ['General Knowledge', 'Current Affairs', 'Computer'].includes(q.subject));
+  if (patternCache[kind]?.of !== list.length) patternCache[kind] = { of: list.length, topics: countPatterns(a.patterns, list).filter(t => t.questions.length) };
+  return patternCache[kind].topics;
+}
+const inYourLanguage = list => { const some = list.filter(q => inLanguage(q, state.language)); return some.length ? some : list; };
+// Groups of the same question from different papers, newest first. Offline, papers that are not saved are left out.
+function askedAgain(kind) {
+  const byId = new Map([...bank.values()].flat().map(q => [q.id, q]));
+  return (repeats?.[kind] || []).map(g => g.map(id => byId.get(id)).filter(Boolean)).filter(g => g.length > 1);
+}
+const lessonQuestions = topic => official().filter(q => lessonOf(q) === topic);
 // PSC publishes answers only. Explanations of its papers were written for this app.
 const explain = q => !q.explanation || !/^psc-\d+-\d+-\d+$/.test(q.id) ? esc(q.explanation)
   : q.explanation.startsWith('! ') ? `<b>PSC's answer looks doubtful (unofficial note):</b> ${esc(q.explanation.slice(2))}` : `<b>Why (unofficial):</b> ${esc(q.explanation)}`;
@@ -406,6 +423,7 @@ const VIEWS = {
     const total = pscPapers().reduce((n, p) => n + p.count, 0);
     return `${head('State Govt: Kerala PSC', papersError ? '' : `${plural(total, 'question')} from ${pscPapers().length} official papers. Questions with figures or special symbols are left out.`)}
       ${papersError ? `<p class="card">${esc(papersError)}</p>` : ''}
+      ${askedRow('state', 'Questions PSC has asked again, and the topics it asks most')}
       ${subjectCard('Kerala PSC')}
       <section class="space-y-3"><h3>Papers by exam</h3><div class="list">${paperGroups(pscPapers().filter(p => !p.job))}</div></section>
       <section class="space-y-3"><h3>Papers for a particular job</h3><p class="muted max-w-2xl">Mostly questions about the job itself, so they stay out of the mixed tests above.</p><div class="list">${paperGroups(jobPapers())}</div></section>`;
@@ -425,6 +443,7 @@ const VIEWS = {
     return `${head('Central Govt', 'Open your exam for its pattern, a full mock test and practice by subject.')}
       <div class="grid gap-5 md:grid-cols-2 md:items-start">${Object.entries(groups).map(([g, title]) => `<section class="space-y-3"><h3>${title}</h3><div class="list">${CENTRAL_EXAMS.filter(e => e.group === g).map(e =>
         btn('openExam', `<span class="min-w-0"><span class="block font-medium">${e.name}</span><span class="block muted">${e.posts}</span></span>${chev}`, e.id, 'row')).join('')}</div></section>`).join('')}</div>
+      ${askedRow('central', 'The topics UPSC papers ask most, and the few questions asked again')}
       <section class="space-y-3"><div class="flex flex-wrap items-center justify-between gap-3"><h3>General knowledge by subject</h3>${pair(btn('gkPractise', 'Practise 20 mixed', ''), btn('gkTest', 'Timed test, 50', '', 'btn-main'))}</div>
         <div class="list">${GK_ORDER.map(t => line(t, loading ? 'Loading…' : plural(gk[t] || 0, 'real question') + (t === 'Current affairs' ? ', newest exams first' : ''),
           pair(btn('gkPractise', 'Practise 20', t, 'btn', `aria-label="Practise 20: ${t}"`), btn('gkTest', 'Timed test', t, 'btn', `aria-label="Timed test: ${t}"`)))).join('')}</div>
@@ -441,12 +460,34 @@ const VIEWS = {
         <a class="row" href="https://ssc.gov.in/" target="_blank" rel="noopener noreferrer">Staff Selection Commission${chev}</a></div></section>`;
   },
 
+  asked() {
+    const kind = ui.asked, a = ASKED[kind], central = kind === 'central', loading = !bankTried && !papersError;
+    const topics = loading ? [] : askedTopics(kind), again = loading ? [] : askedAgain(kind), many = again.filter(g => g.length > 2), twice = again.filter(g => g.length === 2), total = a.papers().length;
+    const topicLine = t => line(t.name, `Asked in ${t.papers} of ${total} papers · ${plural(t.questions.length, 'question')}`, btn('askedTopic', 'Practise', `${kind}|${t.name}`, 'btn w-full sm:w-auto', `aria-label="Practise: ${t.name}"`));
+    const group = (title, list, open) => list.length ? `<details data-open="${kind + title}" ${open || ui.open.has(kind + title) ? 'open' : ''}><summary class="row"><span class="font-medium">${title}</span><span class="muted ml-auto whitespace-nowrap">${plural(list.length, 'question')}</span>${icon('chev', 'chev w-4 h-4')}</summary>
+        <div class="split" style="border-top:1px solid var(--line)">${list.map(g => { const q = inYourLanguage(g)[0]; return `<article class="p-4 space-y-1"><p class="whitespace-pre-line break-words font-medium">${esc(q.question)}</p><p class="ok break-words"><b>Answer:</b> ${esc(q.options[q.answer])}</p>
+          ${q.explanation && !central ? `<p>${explain(q)}</p>` : ''}<p class="muted">${central ? g.map(x => esc(x.exam + ' ' + x.year)).join(', ') : `Asked in ${plural(g.length, 'paper')}: ${g.map(x => x.year).join(', ')}`}</p></article>`; }).join('')}</div></details>` : '';
+    const more = `more topics of ${kind}`;
+    return `${head(a.title, loading ? 'Counting…' : `Counted from the ${total} ${central ? '' : 'general '}papers in this app.`)}
+      <section class="space-y-3"><h3>${central ? 'Topics asked most' : 'Questions asked again'}</h3>
+      ${central ? '' : `<div class="flex flex-wrap items-center justify-between gap-3"><p class="muted max-w-2xl">The same question, sometimes in new words or in the other language. Learn these first.</p>${btn('askedAgain', 'Practise 20', kind, 'btn-main w-full sm:w-auto', again.length ? '' : 'disabled')}</div>
+      <div class="list">${group('Asked 3 or 4 times', many, false)}${group('Asked twice', twice, false)}</div></section>
+      <section class="space-y-3"><h3>Topics asked most</h3>`}
+      <div class="list">${topics.slice(0, 12).map(topicLine).join('')}
+        ${topics.length > 12 ? `<details data-open="${more}" ${ui.open.has(more) ? 'open' : ''}><summary class="row"><span class="font-medium">More topics</span><span class="muted ml-auto">${topics.length - 12}</span>${icon('chev', 'chev w-4 h-4')}</summary><div class="split" style="border-top:1px solid var(--line)">${topics.slice(12).map(topicLine).join('')}</div></details>` : ''}</div>
+      <p class="muted">Each question is counted under one topic, found from its words, so a few may be in the wrong place.</p></section>
+      ${central ? `<section class="space-y-3"><h3>Questions asked again</h3><p class="muted max-w-2xl">UPSC repeats topics far more than questions. These asked about the same point in two or more papers.</p><div class="list">${group('Same point asked again', again, false)}</div></section>
+      <section class="space-y-3"><h3>SSC, Railway and Bank</h3><p class="card">Their papers are not published in a form this app can read, so nothing is counted for them. They repeat question types with new numbers: practise those under Maths and reasoning by type on the Central Govt screen.</p></section>`
+      : `<section class="space-y-3"><h3>Asked again in job papers</h3><div class="list">${Object.entries(repeats?.jobs || {}).filter(([, gs]) => gs.length).sort((x, y) => y[1].length - x[1].length).map(([exam, gs]) =>
+        line(esc(exam), plural(gs.length, 'question') + ' asked again', btn('askedJob', gs.length > 20 ? 'Practise 20' : 'Practise', exam, 'btn w-full sm:w-auto', `aria-label="Practise: ${esc(exam)}"`))).join('')}</div></section>`}`;
+  },
+
   exam() {
     const e = centralExam(ui.central);
     if (!e) return VIEWS.central();
     const loading = !bankTried && !papersError, subjects = [...new Set(e.tests.flatMap(t => t[2].map(p => p[0])))], own = all('questions').filter(q => q.exam === e.group).length;
-    const suited = centralBank(e), from = e.papers ? 'real UPSC papers' : 'real UPSC and Kerala PSC papers, with Kerala topics left out';
-    const source = s => s === QA && e.higher ? 'New questions every time: algebra, geometry, trigonometry and arithmetic' : s === QA || s === RE ? 'New questions every time' : loading ? 'Loading…' : `${plural(suited.filter(q => q.subject === s).length, 'question')} from ${from}`;
+    const suited = centralBank(e), from = s => s === EN ? 'real Kerala PSC papers' : e.papers ? 'real UPSC papers' : 'real UPSC and Kerala PSC papers, with Kerala topics left out';
+    const source = s => s === QA && e.higher ? 'New questions every time: algebra, geometry, trigonometry and arithmetic' : s === QA || s === RE ? 'New questions every time' : loading ? 'Loading…' : `${plural(suited.filter(q => q.subject === s).length, 'question')} from ${from(s)}`;
     const marks = { 0.25: '¼', 0.125: '⅛' }[e.wrong] || '⅓';
     return `${head(e.name, e.posts)}
       <section class="space-y-3"><h3>Mock test</h3><div class="list">${e.tests.map(([name, minutes, parts], i) =>
@@ -498,8 +539,8 @@ const VIEWS = {
   },
 
   english() {
-    const tabs = [['grammar', 'Grammar Rules'], ['cards', 'Flashcards']].map(([v, l]) => btn('english', l, v, ui.english === v ? 'chip-on' : 'chip', `aria-pressed="${ui.english === v}"`)).join(' ');
-    return `${head('English', '', `<div class="seg">${tabs}</div>`)}${ui.english === 'grammar' ? grammarView() : cardView()}`;
+    const tabs = [['grammar', 'Lessons'], ['cards', 'Flashcards']].map(([v, l]) => btn('english', l, v, ui.english === v ? 'chip-on' : 'chip', `aria-pressed="${ui.english === v}"`)).join(' ');
+    return `${head('English', '', `<div class="seg">${tabs}</div>`)}${ui.english === 'grammar' ? lessonView() : cardView()}`;
   },
 
   syllabus() {
@@ -541,6 +582,7 @@ const VIEWS = {
   }
 };
 
+const askedRow = (kind, sub) => `<div class="list">${btn('openAsked', `<span class="min-w-0"><span class="block font-medium">Most asked questions and topics</span><span class="block muted">${sub}</span></span>${chev}`, kind, 'row')}</div>`;
 const subjectCard = exam => `<section class="card space-y-4"><h3>Practise 20 by subject</h3>
   <div class="sm:max-w-xs">${languageField()}</div>
   <div class="seg">${SUBJECTS.filter(s => s !== 'Current Affairs' && (s !== 'Malayalam' || exam === 'Kerala PSC' && state.language !== 'English')).map(s => btn('subject', esc(SHORT[s] || s), `${exam}|${s}`, 'chip')).join('')}</div>
@@ -599,6 +641,16 @@ function formulaCard(f) {
            <p><b>Shortcut:</b> ${esc(f.trick)}</p><p><b>Example:</b> ${esc(f.example)}</p>`}</article>`;
 }
 
+// Lessons that Kerala PSC asks most come first.
+function lessonView() {
+  const asked = Object.fromEntries(LESSONS.map(l => [l.topic, lessonQuestions(l.topic).length]));
+  return `<div class="flex flex-wrap items-center justify-between gap-3"><p class="muted max-w-2xl">${LESSONS.length} lessons, the ones Kerala PSC asks most first.</p>${btn('englishDrill', 'Practise 20 mixed', '', 'btn-main w-full sm:w-auto')}</div>
+    <div class="list">${[...LESSONS].sort((a, b) => asked[b.topic] - asked[a.topic]).map(l => { const n = asked[l.topic], key = 'english ' + l.topic; return `<details data-open="${key}" ${ui.open.has(key) ? 'open' : ''}><summary class="row"><span class="font-medium">${l.topic}</span><span class="muted ml-auto whitespace-nowrap">${n ? plural(n, 'real question') : bankTried ? '' : 'counting…'}</span>${icon('chev', 'chev w-4 h-4')}</summary>
+      <div class="space-y-4 p-4" style="background:var(--sunk);border-top:1px solid var(--line)"><ul class="list-disc pl-5 space-y-2">${l.rules.map(r => `<li>${esc(r)}</li>`).join('')}</ul>
+        ${l.pairs.length ? `<div class="list">${PAIRS_OF(l).map(([w, r]) => `<div class="p-3"><p class="bad"><b>Wrong:</b> ${esc(w)}</p><p class="ok"><b>Right:</b> ${esc(r)}</p></div>`).join('')}</div>` : ''}
+        <div class="grid gap-2 sm:flex">${btn('englishDrill', 'Practise new questions', l.topic, 'btn-main')}${n ? btn('englishReal', n > 20 ? `Solve 20 of ${n} real questions` : `Solve ${plural(n, 'real question')}`, l.topic) : ''}${[l.deck, l.deck2].filter(Boolean).map(d => btn('openDeck', `Flashcards: ${d}`, d)).join('')}</div></div></details>`; }).join('')}</div>
+    ${all('grammar').length ? `<section class="space-y-3"><h3>Your grammar rules</h3>${grammarView()}</section>` : ''}`;
+}
 const grammarView = () => `<div class="list">${all('grammar').map(g => `<article class="p-4 space-y-1"><h3>${esc(g.topic)}</h3><p>${esc(g.rule)}</p>
   <p class="bad"><b>Wrong:</b> ${esc(g.wrong)}</p><p class="ok"><b>Right:</b> ${esc(g.right)}</p></article>`).join('')}</div>`;
 
@@ -616,7 +668,7 @@ function cardView() {
 
 /* ============ 6. RENDERING ============ */
 const TABS = [['home', 'Home'], ['test', 'Test'], ['mistakes', 'Mistakes'], ['formulas', 'Formulas'], ['english', 'English'], ['syllabus', 'Syllabus'], ['alerts', 'Alerts'], ['data', 'Data']];
-const TAB_OF = { state: 'home', central: 'home', exam: 'home' };   // screens reached from another tab
+const TAB_OF = { state: 'home', central: 'home', exam: 'home', asked: 'home' };   // screens reached from another tab
 function renderNav() {
   const tab = TAB_OF[view] || view;
   const dot = unseen().length ? '<span class="dot absolute top-1.5 right-2 lg:static lg:ml-auto"></span><span class="sr-only">, new items</span>' : '';
@@ -627,7 +679,7 @@ function renderNav() {
 // Every screen but Home has a way out at the top. Inside a running test it is Quit, which asks first.
 function backButton() {
   if (view === 'home') return '';
-  const t = view === 'test' && state.test, to = t && t.from !== 'test' && VIEWS[t.from] ? t.from : view === 'exam' ? 'central' : 'home';
+  const t = view === 'test' && state.test, to = t && t.from !== 'test' && VIEWS[t.from] ? t.from : view === 'exam' ? 'central' : view === 'asked' ? ui.asked : 'home';
   return t && !t.result ? `<div class="flex items-center justify-between gap-3">${btn('quit', `${icon('back')}${t.practice ? 'Quit practice' : 'Quit test'}`, '', 'back')}${submitButton(t, 'btn')}</div>` : btn('go', `${icon('back')}Back`, to, 'back');
 }
 function render() {
@@ -642,7 +694,7 @@ function go(v) {
   view = v;
   ui.dataMsg = '';
   if (v === 'alerts') openAlerts();
-  if ((v === 'test' && !state.test || v === 'central' || v === 'exam') && !papers.every(p => p.job || bank.has(p.id))) loadBank().then(() => { if (view === v && (v !== 'test' || !state.test)) render(); });
+  if ((v === 'test' && !state.test || v === 'central' || v === 'exam' || v === 'asked' || v === 'english') && !papers.every(p => p.job || bank.has(p.id))) loadBank().then(() => { if (view === v && (v !== 'test' || !state.test)) render(); });
   render();
   scrollTo(0, 0);
 }
@@ -656,7 +708,8 @@ async function getJson(url) {
 async function loadPapers() {
   try { papers = await getJson('papers/index.json'); }
   catch (e) { papersError = 'Could not load the paper list: ' + e.message; }
-  if (['home', 'state', 'central', 'exam', 'test'].includes(view)) go(view);
+  try { repeats = await getJson('papers/repeats.json'); } catch (e) { console.warn('repeats.json', e); }   // only the Most asked screen needs it
+  if (['home', 'state', 'central', 'exam', 'asked', 'english', 'test'].includes(view)) go(view);
 }
 async function loadPaper(id) {
   if (!bank.has(id)) {
@@ -789,6 +842,20 @@ const ACTIONS = {
   realTopic(topic) { startTest(pick(official().filter(q => topicOf(q) === topic), 20), 0, 0, { practice: true, title: `${topic}: real questions` }); },
   gkPractise(topic) { startTest(gkQuestions(topic, 20), 0, 0, { practice: true, title: topic || 'General knowledge' }); },
   gkTest(topic) { startTest(gkQuestions(topic, 50), 0, 1 / 3, { title: topic || 'General knowledge' }); },
+  openAsked(kind) { ui.asked = kind; go('asked'); },
+  askedTopic(v) {
+    const [kind, name] = v.split('|');
+    startTest(pick(inYourLanguage(askedTopics(kind).find(t => t.name === name).questions), 20), 0, 0, { practice: true, title: name });
+  },
+  askedAgain(kind) { startTest(pick(askedAgain(kind), 20).map(g => inYourLanguage(g)[0]), 0, 0, { practice: true, title: 'Asked again' }); },
+  async askedJob(exam) {
+    const ids = pick(repeats.jobs[exam], 20).map(g => g[0]), need = [...new Set(ids.map(id => id.replace(/-\d+$/, '')))];
+    try { const found = (await Promise.all(need.map(loadPaper))).flat(); startTest(ids.map(id => found.find(q => q.id === id)).filter(Boolean), 0, 0, { practice: true, title: `${exam}: asked again` }); }
+    catch (e) { alert('Could not load these papers: ' + e.message); }
+  },
+  englishDrill(topic) { startTest(makeEnglish(topic, topic ? 10 : 20, all('flashcards')), 0, 0, { practice: true, title: topic || 'English' }); },
+  englishReal(topic) { startTest(pick(lessonQuestions(topic), 20), 0, 0, { practice: true, title: `${topic}: real questions` }); },
+  openDeck(v) { ui.english = 'cards'; ui.deck = v; ui.flipped = false; },
   answer(v) { state.test.answers[state.test.at] = +v; },
   clear() { state.test.answers[state.test.at] = null; },
   mark() { const t = state.test; t.marked[t.at] = !t.marked[t.at]; },

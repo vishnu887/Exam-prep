@@ -2,6 +2,8 @@
 
 A study app with a State Govt module (official Kerala PSC papers) and a Central Govt module (SSC, RRB, Bank, UPSC), plus an Alerts tab that shows new Kerala PSC and SSC notices.
 
+[FEATURES.md](FEATURES.md) lists every feature and how many questions each part has.
+
 ## Setup
 
 1. On GitHub, create a new **public** repository, for example `exam-prep`. Leave it empty. (GitHub Pages needs a public repository on the free plan.)
@@ -72,6 +74,12 @@ The `papers/upsc-*.json` files were read once from UPSC's scanned papers with te
 
 ## Maths and reasoning question types
 
+`english.js` holds the English lessons and flashcards. After changing it, run `node test_english.mjs`.
+
+`patterns.js` holds the topics on the "Most asked" screens, and `find_repeats.py` finds questions that were asked again and writes `papers/repeats.json`. Run `python find_repeats.py` after adding papers (about a minute). With `-v` it also prints the questions, so you can read them; put a wrong group in `SKIP`.
+
+Update `FEATURES.md` with every change. `node test_app.mjs` fails if its main numbers do not match the app.
+
 `quant.js` holds the maths and reasoning topics on the Central screen: their formulas and methods, the pattern that finds real questions of each type, and the makers for practice questions. After changing it, run `node test_quant.mjs`, which checks every maker's answer 3,000 times. The `higher` value of an exam in `CENTRAL_EXAMS` sets how much of its maths is algebra, geometry and trigonometry.
 
 ## Adding your own questions
@@ -113,4 +121,4 @@ Progress is stored only in the phone's browser. Clearing Chrome's site data dele
 
 ## Tests
 
-`node test_app.mjs`, `node test_quant.mjs`, `python test_check_alerts.py` and `python test_build_papers.py`
+`node test_app.mjs`, `node test_quant.mjs`, `node test_english.mjs`, `python test_check_alerts.py` and `python test_build_papers.py`

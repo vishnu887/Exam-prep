@@ -3,7 +3,7 @@ const CACHE = 'exam-prep';
 const TAILWIND = new Request('https://cdn.tailwindcss.com/3.4.16', { mode: 'no-cors' });
 
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(async c => {
-  await c.addAll(['./', 'quant.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png']);
+  await c.addAll(['./', 'quant.js', 'english.js', 'patterns.js', 'papers/repeats.json', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png']);
   await c.put(TAILWIND, await fetch(TAILWIND));
 })));
 

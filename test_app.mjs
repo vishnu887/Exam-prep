@@ -2,8 +2,8 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 const src = readFileSync(new URL('index.html', import.meta.url), 'utf8').match(/\/\/ <pure>([\s\S]*?)\/\/ <\/pure>/)[1];
-const { esc, nextStreak, liveStreak, scoreTest, parseContent, mergeById, inLanguage, CENTRAL_EXAMS, suitsCentral, gkTopic } =
-  new Function(src + 'return { esc, nextStreak, liveStreak, scoreTest, parseContent, mergeById, inLanguage, CENTRAL_EXAMS, suitsCentral, gkTopic };')();
+const { esc, nextStreak, liveStreak, scoreTest, parseContent, mergeById, inLanguage, CENTRAL_EXAMS, suitsCentral, fitsExam, gkTopic } =
+  new Function(src + 'return { esc, nextStreak, liveStreak, scoreTest, parseContent, mergeById, inLanguage, CENTRAL_EXAMS, suitsCentral, fitsExam, gkTopic };')();
 
 assert.equal(esc(`<a b="'">&`), '&#60;a b=&#34;&#39;&#34;&#62;&#38;');
 
@@ -44,7 +44,29 @@ const index = JSON.parse(readFileSync(new URL('papers/index.json', import.meta.u
 const every = index.flatMap(p => { const list = read(p); assert.equal(parseContent(list).questions.length, p.count, p.id); return list; });
 assert.equal(new Set(every.map(x => x.id)).size, every.length);
 // Every mock can be filled from the papers. Maths and reasoning are made, so only GK and English can run short.
-const bank = index.filter(p => !p.job).flatMap(read).filter(suitsCentral);
+const bank = index.filter(p => !p.job).flatMap(read);
 for (const e of CENTRAL_EXAMS) for (const [name, , parts] of e.tests) for (const [subject, n] of parts)
-  if (['General Knowledge', 'English'].includes(subject)) assert.ok(bank.filter(q => q.subject === subject).length >= n, `${e.name} ${name} ${subject}`);
+  if (['General Knowledge', 'English'].includes(subject)) assert.ok(bank.filter(q => q.subject === subject && fitsExam(q, e)).length >= n, `${e.name} ${name} ${subject}`);
+// Repeated questions: every id is real, and each group is from two or more papers.
+const paperOf = id => id.replace(/-\d+$/, ''), repeats = JSON.parse(readFileSync(new URL('papers/repeats.json', import.meta.url), 'utf8')), ids = new Set(every.map(x => x.id));
+for (const g of [...repeats.state, ...repeats.central, ...Object.values(repeats.jobs).flat()]) assert.ok(g.every(id => ids.has(id)) && new Set(g.map(paperOf)).size > 1, g[0]);
+// Topics asked most.
+const load = (file, names) => new Function(readFileSync(new URL(file, import.meta.url), 'utf8') + `return { ${names} };`)();
+const { STATE_PATTERNS, CENTRAL_PATTERNS, patternOf, countPatterns } = load('patterns.js', 'STATE_PATTERNS, CENTRAL_PATTERNS, patternOf, countPatterns');
+const about = (patterns, question) => patternOf(patterns, { id: 'upsc-x-1', question, options: ['a', 'b'], answer: 0 });
+assert.deepEqual([about(STATE_PATTERNS, 'Who founded the Atmavidya Sangham?'), about(CENTRAL_PATTERNS, 'Who can introduce a Money Bill in the Lok Sabha?'), about(STATE_PATTERNS, 'He has written a letter.')],
+  ['Kerala reformers', 'Parliament and law-making', '']);
+for (const [patterns, prefix] of [[STATE_PATTERNS, 'psc-'], [CENTRAL_PATTERNS, 'upsc-']]) for (const t of countPatterns(patterns, bank.filter(x => x.id.startsWith(prefix)))) assert.ok(t.questions.length, t.name);
+// FEATURES.md must be updated together with the app.
+const { LESSONS, ENGLISH_CARDS } = load('english.js', 'LESSONS, ENGLISH_CARDS'), { QUANT_FORMULAS } = load('quant.js', 'QUANT_FORMULAS');
+const app = readFileSync(new URL('index.html', import.meta.url), 'utf8'), n = x => x.toLocaleString('en-US'), doc = readFileSync(new URL('FEATURES.md', import.meta.url), 'utf8');
+const row = (name, list) => `| ${name} | ${list.length} | ${n(list.reduce((sum, x) => sum + x.count, 0))} |`;
+const samples = kind => [...app.match(new RegExp(`  ${kind}: \\[\\n([\\s\\S]*?)\\n  \\]`))[1].matchAll(/^    \{ id:/gm)].length;
+for (const say of [row('Kerala PSC, general papers', index.filter(x => x.id.startsWith('psc-') && !x.job)), row('Kerala PSC, papers for one job', index.filter(x => x.job)), row('UPSC', index.filter(x => x.id.startsWith('upsc-'))),
+  `| **Total** | **${index.length}** | **${n(every.length)}** |`, ...[...new Set(index.map(x => x.exam))].map(e => row(e.replace('UPSC ', ''), index.filter(x => x.exam === e))),
+  `${LESSONS.length} lessons`, `${ENGLISH_CARDS.length + samples('flashcards')} flashcards`, `${QUANT_FORMULAS.length + samples('formulas')} formula and method cards`,
+  `${repeats.state.length} questions asked again`, `${repeats.central.length} points asked again`, `${Object.values(repeats.jobs).flat().length} questions asked again in job papers`, `${STATE_PATTERNS.length} topics`, `${CENTRAL_PATTERNS.length} topics`])
+  assert.ok(doc.includes(say), `FEATURES.md is out of date. It should say: ${say}`);
+// The scripts share one global scope in the browser, so a name used twice stops the app.
+new Function(['quant.js', 'english.js', 'patterns.js'].map(f => readFileSync(new URL(f, import.meta.url), 'utf8')).join('\n') + app.match(/<script>([\s\S]*?)<\/script>/)[1]);
 console.log('ok');
