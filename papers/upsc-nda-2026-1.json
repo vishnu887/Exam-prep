@@ -12,7 +12,7 @@
 "No work is done by gravity in moving the object from point A to point B."
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 56."
+"explanation": "Work done by gravity = mass × difference in gravitational potential. The potential is equal at A and B, so the difference and the work are zero, whatever the field strength is."
 },
 {
 "id": "upsc-nda-2026-1-59",
@@ -27,7 +27,7 @@
 "The centre of gravity of the body is below the metacentre."
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 59."
+"explanation": "When a floating body tilts, the buoyant force acts through the metacentre. If the centre of gravity is below the metacentre, the couple brings the body back upright, so it is stable."
 },
 {
 "id": "upsc-nda-2026-1-63",
@@ -42,7 +42,7 @@
 "The sand increases the momentum."
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 63."
+"explanation": "Force = change in momentum ÷ time. The change in momentum is the same on sand or concrete, but sand yields and makes the stopping time longer, so the force on the body is smaller."
 },
 {
 "id": "upsc-nda-2026-1-64",
@@ -57,7 +57,7 @@
 "The image will move with a constant speed towards the focus."
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 64."
+"explanation": "For an object far beyond C, the image lies between F and C, near F. As the object approaches C, the image moves from F towards C, speeding up as it goes."
 },
 {
 "id": "upsc-nda-2026-1-66",
@@ -72,7 +72,7 @@
 "The semimajor axis of the planet's orbit is four times as compared to that of the Earth."
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 66."
+"explanation": "Kepler's third law: T² ∝ a³. T is 8 times, so a³ is 64 times, and a = ∛64 = 4 times the Earth's value."
 },
 {
 "id": "upsc-nda-2026-1-67",
@@ -87,7 +87,7 @@
 "It repels charged clouds."
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 67."
+"explanation": "Charge crowds at a sharp point, so the electric field there is very strong and ionises the air. This corona discharge slowly leaks charge and lowers the chance of a violent strike."
 },
 {
 "id": "upsc-nda-2026-1-71",
@@ -102,7 +102,7 @@
 "infrared part of the electromagnetic spectrum"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 71."
+"explanation": "The light-sensitive molecules in the retina respond to the electric field of light. The force of the magnetic field on their electrons is far too small to matter."
 },
 {
 "id": "upsc-nda-2026-1-77",
@@ -117,7 +117,7 @@
 "Fullerene"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 77."
+"explanation": "Graphite has the lowest energy at normal temperature and pressure, and its standard enthalpy of formation is taken as zero. Diamond is slightly less stable but changes to graphite extremely slowly."
 },
 {
 "id": "upsc-nda-2026-1-80",
@@ -132,7 +132,7 @@
 "I, 11, III and IV"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 80."
+"explanation": "All four involve reaction with oxygen: iron forms hydrated iron oxide, fuel burns in oxygen, fats turn rancid by oxidation, and phenolic compounds in cut fruit oxidise to brown pigments."
 },
 {
 "id": "upsc-nda-2026-1-82",
@@ -147,7 +147,7 @@
 "calcium phosphate with nitric acid"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 82."
+"explanation": "Insoluble calcium phosphate rock is treated with sulphuric acid to give soluble calcium dihydrogen phosphate mixed with gypsum. This mixture is superphosphate of lime."
 },
 {
 "id": "upsc-nda-2026-1-84",
@@ -162,7 +162,7 @@
 "1, 11 and IV"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 84."
+"explanation": "Nitrolim is calcium cyanamide mixed with carbon: CaC₂ + N₂ → CaCN₂ + C. It gives ammonia in soil. It supplies only nitrogen, so it is not NPK, and it is not an organic manure."
 },
 {
 "id": "upsc-nda-2026-1-87",
@@ -177,7 +177,7 @@
 "All the four"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 87."
+"explanation": "A Lewis acid accepts an electron pair. AlCl₃, BF₃ and FeCl₃ are electron-deficient and accept one. NH₃ has a lone pair to give, so it is a Lewis base."
 },
 {
 "id": "upsc-nda-2026-1-88",
@@ -192,7 +192,7 @@
 "I, II and III"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 88."
+"explanation": "Soaps are sodium or potassium salts of fatty acids; catenation and isomerism are linked with the huge number of carbon compounds; CO₂ forms carbonic acid in water while CO is a neutral oxide."
 },
 {
 "id": "upsc-nda-2026-1-89",
@@ -207,7 +207,7 @@
 "I, 11, III and IV"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 89."
+"explanation": "Paper is tested for strength (tensile, tearing), surface (smoothness), optical qualities (brightness, opacity) and permeability to air and liquids. All four are physical tests."
 },
 {
 "id": "upsc-nda-2026-1-91",
@@ -222,7 +222,7 @@
 "I, II and III"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 91."
+"explanation": "The thin epithelium gives a short diffusion path, elastic fibres let alveoli expand and recoil, and the dense capillaries carry gases to and from the blood. All three help."
 },
 {
 "id": "upsc-nda-2026-1-92",
@@ -237,7 +237,7 @@
 "Tigers"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 92."
+"explanation": "Monkeys, apes and humans have a menstrual cycle. Non-primate mammals such as cows, rats and tigers have an oestrus cycle."
 },
 {
 "id": "upsc-nda-2026-1-93",
@@ -252,7 +252,7 @@
 "Xylem parenchyma"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 93."
+"explanation": "Sclerenchyma cells have thick, lignified walls and are usually dead and without protoplasm at maturity; they give mechanical support. Collenchyma and parenchyma are living tissues."
 },
 {
 "id": "upsc-nda-2026-1-94",
@@ -267,7 +267,7 @@
 "Sertoli cell"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 94."
+"explanation": "The diploid primary spermatocyte undergoes meiosis I to give two haploid secondary spermatocytes. Those then undergo meiosis II to form spermatids."
 },
 {
 "id": "upsc-nda-2026-1-95",
@@ -282,7 +282,7 @@
 "I and III"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 95."
+"explanation": "Only II is right: ribosomes occur in both prokaryotic and eukaryotic cells. Animal cells have no cell wall, and bacteria have no organised nucleus and usually have circular DNA."
 },
 {
 "id": "upsc-nda-2026-1-96",
@@ -297,7 +297,7 @@
 "Thalamus"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 96."
+"explanation": "In a true fruit only the ovary develops. In the apple the fleshy part we eat develops from the thalamus, so it is called a false fruit."
 },
 {
 "id": "upsc-nda-2026-1-97",
@@ -312,7 +312,7 @@
 "Alveoli of humans"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 97."
+"explanation": "Bronchi only conduct air; their walls are too thick for diffusion. Gas exchange in humans takes place in the alveoli, in earthworms through moist skin, and in Pila through gills."
 },
 {
 "id": "upsc-nda-2026-1-98",
@@ -327,7 +327,7 @@
 "Nucellus"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 98."
+"explanation": "The nucellus is the mass of cells inside the integuments and it holds abundant reserve food. The funicle is only the stalk, and the chalaza is the basal part of the ovule."
 },
 {
 "id": "upsc-nda-2026-1-99",
@@ -342,7 +342,7 @@
 "Expiratory reserve volume"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 99."
+"explanation": "Tidal volume, the air in one normal breath, is only about 500 mL. Residual and expiratory reserve volumes are about 1000 to 1200 mL, and inspiratory reserve volume is about 2500 to 3000 mL."
 },
 {
 "id": "upsc-nda-2026-1-100",
@@ -357,7 +357,7 @@
 "Tricuspid valve"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 100."
+"explanation": "The pulmonary semilunar valve stops blood flowing back from the pulmonary artery into the right ventricle. The tricuspid is between right atrium and ventricle; bicuspid and mitral are the same valve on the left."
 },
 {
 "id": "upsc-nda-2026-1-102",
@@ -372,7 +372,7 @@
 "1, 11 and 111"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 102."
+"explanation": "Kamarajar Port, formerly Ennore Port, near Chennai, was the first corporatised major port in India. Statement III is wrong because it is an artificial, man-made port."
 },
 {
 "id": "upsc-nda-2026-1-103",
@@ -387,7 +387,7 @@
 "Neither I nor II"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 103."
+"explanation": "Body waves (P and S) travel through the interior of the Earth. When they reach and interact with surface rocks they produce surface waves, which are usually the most destructive."
 },
 {
 "id": "upsc-nda-2026-1-105",
@@ -402,7 +402,7 @@
 "I, II and III"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 105."
+"explanation": "Composite volcanoes erupt cooler, more viscous lava, often explosively. Lava, pyroclasts and ash pile up in layers near the vent, which is why they are also called stratovolcanoes."
 },
 {
 "id": "upsc-nda-2026-1-106",
@@ -417,7 +417,7 @@
 "solifluction"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 106."
+"explanation": "Lithification means turning into rock: loose sediment is compacted and cemented into sedimentary rock. Solifluction is the slow downslope flow of wet soil, a kind of mass wasting."
 },
 {
 "id": "upsc-nda-2026-1-108",
@@ -432,7 +432,7 @@
 "I, II and III"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 108."
+"explanation": "Statement III is wrong: extratropical cyclones move from west to east with the westerlies. It is tropical cyclones that generally move from east to west."
 },
 {
 "id": "upsc-nda-2026-1-109",
@@ -447,7 +447,7 @@
 "Jharkhand"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 109."
+"explanation": "Ladakh is a cold desert in the rain shadow of the Himalayas and gets only about 10 cm of precipitation a year in many parts."
 },
 {
 "id": "upsc-nda-2026-1-110",
@@ -462,7 +462,7 @@
 "culturable wasteland"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 110."
+"explanation": "Land left uncultivated for one year or less is current fallow; for 1 to 5 years it is fallow other than current fallow; for more than 5 years it is culturable wasteland."
 },
 {
 "id": "upsc-nda-2026-1-112",
@@ -477,7 +477,7 @@
 "Shale"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 112."
+"explanation": "Heat and pressure recrystallise the quartz grains of sandstone to form quartzite. Limestone changes to marble, and shale changes to slate."
 },
 {
 "id": "upsc-nda-2026-1-115",
@@ -492,7 +492,7 @@
 "II and IV"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 115."
+"explanation": "Neodymium and dysprosium are rare earths used in strong permanent magnets for motors and wind turbines. Tellurium (cadmium telluride) and gallium (CIGS, gallium arsenide) are used in solar cells."
 },
 {
 "id": "upsc-nda-2026-1-116",
@@ -507,7 +507,7 @@
 "Jarbo Gap wind"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 116."
+"explanation": "The Santa Ana winds are dry, warm winds blowing from the inland deserts to the coast of Southern California, spreading fires. Diablo winds belong to Northern California, and Chinook to the eastern Rockies."
 },
 {
 "id": "upsc-nda-2026-1-118",
@@ -522,7 +522,7 @@
 "cinder cone"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 118."
+"explanation": "Mount Ibu on Halmahera island, Indonesia, is a stratovolcano, that is, a composite volcano. Such volcanoes are typical of the subduction zones of the Pacific Ring of Fire."
 },
 {
 "id": "upsc-nda-2026-1-122",
@@ -537,7 +537,7 @@
 "11, IV, I, III"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 122."
+"explanation": "Vasco da Gama reached Calicut in 1498; Magellan's expedition went round the globe in 1519-22; the English East India Company was formed in 1600 and the Dutch company in 1602."
 },
 {
 "id": "upsc-nda-2026-1-124",
@@ -552,7 +552,7 @@
 "I, II and III"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 124."
+"explanation": "The Act was passed despite united opposition of the Indian members, and it allowed detention of political prisoners without trial for two years. Gandhiji answered with a nationwide satyagraha in 1919."
 },
 {
 "id": "upsc-nda-2026-1-126",
@@ -567,7 +567,7 @@
 "Neither I nor II"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 126."
+"explanation": "On Bloody Sunday in January 1905, troops fired on a workers' procession led by Father Gapon. Strikes followed, and professionals formed the Union of Unions and demanded a constituent assembly."
 },
 {
 "id": "upsc-nda-2026-1-127",
@@ -582,7 +582,7 @@
 "Lord Wellesley"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 127."
+"explanation": "Dalhousie's Railway Minute of 1853 argued for railways to move troops quickly as well as to help British trade. The first passenger train, Bombay to Thane, ran in his time in 1853."
 },
 {
 "id": "upsc-nda-2026-1-128",
@@ -597,7 +597,7 @@
 "at the bottom of the tank in a corner"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 128."
+"explanation": "The Great Bath had rooms on three sides, and one of them on the eastern side held a large well that supplied water to the tank."
 },
 {
 "id": "upsc-nda-2026-1-130",
@@ -612,7 +612,7 @@
 "I, II and III"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 130."
+"explanation": "Beads were made of stones such as carnelian, jasper, quartz and steatite in many shapes. Specialised drills have been found at Chanhudaro, Lothal and Dholavira."
 },
 {
 "id": "upsc-nda-2026-1-131",
@@ -627,7 +627,7 @@
 "I, II and III"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 131."
+"explanation": "Statement III is wrong: the Ninth Plan was launched in 1997, the 50th year of Independence. The Second Plan followed the socialistic pattern, and 1966-69 had three Annual Plans."
 },
 {
 "id": "upsc-nda-2026-1-132",
@@ -642,7 +642,7 @@
 "I, II and III"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 132."
+"explanation": "Statement III is wrong: under Article 151, CAG reports on Union accounts go to the President, who has them laid before each House of Parliament."
 },
 {
 "id": "upsc-nda-2026-1-133",
@@ -657,7 +657,7 @@
 "111, I, IV II"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 133."
+"explanation": "In the Table of Precedence the order is President (1), Vice-President (2), Prime Minister (3), Governors within their States (4), and lower down the Chief Justice of India and Speaker (6)."
 },
 {
 "id": "upsc-nda-2026-1-134",
@@ -672,7 +672,7 @@
 "All the four"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 134."
+"explanation": "Pair III is wrong: Part X deals with the Scheduled and Tribal Areas. Relations between the Union and the States are in Part XI. The other three pairs are correct."
 },
 {
 "id": "upsc-nda-2026-1-135",
@@ -687,7 +687,7 @@
 "All the four"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 135."
+"explanation": "Only Goal 1 is matched. The correct list is Goal 2 Zero hunger, Goal 3 Good health, Goal 4 Quality education and Goal 5 Gender equality."
 },
 {
 "id": "upsc-nda-2026-1-136",
@@ -702,7 +702,7 @@
 "Neither I nor II"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 136."
+"explanation": "Under Article 109 a Money Bill starts only in the Lok Sabha. The Rajya Sabha must return it within 14 days and can only recommend changes, which the Lok Sabha may accept or reject."
 },
 {
 "id": "upsc-nda-2026-1-140",
@@ -717,7 +717,7 @@
 "the Governor of a State"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 140."
+"explanation": "Article 324(5) gives the Chief Election Commissioner the same protection as a Supreme Court judge: removal only for proved misbehaviour or incapacity, after an address by both Houses with a special majority."
 },
 {
 "id": "upsc-nda-2026-1-141",
@@ -732,7 +732,7 @@
 "Neither I nor II"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 141."
+"explanation": "Statement II is wrong only on place: Korwa, where IRRPL makes AK-203 rifles, is in Amethi district of Uttar Pradesh, not Madhya Pradesh. BrahMos is a DRDO and NPOM joint venture."
 },
 {
 "id": "upsc-nda-2026-1-142",
@@ -747,7 +747,7 @@
 "The Department of Drinking Water and Sanitation"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 142."
+"explanation": "The Department of Drinking Water and Sanitation is under the Ministry of Jal Shakti. States, Official Language and Border Management are departments of the Home Ministry."
 },
 {
 "id": "upsc-nda-2026-1-144",
@@ -762,7 +762,7 @@
 "Ludhiana"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 144."
+"explanation": "UNESCO named Lucknow a Creative City of Gastronomy in 2025, recognising its Awadhi food tradition. Hyderabad had received the same title in 2019."
 },
 {
 "id": "upsc-nda-2026-1-145",
@@ -777,7 +777,7 @@
 "Pottery"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 145."
+"explanation": "MITRA stands for Mega Integrated Textile Region and Apparel. These parks aim to bring spinning, weaving, processing and garment making to one place."
 },
 {
 "id": "upsc-nda-2026-1-147",
@@ -792,7 +792,7 @@
 "Saurashtra"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 147."
+"explanation": "Vidarbha won the 2024-25 Ranji Trophy. The final against Kerala was drawn, and Vidarbha took the title on first-innings lead; it was Kerala's first final."
 },
 {
 "id": "upsc-nda-2026-1-148",
@@ -807,7 +807,7 @@
 "Jakarta, Tokyo, Dhaka, New Delhi, Manila"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 148."
+"explanation": "The UN World Urbanization Prospects 2025 used the new Degree of Urbanization method and put Jakarta first with about 42 million, Dhaka second with about 37 million and Tokyo third with about 33 million."
 },
 {
 "id": "upsc-nda-2026-1-149",
@@ -822,6 +822,6 @@
 "I, 11, III and IV"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, NDA and NA 2026 (I), question 149."
+"explanation": "Germanwatch's Climate Risk Index 2026 lists Haiti, the Philippines, Nicaragua and India among the ten countries most affected during 1995-2024, all hit by repeated extreme events."
 }
 ]

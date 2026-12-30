@@ -64,7 +64,7 @@ python build_papers.py
 
 - Add `"job": true` to a paper that is mostly about one job. The app lists it under "Papers for a particular job" and keeps it out of mixed tests.
 
-- The `explanation` texts in the general papers were written with AI help, not by PSC. The script keeps them when it rebuilds a paper, unless the question or its answer changed. One that starts with `! ` is a warning that PSC's own answer looks wrong.
+- The `explanation` texts in the general PSC papers and the UPSC papers were written with AI help, not by PSC or UPSC. The script keeps them when it rebuilds a paper, unless the question or its answer changed. One that starts with `! ` is a warning that the official answer looks wrong.
 
 ## UPSC papers
 

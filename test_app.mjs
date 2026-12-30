@@ -2,8 +2,8 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 const src = readFileSync(new URL('index.html', import.meta.url), 'utf8').match(/\/\/ <pure>([\s\S]*?)\/\/ <\/pure>/)[1];
-const { esc, nextStreak, liveStreak, scoreTest, parseContent, mergeById, inLanguage, CENTRAL_EXAMS, suitsCentral, fitsExam, gkTopic, isOpenJob } =
-  new Function(src + 'return { esc, nextStreak, liveStreak, scoreTest, parseContent, mergeById, inLanguage, CENTRAL_EXAMS, suitsCentral, fitsExam, gkTopic, isOpenJob };')();
+const { esc, nextStreak, liveStreak, scoreTest, parseContent, mergeById, inLanguage, CENTRAL_EXAMS, suitsCentral, fitsExam, gkTopic, isOpenJob, addTopics, weakTopics, searchQuestions } =
+  new Function(src + 'return { esc, nextStreak, liveStreak, scoreTest, parseContent, mergeById, inLanguage, CENTRAL_EXAMS, suitsCentral, fitsExam, gkTopic, isOpenJob, addTopics, weakTopics, searchQuestions };')();
 
 assert.equal(esc(`<a b="'">&`), '&#60;a b=&#34;&#39;&#34;&#62;&#38;');
 
@@ -22,6 +22,12 @@ const qs = [0, 1, 2, 3, 0].map(answer => ({ answer }));
 const r = scoreTest(qs, [0, 1, 0, 0, null], 1 / 3);
 assert.deepEqual([r.right, r.wrong, r.skipped, r.accuracy, r.score.toFixed(2)], [2, 2, 1, 50, '1.33']);
 assert.equal(scoreTest(qs, [null, null, null, null, null], 0.25).accuracy, 0);
+
+const topics = addTopics({ A: { right: 1, wrong: 3 } }, [...'AABC'].map(n => ({ n, answer: 0 })), [0, 1, 0, null], x => x.n);
+assert.deepEqual(topics, { A: { right: 2, wrong: 4 }, B: { right: 1, wrong: 0 } });
+assert.deepEqual(weakTopics({ ...topics, D: { right: 1, wrong: 9 }, E: { right: 7, wrong: 3 }, F: { right: 0, wrong: 4 } }).map(t => t[0]), ['D', 'A']);
+const find = typed => searchQuestions([{ question: 'Who led the Vaikom Satyagraha?', options: ['T.K. Madhavan'] }, { question: 'വൈക്കം സത്യാഗ്രഹം', options: ['1924'] }], typed).length;
+assert.deepEqual([find('madhavan  VAIKOM'), find('വൈക്കം'), find('vaikom 1924'), find('v'), find(' ')], [1, 1, 0, 0, 0]);
 
 const q = { id: 7, exam: 'SSC', year: 2024, subject: 'English', question: 'Q', options: ['a', 'b'], answer: 1, explanation: '' };
 const p = parseContent([q, { ...q, answer: 2 }, { ...q, options: 'ab' }, null, { id: 'c', type: 't', front: 'f', back: 'b' }]);
@@ -57,8 +63,8 @@ for (const g of [...repeats.state, ...repeats.central, ...Object.values(repeats.
 const load = (file, names) => new Function(readFileSync(new URL(file, import.meta.url), 'utf8') + `return { ${names} };`)();
 const { STATE_PATTERNS, CENTRAL_PATTERNS, patternOf, countPatterns } = load('patterns.js', 'STATE_PATTERNS, CENTRAL_PATTERNS, patternOf, countPatterns');
 const about = (patterns, question) => patternOf(patterns, { id: 'upsc-x-1', question, options: ['a', 'b'], answer: 0 });
-assert.deepEqual([about(STATE_PATTERNS, 'Who founded the Atmavidya Sangham?'), about(CENTRAL_PATTERNS, 'Who can introduce a Money Bill in the Lok Sabha?'), about(STATE_PATTERNS, 'He has written a letter.')],
-  ['Kerala reformers', 'Parliament and law-making', '']);
+assert.deepEqual([about(STATE_PATTERNS, 'Who founded the Atmavidya Sangham?'), about(CENTRAL_PATTERNS, 'Who can introduce a Money Bill in the Lok Sabha?'), about(STATE_PATTERNS, 'He has written a letter.'), about(STATE_PATTERNS, 'വൈക്കം സത്യാഗ്രഹം നടന്ന വർഷം'), about(STATE_PATTERNS, 'ഏറ്റവും വലിയ ഗ്രഹം')],
+  ['Kerala reformers', 'Parliament and law-making', '', 'Kerala struggles', 'Space']);
 for (const [patterns, prefix] of [[STATE_PATTERNS, 'psc-'], [CENTRAL_PATTERNS, 'upsc-']]) for (const t of countPatterns(patterns, bank.filter(x => x.id.startsWith(prefix)))) assert.ok(t.questions.length, t.name);
 // FEATURES.md must be updated together with the app.
 const { LESSONS, ENGLISH_CARDS } = load('english.js', 'LESSONS, ENGLISH_CARDS'), { QUANT_FORMULAS, GROUPS, MAKERS, topicOf } = load('quant.js', 'QUANT_FORMULAS, GROUPS, MAKERS, topicOf');

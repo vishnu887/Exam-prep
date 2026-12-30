@@ -1,5 +1,38 @@
 [
  {
+  "id": "psc-53-2022",
+  "exam": "10th Level Exams",
+  "title": "Common Preliminary Examination 2022 (Up to SSLC Level) Stage I - Various",
+  "language": "Malayalam",
+  "date": "2022-05-15",
+  "keyType": "Final",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2022-05/malaylaam.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2022-07/053_2022_m.pdf",
+  "count": 78
+ },
+ {
+  "id": "psc-60-2022",
+  "exam": "10th Level Exams",
+  "title": "Common Preliminary Examination 2022 (Up to SSLC Level) Stage-II - Various",
+  "language": "Malayalam",
+  "date": "2022-05-29",
+  "keyType": "Final",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2022-05/qn-060_2022_mlm.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2022-06/f-key_2.pdf",
+  "count": 81
+ },
+ {
+  "id": "psc-68-2022",
+  "exam": "10th Level Exams",
+  "title": "Common Preliminary Examination 2022 (Up to SSLC Level) Stage III - Various",
+  "language": "Malayalam",
+  "date": "2022-06-13",
+  "keyType": "Final",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2022-06/malayalam.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2022-07/key_5.pdf",
+  "count": 73
+ },
+ {
   "id": "psc-71-2022",
   "exam": "10th Level Exams",
   "title": "Common Preliminary Examination 2022 (Up to SSLC Level) Stage IV - Various",
@@ -108,6 +141,28 @@
   "count": 86
  },
  {
+  "id": "psc-215-2023",
+  "exam": "Assistant Prison Officer",
+  "title": "Female Assistant Prison Officer - Prisons",
+  "language": "Malayalam",
+  "date": "2023-11-02",
+  "keyType": "Final",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2023-11/qp__fapo__malayalam.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2023-11/215_2023_m_slsx_1.pdf",
+  "count": 90
+ },
+ {
+  "id": "psc-22-2024",
+  "exam": "Assistant Prison Officer",
+  "title": "Female Assistant Prison Officer (NCA- Hindu Nadar) - Prisons",
+  "language": "Malayalam",
+  "date": "2024-02-14",
+  "keyType": "Final",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2024-02/qp-22-24-mlm.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2024-02/022_2024_m_slsx.pdf",
+  "count": 76
+ },
+ {
   "id": "psc-114-2024",
   "exam": "Company/Board Assistant",
   "title": "Assistant Gr.II/Data Entry Operator - Kerala State Housing Board",
@@ -178,6 +233,17 @@
   "count": 69
  },
  {
+  "id": "psc-15-2023",
+  "exam": "Driver",
+  "title": "Driver cum Office Attendant (Medium/ Heavy Passenger/Goods Vehicle) & Driver - Kerala Ceramics Ltd & Jail",
+  "language": "Malayalam",
+  "date": "2023-02-17",
+  "keyType": "Final",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2023-02/qn-015_2023_m.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2023-03/fky-15-23.pdf",
+  "count": 76
+ },
+ {
   "id": "psc-221-2023",
   "exam": "Driver",
   "title": "Forest Boat Driver - Forest",
@@ -209,6 +275,28 @@
   "paper": "https://www.keralapsc.gov.in/sites/default/files/2026-02/12-26-M%20%28A%29.pdf",
   "key": "https://www.keralapsc.gov.in/sites/default/files/2026-04/fkey-12-26-m.pdf",
   "count": 93
+ },
+ {
+  "id": "psc-244-2023",
+  "exam": "Fire and Rescue Officer",
+  "title": "Fire and Rescue Officer (Trainee) - Fire and Rescue Services",
+  "language": "Malayalam",
+  "date": "2023-12-23",
+  "keyType": "Final",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2023-12/qp-244-23-malayalam.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2024-01/244_2023_m_slsx.pdf",
+  "count": 87
+ },
+ {
+  "id": "psc-20-2024",
+  "exam": "Fire and Rescue Officer",
+  "title": "Woman Fire and Rescue Officer (Trainee) - Fire and Rescue Service",
+  "language": "Malayalam",
+  "date": "2024-02-12",
+  "keyType": "Final",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2024-02/qp-20-24-mlm.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2024-03/Final%20Key-%20Women%20fire%20and%20Rescue%20Officer-%20Malayalam.pdf",
+  "count": 85
  },
  {
   "id": "psc-84-2025",
@@ -244,6 +332,72 @@
   "count": 93
  },
  {
+  "id": "psc-138-2023",
+  "exam": "LD Clerk",
+  "title": "Lower Division Clerk -(Ex- Servicemen only) (NCC/Sainik Welfare),Sergeant (Various)",
+  "language": "Malayalam",
+  "date": "2023-08-10",
+  "keyType": "Final",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2023-08/qn-138-2023-m.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2023-11/fky-138-23_0.pdf",
+  "count": 84
+ },
+ {
+  "id": "psc-202-2023",
+  "exam": "LD Clerk",
+  "title": "LD Clerk/ Accountant/ Cashier etc (Preliminary Examination- Stage I) - Various",
+  "language": "Malayalam",
+  "date": "2023-10-16",
+  "keyType": "Final",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2023-10/202_2023_m_a.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2023-11/202_2023_m_slsx.pdf",
+  "count": 72
+ },
+ {
+  "id": "psc-224-2023",
+  "exam": "LD Clerk",
+  "title": "LD Clerk/ Accountant/ Cashier etc (Preliminary Examination- Stage II) - Various",
+  "language": "Malayalam",
+  "date": "2023-11-13",
+  "keyType": "Final",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2023-11/224_23_m__a_.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2023-12/FKY-224-2023.pdf",
+  "count": 90
+ },
+ {
+  "id": "psc-92-2024",
+  "exam": "LD Clerk",
+  "title": "Clerk (Kannada and Malayalam Knowing) - Various",
+  "language": "Malayalam",
+  "date": "2024-07-25",
+  "keyType": "Provisional",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2024-07/092-2024-A.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2024-07/92-%2024%20Provl%20Answer%20key%20Clerk%20Kannada%20and%20Malayalam%20Knowing.pdf",
+  "count": 57
+ },
+ {
+  "id": "psc-117-2024",
+  "exam": "LD Clerk",
+  "title": "Clerk- Various( Pathanamthitta, Thrissur, Kasargode)",
+  "language": "Malayalam",
+  "date": "2024-08-31",
+  "keyType": "Final",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2024-08/117-24M%20%28A%29.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2024-09/117-24m.pdf",
+  "count": 84
+ },
+ {
+  "id": "psc-122-2024",
+  "exam": "LD Clerk",
+  "title": "Clerk - Various Alappuzha, Palakkad",
+  "language": "Malayalam",
+  "date": "2024-09-07",
+  "keyType": "Final",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2024-09/122-24M%20%28A%29.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2024-09/122-24M.pdf",
+  "count": 87
+ },
+ {
   "id": "psc-135-2024",
   "exam": "LD Clerk",
   "title": "Clerk- Various- By Transfer",
@@ -266,6 +420,17 @@
   "count": 84
  },
  {
+  "id": "psc-178-2024",
+  "exam": "LD Clerk",
+  "title": "Clerk (Tamil and Malayalam Knowing)- Preliminary Examination",
+  "language": "Malayalam",
+  "date": "2024-12-17",
+  "keyType": "Provisional",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2024-12/178-2024-A_0.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2024-12/AnswerKey%20%20178.pdf",
+  "count": 57
+ },
+ {
   "id": "psc-69-2026",
   "exam": "LD Clerk",
   "title": "SERGEANT, ASSISTANT MANAGER, ASSISTANT, LOWER DIVISION CLERK ETC",
@@ -284,6 +449,28 @@
   "paper": "https://www.keralapsc.gov.in/sites/default/files/2026-12/102-2026-M_A.pdf",
   "key": "https://www.keralapsc.gov.in/sites/default/files/2026-12/102-26%20AK%20M.pdf",
   "count": 80
+ },
+ {
+  "id": "psc-22-2022",
+  "exam": "LD Typist",
+  "title": "Computer Assistant Gr II/ Typist Clerk/ Stenographer/ CA Gr II/ Office Assistant (Plus 2 Level Main Examination ) in KAT/ TCC Ltd/ KTDC/Rvenue",
+  "language": "Malayalam",
+  "date": "2022-03-29",
+  "keyType": "Final",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2022-03/022_2022_m_a.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2022-04/022_2022_m.pdf",
+  "count": 75
+ },
+ {
+  "id": "psc-120-2022",
+  "exam": "LD Typist",
+  "title": "Data Entry Operator- Degree Level Main Examination - ST Development",
+  "language": "Malayalam",
+  "date": "2022-11-28",
+  "keyType": "Final",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2022-11/qp_deo_malayalam.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2023-01/120_2022m.pdf",
+  "count": 37
  },
  {
   "id": "psc-16-2023",
@@ -347,6 +534,17 @@
   "count": 80
  },
  {
+  "id": "psc-141-2023",
+  "exam": "Last Grade Servants",
+  "title": "Preliminary Examination – Stage 1(University L G S,Cooly worker,Office Attendant etc.)",
+  "language": "Malayalam",
+  "date": "2023-08-08",
+  "keyType": "Final",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2023-08/qp__cooly_worker__malayalam.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2023-10/141_2023_slsx.pdf",
+  "count": 85
+ },
+ {
   "id": "psc-144-2023",
   "exam": "Last Grade Servants",
   "title": "Security Guard, House Keeper (Female),L.G.S (Ex Servicemen) - Govt. Secretariat/KPSC, Homoeopathic Medical Colleges",
@@ -356,6 +554,17 @@
   "paper": "https://www.keralapsc.gov.in/sites/default/files/2023-08/security_guardqp_mal_.pdf",
   "key": "https://www.keralapsc.gov.in/sites/default/files/2023-09/144_2023_slsx.pdf",
   "count": 81
+ },
+ {
+  "id": "psc-154b-2023",
+  "exam": "Last Grade Servants",
+  "title": "Preliminary Examination – Stage 2(University L G S,Cooly worker,Office Attendant etc.)",
+  "language": "Malayalam",
+  "date": "2023-08-21",
+  "keyType": "Final",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2023-08/qp__cpe_stage_ii.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2023-10/fky-154-23.pdf",
+  "count": 85
  },
  {
   "id": "psc-166-2023",
@@ -468,6 +677,17 @@
   "count": 85
  },
  {
+  "id": "psc-74-2024",
+  "exam": "Office Attendant",
+  "title": "Office Attendant Gr.II/Messenger/Night Watchman (Main Examination)",
+  "language": "Malayalam",
+  "date": "2024-06-25",
+  "keyType": "Final",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2024-06/74-24-M%20%28A%29.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2024-07/74-24m.pdf",
+  "count": 81
+ },
+ {
   "id": "psc-135-2025",
   "exam": "Office Attendant",
   "title": "Attender Gr II, Salesman Gr II/Saleswoman GrII, Attender, Storekeeper",
@@ -488,6 +708,28 @@
   "paper": "https://www.keralapsc.gov.in/sites/default/files/2026-12/109-26-%28M%29%20.pdf",
   "key": "https://www.keralapsc.gov.in/sites/default/files/2026-12/106AnswerKeysJumbled-M.pdf",
   "count": 92
+ },
+ {
+  "id": "psc-80-2022",
+  "exam": "Plus Two Level Exams",
+  "title": "Common Preliminary Examination 2022 (Plus 2 Level) Stage I - Various",
+  "language": "Malayalam",
+  "date": "2022-08-10",
+  "keyType": "Final",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2022-08/qp__cpe_plus2__stagei__mal.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2022-09/080_2022_m.pdf",
+  "count": 85
+ },
+ {
+  "id": "psc-84-2022",
+  "exam": "Plus Two Level Exams",
+  "title": "Common Preliminary Examination 2022 (Plus 2 Level) Stage II - Various",
+  "language": "Malayalam",
+  "date": "2022-08-29",
+  "keyType": "Final",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2022-08/084_2022_m_a.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2022-09/084_2022_m.pdf",
+  "count": 73
  },
  {
   "id": "psc-27-2024",
@@ -545,6 +787,17 @@
   "count": 93
  },
  {
+  "id": "psc-95-2022",
+  "exam": "Police Constable",
+  "title": "Police Constable - Police (IRB Commando Wing)",
+  "language": "Malayalam",
+  "date": "2022-09-30",
+  "keyType": "Final",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2022-09/095_2022_m_a.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2022-10/095_2022.pdf",
+  "count": 41
+ },
+ {
   "id": "psc-32-2023",
   "exam": "Police Constable",
   "title": "Police Constable (IRB), Senior Civil Police Officer, Havildar (APB)- SSLC Level Main Examination 2022 - Police",
@@ -554,6 +807,39 @@
   "paper": "https://www.keralapsc.gov.in/sites/default/files/2023-05/032_2023_m_a_0.pdf",
   "key": "https://www.keralapsc.gov.in/sites/default/files/2023-07/fky-032-2023-m.pdf",
   "count": 79
+ },
+ {
+  "id": "psc-111-2023",
+  "exam": "Police Constable",
+  "title": "Woman Police Constable (Woman Police Battalion), Police Constable (Band/ Bugler/ Drummer) - Police",
+  "language": "Malayalam",
+  "date": "2023-07-10",
+  "keyType": "Final",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2023-07/qp__wpc__malaylam.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2023-08/111_2023_slsx_m.pdf",
+  "count": 84
+ },
+ {
+  "id": "psc-123-2023",
+  "exam": "Police Constable",
+  "title": "Police Constable(Armed Police Battalion) - Kerala Police",
+  "language": "Malayalam",
+  "date": "2023-07-19",
+  "keyType": "Final",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2023-07/qp__police_constable__malayalam.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2023-09/123_2023_m_slsx.pdf",
+  "count": 86
+ },
+ {
+  "id": "psc-127-2023",
+  "exam": "Police Constable",
+  "title": "Police Constable(Armed Police Battalion) - Kerala Police",
+  "language": "Malayalam",
+  "date": "2023-07-25",
+  "keyType": "Final",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2023-07/127_2023_m_a.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2023-09/127_2023_m_slsx.pdf",
+  "count": 74
  },
  {
   "id": "psc-58-2026",
@@ -659,6 +945,83 @@
   "paper": "https://www.keralapsc.gov.in/sites/default/files/2026-11/94-26-M%20%28A%29.pdf",
   "key": "https://www.keralapsc.gov.in/sites/default/files/2026-12/final_answer_key__m_.pdf",
   "count": 89
+ },
+ {
+  "id": "psc-41-2023",
+  "exam": "Civil Excise Officer",
+  "title": "Civil Excise Officer (Trainee)/ Women Civil Excise Officer (Plus Two Level Main Examination 2022) - Excise Department",
+  "language": "Malayalam",
+  "date": "2023-05-19",
+  "keyType": "Final",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2023-05/qp_ceo__malayalam.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2023-06/041_2023_m.pdf",
+  "count": 83
+ },
+ {
+  "id": "psc-35-2023",
+  "exam": "Beat Forest Officer",
+  "title": "Beat Forest Officer (Plus Two Level Main Examination 2022) - Forest",
+  "language": "Malayalam",
+  "date": "2023-05-10",
+  "keyType": "Final",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2023-05/035_2023_m_a.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2023-06/035_2023_m.pdf",
+  "count": 69
+ },
+ {
+  "id": "psc-123-2022",
+  "exam": "Other general posts",
+  "title": "Junior Receptionist, Receptionist cum Telephone Operator (Degree Level Main Examination) in Minerals and Metals Ltd, Drugs and Pharmaceuticals Ltd",
+  "language": "Malayalam",
+  "date": "2022-11-30",
+  "keyType": "Final",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2022-11/qp__jr_receptionist__malayalam.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2022-12/123_2022m.pdf",
+  "count": 41
+ },
+ {
+  "id": "psc-10-2023",
+  "exam": "Other general posts",
+  "title": "Attender, Store Attender - Kerala State Industrial Development Corporation, Industrial Training",
+  "language": "Malayalam",
+  "date": "2023-02-07",
+  "keyType": "Final",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2023-02/010_2023_m_a.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2023-02/fky-010_2023.pdf",
+  "count": 86
+ },
+ {
+  "id": "psc-91-2024",
+  "exam": "Other general posts",
+  "title": "Farm Worker - Kerala State Co-Operative Federation for Fisheries Development Limited",
+  "language": "Malayalam",
+  "date": "2024-07-24",
+  "keyType": "Final",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2024-07/91-24-M%20%28A%29.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2024-08/91-24M.pdf",
+  "count": 84
+ },
+ {
+  "id": "psc-173-2024",
+  "exam": "Other general posts",
+  "title": "Theatre Assistant/ Museum Attendant- Main Examination",
+  "language": "Malayalam",
+  "date": "2024-12-05",
+  "keyType": "Final",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2024-12/173-24-M%20%28A%29.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2024-12/theatre_assistant__museum_attendant__mal-2.pdf",
+  "count": 93
+ },
+ {
+  "id": "psc-125-2025",
+  "exam": "Other general posts",
+  "title": "Assistant Time Keeper (Main Examination )",
+  "language": "Malayalam",
+  "date": "2025-10-08",
+  "keyType": "Final",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2025-10/125-25-M%20%28A%29.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2025-10/finalkey-malayalam.pdf",
+  "count": 87
  },
  {
   "id": "psc-144-2025",
@@ -4501,6 +4864,18 @@
   "count": 90
  },
  {
+  "id": "psc-141-2024",
+  "exam": "Office, manager and other posts",
+  "title": "Pump Operator /Plumber (Animal Husbandry)",
+  "language": "Malayalam",
+  "date": "2024-10-21",
+  "keyType": "Final",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2024-10/141-24-M%20%28A%29.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2024-11/finalkeyforomr_141_2024_malayalam.pdf",
+  "job": true,
+  "count": 88
+ },
+ {
   "id": "psc-63-2023",
   "exam": "Office, manager and other posts",
   "title": "Blending Assistant (Ska) - (Travancore Sugars and Chemicals Ltd)",
@@ -4585,6 +4960,18 @@
   "count": 80
  },
  {
+  "id": "psc-241-2023",
+  "exam": "Office, manager and other posts",
+  "title": "Cook - SC Development",
+  "language": "Malayalam",
+  "date": "2023-12-18",
+  "keyType": "Final",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2023-12/qp-241-23-malayalam.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2024-02/fky-241-2023.pdf",
+  "job": true,
+  "count": 96
+ },
+ {
   "id": "psc-job1384-2023",
   "exam": "Office, manager and other posts",
   "title": "Copy Holder - Kerala Legislature Secretariat",
@@ -4595,6 +4982,18 @@
   "key": "https://www.keralapsc.gov.in/sites/default/files/2023-10/provisional_answer_key__copy_holder.pdf",
   "job": true,
   "count": 63
+ },
+ {
+  "id": "psc-172-2023",
+  "exam": "Office, manager and other posts",
+  "title": "Cook Grade II - Kerala Minerals and Metals Ltd (Titanium Dioxide Pigment Unit)",
+  "language": "Malayalam",
+  "date": "2023-09-14",
+  "keyType": "Final",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2023-09/qp__cook__malayalam.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2023-10/final-key.pdf",
+  "job": true,
+  "count": 84
  },
  {
   "id": "psc-134-2023",
@@ -4631,6 +5030,18 @@
   "key": "https://www.keralapsc.gov.in/sites/default/files/2023-05/amvi.pdf",
   "job": true,
   "count": 81
+ },
+ {
+  "id": "psc-12-2023",
+  "exam": "Office, manager and other posts",
+  "title": "Binder Grade II - Various",
+  "language": "Malayalam",
+  "date": "2023-02-09",
+  "keyType": "Final",
+  "paper": "https://www.keralapsc.gov.in/sites/default/files/2023-02/012_2023_m_a.pdf",
+  "key": "https://www.keralapsc.gov.in/sites/default/files/2023-03/012_2023_final_key.pdf",
+  "job": true,
+  "count": 59
  },
  {
   "id": "psc-job2018-2022",

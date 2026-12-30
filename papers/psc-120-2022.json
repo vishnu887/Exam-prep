@@ -1,0 +1,557 @@
+[
+{
+"id": "psc-120-2022-6",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "Important facts connected with Azadi Ka Amrit Mahotsav.\ni. Azadi Ka Amrit Mahotsav is an initiative of the Government of India to celebrate and commemorate 75 years of Independence.\nii. Azadi Ka Amrit Mahotsav commenced 15th August 2022 which started a 50 week countdown to our 75th Anniversary of Independence and will end post a year on 15th August 2023.\niii. It helps bring alive stories of unsung heroes whose sacrifices have made freedom a reality for us.\niv. Programs under this theme include Birsa Munda Jayanti, declaration of provisional Government of Free India by Nethaji, Shaheed Diwas etc.",
+"options": [
+"Only i and ii are correct",
+"Only i, iii, iv are correct",
+"Only i, iii are correct",
+"Only ii is correct"
+],
+"answer": 1,
+"explanation": "ii is wrong. The celebration began on 12 March 2021, with a 75-week countdown to 15 August 2022, and ran until 15 August 2023."
+},
+{
+"id": "psc-120-2022-19",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "The words Socialist and Secular was added to the Preamble of the Indian Constitution through the\ni. 44th Amendment\nii. 42nd Amendment\niii. 39th Amendment\niv. 5th Amendment",
+"options": [
+"i",
+"ii",
+"iii",
+"iv"
+],
+"answer": 1,
+"explanation": "The 42nd Amendment of 1976 added Socialist, Secular and Integrity to the Preamble. The 44th Amendment (1978) removed the right to property as a fundamental right."
+},
+{
+"id": "psc-120-2022-26",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "Equal Justice and Free Legal Aid is\ni. Guaranteed under the Fundamental Rights Chapter.\nii. Recognised under the Chapter on Directive Principles of State Policy.\niii. Is acknowledged under the Fundamental Duties.\niv. Not recognized anywhere in the Indian Constitution.",
+"options": [
+"i",
+"ii",
+"iii",
+"iv"
+],
+"answer": 1,
+"explanation": "Article 39A in the Directive Principles deals with equal justice and free legal aid. It was added by the 42nd Amendment (1976)."
+},
+{
+"id": "psc-120-2022-27",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "Who is the 48th Chief Justice of India ?\ni. Justice N. V. Ramanna\nii. Justice A. M. Khanwilkar\niii. Justice Uday Umesh Lalit\niv. Justice Dr. D. Y. Chandrachud",
+"options": [
+"i",
+"ii",
+"iii",
+"iv"
+],
+"answer": 0,
+"explanation": "N. V. Ramana was the 48th Chief Justice, from April 2021 to August 2022. U. U. Lalit was the 49th and D. Y. Chandrachud the 50th."
+},
+{
+"id": "psc-120-2022-61",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "ASCII code for alphabet A is",
+"options": [
+"10",
+"65",
+"97",
+"None of these"
+],
+"answer": 1,
+"explanation": "In ASCII, capital A is 65 and small a is 97. Each next letter is one more."
+},
+{
+"id": "psc-120-2022-62",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "SDRAM refers to",
+"options": [
+"Synchronous DRAM",
+"Static DRAM",
+"Semi DRAM",
+"Second DRAM"
+],
+"answer": 0,
+"explanation": "SDRAM is Synchronous Dynamic RAM. It works in step with the system clock."
+},
+{
+"id": "psc-120-2022-63",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "Decimal equivalent of hexadecimal 61h",
+"options": [
+"20",
+"33",
+"61",
+"97"
+],
+"answer": 3,
+"explanation": "61h = 6 × 16 + 1 = 97."
+},
+{
+"id": "psc-120-2022-64",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Computer",
+"question": "Which is the internet protocol used in the URL https://www.mycollege.org/index.php ?",
+"options": [
+"www",
+"https",
+"org",
+"index"
+],
+"answer": 1,
+"explanation": "The protocol is the part before '://'. HTTPS is the secure form of HTTP. Here .org is the domain ending and index.php is the file."
+},
+{
+"id": "psc-120-2022-65",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Computer",
+"question": "Program that combines one or more object files and generate a single executable file",
+"options": [
+"Compiler",
+"Debugger",
+"Interpreter",
+"Linker"
+],
+"answer": 3,
+"explanation": "A linker joins object files and libraries into one executable file. A compiler makes the object files from source code, and a debugger helps find errors."
+},
+{
+"id": "psc-120-2022-66",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "Which of the following memory is non-volatile ?",
+"options": [
+"DRAM",
+"ROM",
+"SRAM",
+"None of these"
+],
+"answer": 1,
+"explanation": "ROM keeps its contents when the power is off. DRAM and SRAM are types of RAM and lose their data."
+},
+{
+"id": "psc-120-2022-67",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Quantitative Aptitude",
+"question": "What is the value of sum after the execution of the following code ? int sum = 0; for(int i = 1; i < = 5; i + +) { if(i % 2 = = 0) continue; sum += i;\n}",
+"options": [
+"1",
+"6",
+"9",
+"15"
+],
+"answer": 2,
+"explanation": "'continue' skips the even numbers, so only odd values are added: 1 + 3 + 5 = 9."
+},
+{
+"id": "psc-120-2022-68",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "Protocol used to send mail",
+"options": [
+"FTP",
+"HTTP",
+"SMTP",
+"WWW"
+],
+"answer": 2,
+"explanation": "SMTP is Simple Mail Transfer Protocol. FTP transfers files and HTTP carries web pages."
+},
+{
+"id": "psc-120-2022-69",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "Agency which assigns IP addresses",
+"options": [
+"ANSI",
+"ICANN",
+"IEEE",
+"IMAP"
+],
+"answer": 1,
+"explanation": "ICANN manages IP addresses and domain names worldwide. IEEE makes technical standards, and IMAP is a protocol for reading e-mail."
+},
+{
+"id": "psc-120-2022-70",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Computer",
+"question": "Keyboard shortcuts used for find and replace functions",
+"options": [
+"Ctrl+F, Ctrl+H",
+"Ctrl+F, Ctrl+R",
+"Ctrl+C, Ctrl+V",
+"Ctrl+S, Ctrl+X"
+],
+"answer": 0,
+"explanation": "Ctrl + F opens Find and Ctrl + H opens Replace. Ctrl + C and Ctrl + V are copy and paste."
+},
+{
+"id": "psc-120-2022-71",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Computer",
+"question": "Which operator is used to concatenate contents of two cells in excel ?",
+"options": [
+"Plus (+)",
+"Hash(#)",
+"Dot(.)",
+"Ampersand(&)"
+],
+"answer": 3,
+"explanation": "The & operator joins text, as in =A1&B1. The plus sign adds numbers."
+},
+{
+"id": "psc-120-2022-72",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Computer",
+"question": "The basic unit of a worksheet into which you enter data in excel is called a",
+"options": [
+"Tab",
+"Cell",
+"Box",
+"Range"
+],
+"answer": 1,
+"explanation": "A cell is where a row and a column meet, such as A1. A range is a group of cells."
+},
+{
+"id": "psc-120-2022-73",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Computer",
+"question": "Keyboard shortcut to start slide show in PowerPoint",
+"options": [
+"Ctrl + R",
+"Ctrl + S",
+"F5",
+"F6"
+],
+"answer": 2,
+"explanation": "F5 starts the show from the first slide. Shift + F5 starts from the current slide."
+},
+{
+"id": "psc-120-2022-74",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Computer",
+"question": "In Visual Basic, which of the following keyword tells the computer to pass the variable’s address rather than its contents ?",
+"options": [
+"ByAdd",
+"ByPoint",
+"ByRef",
+"ByVal"
+],
+"answer": 2,
+"explanation": "ByRef passes the address, so the procedure can change the original variable. ByVal passes only a copy of the value."
+},
+{
+"id": "psc-120-2022-75",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "Function overloading is an example of",
+"options": [
+"Abstraction",
+"Encapsulation",
+"Inheritance",
+"Polymorphism"
+],
+"answer": 3,
+"explanation": "Polymorphism means one name with many forms. In overloading, functions share a name but have different parameters."
+},
+{
+"id": "psc-120-2022-76",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "Which of the following is not a type of inheritance in C++ ?",
+"options": [
+"Multiple",
+"Multilevel",
+"Distributed",
+"Hierarchical"
+],
+"answer": 2,
+"explanation": "C++ has single, multiple, multilevel, hierarchical and hybrid inheritance. 'Distributed' is not one of them."
+},
+{
+"id": "psc-120-2022-77",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Computer",
+"question": "Which of the following instruction tells the computer to close the current form in Visual Basic ?",
+"options": [
+"This.Close( )",
+"Me.Close( )",
+"Close.this( )",
+"Close( )"
+],
+"answer": 1,
+"explanation": "In Visual Basic, 'Me' refers to the current form, so Me.Close() closes it. 'this' is used in C++, C# and Java."
+},
+{
+"id": "psc-120-2022-78",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Computer",
+"question": "The key that represents relationship between database tables",
+"options": [
+"Foreign Key",
+"Super Key",
+"Candidate Key",
+"Primary Key"
+],
+"answer": 0,
+"explanation": "A foreign key in one table points to the primary key of another table, and so links the two. A primary key only identifies rows in its own table."
+},
+{
+"id": "psc-120-2022-79",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Computer",
+"question": "In SQL, the insert, delete and update commands come under",
+"options": [
+"TCL (Transaction Control Language)",
+"DCL (Data Control Language)",
+"DDL (Data Definition Language)",
+"DML (Data Manipulation Language)"
+],
+"answer": 3,
+"explanation": "INSERT, UPDATE and DELETE change the data, so they are DML. CREATE, ALTER and DROP are DDL, and GRANT and REVOKE are DCL."
+},
+{
+"id": "psc-120-2022-81",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "English",
+"question": "Choose the correctly spelt word from the following.",
+"options": [
+"Guage",
+"Momento",
+"Pronounciation",
+"Righteous"
+],
+"answer": 3,
+"explanation": "The correct spellings of the others are gauge, memento and pronunciation."
+},
+{
+"id": "psc-120-2022-82",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "She is relieved __________ her duty.",
+"options": [
+"from",
+"of",
+"off",
+"in"
+],
+"answer": 1,
+"explanation": "'Relieved of' is the fixed phrase for being freed from a duty or post."
+},
+{
+"id": "psc-120-2022-83",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Reasoning",
+"question": "Choose the odd one out.",
+"options": [
+"idle",
+"indolent",
+"ideal",
+"lethargic"
+],
+"answer": 2,
+"explanation": "Idle, indolent and lethargic all mean lazy or inactive. Ideal means perfect."
+},
+{
+"id": "psc-120-2022-85",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "Choose the correct one.",
+"options": [
+"loaf-loafs",
+"sheep-sheep",
+"louse-louses",
+"echo-echo"
+],
+"answer": 1,
+"explanation": "Sheep has the same form in singular and plural. The others should be loaves, lice and echoes."
+},
+{
+"id": "psc-120-2022-86",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "The more you try, the _______ it is.",
+"options": [
+"good",
+"better",
+"best",
+"worst"
+],
+"answer": 1,
+"explanation": "The pattern is 'the' + comparative, 'the' + comparative: the more you try, the better it is."
+},
+{
+"id": "psc-120-2022-87",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "I am wrong in this case, _______",
+"options": [
+"am I ?",
+"amn’t I ?",
+"are I ?",
+"aren’t I ?"
+],
+"answer": 3,
+"explanation": "The tag for 'I am' is 'aren't I?', because 'amn't' is not used in standard English."
+},
+{
+"id": "psc-120-2022-88",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "Their _______ is different and the best in this field.",
+"options": [
+"nota bene",
+"ad infinitum",
+"bona fide",
+"modus operandi"
+],
+"answer": 3,
+"explanation": "Modus operandi means a way of working. Bona fide means genuine, ad infinitum means without end, and nota bene means note well."
+},
+{
+"id": "psc-120-2022-92",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "കവി എന്ന പദത്തിന്റെ എതിർലിംഗമേത് ?",
+"options": [
+"കവയിത്രി",
+"കവിയിത്രി",
+"കവിയത്രി",
+"കവയത്രി"
+],
+"answer": 0,
+"explanation": "കവയിത്രി is the correct spelling for a woman poet. The others are common spelling mistakes."
+},
+{
+"id": "psc-120-2022-93",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Malayalam",
+"question": "‘യാഥാർത്ഥ്യം അവഗണിച്ച് പ്രവർത്തിക്കുക’ – എന്നർത്ഥം വരുന്ന ശൈലി ഏത് ?",
+"options": [
+"കലക്കവെള്ളത്തിൽ മീൻ പിടിക്കുക",
+"കൊത്തും കോളും ഒക്കുക",
+"കണ്ണടച്ച് ഇരുട്ടാക്കുക",
+"ഒഴുക്കത്ത് വാലാട്ടുക"
+],
+"answer": 2,
+"explanation": "Closing your own eyes does not make the world dark, so കണ്ണടച്ച് ഇരുട്ടാക്കുക means acting as if the truth is not there. കലക്കവെള്ളത്തിൽ മീൻ പിടിക്കുക is to gain from others' trouble."
+},
+{
+"id": "psc-120-2022-95",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Malayalam",
+"question": "കാട്ടുമനുഷ്യൻ എന്നത് താഴെക്കൊടുത്തിരിക്കുന്നതിൽ ഏതിന്റെ ഒറ്റപ്പദമാണ് ?",
+"options": [
+"കാട്ടിൽ ജീവിക്കുന്ന മനുഷ്യൻ",
+"കാടുകൊണ്ട് ഉപജീവനം കഴിക്കുന്ന മനുഷ്യൻ",
+"കാട്ടിൽ നിന്ന് വരുന്ന മനുഷ്യൻ",
+"കാട്ടിൽ ജനിച്ചു വളർന്ന മനുഷ്യൻ"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-120-2022-96",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Malayalam",
+"question": "കടൽ എന്നർത്ഥം വരുന്ന മറ്റൊരു പദം ഏത് ?",
+"options": [
+"അർണവം",
+"ശാർദ്ദൂലം",
+"വാജി",
+"അശ്മം"
+],
+"answer": 0,
+"explanation": "അർണവം means sea. ശാർദ്ദൂലം is tiger, വാജി is horse and അശ്മം is stone."
+},
+{
+"id": "psc-120-2022-97",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Malayalam",
+"question": "താഴെക്കൊടുത്തിരിക്കുന്നവയിൽ ശരിയായ പദം തെരഞ്ഞെടുക്കുക.",
+"options": [
+"അസ്തികൂടം",
+"അസ്ഥികൂടം",
+"അസ്ഥിക്കൂടം",
+"അസ്തിക്കൂടം"
+],
+"answer": 1,
+"explanation": "അസ്ഥി (bone) + കൂടം gives അസ്ഥികൂടം, with ഥ and a single ക."
+},
+{
+"id": "psc-120-2022-98",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Malayalam",
+"question": "‘പ്രശാന്തം’ – എന്ന പദത്തിന്റെ വിപരീതപദം ഏത് ?",
+"options": [
+"നിശാന്തം",
+"പ്രദോഷം",
+"പ്രക്ഷുബ്ധം",
+"നിർദോഷം"
+],
+"answer": 2,
+"explanation": "പ്രശാന്തം means calm and പ്രക്ഷുബ്ധം means disturbed or stormy. പ്രദോഷം is evening time."
+},
+{
+"id": "psc-120-2022-99",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Malayalam",
+"question": "‘കൊടുത്തു + ഇല്ല’ – ചേർത്തെഴുതിയതിൽ ശരിയേത് ?",
+"options": [
+"കൊടുത്തുഇല്ല",
+"കൊടുത്തില്ല",
+"കൊടുത്തതില്ല",
+"കൊടുത്തീല"
+],
+"answer": 1,
+"explanation": "The final ഉ of കൊടുത്തു is dropped before the vowel ഇ, giving കൊടുത്തില്ല. This is ലോപസന്ധി."
+}
+]

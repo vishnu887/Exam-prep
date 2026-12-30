@@ -1,15 +1,15 @@
 # What is in the app
 
-Counted on 29 December 2026. Every change to the app goes in here too: `node test_app.mjs` fails if the main numbers on this page do not match the app.
+Counted on 30 December 2026. Every change to the app goes in here too: `node test_app.mjs` fails if the main numbers on this page do not match the app.
 
 ## Total
 
 | Real exam questions | Papers | Questions | Explanations |
 |---|---:|---:|---|
-| Kerala PSC, general papers | 62 | 5,061 | 4,867, plus 30 warnings that PSC's answer looks wrong |
-| Kerala PSC, papers for one job | 333 | 25,480 | None, answer only |
-| UPSC | 18 | 1,389 | None, answer only |
-| **Total** | **413** | **31,930** | |
+| Kerala PSC, general papers | 95 | 7,587 | 7,336, plus 39 warnings that PSC's answer looks wrong. 212 have the answer only |
+| Kerala PSC, papers for one job | 337 | 25,807 | None, answer only |
+| UPSC | 18 | 1,389 | 1,379, plus 3 warnings that UPSC's answer looks wrong. 7 have the answer only |
+| **Total** | **450** | **34,783** | |
 
 Also in the app:
 
@@ -19,43 +19,50 @@ Also in the app:
 
 ## State Govt: Kerala PSC general papers
 
-Exam years 2022 to 2026. 3,511 questions are in Malayalam and 1,550 in English.
-53 papers use PSC's final answer key and 9 use the provisional key.
+Exam years 2022 to 2026. 6,037 questions are from Malayalam papers and 1,550 from English papers.
+84 papers use PSC's final answer key and 11 use the provisional key.
 
 | Exam | Papers | Questions |
 |---|---:|---:|
-| Last Grade Servants | 12 | 983 |
-| 10th Level Exams | 7 | 578 |
-| Plus Two Level Exams | 5 | 441 |
-| LD Clerk | 4 | 334 |
-| LD Typist | 5 | 325 |
-| Driver | 3 | 279 |
+| Last Grade Servants | 14 | 1,153 |
+| LD Clerk | 11 | 865 |
+| 10th Level Exams | 10 | 810 |
+| Plus Two Level Exams | 7 | 599 |
+| Police Constable | 6 | 455 |
+| Fire and Rescue Officer | 5 | 439 |
+| LD Typist | 7 | 437 |
+| Other general posts | 5 | 391 |
+| Driver | 4 | 355 |
 | Degree Level Prelims | 4 | 278 |
 | Village Field Assistant | 3 | 269 |
-| Fire and Rescue Officer | 3 | 267 |
+| Office Attendant | 3 | 253 |
+| Assistant Prison Officer | 3 | 252 |
 | Company/Board Assistant | 3 | 239 |
-| Office Attendant | 2 | 172 |
 | Secretariat/Auditor | 2 | 172 |
-| Police Constable | 2 | 170 |
 | Accountant | 2 | 163 |
 | Sub Inspector | 2 | 148 |
 | Store Keeper | 1 | 93 |
-| Assistant Prison Officer | 1 | 86 |
+| Civil Excise Officer | 1 | 83 |
+| Beat Forest Officer | 1 | 69 |
 | Reporter | 1 | 64 |
-| **Total** | **62** | **5,061** |
+| **Total** | **95** | **7,587** |
+
+"Other general posts" are time keeper, theatre assistant, farm worker, attender and receptionist.
 
 | Subject | Questions |
 |---|---:|
-| General Knowledge | 4,046 |
-| Quantitative Aptitude | 289 |
-| English | 287 |
-| Computer | 214 |
-| Malayalam | 121 |
-| Reasoning | 104 |
+| General Knowledge | 6,052 |
+| English | 430 |
+| Quantitative Aptitude | 415 |
+| Malayalam | 269 |
+| Computer | 263 |
+| Reasoning | 158 |
+
+About 40 more general papers are on PSC's site but not here: their Malayalam letters are stored in a way the app cannot read, or they are scans.
 
 ## State Govt: papers for a particular job
 
-All in English, from 2022 to 2026, with PSC's provisional answer keys. They are mostly about the job itself, so they are kept out of mixed tests.
+333 are in English with PSC's provisional answer keys. 4 are in Malayalam with final keys: two for cook, one for pump operator and plumber, and one for binder. They are from 2022 to 2026. They are mostly about the job itself, so they are kept out of mixed tests.
 
 | Job group | Papers | Questions |
 |---|---:|---:|
@@ -64,8 +71,8 @@ All in English, from 2022 to 2026, with PSC's provisional answer keys. They are 
 | Overseer, draftsman and surveyor | 32 | 2,491 |
 | Pharmacist, lab and medical technician | 29 | 2,163 |
 | Teachers and lecturers | 28 | 2,086 |
+| Office, manager and other posts | 26 | 1,931 |
 | Agriculture, animals and fisheries | 19 | 1,613 |
-| Office, manager and other posts | 22 | 1,604 |
 | Engineer | 25 | 1,598 |
 | Computer and IT | 18 | 1,410 |
 | Doctor and health officer | 15 | 1,256 |
@@ -74,14 +81,14 @@ All in English, from 2022 to 2026, with PSC's provisional answer keys. They are 
 | Law, library and welfare | 12 | 938 |
 | Nurse | 9 | 697 |
 | Police, prisons and fire | 9 | 622 |
-| **Total** | **333** | **25,480** |
+| **Total** | **337** | **25,807** |
 
 ## State Govt: most asked in Kerala PSC
 
 Open State Govt, then "Most asked questions and topics".
 
-- **111 questions asked again** in two or more general papers, 20 of them in three or four. Each shows the answer, the reason and the years. Some were asked once in Malayalam and once in English.
-- **46 topics**, ordered by how many of the 62 general papers asked them, with practice for each
+- **160 questions asked again** in two or more general papers, 40 of them in three or more. Each shows the answer, the reason and the years. Some were asked once in Malayalam and once in English.
+- **46 topics**, ordered by how many of the 95 general papers asked them, with practice for each
 - **195 questions asked again in job papers**, by job group. Most are for electricians, mechanics and tradesmen (91), overseers and draftsmen (37) and junior instructors (24).
 
 Questions like "Who is the current ISRO chairman?" are left out of the list, because the old answer may be wrong now.
@@ -94,14 +101,14 @@ Open Central Govt, then "Most asked questions and topics".
 - **9 points asked again** in two or more papers. UPSC repeats topics much more than questions.
 - Nothing is counted for SSC, Railway and Bank, because the app has no real papers for them.
 
-Topics are found from the words in a question, so a few questions are under the wrong topic. About 4 in 10 PSC and 2 in 10 UPSC general questions fit none of the topics and are not counted.
+Topics are found from the words in a question, so a few questions are under the wrong topic. About 3 in 10 PSC and 2 in 10 UPSC general questions fit none of the topics and are not counted.
 
 ## English
 
 - **23 lessons** with rules and 113 wrong and right sentences. The lessons Kerala PSC asks most come first.
 - **328 flashcards:** one-word substitution, idioms, synonyms, antonyms, phrasal verbs, collective nouns, plurals, confusing words, foreign words and spelling
 - Each lesson has new practice questions, made from its sentences and flashcards.
-- 265 of the 287 real Kerala PSC English questions open from their lesson. The other 22 fit no lesson.
+- 358 of the 430 real Kerala PSC English questions open from their lesson. The other 72 fit no lesson.
 
 ## Central Govt: real UPSC papers
 
@@ -134,15 +141,15 @@ Real questions from the UPSC papers and the general part of Kerala PSC papers, w
 
 | Exam | Mock test | General knowledge | English | Maths and reasoning |
 |---|---|---|---|---|
-| SSC CGL, SSC CHSL | 100 questions, 60 minutes | 1,275 | 280 | Made new |
-| SSC GD Constable | 80 questions, 60 minutes | 1,275 | 280 | Made new |
+| SSC CGL, SSC CHSL | 100 questions, 60 minutes | 1,275 | 423 | Made new |
+| SSC GD Constable | 80 questions, 60 minutes | 1,275 | 423 | Made new |
 | RRB NTPC, RRB Group D | 100 questions, 90 minutes | 1,275 | Not in the exam | Made new |
-| IBPS PO, IBPS and SBI Clerk | 100 questions, 60 minutes | Not in prelims | 280 | Made new |
+| IBPS PO, IBPS and SBI Clerk | 100 questions, 60 minutes | Not in prelims | 423 | Made new |
 | IBPS RRB Office Assistant | 80 questions, 45 minutes | Not in prelims | Not in prelims | Made new |
 | UPSC Civil Services | 100 questions, 120 minutes | 445 | Not in paper 1 | Not in paper 1 |
-| UPSC CDS | Three tests: English 120, General Knowledge 120, Maths 100, each 120 minutes | 731 | 280 | Maths made new |
+| UPSC CDS | Three tests: English 120, General Knowledge 120, Maths 100, each 120 minutes | 731 | 423 | Maths made new |
 
-- The exams share one set of questions, so do not add these numbers together. The 280 English questions come from Kerala PSC papers.
+- The exams share one set of questions, so do not add these numbers together. The 423 English questions come from Kerala PSC papers.
 - NDA and CAPF have real papers but no mock test of their own.
 
 ## Maths, reasoning and physics by type
@@ -151,21 +158,21 @@ Real questions from the UPSC papers and the general part of Kerala PSC papers, w
 
 | Maths | Real | Reasoning | Real | Higher maths and physics | Real |
 |---|---:|---|---:|---|---:|
-| Speed & Distance | 30 | Odd one out | 35 | Physics sums | 10 |
-| Averages | 29 | Series | 29 | Geometry | 6 |
-| Percentages | 26 | Calendar | 20 | Algebra | 2 |
-| Profit & Loss | 23 | Directions | 19 | Trigonometry | 1 |
-| SI & CI | 18 | Clocks | 18 | | |
-| Ages | 18 | Rank in a row | 14 | | |
-| Numbers | 18 | Coding | 12 | | |
-| Mensuration | 17 | Analogies | 10 | | |
-| HCF & LCM | 15 | Family relations | 9 | | |
-| Ratio & Proportion | 13 | Changed signs | 3 | | |
-| Time & Work | 11 | | | | |
-| Progressions | 10 | | | | |
-| Simple equations | 3 | | | | |
-| Mixtures | 1 | | | | |
-| **Total** | **232** | **Total** | **169** | **Total** | **19** |
+| Profit & Loss | 41 | Series | 48 | Physics sums | 12 |
+| Speed & Distance | 40 | Odd one out | 47 | Geometry | 6 |
+| Averages | 37 | Directions | 28 | Algebra | 2 |
+| Percentages | 35 | Calendar | 23 | Trigonometry | 1 |
+| Numbers | 28 | Clocks | 23 |  |  |
+| SI & CI | 24 | Analogies | 22 |  |  |
+| Ages | 23 | Coding | 19 |  |  |
+| Mensuration | 21 | Rank in a row | 18 |  |  |
+| HCF & LCM | 19 | Family relations | 12 |  |  |
+| Ratio & Proportion | 14 | Changed signs | 3 |  |  |
+| Time & Work | 11 |  |  |  |  |
+| Progressions | 11 |  |  |  |  |
+| Simple equations | 5 |  |  |  |  |
+| Mixtures | 1 |  |  |  |  |
+| **Total** | **310** | **Total** | **243** | **Total** | **21** |
 
 New practice was added for formulas the real papers ask:
 
@@ -184,6 +191,7 @@ New practice was added for formulas the real papers ask:
 
 - Practice mode shows the right answer as soon as you choose. Timed tests show the answers at the end.
 - Daily drill of 10 questions, and a full mock of 100 questions in 75 minutes with −0.33 for a wrong answer
+- **New questions first:** mixed drills, tests and topic practice give paper questions you have not answered yet, and repeat only when those run out
 - Any paper as practice or as a timed test, with a link to the official PDF
 - Your own test: choose the exam, subject, language, number of questions, time and negative marking
 - Malayalam, English or both for mixed practice
@@ -193,6 +201,8 @@ New practice was added for formulas the real papers ask:
 
 **Learning**
 
+- **Find a question:** search all general and UPSC questions by any word, in English or Malayalam, see the answers, and practise what you found. Papers for one job are not searched.
+- **Results and weak topics:** your last 100 tests and practice sets with scores, and the topics where you get under 70% right, each with a Practise button. Counting starts from 30 December 2026.
 - **Mistake notebook:** saves wrong answers and bookmarks, and lets you try them again
 - **Formulas:** 78 formula and method cards, with search and a self-test
 - **English:** 23 lessons and 328 flashcards, listed above

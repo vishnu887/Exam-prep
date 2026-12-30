@@ -12,7 +12,7 @@
 "Whenever there is a temperature difference, heat is the only way of energy transfer"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 51."
+"explanation": "Heat is, by definition, energy transferred because of a temperature difference. Energy passed in other ways, such as by doing mechanical work, is not heat."
 },
 {
 "id": "upsc-nda-2018-1-55",
@@ -27,7 +27,7 @@
 "Depends upon temperature"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 55."
+"explanation": "In a uniform field the two poles feel equal and opposite forces, so the net force is zero. The magnet may still feel a torque that turns it along the field."
 },
 {
 "id": "upsc-nda-2018-1-58",
@@ -42,7 +42,7 @@
 "It is same for all pairs of bodies in our universe"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 58."
+"explanation": "F = Gm₁m₂/r², so the force depends on the masses and the distance and differs from pair to pair. Only the constant G is the same everywhere."
 },
 {
 "id": "upsc-nda-2018-1-59",
@@ -57,7 +57,7 @@
 "mass and shape of the object only"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 59."
+"explanation": "An object sinks if its density is more than that of the liquid and floats if it is less. Mass alone does not decide it: a heavy log floats but a small nail sinks."
 },
 {
 "id": "upsc-nda-2018-1-60",
@@ -72,7 +72,7 @@
 "Rheostat"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 60."
+"explanation": "A semiconductor diode does not have a straight-line V-I graph and conducts mainly in one direction, so it does not obey Ohm's law. Metal coils and rheostats do at constant temperature."
 },
 {
 "id": "upsc-nda-2018-1-61",
@@ -87,7 +87,7 @@
 "Total internal reflection of light"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 61."
+"explanation": "A simple periscope has two parallel plane mirrors fixed at 45°, and light is reflected at each one before reaching the eye. Better periscopes use prisms with total internal reflection."
 },
 {
 "id": "upsc-nda-2018-1-64",
@@ -102,7 +102,7 @@
 "It is made up of Calcium phosphate, the material of tooth enamel"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 64."
+"explanation": "Bacteria in the mouth make acids that damage enamel when pH falls below about 5.5. Toothpaste is basic, so it neutralises this acid."
 },
 {
 "id": "upsc-nda-2018-1-65",
@@ -117,7 +117,7 @@
 "Gastric juice"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 65."
+"explanation": "Gastric juice contains hydrochloric acid and has a pH of about 1.2, lower than lemon juice at about 2.2. Lower pH means more H⁺. The other two are basic."
 },
 {
 "id": "upsc-nda-2018-1-70",
@@ -132,7 +132,7 @@
 "Ribosome"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 70."
+"explanation": "Prokaryotic cells have no membrane-bound organelles such as mitochondria. They do have a plasma membrane and ribosomes (70S), and most have a cell wall."
 },
 {
 "id": "upsc-nda-2018-1-71",
@@ -147,7 +147,7 @@
 "Trachea"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 71."
+"explanation": "Bowman's capsule is the cup-shaped part of the nephron in the kidney, where blood is filtered. The other three belong to the breathing system."
 },
 {
 "id": "upsc-nda-2018-1-72",
@@ -162,7 +162,7 @@
 "Vascular system is not found among Bryophytes"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 72."
+"explanation": "Bryophytes lack xylem and phloem. Thallophytes have an undifferentiated body, Funaria is a moss, and pteridophytes are cryptogams because they do not bear seeds."
 },
 {
 "id": "upsc-nda-2018-1-73",
@@ -177,7 +177,7 @@
 "Class - Family - Order - Species - Genus"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 73."
+"explanation": "The full order from highest to lowest is Kingdom, Phylum, Class, Order, Family, Genus, Species."
 },
 {
 "id": "upsc-nda-2018-1-74",
@@ -192,7 +192,7 @@
 "Growth occurs in plants due division of cells of these tissues"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 74."
+"explanation": "Meristematic cells are living, thin-walled and keep dividing, so they cause growth at root tips, shoot tips and in the cambium. Flexibility from thickened walls is a feature of collenchyma."
 },
 {
 "id": "upsc-nda-2018-1-76",
@@ -207,7 +207,7 @@
 "Neither 1 nor 2"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 76."
+"explanation": "Statement 2 is wrong: the Roaring Forties blow from west to east, and they are strong because there is very little land, not plenty of land, to break them."
 },
 {
 "id": "upsc-nda-2018-1-77",
@@ -222,7 +222,7 @@
 "Neither 1 nor 2"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 77."
+"explanation": "The doldrums are the calm equatorial low-pressure belt. The Chinook warms as it descends the eastern Rockies, melting snow quickly, which is why it is called the snow eater."
 },
 {
 "id": "upsc-nda-2018-1-78",
@@ -237,7 +237,7 @@
 "Kalahari"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 78."
+"explanation": "The Atacama in Chile is the driest hot desert, because of the rain shadow of the Andes and the cold Humboldt (Peru) Current. The Sahara is the largest hot desert."
 },
 {
 "id": "upsc-nda-2018-1-81",
@@ -252,7 +252,7 @@
 "perfect equilibrium"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 81."
+"explanation": "A slight push makes the ball fall and it does not come back, because its centre of gravity gets lower. That is unstable equilibrium."
 },
 {
 "id": "upsc-nda-2018-1-82",
@@ -267,7 +267,7 @@
 "1, 2 and 3"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 82."
+"explanation": "Statement 1 is wrong: pressure = hρg, so it increases with depth. The fluid does have pressure everywhere inside and pushes on the walls."
 },
 {
 "id": "upsc-nda-2018-1-83",
@@ -282,7 +282,7 @@
 "Lactometer"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 83."
+"explanation": "A barometer measures atmospheric pressure. An ammeter measures current, a potentiometer compares EMFs, and a lactometer checks the density and so the purity of milk."
 },
 {
 "id": "upsc-nda-2018-1-84",
@@ -297,7 +297,7 @@
 "Ten"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 84."
+"explanation": "Plaster of Paris is CaSO₄·½H₂O, which can be written (CaSO₄)₂·H₂O. So two formula units of CaSO₄ share one water molecule."
 },
 {
 "id": "upsc-nda-2018-1-85",
@@ -312,7 +312,7 @@
 "By heating coal at high temperature in presence of air"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 85."
+"explanation": "Carbon black is soot formed when hydrocarbons burn with too little air for complete combustion. Heating wood without air gives charcoal, and heating coal without air gives coke."
 },
 {
 "id": "upsc-nda-2018-1-87",
@@ -327,7 +327,7 @@
 "Carbon black"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 87."
+"explanation": "Fullerenes are closed cages such as C₆₀ with smooth structure and no dangling bonds at the edges to hold other atoms, so they are the only pure form of carbon."
 },
 {
 "id": "upsc-nda-2018-1-88",
@@ -342,7 +342,7 @@
 "property of having one sigma bond"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 88."
+"explanation": "CO binds to haemoglobin about 200 to 300 times more strongly than oxygen, forming carboxyhaemoglobin. The blood then cannot carry enough oxygen."
 },
 {
 "id": "upsc-nda-2018-1-89",
@@ -357,7 +357,7 @@
 "Caesium"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 89."
+"explanation": "A nerve impulse is produced when sodium ions rush into the nerve cell and potassium ions move out, changing the charge across the membrane."
 },
 {
 "id": "upsc-nda-2018-1-90",
@@ -372,7 +372,7 @@
 "Rudolf Virchow"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 90."
+"explanation": "Robert Hooke saw cells in a slice of cork in 1665. Robert Brown discovered the nucleus, Leeuwenhoek saw living cells first, and Virchow said new cells arise from existing cells."
 },
 {
 "id": "upsc-nda-2018-1-91",
@@ -387,7 +387,7 @@
 "Goat, cow and human"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 91."
+"explanation": "A food chain needs each organism to be eaten by the next: grass (producer), goat (herbivore), human (consumer). In the other options one member does not normally feed on the one before it."
 },
 {
 "id": "upsc-nda-2018-1-93",
@@ -402,7 +402,7 @@
 "Protein and Carbohydrate"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 93."
+"explanation": "Hydrochloric acid converts pepsinogen to pepsin, the enzyme that digests protein, and gives it the acidic medium it needs. Carbohydrates and fats are digested mainly elsewhere."
 },
 {
 "id": "upsc-nda-2018-1-94",
@@ -417,7 +417,7 @@
 "New Jalpaiguri"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 94."
+"explanation": "Hajipur in Bihar is the headquarters of East Central Railway. Lucknow and Kanpur are not zonal headquarters."
 },
 {
 "id": "upsc-nda-2018-1-95",
@@ -432,7 +432,7 @@
 "Neither 1 nor 2"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 95."
+"explanation": "The Indian Academy of Highway Engineers, Noida, earlier called NITHE, is a registered society run jointly by the Central and State Governments to train highway engineers."
 },
 {
 "id": "upsc-nda-2018-1-96",
@@ -447,7 +447,7 @@
 "Tawi"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 96."
+"explanation": "The Tawi, on which Jammu city stands, is a tributary of the Chenab. The five main rivers of the Indus system in Punjab are the Jhelum, Chenab, Ravi, Beas and Sutlej."
 },
 {
 "id": "upsc-nda-2018-1-97",
@@ -462,7 +462,7 @@
 "Periyar"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 97."
+"explanation": "Nagarjunasagar Srisailam in Andhra Pradesh has a core area of about 2,600 sq km, the largest among India's tiger reserves."
 },
 {
 "id": "upsc-nda-2018-1-99",
@@ -477,7 +477,7 @@
 "1 only"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 99."
+"explanation": "Notches, cliffs and sea arches are cut by wave erosion. A hook is a curved spit made of deposited sand, so it is a depositional feature."
 },
 {
 "id": "upsc-nda-2018-1-100",
@@ -492,7 +492,7 @@
 "cold and humid climate"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 100."
+"explanation": "Chemical weathering needs water for the reactions, and high temperature speeds them up. So it is strongest in hot, humid regions."
 },
 {
 "id": "upsc-nda-2018-1-101",
@@ -507,7 +507,7 @@
 "2 only"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 101."
+"explanation": "Specific heat is the heat needed per unit mass per degree, so it depends on the material, not on the mass or shape. Statement 3 is wrong because the substance matters, not only temperature."
 },
 {
 "id": "upsc-nda-2018-1-102",
@@ -522,7 +522,7 @@
 "Virtual force"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 102."
+"explanation": "When the bob is displaced, the component of its weight along the path, mg sin θ, pulls it back to the mean position. A force that does this is a restoring force."
 },
 {
 "id": "upsc-nda-2018-1-104",
@@ -537,7 +537,7 @@
 "There are no field lines within a bar magnet"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 104."
+"explanation": "Magnetic field lines are closed loops: outside the magnet they go from north to south, and inside from south to north. So there are field lines inside a bar magnet."
 },
 {
 "id": "upsc-nda-2018-1-106",
@@ -552,7 +552,7 @@
 "Caesium"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 106."
+"explanation": "Melting point falls down the alkali group because metallic bonding gets weaker as atoms get larger. Caesium melts at about 28.5°C."
 },
 {
 "id": "upsc-nda-2018-1-107",
@@ -567,7 +567,7 @@
 "Strontium"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 107."
+"explanation": "Sodium-potassium alloy (NaK) is liquid near room temperature and conducts heat very well, so it can be used as a coolant in some nuclear reactors."
 },
 {
 "id": "upsc-nda-2018-1-108",
@@ -582,7 +582,7 @@
 "Aluminium"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 108."
+"explanation": "Alkali metals such as rubidium and caesium have very low ionisation energy, so even visible light can knock electrons out of them. Tungsten is used in bulb filaments."
 },
 {
 "id": "upsc-nda-2018-1-109",
@@ -597,7 +597,7 @@
 "1, 2 and 3"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 109."
+"explanation": "The Ring of Fire around the Pacific is mostly made of convergent boundaries where plates subduct. This gives deep trenches, frequent earthquakes and many active volcanoes."
 },
 {
 "id": "upsc-nda-2018-1-111",
@@ -612,7 +612,7 @@
 "Amravati"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 111."
+"explanation": "The Indravati is a tributary of the Godavari. Hemavati, Arkavati and Amaravati all join the Cauvery."
 },
 {
 "id": "upsc-nda-2018-1-112",
@@ -627,7 +627,7 @@
 "1 only"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 112."
+"explanation": "Statement 3 is wrong: tea needs acidic, well-drained soil rich in humus, not soil rich in lime. It grows well in warm, moist climates with heavy rain."
 },
 {
 "id": "upsc-nda-2018-1-113",
@@ -642,7 +642,7 @@
 "Interlinking major cities with gas pipelines"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 113."
+"explanation": "Bharatmala Pariyojana is a highway programme covering economic corridors, border roads and coastal roads. Sagarmala is the one for ports."
 },
 {
 "id": "upsc-nda-2018-1-114",
@@ -657,7 +657,7 @@
 "Blizzard"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 114."
+"explanation": "Purga is a very cold, snow-laden wind of Siberia and the Russian tundra. The Mistral is a cold wind of southern France, and a bore is a tidal wave in a river."
 },
 {
 "id": "upsc-nda-2018-1-115",
@@ -672,7 +672,7 @@
 "Renukoot"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 115."
+"explanation": "Renukoot in Uttar Pradesh is known for aluminium (Hindalco). Bhadravati, Salem and Visakhapatnam all have steel plants."
 },
 {
 "id": "upsc-nda-2018-1-117",
@@ -687,7 +687,7 @@
 "Neither 1 nor 2"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 117."
+"explanation": "Statement 2 is wrong: Aadi Mahotsav, the national tribal festival held in November 2017, was organised by the Ministry of Tribal Affairs with TRIFED, not the Ministry of Tourism."
 },
 {
 "id": "upsc-nda-2018-1-118",
@@ -702,7 +702,7 @@
 "very large distance"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 118."
+"explanation": "A light year is the distance light travels in one year, about 9.46 × 10¹² km. It sounds like time, but it is a unit of distance used for stars."
 },
 {
 "id": "upsc-nda-2018-1-119",
@@ -717,7 +717,7 @@
 "1 only"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 119."
+"explanation": "Statement 4 is wrong because only electromagnetic waves travel in vacuum; sound and water waves need a medium. All three waves reflect, carry energy and exert pressure."
 },
 {
 "id": "upsc-nda-2018-1-120",
@@ -732,7 +732,7 @@
 "mass, shape and temperature of the body"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 120."
+"explanation": "Thermal capacity = mass × specific heat. So for a given material it depends on the mass and not on the shape."
 },
 {
 "id": "upsc-nda-2018-1-122",
@@ -747,7 +747,7 @@
 "She declared that the nation is the union of woman and man"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 122."
+"explanation": "In her Declaration of the Rights of Woman and the Female Citizen (1791) she wrote that the nation is the union of woman and man. She opposed the Jacobins and was guillotined in 1793."
 },
 {
 "id": "upsc-nda-2018-1-123",
@@ -762,7 +762,7 @@
 "Richard Arkwright"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 123."
+"explanation": "Thomas Savery made the Miner's Friend in 1698. Newcomen built an improved engine in 1712, and James Watt greatly improved on that later in the eighteenth century."
 },
 {
 "id": "upsc-nda-2018-1-125",
@@ -777,7 +777,7 @@
 "William Jones"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 125."
+"explanation": "The Badshah Nama, Abdul Hamid Lahori's history of Shah Jahan's reign, was an illustrated manuscript given to King George III by the Nawab of Awadh in 1799. It is now at Windsor Castle."
 },
 {
 "id": "upsc-nda-2018-1-128",
@@ -792,7 +792,7 @@
 "Bombay Association"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 128."
+"explanation": "The British Indian Association was formed in Calcutta in 1851 and mostly spoke for zamindars. The Landholders' Society was earlier (1838), and the other two were not in Calcutta."
 },
 {
 "id": "upsc-nda-2018-1-129",
@@ -807,7 +807,7 @@
 "John Adam"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 129."
+"explanation": "Lord Cornwallis fixed the land revenue permanently with the zamindars of Bengal, Bihar and Orissa in 1793. Zamindars became owners of the land as long as they paid on time."
 },
 {
 "id": "upsc-nda-2018-1-130",
@@ -822,7 +822,7 @@
 "Kunwar Singh"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 130."
+"explanation": "Maulvi Ahmadullah Shah of Faizabad fought Henry Lawrence's force at Chinhat, near Lucknow, in June 1857. Shah Mal led rebels in Barout, and Kunwar Singh in Arrah, Bihar."
 },
 {
 "id": "upsc-nda-2018-1-131",
@@ -837,7 +837,7 @@
 "K. M. Munshi and Alladi Krishna-swamy Aiyar"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 131."
+"explanation": "B. N. Rau was the Constitutional Adviser and S. N. Mukherjee was the Chief Draughtsman. Munshi and Alladi Krishnaswamy Aiyar were members of the Assembly, not its civil servants."
 },
 {
 "id": "upsc-nda-2018-1-132",
@@ -852,7 +852,7 @@
 "Sardar Vallabhbhai Patel"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 132."
+"explanation": "Jawaharlal Nehru moved the National Flag resolution, and the Constituent Assembly adopted it on 22 July 1947. The wheel is the Ashoka Chakra."
 },
 {
 "id": "upsc-nda-2018-1-135",
@@ -867,7 +867,7 @@
 "2 and 4 only"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 135."
+"explanation": "A legend says these four clans were born from a sacrificial fire pit (agnikunda) at Mount Abu: Pratiharas, Chaulukyas (Solankis), Paramaras and Chahamanas (Chauhans)."
 },
 {
 "id": "upsc-nda-2018-1-137",
@@ -882,7 +882,7 @@
 "Some members of the Rajya Sabha are nominated by the President"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 137."
+"explanation": "When this question was set, the President could nominate two Anglo-Indian members to the Lok Sabha under Article 331. The 104th Amendment ended this in January 2020."
 },
 {
 "id": "upsc-nda-2018-1-139",
@@ -897,7 +897,7 @@
 "The Chief Election Commissioner"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 139."
+"explanation": "Article 324 gives this power to the Election Commission as a body, not to the Chief Election Commissioner alone."
 },
 {
 "id": "upsc-nda-2018-1-140",
@@ -912,7 +912,7 @@
 "2 and 4"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 140."
+"explanation": "Article 394 brought a few articles into force on 26 November 1949, including Articles 5 to 9 (citizenship) and 324 (elections). The rest started on 26 January 1950."
 },
 {
 "id": "upsc-nda-2018-1-142",
@@ -927,7 +927,7 @@
 "Shubhangi Swaroop"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 142."
+"explanation": "Shubhangi Swaroop became the Indian Navy's first woman pilot in November 2017. Astha Segal, Roopa A and Sakthi Maya S were the first women officers in the Naval Armament Inspectorate."
 },
 {
 "id": "upsc-nda-2018-1-143",
@@ -942,7 +942,7 @@
 "Yukta Mookhey"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 143."
+"explanation": "Sushmita Sen won Miss Universe in 1994. Reita Faria (1966), Diana Hayden (1997) and Yukta Mookhey (1999) were Miss World winners."
 },
 {
 "id": "upsc-nda-2018-1-144",
@@ -957,7 +957,7 @@
 "Italy"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 144."
+"explanation": "Italy lost the play-off to Sweden in November 2017 and missed the World Cup for the first time since 1958. The other three teams qualified for Russia 2018."
 },
 {
 "id": "upsc-nda-2018-1-146",
@@ -972,7 +972,7 @@
 "75 per cent through the automatic route"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 146."
+"explanation": "Under the 2017 policy, defence FDI up to 49% came by the automatic route and anything above that needed government approval. In 2020 the automatic limit was raised to 74%."
 },
 {
 "id": "upsc-nda-2018-1-147",
@@ -987,7 +987,7 @@
 "Australia"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 147."
+"explanation": "The 21st Malabar exercise in July 2017, in the Bay of Bengal, had India, the USA and Japan. Australia joined again only in 2020."
 },
 {
 "id": "upsc-nda-2018-1-148",
@@ -1002,7 +1002,7 @@
 "USA"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 148."
+"explanation": "Christopher Greenwood was the British judge. After Britain withdrew him in November 2017, the ICJ had no British judge for the first time since it was set up."
 },
 {
 "id": "upsc-nda-2018-1-149",
@@ -1017,6 +1017,6 @@
 "Dr. Bibek Debroy"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, NDA and NA 2018 (I), question 149."
+"explanation": "Arbind Modi, a member of the Central Board of Direct Taxes, was the convenor of the task force. Arvind Subramanian, the Chief Economic Adviser, was a permanent special invitee."
 }
 ]

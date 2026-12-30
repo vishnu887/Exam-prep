@@ -12,7 +12,7 @@
 "Nichrome < Silver < Glass"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 2."
+"explanation": "Silver is the best conductor, so it has the lowest resistivity. Nichrome is an alloy with higher resistivity, used in heaters, and glass is an insulator with very high resistivity."
 },
 {
 "id": "upsc-cds-2022-1-3",
@@ -27,7 +27,7 @@
 "keeps on fluctuating."
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 3."
+"explanation": "In a short circuit the live and neutral wires touch, so resistance is almost zero. As I = V/R, the current becomes very large."
 },
 {
 "id": "upsc-cds-2022-1-4",
@@ -42,7 +42,7 @@
 "A wire with a green insulation is usually the live wire of an electric supply."
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 4."
+"explanation": "Green insulation marks the earth wire. In the older Indian colour code, red is live and black is neutral."
 },
 {
 "id": "upsc-cds-2022-1-6",
@@ -57,7 +57,7 @@
 "The force would increase by a factor of 4"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 6."
+"explanation": "F = Gm₁m₂/r². Doubling one mass gives 2, and doubling the distance gives 1/4, so the new force = 2 × 1/4 = 1/2 of the old."
 },
 {
 "id": "upsc-cds-2022-1-7",
@@ -72,7 +72,7 @@
 "12"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 7."
+"explanation": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O, so 1 mole of glucose uses 6 moles of oxygen."
 },
 {
 "id": "upsc-cds-2022-1-8",
@@ -87,7 +87,7 @@
 "Wine gets sour with time"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 8."
+"explanation": "BaCl₂ + Na₂SO₄ → BaSO₄ + 2NaCl is a double displacement (precipitation) reaction. Rancid butter, rusting iron and souring wine are all oxidation."
 },
 {
 "id": "upsc-cds-2022-1-9",
@@ -102,7 +102,7 @@
 "human brain"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 9."
+"explanation": "Methanoic acid (HCOOH) is also called formic acid, from the Latin \"formica\", meaning ant."
 },
 {
 "id": "upsc-cds-2022-1-11",
@@ -117,7 +117,7 @@
 "wet."
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 11."
+"explanation": "Unsaturated hydrocarbons have a higher share of carbon, which does not burn fully and gives a yellow, smoky flame. Saturated ones usually burn with a clean blue flame."
 },
 {
 "id": "upsc-cds-2022-1-12",
@@ -132,7 +132,7 @@
 "9 and 3 respectively."
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 12."
+"explanation": "Cyclohexane, C₆H₁₂, has 6 C-C bonds and 12 C-H bonds, which makes 18 single (saturated) bonds and no double bonds."
 },
 {
 "id": "upsc-cds-2022-1-13",
@@ -147,7 +147,7 @@
 "They provide hydroxides."
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 13."
+"explanation": "Oxides of non-metals such as CO₂ and SO₂ are generally acidic and form acids in water. Metal oxides are generally basic."
 },
 {
 "id": "upsc-cds-2022-1-14",
@@ -162,7 +162,7 @@
 "To produce a transgenic animal the novel genes are inserted at a very early stage of development."
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 14."
+"explanation": "Genetic modification is used in microbes and animals too, for example bacteria that make human insulin. So \"only in plants\" is wrong."
 },
 {
 "id": "upsc-cds-2022-1-15",
@@ -177,7 +177,7 @@
 "Striated muscle"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 15."
+"explanation": "The mouth and oesophagus are lined by thin, flat squamous epithelium. Cuboidal epithelium lines kidney tubules and gland ducts."
 },
 {
 "id": "upsc-cds-2022-1-16",
@@ -192,7 +192,7 @@
 "It does not allow diffusion of gases like oxygen and carbon dioxide."
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 16."
+"explanation": "The flexible membrane lets a cell such as Amoeba surround and take in food (endocytosis). It is selectively permeable, gases diffuse through it, and cellulose is in the cell wall."
 },
 {
 "id": "upsc-cds-2022-1-17",
@@ -207,7 +207,7 @@
 "mineral absorption"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 17."
+"explanation": "In photosynthesis, green plants use sunlight and chlorophyll to make glucose from carbon dioxide and water. Respiration breaks glucose down."
 },
 {
 "id": "upsc-cds-2022-1-18",
@@ -222,7 +222,7 @@
 "Vitamin B"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 18."
+"explanation": "Vitamin D helps the body absorb calcium; without it, children's bones become soft and bent. Lack of vitamin C causes scurvy and lack of vitamin A causes night blindness."
 },
 {
 "id": "upsc-cds-2022-1-21",
@@ -237,7 +237,7 @@
 "The weight will be reduced to -N"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 21."
+"explanation": "Weight = mg. Mass stays the same, so if g is 9 times larger, weight is 9 times larger: 9 × 9 = 81 N."
 },
 {
 "id": "upsc-cds-2022-1-22",
@@ -252,7 +252,7 @@
 "oscillation of starlight."
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 22."
+"explanation": "Starlight bends by changing amounts as it passes through moving air layers of different density, so the star's apparent position and brightness keep changing."
 },
 {
 "id": "upsc-cds-2022-1-24",
@@ -267,7 +267,7 @@
 "It burns without smoke and leaves no residue."
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 24."
+"explanation": "Biogas is made from cow dung and plant waste, which are always being produced, so it is renewable. Fossil fuels such as coal and petroleum are non-renewable."
 },
 {
 "id": "upsc-cds-2022-1-25",
@@ -282,7 +282,7 @@
 "Methanoic acid"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 25."
+"explanation": "Glands in the stomach wall secrete hydrochloric acid, which kills germs and helps pepsin work. Lactic, uric and methanoic acids are organic, not mineral, acids."
 },
 {
 "id": "upsc-cds-2022-1-26",
@@ -297,7 +297,7 @@
 "Saccharomyces"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 26."
+"explanation": "Litmus is a natural dye taken from lichens, which are fungi and algae living together. It turns red in acid and blue in base."
 },
 {
 "id": "upsc-cds-2022-1-27",
@@ -312,7 +312,7 @@
 "Dissolution of soil solution in rain"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 27."
+"explanation": "Sulphur dioxide and nitrogen oxides from burning fuels form sulphuric and nitric acids in rainwater. Rain with pH below 5.6 is called acid rain."
 },
 {
 "id": "upsc-cds-2022-1-28",
@@ -327,7 +327,7 @@
 "colour."
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 28."
+"explanation": "A mutation is a change in the genetic material, which is DNA or RNA in a virus. Viruses are not cells, so \"cell size\" does not apply."
 },
 {
 "id": "upsc-cds-2022-1-29",
@@ -342,7 +342,7 @@
 "Protozoa"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 29."
+"explanation": "Yeast is a single-celled fungus. It ferments sugar and releases carbon dioxide, which makes the dough rise."
 },
 {
 "id": "upsc-cds-2022-1-30",
@@ -357,7 +357,7 @@
 "responsible for preventing the cell from losing water in wet conditions."
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 30."
+"explanation": "Hyphae are the thread-like bodies of fungi, and a mass of them is called a mycelium. Yeast is single-celled and normally does not form them."
 },
 {
 "id": "upsc-cds-2022-1-31",
@@ -372,7 +372,7 @@
 "Washington D.C."
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 31."
+"explanation": "London reached one million people in the early 19th century, the first modern city to do so, because of the Industrial Revolution."
 },
 {
 "id": "upsc-cds-2022-1-33",
@@ -387,7 +387,7 @@
 "Mediterranean Sea"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 33."
+"explanation": "Bermuda is a British territory in the North Atlantic, east of the US coast. It is often wrongly thought to be in the Caribbean."
 },
 {
 "id": "upsc-cds-2022-1-36",
@@ -402,7 +402,7 @@
 "Wind energy."
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 36."
+"explanation": "Manikaran in Kullu district has hot springs and is one of India's geothermal energy sites, like Puga Valley in Ladakh."
 },
 {
 "id": "upsc-cds-2022-1-37",
@@ -417,7 +417,7 @@
 "Milton Friedman"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 37."
+"explanation": "Keynes argued that during a depression the government should spend more than its income to raise demand. Adam Smith favoured limited government and Friedman stressed money supply."
 },
 {
 "id": "upsc-cds-2022-1-38",
@@ -432,7 +432,7 @@
 "1 and 3 only"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 38."
+"explanation": "The environment supplies resources, sustains life, absorbs waste and gives aesthetic services such as scenery. So all three are its functions."
 },
 {
 "id": "upsc-cds-2022-1-39",
@@ -447,7 +447,7 @@
 "M. Ranade"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 39."
+"explanation": "Dadabhai Naoroji used the cost of a jail diet to estimate a minimum living cost in the 19th century, the first attempt at a poverty line in India."
 },
 {
 "id": "upsc-cds-2022-1-40",
@@ -462,7 +462,7 @@
 "Human capital"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 40."
+"explanation": "Physical capital includes both fixed capital (tools, machines, buildings) and working capital (raw materials and money in hand). Human capital is the skill and knowledge of people."
 },
 {
 "id": "upsc-cds-2022-1-41",
@@ -477,7 +477,7 @@
 "Raw material"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 41."
+"explanation": "Farming needs large areas of land, but activities like dairy, shops and small manufacturing need very little."
 },
 {
 "id": "upsc-cds-2022-1-42",
@@ -492,7 +492,7 @@
 "This is implemented only in rural areas of India."
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 42."
+"explanation": "The Act applies to rural areas. It guarantees 100 days of unskilled manual work, not 175, and gives equal wages to men and women."
 },
 {
 "id": "upsc-cds-2022-1-43",
@@ -507,7 +507,7 @@
 "Health Emergency"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 43."
+"explanation": "The Constitution has three emergencies: National (Article 352), President's Rule in a State (Article 356) and Financial (Article 360). There is no health emergency."
 },
 {
 "id": "upsc-cds-2022-1-44",
@@ -522,7 +522,7 @@
 "Custody of the Consolidated Fund of India or the Contingency Fund of India"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 44."
+"explanation": "Article 110(2) says a Bill is not a Money Bill just because it deals with fines, licence fees, or taxes by a local authority for local purposes."
 },
 {
 "id": "upsc-cds-2022-1-45",
@@ -537,7 +537,7 @@
 "Petrol"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 45."
+"explanation": "Petrol, diesel, crude oil, natural gas and aviation fuel are kept outside GST until the GST Council decides. States charge VAT on petrol."
 },
 {
 "id": "upsc-cds-2022-1-46",
@@ -552,7 +552,7 @@
 "Neither 1 nor 2"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 46."
+"explanation": "The two are reversed: the Estimates Committee is a permanent (standing) committee, while the Railway Convention Committee is an ad hoc committee."
 },
 {
 "id": "upsc-cds-2022-1-47",
@@ -582,7 +582,7 @@
 "A group of five potentially strong UN Security Council members from the Countries of the Global South"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 48."
+"explanation": "BRICS then meant Brazil, Russia, India, China and South Africa, five large emerging economies. Brazil and South Africa have no nuclear weapons, so option A is wrong."
 },
 {
 "id": "upsc-cds-2022-1-49",
@@ -597,7 +597,7 @@
 "An extensive Union and Concurrent list"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 49."
+"explanation": "Indian States did not agree to join, as American States did; the Constitution itself created the Union. The other three are real features of the Indian system."
 },
 {
 "id": "upsc-cds-2022-1-53",
@@ -612,7 +612,7 @@
 "James Rennell"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 53."
+"explanation": "Colonel Colin Mackenzie, an engineer and surveyor, made the first survey map of Hampi in 1800. James Prinsep is known for reading the Brahmi script."
 },
 {
 "id": "upsc-cds-2022-1-54",
@@ -627,7 +627,7 @@
 "Satyavadu Parinaya"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 54."
+"explanation": "Amuktamalyada is a Telugu poem about Andal that also gives advice on ruling a kingdom. Jambavati Kalyanam, also by him, is a Sanskrit play."
 },
 {
 "id": "upsc-cds-2022-1-57",
@@ -642,7 +642,7 @@
 "Cinder-cone volcano."
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 57."
+"explanation": "Shield volcanoes are broad and gently sloping because runny basaltic lava spreads out in thin layers, as in Hawaii. Composite or strato-volcanoes are steep, with layers of lava and ash."
 },
 {
 "id": "upsc-cds-2022-1-58",
@@ -657,7 +657,7 @@
 "salinity."
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 58."
+"explanation": "Isohalines join places of equal salinity in the sea. Isotherms show temperature, isobars pressure and isohyets rainfall."
 },
 {
 "id": "upsc-cds-2022-1-59",
@@ -672,7 +672,7 @@
 "A foreign entity setting up an educational institution in India"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 59."
+"explanation": "FDI means a lasting investment with control over a business, such as setting up an institution. Buying shares on the stock market is portfolio investment (FPI)."
 },
 {
 "id": "upsc-cds-2022-1-60",
@@ -687,7 +687,7 @@
 "Prices of inputs into production of the good"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 60."
+"explanation": "Input prices change the cost of production, so they affect supply, not demand. Demand depends on own price, prices of related goods, income and taste."
 },
 {
 "id": "upsc-cds-2022-1-61",
@@ -702,7 +702,7 @@
 "None of the above"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 61."
+"explanation": "India's infant mortality rate was about 28 per 1,000 live births around 2020. China, the USA and Sri Lanka were all below 10."
 },
 {
 "id": "upsc-cds-2022-1-62",
@@ -717,7 +717,7 @@
 "2 and 4 only"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 62."
+"explanation": "Monopolistic competition has many sellers of similar but differentiated products, such as soaps, with free entry. Homogeneous products belong to perfect competition, and entry barriers to monopoly."
 },
 {
 "id": "upsc-cds-2022-1-63",
@@ -732,7 +732,7 @@
 "1, 2 and 4 only"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 63."
+"explanation": "The right to acquire, hold and dispose of property, Article 19(1)(f), was removed by the 44th Amendment (1978). Property is now a legal right under Article 300A."
 },
 {
 "id": "upsc-cds-2022-1-64",
@@ -747,7 +747,7 @@
 "Governor of a State is constitutionally bound to provide support staff to the Election Commission, if required."
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 64."
+"explanation": "Under Article 324(5), an Election Commissioner can be removed only on the recommendation of the Chief Election Commissioner. The CEC is removed like a Supreme Court judge."
 },
 {
 "id": "upsc-cds-2022-1-65",
@@ -762,7 +762,7 @@
 "Neither 1 nor 2"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 65."
+"explanation": "The Preamble first said \"unity of the Nation\"; the 42nd Amendment (1976) added \"integrity\", along with \"socialist\" and \"secular\". Equality of status and of opportunity is in it."
 },
 {
 "id": "upsc-cds-2022-1-66",
@@ -777,7 +777,7 @@
 "To develop the spirit of inquiry and reform"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 66."
+"explanation": "Article 51A(f) speaks of the rich heritage of our \"composite culture\", not a \"unitary national culture\". The other three are listed duties."
 },
 {
 "id": "upsc-cds-2022-1-67",
@@ -792,7 +792,7 @@
 "1, 3 and 4 only"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 67."
+"explanation": "Raiyat, asami and muzarian were all words for a peasant in Mughal Persian sources. Majur means a labourer."
 },
 {
 "id": "upsc-cds-2022-1-72",
@@ -807,7 +807,7 @@
 "Car Nicobar and Great Nicobar."
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 72."
+"explanation": "The Ten Degree Channel separates the Andaman group from the Nicobar group, between Little Andaman and Car Nicobar. The Duncan Passage is between South and Little Andaman."
 },
 {
 "id": "upsc-cds-2022-1-75",
@@ -822,7 +822,7 @@
 "A person, having held office as the President, shall be eligible for election to that office for the second term."
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 75."
+"explanation": "Only the elected members of Parliament and of the State Legislative Assemblies vote for the President. Nominated members and Legislative Council members do not."
 },
 {
 "id": "upsc-cds-2022-1-76",
@@ -837,7 +837,7 @@
 "Article 81"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 76."
+"explanation": "Article 78 lists the Prime Minister's duty to keep the President informed. Article 74 is about the Council of Ministers advising the President, and Article 75 about their appointment."
 },
 {
 "id": "upsc-cds-2022-1-77",
@@ -852,7 +852,7 @@
 "The President of India is bound to act as per the advice tendered by the Council of Ministers."
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 77."
+"explanation": "The limit is 15 percent of the Lok Sabha's strength, set by the 91st Amendment (2003), not 10 percent."
 },
 {
 "id": "upsc-cds-2022-1-79",
@@ -867,7 +867,7 @@
 "Quo Warranto"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 79."
+"explanation": "Habeas corpus orders that a detained person be brought before the court. Mandamus means \"we command\", and quo warranto means \"by what authority\"."
 },
 {
 "id": "upsc-cds-2022-1-80",
@@ -882,7 +882,7 @@
 "2, 3 and 4 only"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 80."
+"explanation": "Carey, Marshman and Ward were the \"Serampore Trio\" of Baptist missionaries. David Hare was a watchmaker who promoted modern education and helped start Hindu College."
 },
 {
 "id": "upsc-cds-2022-1-82",
@@ -897,7 +897,7 @@
 "Dhamma"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 82."
+"explanation": "The seven parts are Swami, Amatya, Janapada, Durga, Kosha, Danda and Mitra. Dhamma is linked with Ashoka and Buddhism."
 },
 {
 "id": "upsc-cds-2022-1-83",
@@ -912,7 +912,7 @@
 "Neither 1 nor 2"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 83."
+"explanation": "The two pillars record Ashoka's visits to Lumbini and to the stupa of Buddha Kanakamuni. Minor Rock Edict I shows that his interest in Buddhism grew gradually, not suddenly."
 },
 {
 "id": "upsc-cds-2022-1-84",
@@ -927,7 +927,7 @@
 "Neither 1 nor 2"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 84."
+"explanation": "A population pyramid shows age groups on the vertical axis, with males on one side and females on the other."
 },
 {
 "id": "upsc-cds-2022-1-86",
@@ -942,7 +942,7 @@
 "Rapid fall in temperature with increasing height above the sea level"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 86."
+"explanation": "In an inversion, warm air lies above cool air like a lid and stops pollutants from rising, so smog forms near the ground."
 },
 {
 "id": "upsc-cds-2022-1-88",
@@ -957,7 +957,7 @@
 "A mangrove forest"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 88."
+"explanation": "Albedo is the share of sunlight reflected. Fresh snow reflects about 80-90 percent, sand much less, and dark forest the least."
 },
 {
 "id": "upsc-cds-2022-1-89",
@@ -972,7 +972,7 @@
 "Audi Alteram Partem"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 89."
+"explanation": "Audi alteram partem means \"hear the other side\", a rule of natural justice. Autrefois acquit and autrefois convict protect a person from being tried twice for the same offence."
 },
 {
 "id": "upsc-cds-2022-1-90",
@@ -987,7 +987,7 @@
 "While the office of the Speaker is vacant, the duties of the office shall be performed by the Deputy Speaker."
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 90."
+"explanation": "Under Article 94, the Speaker resigns by writing to the Deputy Speaker, not to the President."
 },
 {
 "id": "upsc-cds-2022-1-91",
@@ -1002,7 +1002,7 @@
 "The previous sanction of the President of India is not required for introducing any Bill in the Parliament for amendment of the Constitution of India."
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 91."
+"explanation": "A Constitution Amendment Bill must be passed separately by each House with a special majority. A joint sitting under Article 108 is only for ordinary Bills."
 },
 {
 "id": "upsc-cds-2022-1-92",
@@ -1017,7 +1017,7 @@
 "Proportional Representation and the First-Past-the-Post System"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 92."
+"explanation": "Article 55(3) provides for proportional representation by the single transferable vote with a secret ballot, so voters mark their order of preference."
 },
 {
 "id": "upsc-cds-2022-1-94",
@@ -1032,7 +1032,7 @@
 "Government of India Act, 1935"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 94."
+"explanation": "The 1909 Act first gave Muslims separate electorates, so Lord Minto is called the father of communal electorate. The 1919 Act extended this to Sikhs and others."
 },
 {
 "id": "upsc-cds-2022-1-95",
@@ -1047,7 +1047,7 @@
 "1, 2, 3 and 4"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 95."
+"explanation": "All four were among the revolutionaries who formed the HSRA at Ferozeshah Kotla, Delhi, in September 1928. Phanindranath Ghosh later turned approver against his comrades."
 },
 {
 "id": "upsc-cds-2022-1-96",
@@ -1062,7 +1062,7 @@
 "Kasturi Ranga Iyengar"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 96."
+"explanation": "Vithalbhai Patel was a Pro-Changer, who wanted to enter the councils, and joined C.R. Das and Motilal Nehru in the Swaraj Party (1923)."
 },
 {
 "id": "upsc-cds-2022-1-97",
@@ -1077,7 +1077,7 @@
 "Florida"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 97."
+"explanation": "The Ghadar Party, formed in 1913 with Lala Hardayal and Sohan Singh Bhakna, worked from Yugantar Ashram in San Francisco."
 },
 {
 "id": "upsc-cds-2022-1-99",
@@ -1092,7 +1092,7 @@
 "The ally would have to provide resources for the maintenance of the British armed contingent."
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 99."
+"explanation": "An ally under the Subsidiary Alliance could not make agreements or go to war with other rulers without British permission. The other three were real terms of the system."
 },
 {
 "id": "upsc-cds-2022-1-100",
@@ -1107,7 +1107,7 @@
 "Landscape in its natural condition"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 100."
+"explanation": "Usable water is renewed by the water cycle, but it can run out if it is overused or polluted faster than it is refilled. Solar energy is inexhaustible."
 },
 {
 "id": "upsc-cds-2022-1-101",
@@ -1122,7 +1122,7 @@
 "Prevention of international money laundering"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 101."
+"explanation": "In the 2021 OECD/G20 deal, Pillar One gives market countries a share of big firms' taxes and Pillar Two sets a 15 percent minimum corporate tax."
 },
 {
 "id": "upsc-cds-2022-1-102",
@@ -1137,7 +1137,7 @@
 "1, 2 and 3"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 102."
+"explanation": "Covishield is a viral vector vaccine that uses a chimpanzee adenovirus, not an mRNA vaccine. Pfizer and Moderna made mRNA vaccines."
 },
 {
 "id": "upsc-cds-2022-1-105",
@@ -1152,7 +1152,7 @@
 "It is a wireless communication technology for 5G services."
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 105."
+"explanation": "LOFAR is a large network of simple radio antennas centred in the Netherlands and spread over Europe. It studies the Universe at low radio frequencies."
 },
 {
 "id": "upsc-cds-2022-1-106",
@@ -1167,7 +1167,7 @@
 "Israel, Saudi Arabia and UK"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 106."
+"explanation": "The group is I2U2: India, Israel, UAE and USA. Their foreign ministers first met in October 2021."
 },
 {
 "id": "upsc-cds-2022-1-107",
@@ -1182,7 +1182,7 @@
 "Weaponised drones"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 107."
+"explanation": "Pinaka is India's own multi-barrel rocket launcher, made by DRDO. Smerch is a Russian-origin rocket launcher used by the Indian Army."
 },
 {
 "id": "upsc-cds-2022-1-108",
@@ -1197,7 +1197,7 @@
 "Neither 1 nor 2"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 108."
+"explanation": "India recognised Bangladesh on 6 December 1971, ten days before Pakistan's surrender on 16 December. That date is now Maitri Diwas (Friendship Day)."
 },
 {
 "id": "upsc-cds-2022-1-109",
@@ -1212,7 +1212,7 @@
 "Israel"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 109."
+"explanation": "India and Russia signed the deal in December 2021. The rifles are made at Korwa in Amethi, Uttar Pradesh."
 },
 {
 "id": "upsc-cds-2022-1-110",
@@ -1227,7 +1227,7 @@
 "Jana Puglierin"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 110."
+"explanation": "Olaf Scholz of the Social Democratic Party (SPD) became Chancellor on 8 December 2021. Annalena Baerbock became Foreign Minister."
 },
 {
 "id": "upsc-cds-2022-1-111",
@@ -1242,7 +1242,7 @@
 "Neither 1 nor 2"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 111."
+"explanation": "The Assamese poet Nilmani Phookan got the 56th award and the Konkani writer Damodar Mauzo the 57th. Both were announced in December 2021."
 },
 {
 "id": "upsc-cds-2022-1-112",
@@ -1257,7 +1257,7 @@
 "He is a star football player."
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 112."
+"explanation": "Anil Menon, a doctor of Indian origin who worked as a SpaceX flight surgeon, was chosen by NASA in December 2021 in a group of ten astronaut candidates."
 },
 {
 "id": "upsc-cds-2022-1-113",
@@ -1272,7 +1272,7 @@
 "Gaganyaan"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 113."
+"explanation": "Gaganyaan is ISRO's project to send Indian astronauts to low Earth orbit; its launch was later delayed beyond 2023. Vyommitra is the robot made for its test flight."
 },
 {
 "id": "upsc-cds-2022-1-114",
@@ -1287,7 +1287,7 @@
 "Odisha"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 114."
+"explanation": "Manipur beat Railways on penalties in the final, held in Kerala in December 2021."
 },
 {
 "id": "upsc-cds-2022-1-115",
@@ -1302,7 +1302,7 @@
 "Neither 1 nor 2"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 115."
+"explanation": "Khijadiya Bird Sanctuary is near Jamnagar in Gujarat, not Uttar Pradesh. It became a Ramsar site around World Wetlands Day in February 2022."
 },
 {
 "id": "upsc-cds-2022-1-116",
@@ -1317,7 +1317,7 @@
 "Russia"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 116."
+"explanation": "New Zealand's Smokefree 2025 goal was to bring smoking below 5 percent. In December 2021 it also planned to ban cigarette sales to future generations."
 },
 {
 "id": "upsc-cds-2022-1-117",
@@ -1332,7 +1332,7 @@
 "Anish Giri"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 117."
+"explanation": "Magnus Carlsen of Norway beat Ian Nepomniachtchi of Russia in Dubai in December 2021."
 },
 {
 "id": "upsc-cds-2022-1-118",
@@ -1347,7 +1347,7 @@
 "1, 2 and 3"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 118."
+"explanation": "All four became Ramsar sites in 2021 and are rich in birds. Statement 2 is wrong because some are man-made; Thol Lake and Wadhwana in Gujarat were built as irrigation reservoirs."
 },
 {
 "id": "upsc-cds-2022-1-119",
@@ -1362,7 +1362,7 @@
 "Kuiper Belt and Oort Cloud"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 119."
+"explanation": "NASA's Lucy, launched in October 2021, will study the Trojan asteroids that share Jupiter's orbit, using large solar panels."
 },
 {
 "id": "upsc-cds-2022-1-120",
@@ -1377,6 +1377,6 @@
 "Vicinity of Thamirabarani river"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, CDS 2022 (I), question 120."
+"explanation": "Rice husk from a burial urn at Sivakalai, near the Thamirabarani river in Tamil Nadu, was dated to about 1155 BCE."
 }
 ]

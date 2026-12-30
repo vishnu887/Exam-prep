@@ -903,7 +903,7 @@ const REASONING = [
   { topic: 'Odd one out', re: /^(?![^]*(\(?ii\)|\bii\.))[^]*(odd one|ഒറ്റയാ|കൂട്ടത്തിൽ ?(പെടാത്ത|ബന്ധമില്ലാത്ത))/i, makers: ['oddPower', 'oddPrime', 'oddMultiple', 'oddLetters'] },
   { topic: 'Series', re: /^(?![^]*(സമാന്തര|arithmetic|geometric|(sum|average) of))(?=[^]*([A-Z\d]+ ?, ?){2})[^]*(next (number|term|item)|missing (number|term)|sequence|series|ശ്രേണി|അടുത്ത (പദം|സംഖ്യ)|വിട്ടുപോയ|ചോദ്യചിഹ്നം)/i, makers: ['seriesGaps', 'seriesTimes', 'seriesPowers', 'seriesTwo', 'seriesLetters', 'seriesStep', 'seriesFib'] },
   { topic: 'Rank in a row', re: /\bqueue\b|\branks? .*from the (top|bottom|last)|(വരിയിൽ|നിരയിൽ|ക്യൂവിൽ|റാങ്ക്)[^]*(മുന്നിൽ|പിന്നിൽ|ഇടത|വലത)/i, makers: ['rankTotal', 'rankOther', 'rankBetween', 'rankSwap'] },
-  { topic: 'Directions', re: /^(?![^]*\bii[.)])[^]*(\b(walk|mov|went|turn|facing|travel)[^]*\b(north|south|east|west)\b|(കിഴക്ക|പടിഞ്ഞാ|വടക്ക|തെക്ക|ഇടത്തോട്ട|വലത്തോട്ട)[^]*(നടന്ന|നടക്ക|സഞ്ചരിച്ച))/i, makers: ['dirDistance', 'dirWhere', 'dirFacing'] },
+  { topic: 'Directions', re: /^(?![^]*(\bii[.)]|തീരസമതല))[^]*(\b(walk|mov|went|turn|facing|travel)[^]*\b(north|south|east|west)\b|(കിഴക്ക|പടിഞ്ഞാ|വടക്ക|തെക്ക|ഇടത്തോട്ട|വലത്തോട്ട)[^]*(നടന്ന|നടക്ക|സഞ്ചരിച്ച))/i, makers: ['dirDistance', 'dirWhere', 'dirFacing'] },
   { topic: 'Calendar', re: /\b(sun|mon|tues|wednes|thurs|fri|satur)day\b[^]*\bday\b|\bday\b[^]*\b(sun|mon|tues|wednes|thurs|fri|satur)day\b|(sun|mon|tues|wednes|thurs|fri|satur)day,? then which|(ഞായ|തിങ്ക|ചൊവ്വ|ബുധന|വ്യാഴ|വെള്ളി|ശനി)[^]*(ഏത്|ഏതു) ?(ദിവസ|ആഴ്ച)|(ഞായ|തിങ്ക|ചൊവ്വ|ബുധന|വ്യാഴ|വെള്ളി|ശനി)[^]*ആഴ്ചയിലെ ഏത്|കലണ്ടർ വീണ്ടും|identical calendar/i, makers: ['calAfter', 'calYears', 'calDates', 'calSame'] },
   { topic: 'Family relations', re: /[Hh]ow (is|are) [^?]*\brelated\b|is the (brother|sister|father|mother|son|daughter|husband|wife) (of )?[A-Z]\b|(സഹോദര|അച്ഛ|മകളാ|മകനാ|അമ്മ|ഭാര്യ|ഭർത്താ)[^]*(ബന്ധം|എന്നതിനെ സംബന്ധിച്ച്)|കുടുംബത്തിൽ[^]*ആണുങ്ങ/, makers: ['famChain', 'famCode', 'famPhoto'] },
   { topic: 'Analogies', re: / ?: ?: ?/, makers: ['anaPower', 'anaNext', 'anaDigits', 'anaLetters', 'anaWords'] },
@@ -921,7 +921,7 @@ const SCIENCE = [
 ];
 const GROUPS = { Maths: QUANT, 'Higher maths': HIGHER, Reasoning: REASONING, Science: SCIENCE };
 // Law, accounts and science questions also contain numbers and percentages.
-const NOT_MATHS = /\bLtd|\bunits?\b|\bAct\b|statement|account|contract\b|insur|partner|debenture|software|നിയമ|ഭരണഘടന|സംവരണ|പെർമിറ്റ|വായു|മന്ത്രി|പ്രസ്താവന|സാന്ദ്രത|ഗുരുത്വ|ദുരന്ത|മലയാള|കൂട്ടത്തിൽ|P\/V|Economic Order|വ്യക്തിഗത|പ്രവേഗ|ഡ്രൈവിംഗ്|ഹൈവേ|ദേശീയ|ക്ലോക്ക|ബന്ധം കണ്ടെത്തി|: ?:/i;
+const NOT_MATHS = /\bLtd|\bunits?\b|\bAct\b|statement|account|contract\b|insur|partner|debenture|software|നിയമ|ഭരണഘടന|സംവരണ|പെർമിറ്റ|വായു|മന്ത്രി|പ്രസ്താവന|സാന്ദ്രത|ഗുരുത്വ|ദുരന്ത|മലയാള|കൂട്ടത്തിൽ|P\/V|Economic Order|വ്യക്തിഗത|പ്രവേഗ|ഡ്രൈവിംഗ്|ഹൈവേ|ദേശീയ|ക്ലോക്ക|ബന്ധം കണ്ടെത്തി|വിദ്യാഭ്യാസം|ഊഷ്മാവ്|സിഗററ്റ്|രചയിതാ|നികുതി നിരക്ക്|\bint sum\b|: ?:/i;
 const quantTopic = q => ['Quantitative Aptitude', 'Reasoning'].includes(q.subject) && !NOT_MATHS.test(q.question) && q.options.some(o => /\d/.test(o))
   ? QUANT.find(t => t.re.test(q.question))?.topic : undefined;
 

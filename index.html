@@ -266,6 +266,24 @@ function gkTopic(q) {
   const text = q.question + ' ' + q.options.join(' ');
   return RECENT.test(q.question) || recentYear(q) ? 'Current affairs' : (GK_TOPICS.find(t => t[1].test(q.question)) || GK_TOPICS.find(t => t[1].test(text)) || ['Other'])[0];
 }
+// Adds one finished test to the running totals of each topic.
+function addTopics(topics, questions, answers, nameOf) {
+  const out = { ...topics };
+  questions.forEach((q, i) => {
+    if (answers[i] == null) return;
+    const name = nameOf(q), t = out[name] || { right: 0, wrong: 0 }, ok = answers[i] === q.answer;
+    out[name] = { right: t.right + ok, wrong: t.wrong + !ok };
+  });
+  return out;
+}
+// Topics with 5 or more answers and under 70% right, weakest first.
+const share = t => t.right / (t.right + t.wrong);
+const weakTopics = topics => Object.entries(topics).filter(([, t]) => t.right + t.wrong >= 5 && share(t) < 0.7).sort((a, b) => share(a[1]) - share(b[1]));
+// Every word must be in the question or its options.
+function searchQuestions(questions, typed) {
+  const words = typed.toLowerCase().split(/\s+/).filter(Boolean);
+  return typed.trim().length < 2 ? [] : questions.filter(q => { const text = (q.question + ' ' + q.options.join(' ')).toLowerCase(); return words.every(w => text.includes(w)); });
+}
 // </pure>
 
 /* ============ 3. SAVED STATE ============ */
@@ -278,6 +296,9 @@ const defaults = () => ({
   syllabus: {},     // "exam|subject|topic" -> true
   custom: { questions: [], formulas: [], grammar: [], flashcards: [] },
   alertsSeen: [],
+  history: [],      // finished tests, newest first
+  topics: {},       // topic -> { right, wrong }
+  seen: {},         // id of each paper question answered -> 1
   language: '',     // of mixed practice: '', 'Malayalam' or 'English'
   test: null        // running or just-finished test, so closing the app loses nothing
 });
@@ -312,7 +333,7 @@ const syllabusPct = exam => {
 
 /* ============ 5. SCREENS ============ */
 let view = 'home';
-const ui = { asked: 'state', alertsOf: 'state', exam: '', subject: '', count: 10, minutes: null, negative: 0, search: '', selfTest: false, revealed: new Set(),
+const ui = { asked: 'state', alertsOf: 'state', find: '', exam: '', subject: '', count: 10, minutes: null, negative: 0, search: '', selfTest: false, revealed: new Set(),
   open: new Set(), english: 'grammar', deck: '', flipped: false, newAlerts: new Set(), dataMsg: '' };
 let alerts = null, alertsError = '';
 let papers = [], papersError = '';   // papers/index.json
@@ -321,6 +342,12 @@ const bank = new Map();              // paper id -> its questions, once loaded
 
 const allQuestions = () => [...all('questions'), ...[...bank.values()].flat()];
 const mixed = () => allQuestions().filter(q => inLanguage(q, state.language));
+// Questions you have not answered yet come first, so drills do not repeat until you have done them all.
+function pickNew(list, n) {
+  const a = pick(list.filter(q => !state.seen[q.id]), n);
+  return a.length === n ? a : [...a, ...pick(list.filter(q => state.seen[q.id]), n - a.length)];
+}
+const topicName = q => / drill$/.test(q.exam) ? q.year : topicOf(q) || lessonOf(q) || patternOf(q.id.startsWith('upsc-') ? CENTRAL_PATTERNS : STATE_PATTERNS, q) || (q.subject === GK ? 'Other general knowledge' : q.subject);
 const official = () => [...bank.values()].flat().filter(q => inLanguage(q, state.language));   // no samples or imports
 const centralBank = exam => [...bank.values()].flat().filter(q => fitsExam(q, exam) && (!topicOf(q) || SCIENCE.some(t => t.topic === topicOf(q))));
 const pscPapers = () => papers.filter(p => p.id.startsWith('psc-')), jobPapers = () => papers.filter(p => p.job), upscPapers = () => papers.filter(p => p.id.startsWith('upsc-'));
@@ -333,14 +360,14 @@ const paperGroups = list => [...new Set(list.map(p => p.exam))].map(exam => { co
 function centralQuestions(exam, subject, n) {
   const own = pick(all('questions').filter(q => q.exam === exam.group && q.subject === subject), n), left = n - own.length, higher = Math.round(left * (exam.higher || 0));
   const more = subject === QA ? [...makeDrill('Maths', left - higher), ...makeDrill('Higher maths', higher)] : subject === RE ? makeDrill('Reasoning', left)
-    : pick(centralBank(exam).filter(q => q.subject === subject), left);
+    : pickNew(centralBank(exam).filter(q => q.subject === subject), left);
   return pick([...own, ...more], n);
 }
 const GK_ORDER = ['Current affairs', 'History', 'Polity', 'Geography', 'Economy', 'Science', 'Other'];
 // Current affairs go out of date, so those come from the newest exams.
 function gkQuestions(topic, n) {
   const list = centralBank().filter(q => topic ? q.gk === topic : q.gk);
-  return topic === 'Current affairs' ? pick(pick(list, list.length).sort((a, b) => b.year - a.year).slice(0, n * 3), n) : pick(list, n);
+  return topic === 'Current affairs' ? pick(pick(list, list.length).sort((a, b) => b.year - a.year).slice(0, n * 3), n) : pickNew(list, n);
 }
 // What the papers repeat. repeats.json is made by find_repeats.py; the topics are in patterns.js.
 const ASKED = {
@@ -360,9 +387,9 @@ function askedAgain(kind) {
   return (repeats?.[kind] || []).map(g => g.map(id => byId.get(id)).filter(Boolean)).filter(g => g.length > 1);
 }
 const lessonQuestions = topic => official().filter(q => lessonOf(q) === topic);
-// PSC publishes answers only. Explanations of its papers were written for this app.
-const explain = q => !q.explanation || !/^psc-\d+-\d+-\d+$/.test(q.id) ? esc(q.explanation)
-  : q.explanation.startsWith('! ') ? `<b>PSC's answer looks doubtful (unofficial note):</b> ${esc(q.explanation.slice(2))}` : `<b>Why (unofficial):</b> ${esc(q.explanation)}`;
+// PSC and UPSC publish answers only. Explanations were written for this app; a UPSC question without one names its answer key instead.
+const explain = q => !q.explanation || !/^(psc|upsc)-/.test(q.id) || q.explanation.startsWith('Official UPSC') ? esc(q.explanation)
+  : q.explanation.startsWith('! ') ? `<b>The official answer looks doubtful (unofficial note):</b> ${esc(q.explanation.slice(2))}` : `<b>Why (unofficial):</b> ${esc(q.explanation)}`;
 const centralExam = id => CENTRAL_EXAMS.find(e => e.id === id);
 const languageField = () => `<label class="block">Question language<select class="field mt-1" data-field="language">${options([['', 'Both'], ['Malayalam', 'Malayalam papers'], ['English', 'English papers']], state.language)}</select></label>`;
 const pool = () => mixed().filter(q => (!ui.exam || q.exam === ui.exam) && (!ui.subject || q.subject === ui.subject));
@@ -414,11 +441,12 @@ const VIEWS = {
         <section class="space-y-3"><h3>Test yourself</h3><div class="list">
           ${line('Full mock test', '100 questions, 75 minutes, −0.33 for a wrong answer', btn('quick', 'Start test', 100, 'btn-main w-full sm:w-auto', 'aria-label="Start full mock test"'))}
           ${line('Mistake notebook', saved ? `${plural(saved, 'question')} to go over` : 'Nothing saved yet', btn('go', 'Review', 'mistakes', 'btn w-full sm:w-auto', 'aria-label="Review mistakes"'))}
+          ${line('Find a question', 'Search all general and UPSC questions by any word', btn('go', 'Search', 'search', 'btn w-full sm:w-auto', 'aria-label="Search questions"'))}
           <div class="p-4">${languageField()}</div></div></section>
         <section class="space-y-3"><h3>Your progress</h3><div class="card space-y-5">
           ${meter('Accuracy', pct(correct, attempted), attempted ? `${pct(correct, attempted)}%, ${correct.toLocaleString('en-IN')} right of ${attempted.toLocaleString('en-IN')}` : 'No questions answered yet')}
           ${Object.keys(SYLLABUS).map(exam => meter(`${exam} syllabus`, syllabusPct(exam), syllabusPct(exam) + '%')).join('')}
-          ${btn('go', 'Open syllabus', 'syllabus', 'btn w-full')}</div></section>
+          ${pair(btn('go', 'Results and weak topics', 'results', 'btn'), btn('go', 'Open syllabus', 'syllabus', 'btn'))}</div></section>
       </div>`;
   },
 
@@ -469,12 +497,12 @@ const VIEWS = {
     const topicLine = t => line(t.name, `Asked in ${t.papers} of ${total} papers · ${plural(t.questions.length, 'question')}`, btn('askedTopic', 'Practise', `${kind}|${t.name}`, 'btn w-full sm:w-auto', `aria-label="Practise: ${t.name}"`));
     const group = (title, list, open) => list.length ? `<details data-open="${kind + title}" ${open || ui.open.has(kind + title) ? 'open' : ''}><summary class="row"><span class="font-medium">${title}</span><span class="muted ml-auto whitespace-nowrap">${plural(list.length, 'question')}</span>${icon('chev', 'chev w-4 h-4')}</summary>
         <div class="split" style="border-top:1px solid var(--line)">${list.map(g => { const q = inYourLanguage(g)[0]; return `<article class="p-4 space-y-1"><p class="whitespace-pre-line break-words font-medium">${esc(q.question)}</p><p class="ok break-words"><b>Answer:</b> ${esc(q.options[q.answer])}</p>
-          ${q.explanation && !central ? `<p>${explain(q)}</p>` : ''}<p class="muted">${central ? g.map(x => esc(x.exam + ' ' + x.year)).join(', ') : `Asked in ${plural(g.length, 'paper')}: ${g.map(x => x.year).join(', ')}`}</p></article>`; }).join('')}</div></details>` : '';
+          ${q.explanation ? `<p>${explain(q)}</p>` : ''}<p class="muted">${central ? g.map(x => esc(x.exam + ' ' + x.year)).join(', ') : `Asked in ${plural(g.length, 'paper')}: ${g.map(x => x.year).join(', ')}`}</p></article>`; }).join('')}</div></details>` : '';
     const more = `more topics of ${kind}`;
     return `${head(a.title, loading ? 'Counting…' : `Counted from the ${total} ${central ? '' : 'general '}papers in this app.`)}
       <section class="space-y-3"><h3>${central ? 'Topics asked most' : 'Questions asked again'}</h3>
       ${central ? '' : `<div class="flex flex-wrap items-center justify-between gap-3"><p class="muted max-w-2xl">The same question, sometimes in new words or in the other language. Learn these first.</p>${btn('askedAgain', 'Practise 20', kind, 'btn-main w-full sm:w-auto', again.length ? '' : 'disabled')}</div>
-      <div class="list">${group('Asked 3 or 4 times', many, false)}${group('Asked twice', twice, false)}</div></section>
+      <div class="list">${group('Asked 3 or more times', many, false)}${group('Asked twice', twice, false)}</div></section>
       <section class="space-y-3"><h3>Topics asked most</h3>`}
       <div class="list">${topics.slice(0, 12).map(topicLine).join('')}
         ${topics.length > 12 ? `<details data-open="${more}" ${ui.open.has(more) ? 'open' : ''}><summary class="row"><span class="font-medium">More topics</span><span class="muted ml-auto">${topics.length - 12}</span>${icon('chev', 'chev w-4 h-4')}</summary><div class="split" style="border-top:1px solid var(--line)">${topics.slice(12).map(topicLine).join('')}</div></details>` : ''}</div>
@@ -534,6 +562,23 @@ const VIEWS = {
           ${btn('mastered', 'Mastered, remove', q.id)}</div></details>`).join('') + '</div></section>').join('')}`;
   },
 
+  results() {
+    const weak = weakTopics(state.topics), done = Object.keys(state.seen).length;
+    return `${head('Results and weak topics', done ? `You have answered ${plural(done, 'different paper question')}. New ones come first in mixed practice.` : '')}
+      <section class="space-y-3"><h3>Weak topics</h3>${weak.length ? `<p class="muted">Under 70% right, after 5 or more answers. The weakest is first.</p><div class="list">${weak.map(([name, t]) =>
+        line(esc(name), `${pct(t.right, t.right + t.wrong)}% right, ${t.right} of ${t.right + t.wrong}`, canPractise(name) ? btn('weak', 'Practise', name, 'btn w-full sm:w-auto', `aria-label="Practise: ${esc(name)}"`) : '')).join('')}</div>`
+        : '<p class="card">No weak topics yet. A topic is listed here when you have answered 5 or more of its questions and under 70% are right.</p>'}</section>
+      <section class="space-y-3"><h3>Past tests</h3>${state.history.length ? `<div class="list">${state.history.map(h =>
+        line(esc(h.title || (h.practice ? 'Practice' : 'Test')), `${new Date(h.at).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' })} · ${h.practice ? 'Practice' : 'Timed test'} · ${esc(h.right)} right, ${esc(h.wrong)} wrong, ${esc(h.total - h.right - h.wrong)} skipped`,
+          `<b class="whitespace-nowrap">${esc(+Number(h.score).toFixed(2))} / ${esc(h.total)}</b>`)).join('')}</div>` : '<p class="card">Finish a test or a practice set and it is listed here.</p>'}</section>`;
+  },
+
+  search() {
+    return `${head('Find a question', 'Type words in English or Malayalam. Papers for one job are not searched.')}
+      <input id="find" type="search" data-field="find" class="field sm:max-w-md" placeholder="For example: Vaikom, repo rate, river" aria-label="Find a question" value="${esc(ui.find)}">
+      <div id="find-list" class="space-y-3">${findList()}</div>`;
+  },
+
   formulas() {
     return `${head('Formulas')}
       <div class="flex flex-wrap items-center gap-x-6 gap-y-3"><input id="search" type="search" class="field sm:max-w-md" placeholder="Search formulas" aria-label="Search formulas" value="${esc(ui.search)}">
@@ -589,7 +634,7 @@ const VIEWS = {
       <section class="card space-y-3 lg:col-span-2"><h3>Backup</h3>
         ${btn('export', 'Export Progress', '', 'btn w-full')}
         ${btn('reset', 'Reset Progress', '', 'btn w-full bad')}
-        <p class="muted">Reset clears stats, streak, mistakes, flashcards and syllabus ticks. Imported content stays.</p></section></div>`;
+        <p class="muted">Reset clears stats, results, streak, mistakes, flashcards and syllabus ticks. Imported content stays.</p></section></div>`;
   }
 };
 
@@ -637,6 +682,19 @@ function resultView() {
         ${bookmarkBtn(q, 'chip')}</div>`; }).join('')}</div></section>`;
 }
 
+// What the Practise button of a weak topic gives: new questions for a type or lesson, else real ones.
+const isType = name => Object.values(GROUPS).flat().some(t => t.topic === name), isLesson = name => LESSONS.some(l => l.topic === name);
+const topicQuestions = name => mixed().filter(q => topicName(q) === name);
+const canPractise = name => isType(name) || isLesson(name) || topicQuestions(name).length > 0;
+const SHOWN = 30;
+const found = () => searchQuestions([...bank.values()].flat(), ui.find);
+function findList() {
+  if (ui.find.trim().length < 2) return '';
+  const list = found();
+  if (!list.length) return `<p class="card">${bankTried || papersError ? 'No question has all these words.' : 'Loading questions…'}</p>`;
+  return `<div class="flex flex-wrap items-center justify-between gap-3"><p class="muted" role="status">${plural(list.length, 'question')}${list.length > SHOWN ? `, showing ${SHOWN}. Add a word to narrow it down.` : ''}</p>${btn('practiseFound', list.length > 20 ? 'Practise 20 of these' : 'Practise these', '', 'btn-main w-full sm:w-auto')}</div>
+    <div class="list">${list.slice(0, SHOWN).map(q => `<article class="p-4 space-y-1"><p class="muted">${tag(q)}</p><p class="whitespace-pre-line break-words font-medium">${esc(q.question)}</p><p class="ok break-words"><b>Answer:</b> ${esc(q.options[q.answer])}</p>${q.explanation ? `<p>${explain(q)}</p>` : ''}</article>`).join('')}</div>`;
+}
 function formulaList() {
   const words = ui.search.toLowerCase().trim();
   const found = all('formulas').filter(f => [f.topic, f.title, f.formula, f.trick, f.example].join(' ').toLowerCase().includes(words));
@@ -679,7 +737,7 @@ function cardView() {
 
 /* ============ 6. RENDERING ============ */
 const TABS = [['home', 'Home'], ['test', 'Test'], ['mistakes', 'Mistakes'], ['formulas', 'Formulas'], ['english', 'English'], ['syllabus', 'Syllabus'], ['alerts', 'Alerts'], ['data', 'Data']];
-const TAB_OF = { state: 'home', central: 'home', exam: 'home', asked: 'home' };   // screens reached from another tab
+const TAB_OF = { state: 'home', central: 'home', exam: 'home', asked: 'home', results: 'home', search: 'home' };   // screens reached from another tab
 function renderNav() {
   const tab = TAB_OF[view] || view;
   const dot = unseen().some(a => isOpenJob(a, new Date())) ? '<span class="dot absolute top-1.5 right-2 lg:static lg:ml-auto"></span><span class="sr-only">, new items</span>' : '';
@@ -705,7 +763,10 @@ function go(v) {
   view = v;
   ui.dataMsg = '';
   if (v === 'alerts') openAlerts();
-  if ((v === 'test' && !state.test || v === 'central' || v === 'exam' || v === 'asked' || v === 'english') && !papers.every(p => p.job || bank.has(p.id))) loadBank().then(() => { if (view === v && (v !== 'test' || !state.test)) render(); });
+  if ((v === 'test' && !state.test || v === 'central' || v === 'exam' || ['asked', 'english', 'results', 'search'].includes(v)) && !papers.every(p => p.job || bank.has(p.id))) loadBank().then(() => {
+    if (view === 'search') $('#find-list').innerHTML = findList();   // keeps the cursor in the search box
+    else if (view === v && (v !== 'test' || !state.test)) render();
+  });
   render();
   scrollTo(0, 0);
 }
@@ -720,7 +781,7 @@ async function loadPapers() {
   try { papers = await getJson('papers/index.json'); }
   catch (e) { papersError = 'Could not load the paper list: ' + e.message; }
   try { repeats = await getJson('papers/repeats.json'); } catch (e) { console.warn('repeats.json', e); }   // only the Most asked screen needs it
-  if (['home', 'state', 'central', 'exam', 'asked', 'english', 'test'].includes(view)) go(view);
+  if (['home', 'state', 'central', 'exam', 'asked', 'english', 'test', 'results', 'search'].includes(view)) go(view);
 }
 async function loadPaper(id) {
   if (!bank.has(id)) {
@@ -760,7 +821,12 @@ function finishTest() {
   state.stats.attempted += t.result.right + t.result.wrong;
   state.stats.correct += t.result.right;
   t.questions.forEach((q, i) => { if (t.answers[i] != null && t.answers[i] !== q.answer) state.mistakes[q.id] = { ...state.mistakes[q.id], wrong: true, q }; });
-  if (t.result.right + t.result.wrong) studiedToday();
+  if (t.result.right + t.result.wrong) {
+    studiedToday();
+    state.topics = addTopics(state.topics, t.questions, t.answers, topicName);
+    t.questions.forEach((q, i) => { if (t.answers[i] != null && /^(psc|upsc)-/.test(q.id)) state.seen[q.id] = 1; });
+    state.history = [{ at: Date.now(), title: t.title, practice: t.practice, score: t.result.score, right: t.result.right, wrong: t.result.wrong, total: t.questions.length }, ...state.history].slice(0, 100);
+  }
   save();
   go('test');
 }
@@ -801,7 +867,7 @@ function importJson(raw) {
   if (json?.app === KEY) {
     if (!confirm('Restore this backup? It replaces the progress on this phone.')) return 'Restore cancelled.';
     const fresh = defaults(), { skipped, ...custom } = parseContent(json.state?.custom);
-    for (const k of ['streak', 'stats', 'mistakes', 'cards', 'syllabus', 'alertsSeen'])
+    for (const k of ['streak', 'stats', 'mistakes', 'cards', 'syllabus', 'alertsSeen', 'history', 'topics', 'seen'])
       if (json.state?.[k] && typeof json.state[k] === 'object' && Array.isArray(json.state[k]) === Array.isArray(fresh[k])) fresh[k] = json.state[k];
     for (const [o, k] of [['stats', 'attempted'], ['stats', 'correct'], ['streak', 'count']]) fresh[o][k] = Number(fresh[o][k]) || 0;
     state = { ...fresh, custom, language: state.language };
@@ -825,8 +891,8 @@ function exportJson() {
 /* ============ 10. EVENTS ============ */
 const ACTIONS = {
   go,
-  async quick(v) { await loadBank(); startTest(pick(mixed(), +v), 0, v === '100' ? 1 / 3 : 0); },
-  start() { startTest(pick(pool(), ui.count), ui.minutes, ui.negative); },
+  async quick(v) { await loadBank(); startTest(pickNew(mixed(), +v), 0, v === '100' ? 1 / 3 : 0); },
+  start() { startTest(pickNew(pool(), ui.count), ui.minutes, ui.negative); },
   retry() { startTest(pick(mistakeQuestions(), 100), 0, 0); },
   paper(id) { runPaper(id, false); },
   practise(id) { runPaper(id, true); },
@@ -835,7 +901,7 @@ const ACTIONS = {
   async subject(v) {
     const [exam, subject] = v.split('|');
     await loadBank();
-    startTest(pick(mixed().filter(q => q.exam === exam && q.subject === subject), 20), 0, 0, { practice: true, title: `${exam}: ${subject}` });
+    startTest(pickNew(mixed().filter(q => q.exam === exam && q.subject === subject), 20), 0, 0, { practice: true, title: `${exam}: ${subject}` });
   },
   openExam(id) { ui.central = id; go('exam'); },
   async centralMock(v) {
@@ -857,7 +923,7 @@ const ACTIONS = {
   openAsked(kind) { ui.asked = kind; go('asked'); },
   askedTopic(v) {
     const [kind, name] = v.split('|');
-    startTest(pick(inYourLanguage(askedTopics(kind).find(t => t.name === name).questions), 20), 0, 0, { practice: true, title: name });
+    startTest(pickNew(inYourLanguage(askedTopics(kind).find(t => t.name === name).questions), 20), 0, 0, { practice: true, title: name });
   },
   askedAgain(kind) { startTest(pick(askedAgain(kind), 20).map(g => inYourLanguage(g)[0]), 0, 0, { practice: true, title: 'Asked again' }); },
   async askedJob(exam) {
@@ -867,6 +933,8 @@ const ACTIONS = {
   },
   englishDrill(topic) { startTest(makeEnglish(topic, topic ? 10 : 20, all('flashcards')), 0, 0, { practice: true, title: topic || 'English' }); },
   englishReal(topic) { startTest(pick(lessonQuestions(topic), 20), 0, 0, { practice: true, title: `${topic}: real questions` }); },
+  weak(name) { startTest(isType(name) ? makeDrill(name, 20) : isLesson(name) ? makeEnglish(name, 20, all('flashcards')) : pickNew(topicQuestions(name), 20), 0, 0, { practice: true, title: name }); },
+  practiseFound() { startTest(pickNew(found(), 20), 0, 0, { practice: true, title: `Search: ${ui.find.trim()}` }); },
   openDeck(v) { ui.english = 'cards'; ui.deck = v; ui.flipped = false; },
   answer(v) { state.test.answers[state.test.at] = +v; },
   clear() { state.test.answers[state.test.at] = null; },
@@ -919,7 +987,8 @@ document.addEventListener('change', async e => {
     $('#pct-all').textContent = syllabusPct() + '%';
     document.querySelectorAll('[data-pct]').forEach(s => { s.textContent = syllabusPct(s.dataset.pct) + '%'; });
     document.querySelectorAll('[data-bar]').forEach(s => { s.style.width = syllabusPct(s.dataset.bar) + '%'; });
-  } else if (field === 'selfTest') { ui.selfTest = e.target.checked; ui.revealed.clear(); render(); }
+  } else if (field === 'find') return;   // handled while typing
+  else if (field === 'selfTest') { ui.selfTest = e.target.checked; ui.revealed.clear(); render(); }
   else if (field === 'language') { state.language = e.target.value; ui.minutes = null; save(); render(); }
   else if (field === 'minutes') { ui.minutes = Math.min(300, Math.max(1, Math.round(+e.target.value) || 1)); render(); }
   else if (field) { ui[field] = ['count', 'negative'].includes(field) ? +e.target.value : e.target.value; if (field !== 'negative') ui.minutes = null; render(); }
@@ -930,6 +999,7 @@ document.addEventListener('toggle', e => {   // remember open sections across re
   if (exam) e.target.open ? ui.open.add(exam) : ui.open.delete(exam);
 }, true);
 document.addEventListener('input', e => {
+  if (e.target.id === 'find') { ui.find = e.target.value; $('#find-list').innerHTML = findList(); }
   if (e.target.id === 'search') { ui.search = e.target.value; $('#formula-list').innerHTML = formulaList(); }
 });
 // An installed app is usually resumed, not reloaded, so check again when it comes back.

@@ -12,7 +12,7 @@
 "Atomic number"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 15."
+"explanation": "! Atomic number is what uniquely identifies an element (Moseley's law); density is not unique and changes with temperature and form, so D should be the answer."
 },
 {
 "id": "upsc-cds-2017-1-16",
@@ -27,7 +27,7 @@
 "isotopes"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 16."
+"explanation": "Isobars are atoms with the same mass number but different atomic numbers. Isotopes have the same atomic number; isotones have the same number of neutrons."
 },
 {
 "id": "upsc-cds-2017-1-17",
@@ -42,7 +42,7 @@
 "J. J. Thomson"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 17."
+"explanation": "J. J. Thomson pictured the atom as a positive sphere with electrons embedded in it, like plums in a pudding. Rutherford later gave the nuclear model."
 },
 {
 "id": "upsc-cds-2017-1-19",
@@ -57,7 +57,7 @@
 "a person aged ten and above who can both read and write with understanding in any language is treated as a literate"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 19."
+"explanation": "The Census counts a person aged 7 or above who can read and write with understanding in any language as literate; no formal schooling is needed."
 },
 {
 "id": "upsc-cds-2017-1-20",
@@ -72,7 +72,7 @@
 "Meghalaya"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 20."
+"explanation": "Loktak in Manipur is the largest freshwater lake in north-east India, famous for its floating masses of vegetation called phumdis."
 },
 {
 "id": "upsc-cds-2017-1-21",
@@ -87,7 +87,7 @@
 "cropping diversity"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 21."
+"explanation": "Cropping intensity = (gross cropped area ÷ net sown area) × 100. It shows how many times the same land is cropped in a year."
 },
 {
 "id": "upsc-cds-2017-1-22",
@@ -102,7 +102,7 @@
 "Penneru, Mahanadi, Subarnarekha, Godavari, Krishna"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 22."
+"explanation": "Going north from Chennai along the east coast, the order is Penneru, Krishna, Godavari, Mahanadi, Subarnarekha. The Kaveri lies south of Chennai."
 },
 {
 "id": "upsc-cds-2017-1-23",
@@ -117,7 +117,7 @@
 "The system of streams on a dissected volcano cone is not a radial drainage pattern."
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 23."
+"explanation": "Streams flow outward in all directions from a volcanic cone, so the drainage is radial. Statement D denies this and is wrong."
 },
 {
 "id": "upsc-cds-2017-1-24",
@@ -132,7 +132,7 @@
 "sufficient fats but deficient vitamins in diet"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 24."
+"explanation": "Kwashiorkor is due to protein deficiency even when calories are enough; swelling (oedema) is typical. Marasmus is a lack of both protein and calories."
 },
 {
 "id": "upsc-cds-2017-1-25",
@@ -147,7 +147,7 @@
 "hepatic portal system"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 25."
+"explanation": "The sinoatrial (SA) node in the right atrium starts each heartbeat, so it is called the pacemaker. QRS and T are only waves in an ECG."
 },
 {
 "id": "upsc-cds-2017-1-26",
@@ -162,7 +162,7 @@
 "vitamin C, vitamin D and glucose"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 26."
+"explanation": "Auxins are indole compounds, cytokinins are adenine derivatives, abscisic acid is a carotenoid derivative and gibberellins are terpenes."
 },
 {
 "id": "upsc-cds-2017-1-27",
@@ -177,7 +177,7 @@
 "200 nm and 1000 nm"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 27."
+"explanation": "The eye sees only about 400–700 nm. 200 nm is ultraviolet and 1000 nm is infrared."
 },
 {
 "id": "upsc-cds-2017-1-31",
@@ -192,7 +192,7 @@
 "reflection"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 31."
+"explanation": "Raindrops act like tiny prisms and split white sunlight into colours. Internal reflection also takes part, but the separation of colours is dispersion."
 },
 {
 "id": "upsc-cds-2017-1-32",
@@ -207,7 +207,7 @@
 "There are no Tiger Reserves in north-eastern part of India."
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 32."
+"explanation": "Statement D is wrong: the north-east has several tiger reserves, such as Kaziranga and Manas in Assam and Namdapha in Arunachal Pradesh."
 },
 {
 "id": "upsc-cds-2017-1-33",
@@ -222,7 +222,7 @@
 "Great Himalayan"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 33."
+"explanation": "Great Himalayan is a National Park in Himachal Pradesh, not a biosphere reserve. The other three are biosphere reserves."
 },
 {
 "id": "upsc-cds-2017-1-34",
@@ -237,7 +237,7 @@
 "At present, India has the largest railway network in the world."
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 34."
+"explanation": "The USA has the largest railway network. India's is among the biggest, but not the first."
 },
 {
 "id": "upsc-cds-2017-1-35",
@@ -252,7 +252,7 @@
 "1, 3 and 4"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 35."
+"explanation": "Mediterranean farming is specialised and commercial, known for grapes (viticulture), olives and citrus fruits. Statement 2 describes monsoon Asia, and statement 3 describes shifting cultivation."
 },
 {
 "id": "upsc-cds-2017-1-36",
@@ -267,7 +267,7 @@
 "The Sun is at aphelion."
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 36."
+"explanation": "On about 22 December the North Pole is tilted away from the Sun and has 24 hours of darkness, while the South Pole has 24 hours of light."
 },
 {
 "id": "upsc-cds-2017-1-38",
@@ -282,7 +282,7 @@
 "Tsunami is a Latin word."
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 38."
+"explanation": "Tsunami is a Japanese word: tsu (harbour) + nami (wave). It is not Latin."
 },
 {
 "id": "upsc-cds-2017-1-40",
@@ -297,7 +297,7 @@
 "Absence of deep wide cracks"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 40."
+"explanation": "Aridisols are desert soils. Few plants grow there, so organic matter is low, not high."
 },
 {
 "id": "upsc-cds-2017-1-41",
@@ -312,7 +312,7 @@
 "Variable"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 41."
+"explanation": "The five states usually counted are solid, liquid, gas, plasma and Bose–Einstein condensate."
 },
 {
 "id": "upsc-cds-2017-1-42",
@@ -327,7 +327,7 @@
 "the number of electrons in the outermost shell of the element"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 42."
+"explanation": "Valence (outermost) electrons take part in bonding, so they decide chemical behaviour. That is why isotopes, with different neutrons, react alike."
 },
 {
 "id": "upsc-cds-2017-1-43",
@@ -342,7 +342,7 @@
 "The characteristics of cathode rays depend upon the nature of the gas present in the cathode-ray tube."
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 43."
+"explanation": "Cathode rays are streams of electrons, so their properties are the same whatever the gas or electrode material. Statement D is wrong."
 },
 {
 "id": "upsc-cds-2017-1-45",
@@ -357,7 +357,7 @@
 "In summer, the polar front jet achieves its maximum force."
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 45."
+"explanation": "The polar front jet is strongest in winter, when the temperature difference between pole and tropics is greatest. So D is wrong."
 },
 {
 "id": "upsc-cds-2017-1-46",
@@ -372,7 +372,7 @@
 "The warm water of the Gulf Stream sustains the coral reefs of West Pacific Coast."
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 46."
+"explanation": "The Gulf Stream flows in the North Atlantic, so it cannot warm coral reefs in the Pacific."
 },
 {
 "id": "upsc-cds-2017-1-47",
@@ -387,7 +387,7 @@
 "Most of the mills in the Peninsula are located mainly along the east coast"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 47."
+"explanation": "Most peninsular sugar mills are in the interior, especially the plateau of western Maharashtra and Karnataka, not mainly along the east coast."
 },
 {
 "id": "upsc-cds-2017-1-48",
@@ -402,7 +402,7 @@
 "South Africa"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 48."
+"explanation": "ZAR is the code for the South African rand; it comes from the Dutch 'Zuid-Afrikaanse Rand'."
 },
 {
 "id": "upsc-cds-2017-1-49",
@@ -417,7 +417,7 @@
 "Tuticorin"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 49."
+"explanation": "Marmagao port in Goa stands at the mouth (estuary) of the Zuari river. Kolkata–Haldia is a riverine port on the Hooghly."
 },
 {
 "id": "upsc-cds-2017-1-50",
@@ -432,7 +432,7 @@
 "Mangifera indica is the national animal of India."
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 50."
+"explanation": "Mangifera indica is the mango, the national fruit. The national animal is the tiger, Panthera tigris."
 },
 {
 "id": "upsc-cds-2017-1-51",
@@ -447,7 +447,7 @@
 "Petroleum and petroleum products shall not be subjected to the levy of GST."
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 51."
+"explanation": "GST merges central taxes (excise, service tax) and State taxes (VAT, entry tax). Alcohol for human consumption is kept outside, and petroleum can be brought in later."
 },
 {
 "id": "upsc-cds-2017-1-52",
@@ -462,7 +462,7 @@
 "Unmanned Aerial Vehicles"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 52."
+"explanation": "In August 2016 thousands of pages on the French-designed Scorpene submarines, being built for the Indian Navy in Mumbai, were leaked."
 },
 {
 "id": "upsc-cds-2017-1-53",
@@ -477,7 +477,7 @@
 "None"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 53."
+"explanation": "At Rio 2016, P.V. Sindhu won silver in badminton and Sakshi Malik won bronze in wrestling."
 },
 {
 "id": "upsc-cds-2017-1-55",
@@ -492,7 +492,7 @@
 "Mongla"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 55."
+"explanation": "India, Iran and Afghanistan signed the Chabahar agreement in May 2016; the port gives India a route to Afghanistan bypassing Pakistan. Gwadar is Pakistan's Chinese-backed port."
 },
 {
 "id": "upsc-cds-2017-1-56",
@@ -507,7 +507,7 @@
 "The Eighteenth SAARC Summit was held in Nepal."
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 56."
+"explanation": "SAARC has several observers, including the USA, Japan, the European Union, Iran and Australia, so China is not the only one."
 },
 {
 "id": "upsc-cds-2017-1-58",
@@ -522,7 +522,7 @@
 "3 and 4"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 58."
+"explanation": "The Second Plan was drafted under P. C. Mahalanobis, so 1 is wrong; K. N. Raj worked on the First Plan. Its stress on heavy industry made balance with agriculture difficult."
 },
 {
 "id": "upsc-cds-2017-1-59",
@@ -537,7 +537,7 @@
 "1, 2 and 3"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 59."
+"explanation": "Gandhi saw Swaraj as both political freedom and self-rule over oneself, reached patiently through non-violence and truth. Statement 4 contradicts this."
 },
 {
 "id": "upsc-cds-2017-1-60",
@@ -552,7 +552,7 @@
 "1 only"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 60."
+"explanation": "Gandhi's mother belonged to the Pranami sect, and he met theosophists in London. His main Western influences were Tolstoy, Ruskin and Thoreau, not Romantic poets like Wordsworth."
 },
 {
 "id": "upsc-cds-2017-1-61",
@@ -567,7 +567,7 @@
 "2 and 3 only"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 61."
+"explanation": "The SGPC was formed in 1920 during the Akali (Gurdwara reform) movement, not in the late 19th century, so statement 1 is wrong."
 },
 {
 "id": "upsc-cds-2017-1-62",
@@ -582,7 +582,7 @@
 "3 and 4 only"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 62."
+"explanation": "In this February 1916 speech he criticised the richly dressed elite and said salvation could come only through the farmer. The Ahmedabad mill dispute came in 1918."
 },
 {
 "id": "upsc-cds-2017-1-63",
@@ -597,7 +597,7 @@
 "3 and 4 only"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 63."
+"explanation": "Statement 4 is wrong because the education limit was relaxed for some groups: matriculation for general men, but Class 8 for women and Scheduled Caste men."
 },
 {
 "id": "upsc-cds-2017-1-65",
@@ -612,7 +612,7 @@
 "Mariyappan Thangavelu"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 65."
+"explanation": "Devendra Jhajharia won the F46 javelin gold at Rio 2016, his second after Athens 2004. Mariyappan Thangavelu's gold was in the high jump."
 },
 {
 "id": "upsc-cds-2017-1-67",
@@ -627,7 +627,7 @@
 "2 only"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 67."
+"explanation": "Rajya Sabha seats are allotted by population, so States are not equally represented. Under Article 3 Parliament needs only to seek the State's views, not its consent."
 },
 {
 "id": "upsc-cds-2017-1-68",
@@ -642,7 +642,7 @@
 "3 and 4 only"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 68."
+"explanation": "All four are its powers: original jurisdiction (Article 131), appeals (132–136), complete justice (142) and advice to the President (143)."
 },
 {
 "id": "upsc-cds-2017-1-69",
@@ -657,7 +657,7 @@
 "Interest receipts"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 69."
+"explanation": "Disinvestment means selling government shares, which reduces assets, so it is a capital receipt. Taxes, dividends and interest are revenue receipts."
 },
 {
 "id": "upsc-cds-2017-1-70",
@@ -672,7 +672,7 @@
 "international taxation of property"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 70."
+"explanation": "TRIPS stands for Trade-Related Aspects of Intellectual Property Rights, a WTO agreement covering patents, copyright, trademarks and so on."
 },
 {
 "id": "upsc-cds-2017-1-72",
@@ -687,7 +687,7 @@
 "1 only"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 72."
+"explanation": "India was never a member of the TPP, so statement 3 is wrong. The 12 members, including the USA and Japan, concluded it in 2015."
 },
 {
 "id": "upsc-cds-2017-1-73",
@@ -702,7 +702,7 @@
 "1, 2 and 3"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 73."
+"explanation": "Statement 3 is wrong: the RBI never made Bitcoin legal tender and repeatedly warned users about its risks."
 },
 {
 "id": "upsc-cds-2017-1-74",
@@ -717,7 +717,7 @@
 "Pushpak"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 74."
+"explanation": "The first two Tejas aircraft joined the IAF's No. 45 Squadron 'Flying Daggers' in July 2016. Marut was HAL's fighter of the 1960s."
 },
 {
 "id": "upsc-cds-2017-1-75",
@@ -732,7 +732,7 @@
 "Zinedine Zidane"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 75."
+"explanation": "Messi was treated for growth hormone deficiency as a boy, and Barcelona paid for his treatment after he moved to Spain."
 },
 {
 "id": "upsc-cds-2017-1-77",
@@ -747,7 +747,7 @@
 "1, 2 and 3"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 77."
+"explanation": "The June 2016 package aimed at one crore new jobs in three years through tax and production incentives. It did not promise equal numbers for men and women, so 2 is wrong."
 },
 {
 "id": "upsc-cds-2017-1-78",
@@ -762,7 +762,7 @@
 "Armed Forces Medical College"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 78."
+"explanation": "The Officers Training Academy (Chennai) trains officers only for the Army. NDA, NDC and AFMC serve all three services."
 },
 {
 "id": "upsc-cds-2017-1-79",
@@ -777,7 +777,7 @@
 "Param Vir Chakra"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 79."
+"explanation": "Peacetime gallantry awards are Ashoka, Kirti and Shaurya Chakra. Param Vir and Vir Chakra are wartime awards; Yudh Seva Medal is for distinguished service in war."
 },
 {
 "id": "upsc-cds-2017-1-80",
@@ -792,7 +792,7 @@
 "Chennai"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 80."
+"explanation": "Southern Naval Command, the Navy's training command, is at Kochi. The Western is at Mumbai and the Eastern at Visakhapatnam."
 },
 {
 "id": "upsc-cds-2017-1-82",
@@ -807,7 +807,7 @@
 "2 and 3 only"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 82."
+"explanation": "Statement 1 is wrong: the march of 1930 was widely reported by the European and American press and made Gandhi known worldwide."
 },
 {
 "id": "upsc-cds-2017-1-84",
@@ -822,7 +822,7 @@
 "1, 2 and 3"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 84."
+"explanation": "Statement 3 is wrong: the Arya Samaj had a much wider base than the Brahmo Samaj, which stayed mostly among the educated Bengali elite."
 },
 {
 "id": "upsc-cds-2017-1-85",
@@ -837,7 +837,7 @@
 "Rameshwari Nehru"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 85."
+"explanation": "Tarabai Shinde wrote Stri Purush Tulana (A Comparison between Women and Men) in Marathi in 1882, criticising the double standards women faced."
 },
 {
 "id": "upsc-cds-2017-1-86",
@@ -852,7 +852,7 @@
 "Copernicus"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 86."
+"explanation": "Kepler's first law says planets move in ellipses with the Sun at one focus. Copernicus put the Sun at the centre but still used circular orbits."
 },
 {
 "id": "upsc-cds-2017-1-87",
@@ -867,7 +867,7 @@
 "62 years"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 87."
+"explanation": "Overcrowding, disease, child deaths and hard factory work kept the average age at death of Manchester workers at about 17 years."
 },
 {
 "id": "upsc-cds-2017-1-88",
@@ -882,7 +882,7 @@
 "by the Continental Congress at the Declaration of Independence on 4th July, 1776"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 88."
+"explanation": "The Second Continental Congress made Washington commander of the Continental Army in June 1775, after fighting had begun at Lexington and Concord."
 },
 {
 "id": "upsc-cds-2017-1-89",
@@ -897,7 +897,7 @@
 "an advisor of Joseph Stalin"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 89."
+"explanation": "Kerensky led the Provisional Government from July 1917 until Lenin's Bolsheviks overthrew it in the October Revolution."
 },
 {
 "id": "upsc-cds-2017-1-90",
@@ -912,7 +912,7 @@
 "2 and 3 only"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 90."
+"explanation": "The Twelfth Plan (2012–17) treated poverty, group inequality, regional imbalance and unemployment all as sides of inclusiveness."
 },
 {
 "id": "upsc-cds-2017-1-91",
@@ -927,7 +927,7 @@
 "1, 3 and 4"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 91."
+"explanation": "Statement 3 is wrong: Saakshar Bharat (launched 2009) was an adult literacy scheme for people aged 15 and above."
 },
 {
 "id": "upsc-cds-2017-1-92",
@@ -942,7 +942,7 @@
 "South Africa"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 92."
+"explanation": "The 8th BRICS Summit was held in Goa, India, in October 2016. China hosted the 2017 summit at Xiamen."
 },
 {
 "id": "upsc-cds-2017-1-94",
@@ -957,7 +957,7 @@
 "3 only"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 94."
+"explanation": "Article 53 lets the President act either directly or through subordinate officers, so the word 'only' makes statement 2 wrong."
 },
 {
 "id": "upsc-cds-2017-1-95",
@@ -972,7 +972,7 @@
 "2 only"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 95."
+"explanation": "Statement 3 is wrong: in Suchita Srivastava (2009) the Supreme Court held that a woman's reproductive choice is part of personal liberty under Article 21."
 },
 {
 "id": "upsc-cds-2017-1-96",
@@ -987,7 +987,7 @@
 "3 only"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 96."
+"explanation": "Article 21A and the RTE Act 2009 guarantee free, compulsory education from 6 to 14 years, with trained teachers, basic facilities and no discrimination. All three are correct."
 },
 {
 "id": "upsc-cds-2017-1-97",
@@ -1002,7 +1002,7 @@
 "Every community has the right to manage its own affairs in matters of religion."
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 97."
+"explanation": "Article 26 gives this right to every religious denomination, subject to public order, morality and health. There is no exception for minority communities."
 },
 {
 "id": "upsc-cds-2017-1-98",
@@ -1017,7 +1017,7 @@
 "The right to protection against arrest is not available to a person in jail pursuant to a judicial order."
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 98."
+"explanation": "Article 22 requires the arrested person to be produced before the nearest magistrate within 24 hours (excluding travel time), not one week."
 },
 {
 "id": "upsc-cds-2017-1-99",
@@ -1032,7 +1032,7 @@
 "Trademark"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 99."
+"explanation": "Copyright arises automatically once an original work is created; registration only helps as proof. Patents and industrial designs need registration."
 },
 {
 "id": "upsc-cds-2017-1-100",
@@ -1047,7 +1047,7 @@
 "Wholesale Price Index"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 100."
+"explanation": "The RBI shifted from the Wholesale Price Index to the Consumer Price Index in 2014, and its inflation target is based on CPI."
 },
 {
 "id": "upsc-cds-2017-1-101",
@@ -1062,7 +1062,7 @@
 "uniform tariff across commodities"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 101."
+"explanation": "Under MFN, a trade favour given to one WTO member must be given to all members. Equal treatment of locals and foreigners is the 'national treatment' rule."
 },
 {
 "id": "upsc-cds-2017-1-102",
@@ -1077,7 +1077,7 @@
 "destination-based tax"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 102."
+"explanation": "GST taxes only the value added at each stage, because credit is given for tax already paid. So it is not a tax on gross value."
 },
 {
 "id": "upsc-cds-2017-1-103",
@@ -1092,7 +1092,7 @@
 "Development Economics"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 103."
+"explanation": "Amartya Sen won the 1998 Economics Nobel for his contributions to welfare economics, including work on social choice, poverty and famines."
 },
 {
 "id": "upsc-cds-2017-1-104",
@@ -1107,7 +1107,7 @@
 "Wing Commander of the Indian Air Force"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 104."
+"explanation": "Navy Captain = Army Colonel = Air Force Group Captain. An Army Captain is much junior, equal to a Navy Lieutenant."
 },
 {
 "id": "upsc-cds-2017-1-105",
@@ -1122,7 +1122,7 @@
 "No officer has ever been elevated to the rank of Marshal of the Indian Air Force."
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 105."
+"explanation": "The IAF's Maintenance Command is at Nagpur. D is wrong because Arjan Singh was made Marshal of the Indian Air Force in 2002."
 },
 {
 "id": "upsc-cds-2017-1-106",
@@ -1137,7 +1137,7 @@
 "Mumbai"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 106."
+"explanation": "INS Tihayu, a Car Nicobar-class fast attack craft, joined the Eastern Naval Command at Visakhapatnam."
 },
 {
 "id": "upsc-cds-2017-1-107",
@@ -1152,7 +1152,7 @@
 "Manufacturing of small arms and ammunitions covered under the Arms Act, 1959"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 107."
+"explanation": "The June 2016 changes eased FDI in defence, small arms, private security, aviation, pharma and others. Multi-brand retail was left at 51% with conditions."
 },
 {
 "id": "upsc-cds-2017-1-108",
@@ -1167,7 +1167,7 @@
 "European Union"
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 108."
+"explanation": "Brexit = Britain + exit. In the June 2016 referendum the UK voted to leave the European Union, and it left in January 2020."
 },
 {
 "id": "upsc-cds-2017-1-109",
@@ -1182,7 +1182,7 @@
 "Moscow"
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 109."
+"explanation": "Tokyo was chosen host for 2020. Because of Covid-19 the Games were actually held in July–August 2021."
 },
 {
 "id": "upsc-cds-2017-1-113",
@@ -1197,7 +1197,7 @@
 "The All India Depressed Classes Association favoured Ambedkar's demand for separate electorate for the depressed classes."
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 113."
+"explanation": "Statement D is wrong: under M. C. Rajah the Association favoured joint electorates with reserved seats, against Ambedkar's demand for separate electorates."
 },
 {
 "id": "upsc-cds-2017-1-114",
@@ -1212,7 +1212,7 @@
 "It supported the call given by the Congress to boycott elections in 1920."
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 114."
+"explanation": "The Justice Party did not join the Congress boycott. It contested the 1920 election and formed the government in Madras."
 },
 {
 "id": "upsc-cds-2017-1-115",
@@ -1227,7 +1227,7 @@
 "Mountstuart Elphinstone"
 ],
 "answer": 1,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 115."
+"explanation": "Captain Alexander Reed first tried Ryotwari in the Baramahal area in the 1790s; Thomas Munro later developed it across Madras."
 },
 {
 "id": "upsc-cds-2017-1-116",
@@ -1242,7 +1242,7 @@
 "2 only"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 116."
+"explanation": "All are correct: the Preamble cannot be enforced by itself, it states the aims (justice, liberty, equality, fraternity), and 'We, the People' shows the source of authority."
 },
 {
 "id": "upsc-cds-2017-1-117",
@@ -1257,7 +1257,7 @@
 "All minorities, whether based on religion or language, shall have the right to establish and administer educational institutions of their choice."
 ],
 "answer": 2,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 117."
+"explanation": "Article 30(2) says the opposite: the State shall not discriminate in giving aid on the ground that an institution is managed by a minority."
 },
 {
 "id": "upsc-cds-2017-1-118",
@@ -1272,7 +1272,7 @@
 "The Directive Principles are directed in making India an advanced capitalist country of the world."
 ],
 "answer": 3,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 118."
+"explanation": "The Directive Principles aim at a welfare State with social and economic justice, not advanced capitalism. A, B and C come from Article 37."
 },
 {
 "id": "upsc-cds-2017-1-119",
@@ -1287,7 +1287,7 @@
 "The Vice President of India shall be ex officio Chairman of the Council of States and shall not hold any office of profit."
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 119."
+"explanation": "The Vice President is elected by all members of both Houses, elected and nominated (Article 66). Only the President's election excludes nominated members."
 },
 {
 "id": "upsc-cds-2017-1-120",
@@ -1302,6 +1302,6 @@
 "The High Court of Delhi"
 ],
 "answer": 0,
-"explanation": "Official UPSC answer key, CDS 2017 (I), question 120."
+"explanation": "Article 71 gives the Supreme Court the power to decide all doubts and disputes about these elections, and its decision is final."
 }
 ]

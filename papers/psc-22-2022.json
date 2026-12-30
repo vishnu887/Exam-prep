@@ -1,0 +1,1127 @@
+[
+{
+"id": "psc-22-2022-8",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "Who described Kerala as a “Paradise of fools where everyone was happy in his ignorance, in his superstition and his age long social bondage” :",
+"options": [
+"Kumaran Asan",
+"Vallathol Narayana Menon",
+"G. Sankara Kurup",
+"Vivekananda"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-22-2022-9",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "The Brennen School at Tellicherry started in 1862 under the auspices of :",
+"options": [
+"London Mission Society",
+"CMS",
+"Basel Mission",
+"Church of South India"
+],
+"answer": 2,
+"explanation": "The school was started with money left by Edward Brennen of Tellicherry and came under the Basel Mission, which was active in Malabar. LMS worked in south Travancore and CMS in central Kerala."
+},
+{
+"id": "psc-22-2022-10",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "The revival of the art of Kathakali in Kerala in recent times was mainly due to the efforts of :",
+"options": [
+"Kumaran Asan",
+"Vallathol Narayana Menon",
+"Ulloor S. Parameswara Iyer",
+"G. Sankara Kurup"
+],
+"answer": 1,
+"explanation": "Vallathol founded the Kerala Kalamandalam in 1930 with Mukunda Raja, to teach and save Kathakali."
+},
+{
+"id": "psc-22-2022-11",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Computer",
+"question": "Consider the following statements :\n1. If you increase the storage capacity of the RAM, the processing speed of the computer will increase.\n2. If you increase the storage capacity of the RAM, the storage capacity of the permanent memory will increase.\n3. RAM is a Primary Memory Which of the statements given above is/are correct?",
+"options": [
+"1, 2 and 3",
+"1 and 2 only",
+"1 and 3 only",
+"2 and 3 only"
+],
+"answer": 2,
+"explanation": "Statement 2 is wrong because RAM is temporary memory. Adding RAM does not change the storage of the hard disk."
+},
+{
+"id": "psc-22-2022-12",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "The basic unit of the capacity of data storage device is byte. A byte is eight bits. One Terabyte is :",
+"options": [
+"1000 Bytes",
+"1000 Gigabyte",
+"1000 Megabyte",
+"1000 Kilobyte"
+],
+"answer": 1,
+"explanation": "Each unit is 1000 times the one before (1024 in binary counting): kilobyte, megabyte, gigabyte, terabyte."
+},
+{
+"id": "psc-22-2022-13",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "Which among the following equipment give regular and accurate quantity of power supply to components like motherboard, processor, hard disk, DVD drive etc. :",
+"options": [
+"Smps",
+"Micro Processor",
+"Input Device",
+"Operating System"
+],
+"answer": 0,
+"explanation": "SMPS means Switched Mode Power Supply. It changes the mains AC supply to the steady low DC voltages needed by the computer parts."
+},
+{
+"id": "psc-22-2022-14",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Computer",
+"question": "Which among the following is a Free operating system?",
+"options": [
+"Microsoft Windows",
+"GNU/Linux",
+"Apple Mac OS 10.14",
+"Blackberry 10"
+],
+"answer": 1,
+"explanation": "GNU/Linux is free and open source: anyone can use, study, change and share it. The others are owned by companies."
+},
+{
+"id": "psc-22-2022-15",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Computer",
+"question": "Consider the following pairs :\n1. Mother board | Expansion slots\n2. CPU | Accumulator\n3. Computer Peripherals | Memory Address Register\n4. Secondary Memory | Cache Memory Which of the pairs given above are correctly matched?",
+"options": [
+"1 and 2 only",
+"2 and 3 only",
+"1 and 4 only",
+"1, 2, 3 and 4"
+],
+"answer": 0,
+"explanation": "The Memory Address Register is inside the CPU, so 3 is wrong. Cache is fast memory near the CPU, not secondary memory, so 4 is wrong."
+},
+{
+"id": "psc-22-2022-16",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Computer",
+"question": "Consider the following statements :\n1. E-mails can be accessed using websites like gmail.com, hotmail.com., etc. that provide web applications. Such a facility is referred to as web mail.\n2. In some emails provision of file attachment is not possible.\n3. An e-mail address consists of three parts separated by @ symbol.\n4. E-mails can be accessed using e-mail client software that is installed in our computers. Which of the statements given above is/are correct?",
+"options": [
+"1, 2 and 3",
+"1 and 2 only",
+"1 and 4 only",
+"2 and 4 only"
+],
+"answer": 2,
+"explanation": "2 is wrong because e-mail services let you attach files. 3 is wrong because an address has two parts, the user name and the domain, separated by @."
+},
+{
+"id": "psc-22-2022-17",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Computer",
+"question": "Consider the following pairs :\nSocial Media Types | Example\n1. Social blogs | Facebook.com\n2. Microblogs | Twitter.com\n3. Internet forums | Wikipedia.org\n4. Content communities | Youtube.com Which of the pairs given above are correctly matched?",
+"options": [
+"1 and 2 only",
+"1 and 3 only",
+"3 and 4 only",
+"2 and 4 only"
+],
+"answer": 3,
+"explanation": "Facebook is a social networking site, not a blog, and Wikipedia is a wiki, not a forum. Twitter is a microblog and YouTube is a content community."
+},
+{
+"id": "psc-22-2022-18",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "Which of the following is not a search engine?",
+"options": [
+"Google",
+"Bing",
+"Mozilla firefoz",
+"Ask"
+],
+"answer": 2,
+"explanation": "Mozilla Firefox is a web browser, the program used to open websites. Google, Bing and Ask are search engines."
+},
+{
+"id": "psc-22-2022-19",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Computer",
+"question": "While doing Anti virus scanning of files in a computer there is a special area for storing files probably infected with viruses. Name the area :",
+"options": [
+"Quarantine",
+"Anti virus folder",
+"Cookies",
+"Firewalls"
+],
+"answer": 0,
+"explanation": "Quarantine is an isolated folder where the anti-virus keeps suspicious files so that they cannot run or spread."
+},
+{
+"id": "psc-22-2022-20",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Computer",
+"question": "For Representation of characters in a digital computer Unicode is developed. Unicode can represent upto how many characters :",
+"options": [
+"256",
+"65, 536",
+"63, 565",
+"128"
+],
+"answer": 1,
+"explanation": "Unicode was first a 16-bit code, so it could represent 2¹⁶ = 65,536 characters. ASCII with 7 bits has 128."
+},
+{
+"id": "psc-22-2022-21",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "Which among the following is an output device?",
+"options": [
+"Graphic tablet",
+"Touchpad",
+"Biometric sensor",
+"Plotter"
+],
+"answer": 3,
+"explanation": "A plotter draws large maps and designs on paper, so it is an output device. The other three send data into the computer."
+},
+{
+"id": "psc-22-2022-22",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Computer",
+"question": "Operating System is a component of :",
+"options": [
+"Application Software",
+"System Software",
+"Utility Software",
+"Language Processors"
+],
+"answer": 1,
+"explanation": "System software runs and manages the computer, and the operating system is its main part. Application software does the user's tasks, such as typing."
+},
+{
+"id": "psc-22-2022-23",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Computer",
+"question": "Consider the following two statements :\nStatement 1 : In MS Word, Software program’s interface window contains tool bar that contains buttons that give quick access to commonly used features such as opening, closing, saving and printing document.\nStatement 2 : Status Bar are that appear on the right side of the interface window of the MS Word. It appears automatically when you are working on certain tasks and displays shortcuts to common functions.\nWhich of the statements given above is/are correct/wrong?",
+"options": [
+"Statement 1 is correct and Statement 2 is wrong",
+"Statement 2 is correct and Statement 1 is wrong",
+"Statement 1 and Statement 2 are correct",
+"Statement 1 and Statement 2 are wrong"
+],
+"answer": 0,
+"explanation": "Statement 2 is wrong because the status bar is at the bottom of the window and shows details such as page number. The description given fits the task pane."
+},
+{
+"id": "psc-22-2022-24",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Computer",
+"question": "Consider the following pairs : In MS Word Software\nFor Doing This | Do This\n1. To select a single word | Double click anywhere in the word\n2. To select the entire document | [Ctrl]+C\n3. To select multiple lines | Drag while holding down the mouse\n4. To delete text | Press delete button on keyboard Which of the pairs given above are correctly matched?",
+"options": [
+"1 and 2 only",
+"1 and 3 only",
+"2, 3 and 4 only",
+"1, 3 and 4 only"
+],
+"answer": 3,
+"explanation": "2 is wrong because Ctrl + C copies the selected text. To select the whole document, press Ctrl + A."
+},
+{
+"id": "psc-22-2022-25",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Computer",
+"question": "To execute Cut and Paste in a document of MS Word, the shortcut keys are",
+"options": [
+"Ctrl + C & Ctrl + P",
+"Ctrl + X & Ctrl + V",
+"Ctrl + Y & Ctrl + Z",
+"Ctrl + O & Ctrl + P"
+],
+"answer": 1,
+"explanation": "Ctrl + X cuts and Ctrl + V pastes. Ctrl + C is copy, Ctrl + P is print, Ctrl + Z is undo and Ctrl + O is open."
+},
+{
+"id": "psc-22-2022-26",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Computer",
+"question": "How to Switch between Insert Mode and Overwrite Mode in MS Word :",
+"options": [
+"Double-Click “OVR” status indicator on the Status bar",
+"Press the Function key F2",
+"Go to the Insert Menu and click the Command “Text Box”",
+"Short cut key Ctrl + O"
+],
+"answer": 0,
+"explanation": "OVR stands for overtype, where new typing replaces the old text. In older versions of Word, double-clicking it on the status bar switched the mode."
+},
+{
+"id": "psc-22-2022-27",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "Which among the following tool that enables you to copy formatting options from selected text to another range of text?",
+"options": [
+"Format Text",
+"Ctrl + C and Ctrl + P",
+"Format Painter",
+"All the above"
+],
+"answer": 2,
+"explanation": "Format Painter copies only the look of the text, such as font, size and colour, and applies it to other text."
+},
+{
+"id": "psc-22-2022-28",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Computer",
+"question": "Select the command in the File Menu of the MS Word to close a file :",
+"options": [
+"Quit",
+"Exit",
+"Close",
+"All the above"
+],
+"answer": 2,
+"explanation": "Close shuts only the open file. Exit closes the whole Word program."
+},
+{
+"id": "psc-22-2022-29",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Computer",
+"question": "“ MS Word can automatically hyphenate your text as you type, or you can manually hyphenate your entire document” Among the following hyphens, select the one that does not support by MS Word :",
+"options": [
+"Regular hyphens",
+"Non breaking hyphens",
+"Breaking hyphens",
+"Optional hyphens"
+],
+"answer": 2,
+"explanation": "Word has regular, non-breaking and optional hyphens. There is no type called 'breaking hyphen'."
+},
+{
+"id": "psc-22-2022-31",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Computer",
+"question": "How MS Word document will respond if you type the same word repeatedly in a sentence :",
+"options": [
+"A Blue wavy line under the repeated word",
+"A Black wavy line under the repeated word",
+"A Green wavy line under the repeated word",
+"A Red wavy line under the repeated word"
+],
+"answer": 3,
+"explanation": "Word's spelling checker marks a repeated word, such as 'the the', with a red wavy line, the same mark as for a spelling mistake."
+},
+{
+"id": "psc-22-2022-32",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Computer",
+"question": "Which among the following is the Shortcut key to Redo the last action in MS Word document :",
+"options": [
+"Ctrl + Y",
+"Ctrl + Z",
+"Ctrl + X",
+"Ctrl + A"
+],
+"answer": 0,
+"explanation": "Ctrl + Y repeats or redoes the last action. Ctrl + Z is undo, Ctrl + X is cut and Ctrl + A is select all."
+},
+{
+"id": "psc-22-2022-33",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Computer",
+"question": "Which among the following is not a Section Break in MS Word document?",
+"options": [
+"Last Page",
+"Next Page",
+"Continuous",
+"Even Page"
+],
+"answer": 0,
+"explanation": "Word's section breaks are Next Page, Continuous, Even Page and Odd Page. There is no 'Last Page' break."
+},
+{
+"id": "psc-22-2022-34",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "Which among the following is correct. “A page break is the location in a document where….” :",
+"options": [
+"The printer stops printing",
+"The page number is printed",
+"The computer calculates the number of characters printed on a page",
+"One page ends and another begins"
+],
+"answer": 3,
+"explanation": "A page break marks where one page ends and the next begins. You can insert one with Ctrl + Enter."
+},
+{
+"id": "psc-22-2022-35",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Computer",
+"question": "What is the default file extension for all Word documents?",
+"options": [
+"TXT",
+"WRD",
+"DOCX",
+"FILE"
+],
+"answer": 2,
+"explanation": "Word has saved files as .docx since Word 2007. Before that it was .doc, and .txt is for plain text."
+},
+{
+"id": "psc-22-2022-36",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "Where can you find out what page you are on or the number of pages in a document?",
+"options": [
+"Status bar",
+"Tool bar",
+"Scroll bar",
+"Dialog box"
+],
+"answer": 0,
+"explanation": "The status bar at the bottom of the Word window shows the current page and the total pages."
+},
+{
+"id": "psc-22-2022-37",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Computer",
+"question": "Which of the method cannot be used to enter data in a cell in excel sheet?",
+"options": [
+"Pressing the Tab Key",
+"Clicking the formula bar",
+"Pressing the Shift Key",
+"Pressing the Arrow Key"
+],
+"answer": 2,
+"explanation": "Shift alone does nothing to a cell entry. Tab and the arrow keys complete the entry and move on, and you can type in the formula bar."
+},
+{
+"id": "psc-22-2022-38",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "Name the Cell reference that is “locked” so that rows and columns won’t change when copied :",
+"options": [
+"Relative cell reference",
+"Absolute cell reference",
+"Single cell reference",
+"All the Above are correct"
+],
+"answer": 1,
+"explanation": "An absolute reference uses dollar signs, as in $A$1, so it stays the same when copied. A relative reference such as A1 changes."
+},
+{
+"id": "psc-22-2022-39",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "Name the Function that count up the number of cells containing data – either numbers or labels in a selected range :",
+"options": [
+"Countif",
+"Count",
+"Counta",
+"All the above"
+],
+"answer": 2,
+"explanation": "COUNTA counts all non-empty cells. COUNT counts only cells with numbers, and COUNTIF counts cells that meet a condition."
+},
+{
+"id": "psc-22-2022-40",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "Which of the following option is not present in the Page Setup Dialog box?",
+"options": [
+"Page Orientation",
+"Page Margin",
+"Headers and Footers",
+"Page Break Preview"
+],
+"answer": 3,
+"explanation": "Page Break Preview is a view in the View menu. The Page Setup box has tabs for Page, Margins, Header/Footer and Sheet."
+},
+{
+"id": "psc-22-2022-41",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Computer",
+"question": "If you want to quickly jump to cell A1 from anywhere of the worksheet in excel without using Mouse or Arrow Key then what is the step to do?",
+"options": [
+"Press Shift + Home",
+"Press Ctrl + Home",
+"Press Home",
+"Press Alt + Home"
+],
+"answer": 1,
+"explanation": "Ctrl + Home goes to cell A1. Home alone goes only to the first cell of the current row."
+},
+{
+"id": "psc-22-2022-42",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Computer",
+"question": "To highlight an entire sheet quickly in excel sheet, you can",
+"options": [
+"Press key Ctrl + Shift + Alt",
+"Click the gray button to the left of Column A heading",
+"Press the END key on the keyboard",
+"All the above are correct"
+],
+"answer": 1,
+"explanation": "The grey button where the row and column headings meet is the Select All button. Ctrl + A also selects the sheet."
+},
+{
+"id": "psc-22-2022-43",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "To move a column over to fit just what is needed (autofit) :",
+"options": [
+"double click on the column number",
+"use the left arrow key",
+"use the right arrow key",
+"double click on the line between the column letters"
+],
+"answer": 3,
+"explanation": "Double-clicking the right border of the column letter fits the width to the longest entry in that column."
+},
+{
+"id": "psc-22-2022-44",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "Which of the following is not a tab on the Chart Options dialog box?",
+"options": [
+"Titles",
+"Axes",
+"Legend",
+"Patterns"
+],
+"answer": 3,
+"explanation": "The old Excel Chart Options box has Titles, Axes, Gridlines, Legend, Data Labels and Data Table. Patterns was in the Format box."
+},
+{
+"id": "psc-22-2022-45",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Computer",
+"question": "Which one of the following is not a mode of viewing a presentation in PowerPoint?",
+"options": [
+"Simple View",
+"Slide Sorter View",
+"Slide Show View",
+"Notes Page View"
+],
+"answer": 0,
+"explanation": "PowerPoint views include Normal, Slide Sorter, Notes Page and Slide Show. There is no Simple View."
+},
+{
+"id": "psc-22-2022-46",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Computer",
+"question": "In a slide show presentation using power point presentation software which key is used to end the slide show presentation?",
+"options": [
+"Enter Key",
+"Spacebar key",
+"Esc Key",
+"Delete key"
+],
+"answer": 2,
+"explanation": "Esc ends the slide show. Enter and the spacebar move to the next slide."
+},
+{
+"id": "psc-22-2022-48",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "The effect that looks like the new slide is pushing the old one off the screen is an example of which among the following?",
+"options": [
+"Slide transition",
+"Slide animation",
+"Custom animation",
+"All of the above"
+],
+"answer": 0,
+"explanation": "A transition is the effect when one slide changes to the next. An animation is the movement of text or objects within one slide."
+},
+{
+"id": "psc-22-2022-49",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "You want to change the order of slides in a presentation. To do this quickly and easily, you can use one among the following view :",
+"options": [
+"Notes Page",
+"Slide Sorter",
+"Outline",
+"Normal"
+],
+"answer": 1,
+"explanation": "Slide Sorter shows all slides as small pictures, so you can drag them into a new order."
+},
+{
+"id": "psc-22-2022-50",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Computer",
+"question": "PowerPoint presentation can automatically reduce the size of your text when there are too many characters to fit into the placeholder. Which among the following is the feature?",
+"options": [
+"AutoCorrect",
+"AutoAlign",
+"AutoLayout",
+"AutoFit"
+],
+"answer": 3,
+"explanation": "AutoFit shrinks the text so that it fits in the placeholder. AutoCorrect fixes typing mistakes."
+},
+{
+"id": "psc-22-2022-51",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "Part of the typewriter which presses cards and envelopes close to the cylinder :",
+"options": [
+"segment",
+"type guide",
+"card holder",
+"ribbon carrier"
+],
+"answer": 2,
+"explanation": "The card holder keeps thick or small items such as cards and envelopes pressed against the cylinder while typing."
+},
+{
+"id": "psc-22-2022-52",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "Dog block is also known as :",
+"options": [
+"loose dog",
+"rocker",
+"rigid dog",
+"main shaft"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-22-2022-53",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "A spring is placed before the segment in halda typewriter, which is called :",
+"options": [
+"main spring",
+"centre guide",
+"marginal spring",
+"buffer spring"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-22-2022-54",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "How many dead keys are provided in Malayalam typewriter?",
+"options": [
+"2",
+"1",
+"3",
+"4"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-22-2022-55",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "All type bars rest in the :",
+"options": [
+"cylinder",
+"type basket",
+"comb cutting",
+"carriage"
+],
+"answer": 1,
+"explanation": "The type bars lie in a half-circle called the type basket. When a key is pressed, its bar rises to strike the paper on the cylinder."
+},
+{
+"id": "psc-22-2022-56",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "Home keys are provided in —————— row",
+"options": [
+"1",
+"2",
+"3",
+"4"
+],
+"answer": 1,
+"explanation": "Counted from the bottom, the second row (A S D F ... ; L K J) is the home row, where the fingers rest."
+},
+{
+"id": "psc-22-2022-57",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "Letters with equal spacing in between the lines are called :",
+"options": [
+"rhythm",
+"alignment",
+"line spacing",
+"centralizing"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-22-2022-58",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "The carriage is related to the main spring by means of :",
+"options": [
+"way rods",
+"universal bar",
+"draw chord",
+"ribbon"
+],
+"answer": 2,
+"explanation": "The draw cord joins the carriage to the drum of the main spring. The spring's pull moves the carriage as we type."
+},
+{
+"id": "psc-22-2022-59",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "In an official letter ‘stet’ denotes :",
+"options": [
+"correction",
+"erasing",
+"ignore correction",
+"underlining"
+],
+"answer": 2,
+"explanation": "Stet is Latin for 'let it stand'. It tells the typist to ignore the correction and keep the original words."
+},
+{
+"id": "psc-22-2022-61",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "Why did the speaker think of going to the pond?",
+"options": [
+"felt lonely",
+"felt drowsy",
+"felt sad",
+"everyone went indoor"
+],
+"answer": 1,
+"explanation": ""
+},
+{
+"id": "psc-22-2022-63",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "English",
+"question": "Find the word that can be used as a synonym for ‘Clump’ :",
+"options": [
+"thicket",
+"branch",
+"leaf",
+"sapling"
+],
+"answer": 0,
+"explanation": "A clump is a group of trees or plants growing close together, which is also what thicket means. A sapling is a single young tree."
+},
+{
+"id": "psc-22-2022-65",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "Only a few contestants —————— for the competition. :",
+"options": [
+"turned in",
+"turned on",
+"turned up",
+"turned to"
+],
+"answer": 2,
+"explanation": "'Turn up' means to arrive or be present. 'Turn in' means to hand over or go to bed, and 'turn to' means to go to someone for help."
+},
+{
+"id": "psc-22-2022-66",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "The film crew —————— requesting the people to clear the field. :",
+"options": [
+"went for",
+"went in",
+"went on",
+"went to"
+],
+"answer": 2,
+"explanation": "'Go on' + -ing means to continue doing something: the crew kept requesting people to clear the field."
+},
+{
+"id": "psc-22-2022-68",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "This is a school for —————— blind.",
+"options": [
+"a",
+"an",
+"no article needed",
+"the"
+],
+"answer": 3,
+"explanation": "'The' + adjective means a whole group of people: the blind, the poor, the rich."
+},
+{
+"id": "psc-22-2022-70",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "The rule is applicable —————— everyone :",
+"options": [
+"for",
+"to",
+"with",
+"among"
+],
+"answer": 1,
+"explanation": "'Applicable' takes the preposition 'to': a rule is applicable to a person."
+},
+{
+"id": "psc-22-2022-72",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "He —————— the bell for five minutes. But no one opened the door :",
+"options": [
+"has been ringing",
+"have been ringing",
+"had been ringing",
+"is been ringing"
+],
+"answer": 2,
+"explanation": "The action went on for some time before another past action (no one opened), so the past perfect continuous 'had been ringing' is used."
+},
+{
+"id": "psc-22-2022-73",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "When we reached the bus station, the bus :",
+"options": [
+"is already left",
+"have already left",
+"has already left",
+"had already left"
+],
+"answer": 3,
+"explanation": "The bus left before we reached. The earlier of two past actions takes the past perfect: had left."
+},
+{
+"id": "psc-22-2022-74",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "Srilanka —————— to the South of India :",
+"options": [
+"lay",
+"lie",
+"lies",
+"laid"
+],
+"answer": 2,
+"explanation": "A geographical fact takes the simple present, and Sri Lanka is singular, so 'lies'. 'Laid' is the past tense of 'lay' (to put down)."
+},
+{
+"id": "psc-22-2022-75",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "Unscramble the following sentence to make it meaningful : Century/His/disappearance/is/of the/one of the greatest/unsolved mysteries/twenty first/ :\n(i) His unsolved mysteries is one of the greatest disappearance of the twenty first century.\n(ii) His disappearance is one of the greatest unsolved mysteries of the twenty first century.",
+"options": [
+"Option (i)",
+"Option (i) & (ii)",
+"Option (i), (ii) & (iii)",
+"Option (ii)"
+],
+"answer": 3,
+"explanation": "'His disappearance' is the subject, and 'one of the' needs a plural noun, 'mysteries'. Sentence (i) uses 'disappearance' there and makes no sense."
+},
+{
+"id": "psc-22-2022-76",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "English",
+"question": "Complete the sentence using relative clause. : A fire fighter is a person",
+"options": [
+"which puts out fire",
+"when puts out fire",
+"will put out fire",
+"who puts out fire"
+],
+"answer": 3,
+"explanation": "'Who' is the relative pronoun for a person. 'Which' is for things and 'when' is for time."
+},
+{
+"id": "psc-22-2022-78",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "He said, “I don’t like this film”:\n(i) He said that he don’t like the film\n(ii) He said that he didn’t like the film.",
+"options": [
+"Option (i)",
+"Option (ii)",
+"Option (i) and (ii)",
+"Option (i), (ii) and (iii)"
+],
+"answer": 1,
+"explanation": "After 'said', the present 'don't like' changes to the past 'didn't like', and 'I' becomes 'he'."
+},
+{
+"id": "psc-22-2022-79",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "He said, “I can do it myself ” :\n(i) He said that he could do it myself.\n(ii) He said that he could do it himself.",
+"options": [
+"Option (i)",
+"Option (ii) and (iii)",
+"Option (i), (ii) and (iii)",
+"Option (ii)"
+],
+"answer": 3,
+"explanation": "'I' becomes 'he', so 'myself' must become 'himself', and 'can' becomes 'could'."
+},
+{
+"id": "psc-22-2022-81",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "കോവിഡിനുശേഷമുള്ള കാലഘട്ടം എന്ന അർത്ഥത്തിൽ ഉപയോഗിക്കാവുന്ന പദം കണ്ടെത്തുക :",
+"options": [
+"കോവിഡന്തരം",
+"കോവിഡനന്തരം",
+"കോവിഡന്തം",
+"കോവിഡാനന്തരം"
+],
+"answer": 1,
+"explanation": "കോവിഡ് + അനന്തരം (after) gives കോവിഡനന്തരം. There is no ആ sound in അനന്തരം, so കോവിഡാനന്തരം is wrong."
+},
+{
+"id": "psc-22-2022-83",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "ഒ.എൻ.വി. കുറുപ്പിനെ പോലെതന്നെ റഫീക്ക് അഹമ്മദിനും നിരവധി പുരസ്കാരങ്ങൾ ലഭിച്ചിട്ടുണ്ട്. അതിനാൽ ഇരുവരെയും ——————— എന്നു വിളിക്കാം .",
+"options": [
+"പുരസ്കാരിതർ",
+"പുരസ്കൃതർ",
+"പുരസ്കാരകർ",
+"പുരസ്കരൻമാർ"
+],
+"answer": 1,
+"explanation": "പുരസ്കൃതർ means those who have been honoured with an award. The other forms are not correct words."
+},
+{
+"id": "psc-22-2022-85",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Malayalam",
+"question": "താഴെ പറയുന്നവയിൽ ‘ ത്യാജ്യം ’ എന്നതിന്റെ വിപരീതപദം ഏതാണ്?",
+"options": [
+"അത്യാജ്യം",
+"ഗ്രാഹ്യം",
+"വിത്യാജ്യം",
+"ഗ്രഹ്യം"
+],
+"answer": 1,
+"explanation": "ത്യാജ്യം means fit to be given up, and ഗ്രാഹ്യം means fit to be accepted. ഗ്രഹ്യം is a wrong spelling."
+},
+{
+"id": "psc-22-2022-86",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Malayalam",
+"question": "‘‘ പുത്രമിത്രാർത്ഥകളത്രാദിസംഗമ- മെത്രയുമൽപ്പകാലസ്ഥിതമോർക്കനീ ’’ - ധനം എന്ന അർത്ഥത്തിൽ ഇവിടെ പ്രയോഗിച്ചിരിക്കുന്ന പദം ഏത്?",
+"options": [
+"സ്ഥിതം",
+"കളത്രം",
+"അർത്ഥം",
+"സംഗമം"
+],
+"answer": 2,
+"explanation": "അർത്ഥം here means wealth. പുത്ര is son, മിത്ര is friend and കളത്രം is wife."
+},
+{
+"id": "psc-22-2022-87",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Malayalam",
+"question": "‘‘ ചെറിയ കുറ്റത്തിന് വലിയ ശിക്ഷ നൽകുന്ന നിയമവ്യവസ്ഥ മാത്രമല്ല, തെറ്റുകുറ്റങ്ങൾക്ക് മാപ്പു നൽകുന്ന സ്നേഹത്തിന്റെ വ്യവസ്ഥ കൂടി ലോകത്തുണ്ടെന്ന് ഴാങ് തിരിച്ചറിയുന്നതപ്പോഴാണ് .’’ ഈ വാക്യത്തിൽ ഉപയോഗിച്ചിരിക്കുന്ന ബഹുവചനപ്രത്യയം ചേർന്ന പദം ഏത്?",
+"options": [
+"നിയമവ്യവസ്ഥ",
+"തെറ്റുകുറ്റങ്ങൾ",
+"ശിക്ഷ",
+"ഇതൊന്നുമല്ല"
+],
+"answer": 1,
+"explanation": "തെറ്റുകുറ്റങ്ങൾ has the plural ending -കൾ. നിയമവ്യവസ്ഥ and ശിക്ഷ are singular."
+},
+{
+"id": "psc-22-2022-90",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Malayalam",
+"question": "താഴെ കൊടുത്തിരിക്കുന്നവയിൽ ശരിയായ വാക്യം തെരഞ്ഞെടുക്കുക :",
+"options": [
+"അഹിംസയിൽ അധിഷ്ഠിതമായി ഗാന്ധിജിയുടെ നേതൃത്വത്തിൽ നടന്ന, സമരങ്ങൾ മൂലമാണ് ഭാരതം 1947 ഓഗസ്റ്റ് 15 ന് സ്വതന്ത്രയാകാൻ കാരണം",
+"1947 ഓഗസ്റ്റ് 15 ന് ഭാരതം സ്വതന്ത്രയാകാൻ കാരണം, ഗാന്ധിജിയുടെ നേതൃത്വത്തിൽ നടന്ന അഹിംസയിൽ അധിഷ്ഠിതമായ സമരങ്ങളാണ്",
+"1947 ഓഗസ്റ്റ് 15 ന് ഭാരതം സ്വതന്ത്രയാകാൻ കാരണം, ഗാന്ധിജിയുടെ നേതൃത്വത്തിൽ നടന്ന അഹിംസയിലധിഷ്ഠിതമായ സമരങ്ങൾ മൂലമാണ്",
+"ഗാന്ധിജിയുടെ നേതൃത്വത്തിൽ നടന്ന അഹിംസയിൽ അധിഷ്ഠിതമായ സമരങ്ങൾ മൂലമാണ് 1947 ഓഗസ്റ്റ് 15 ന് ഭാരതം സ്വതന്ത്രയാകാൻ കാരണം"
+],
+"answer": 1,
+"explanation": "The other sentences use both കാരണം and മൂലമാണ്, which repeats the same idea. B uses only കാരണം."
+},
+{
+"id": "psc-22-2022-92",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Malayalam",
+"question": "ശരിയായ വാക്യം തെരഞ്ഞെടുക്കുക :",
+"options": [
+"അർധപൂർണമായ വാക്കുകളാൽ സമ്പന്നമായിരുന്നു ആ പ്രസംഗം",
+"അർത്ഥബോധാവസ്ഥയിലാണ് അദ്ദേഹത്തെ ആശുപത്രിയിലെത്തിച്ചത്",
+"അർദ്ദരാത്രി കുട പിടിക്കുന്നവർ അല്പന്മാരാണ്",
+"ഗാന്ധിജിയുടെ അർദ്ധകായപ്രതിമയുടെ അനാച്ഛാദനം ഇന്നലെ നടന്നു"
+],
+"answer": 3,
+"explanation": "The others have wrong words: A needs അർത്ഥപൂർണ്ണമായ, B needs അർദ്ധബോധാവസ്ഥ and C needs അർദ്ധരാത്രി."
+},
+{
+"id": "psc-22-2022-93",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Malayalam",
+"question": "ശരിയായ പദം തെരഞ്ഞെടുക്കുക :",
+"options": [
+"വിണ്ഡലം",
+"വിണ്ടലം",
+"വിണ്ഠലം",
+"വിണ്ഢലം"
+],
+"answer": 1,
+"explanation": "വിൺ (sky) + തലം (place) gives വിണ്ടലം, because ത changes to ട after ൺ."
+},
+{
+"id": "psc-22-2022-94",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Malayalam",
+"question": "‘‘ ഭാരതം ദർശിച്ച മഹാന്മാരായ മനീഷികളിൽ ഒരാളാണ് വിവേകാനന്ദസ്വാമികൾ ’’ - ഈ വാക്യത്തിൽ പൂജകബഹുവചനം ചേർന്നുവരുന്ന പദം ഏത്?",
+"options": [
+"മനീഷികൾ",
+"മഹാന്മാരായ",
+"അഗ്രഗണ്യൻ",
+"വിവേകാനന്ദസ്വാമികൾ"
+],
+"answer": 3,
+"explanation": "വിവേകാനന്ദസ്വാമികൾ is one person, and the plural ending -കൾ is added only to show respect. മനീഷികൾ means many wise people."
+},
+{
+"id": "psc-22-2022-97",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Malayalam",
+"question": "‘‘ ദേശീയപാതാവികസനം : പ്രധാനമന്ത്രിക്ക് മുഖ്യമന്ത്രിയുടെ കത്ത്. ’’ ഇവിടെ പ്രധാനമന്ത്രി സ്വീകർത്താവാണ്. എങ്കിൽ മുഖ്യമന്ത്രിയെ സൂചിപ്പിക്കാൻ ഉപയോഗിക്കാവുന്ന പദം ഏത്?",
+"options": [
+"പ്രേക്ഷകൻ",
+"പ്രേഷിതൻ",
+"പ്രേഷകൻ",
+"പ്രേക്ഷിതൻ"
+],
+"answer": 2,
+"explanation": "പ്രേഷകൻ is the sender, and the Chief Minister sent the letter. പ്രേക്ഷകൻ means a viewer."
+},
+{
+"id": "psc-22-2022-98",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "‘‘The question came from the homeopath. The topic came up when we were discussing snakes. We\nlistened attentively as the doctor continued with the tale’’. ഡോക്ടർ എന്തുചെയ്യുകയായിരു ന്നു?",
+"options": [
+"ചികിത്സിക്കുകയായിരുന്നു",
+"പാമ്പിനെ അന്വേഷിക്കുകയായിരുന്നു",
+"ശ്രദ്ധിക്കുകയായിരുന്നു",
+"ഒരു കഥ വിവരിക്കുകയായിരുന്നു"
+],
+"answer": 3,
+"explanation": "'Continued with the tale' means the doctor went on telling a story, and the others listened."
+},
+{
+"id": "psc-22-2022-99",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "ഒറ്റ വാക്യമായി മാറ്റിയെഴുതുക : ‘‘ രാത്രിയിൽ നടക്കുന്ന വ്യാപാരത്തെ പരസ്യപ്പെടുത്തിയാലെന്ത്? നെല്ലുകൂലി കിട്ടിയില്ലെങ്കിൽ ജോലിക്കുപോകാതിരുന്നാലെന്ത്? കോരൻ ചിന്തിച്ചു. ’’",
+"options": [
+"രാത്രിയിൽ നടക്കുന്ന വ്യാപാരത്തെ പരസ്യപ്പെടുത്തിയാലെന്തെന്നും നെല്ലുകൂലി കിട്ടിയില്ലെങ്കിൽ ജോലിക്കു പോകാതിരുന്നാലെന്തെന്ന് കോരൻ ചിന്തിച്ചു",
+"രാത്രിയിൽ നടക്കുന്ന വ്യാപാരത്തെ പരസ്യപ്പെടുത്തിയാലെന്തെന്നും നെല്ലുകൂലി കിട്ടിയില്ലെങ്കിൽ ജോലിക്കു പോകാതിരുന്നാലെന്തെന്നും കോരൻ ചിന്തിച്ചു",
+"രാത്രിയിൽ നടക്കുന്ന വ്യാപാരത്തെ പരസ്യപ്പെടുത്തിയാലെന്തെന്ന് നെല്ലുകൂലി കിട്ടിയില്ലെങ്കിൽ ജോലിക്കു പോകാതിരുന്നാലെന്തെന്നും കോരൻ ചിന്തിച്ചു",
+"രാത്രിയിൽ നടക്കുന്ന വ്യാപാരത്തെ പരസ്യപ്പെടുത്തിയാലെന്തെന്ന് നെല്ലുകൂലി കിട്ടിയില്ലെങ്കിൽ ജോലിക്കു പോകാതിരുന്നാലെന്തെന്ന് കോരൻ ചിന്തിച്ചു"
+],
+"answer": 1,
+"explanation": "When two thoughts are joined, both must take ഉം: ...എന്തെന്നും ...എന്തെന്നും. Only B has it in both places."
+}
+]

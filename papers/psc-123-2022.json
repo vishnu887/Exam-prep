@@ -1,0 +1,617 @@
+[
+{
+"id": "psc-123-2022-6",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "Hungary’s first female President",
+"options": [
+"Katalin Novak",
+"Andrea Mager",
+"Anna Ratko",
+"Valeria Benke"
+],
+"answer": 0,
+"explanation": "Katalin Novak was elected by parliament in March 2022 and took office in May 2022. She resigned in February 2024."
+},
+{
+"id": "psc-123-2022-7",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "In remote sensing, the term used to a set of values which reflect or radiate from the object is called",
+"options": [
+"Spatial Resolution",
+"Spectral Signature",
+"Electro Magnetic Radiation",
+"Active Sensors"
+],
+"answer": 1,
+"explanation": "Every object reflects and emits different wavelengths by different amounts, and this pattern, its spectral signature, helps identify it. Spatial resolution is the smallest object a sensor can show."
+},
+{
+"id": "psc-123-2022-60",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Reasoning",
+"question": "I am facing East. Turning to the right I go 20 m, then turning to the left I go 20 m and turning to the right I go 20 m, then again turning to the right I go 40 m and then again, I go 40 m to the right. In which direction am I from my original position ?",
+"options": [
+"North",
+"West",
+"South",
+"East"
+],
+"answer": 1,
+"explanation": "Moves: south 20, east 20, south 20, west 40, north 40. Net: north-south 0, east-west 20 − 40 = 20 m west of the start."
+},
+{
+"id": "psc-123-2022-61",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "English",
+"question": "The word appendix has the plural\nI. Appendixes\nII. Appendices\nIII. Appendixae\nIV. Appendixum",
+"options": [
+"I only",
+"I and II only",
+"III only",
+"III and IV only"
+],
+"answer": 1,
+"explanation": "Both plurals are correct: \"appendixes\" is the English form, often used for the body part, and \"appendices\" is the Latin form, common for books."
+},
+{
+"id": "psc-123-2022-63",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "English",
+"question": "The singer and dancer _____________ left the meeting.",
+"options": [
+"has",
+"have",
+"were",
+"none"
+],
+"answer": 0,
+"explanation": "\"The singer and dancer\" with only one \"the\" means one person who does both, so the singular \"has\" is used. \"The singer and the dancer\" would take \"have\"."
+},
+{
+"id": "psc-123-2022-64",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "English",
+"question": "Everything matters now, ___________",
+"options": [
+"does it ?",
+"isn’t it ?",
+"doesn’t it ?",
+"is it ?"
+],
+"answer": 2,
+"explanation": "A positive statement takes a negative tag, and \"matters\" (simple present) needs \"does\". \"Everything\" takes \"it\", so the tag is \"doesn't it?\"."
+},
+{
+"id": "psc-123-2022-65",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "English",
+"question": "Choose the correct spelling from the options given below :",
+"options": [
+"Occurance",
+"Occurrence",
+"Occurence",
+"Occurrance"
+],
+"answer": 1,
+"explanation": "Occurrence has double c, double r and ends in -ence. The r of \"occur\" is doubled because the stress falls on the last syllable."
+},
+{
+"id": "psc-123-2022-66",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "English",
+"question": "If you had missed the bus, you _________ Complete the sentence suitably.",
+"options": [
+"will certainly be late.",
+"would certainly be late.",
+"would certainly have been late.",
+"will certainly have been late."
+],
+"answer": 2,
+"explanation": "This is the third conditional, about an unreal past: if + had missed, then would have + past participle."
+},
+{
+"id": "psc-123-2022-67",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "English",
+"question": "The students were loath to leave the school after the final examination. The word ‘loath’ is an example for the part of speech, _____________",
+"options": [
+"noun",
+"verb",
+"adjective",
+"adverb"
+],
+"answer": 2,
+"explanation": "\"Loath\" means unwilling and describes \"the students\", so it is an adjective. The verb is \"loathe\", meaning to hate."
+},
+{
+"id": "psc-123-2022-68",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "They forbid the workers from going on a strike. The given sentence may be rewritten as",
+"options": [
+"The strike was forbidden from going on by the workers.",
+"The workers are forbidden from going on a strike.",
+"The strike is forbidden from going on by the workers.",
+"The workers were forbidden from going on a strike."
+],
+"answer": 1,
+"explanation": "\"Forbid\" is simple present, so the passive is \"are forbidden\", with the object \"the workers\" as the new subject. \"Were\" would be past tense."
+},
+{
+"id": "psc-123-2022-69",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "English",
+"question": "They took a _____________ way to reach the destination. Choose the best suitable word to fill in the blanks.",
+"options": [
+"torturous",
+"tortuous",
+"torture",
+"torturing"
+],
+"answer": 1,
+"explanation": "\"Tortuous\" means full of twists and turns, which suits a way or road. \"Torturous\" means causing great pain."
+},
+{
+"id": "psc-123-2022-70",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "English",
+"question": "The word bona fide meaning genuine is a ________ word.",
+"options": [
+"Spanish",
+"French",
+"Latin",
+"Russian"
+],
+"answer": 2,
+"explanation": "Bona fide is Latin for \"in good faith\", so it means genuine. Its opposite is mala fide."
+},
+{
+"id": "psc-123-2022-71",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "PSTN stands for",
+"options": [
+"Plain System Telephone Network",
+"Public System Telephone Network",
+"Public Switched Telephone Network",
+"Private System Telephone Network"
+],
+"answer": 2,
+"explanation": "PSTN is the Public Switched Telephone Network, the ordinary worldwide telephone system that connects calls by switching circuits."
+},
+{
+"id": "psc-123-2022-72",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "In ISDN BRI, the maximum bit rate of d channel (signalling channel) is",
+"options": [
+"64 KBPS",
+"16 KBPS",
+"144 KBPS",
+"None of the above"
+],
+"answer": 1,
+"explanation": "ISDN BRI has two B channels of 64 kbps for voice or data and one D channel of 16 kbps for signalling. The total 2B + D is 144 kbps."
+},
+{
+"id": "psc-123-2022-73",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "Which of the statement is incorrect ? ISDN is",
+"options": [
+"A reliable connection",
+"To facilitate the user with multiple digital channels",
+"Costlier than the other telephone system",
+"More flexible"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-123-2022-74",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "In a PABX system, which is considered as a disadvantage",
+"options": [
+"Maintenance",
+"No operator",
+"Cost",
+"Customer experience"
+],
+"answer": 0,
+"explanation": "A PABX has equipment at the user's own site, and it must be maintained and repaired. Working without an operator is an advantage, not a drawback."
+},
+{
+"id": "psc-123-2022-75",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "Which is not applicable in the case of PABX ?",
+"options": [
+"Auto attendant",
+"Call queueing",
+"Call transfer",
+"Operator"
+],
+"answer": 3,
+"explanation": "PABX is a Private Automatic Branch Exchange: calls are switched automatically, so no human operator is needed. The other three are its usual features."
+},
+{
+"id": "psc-123-2022-76",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "The component of a PABX system that connects the internal network to the outside world",
+"options": [
+"Exchange",
+"Handsets",
+"Gateway",
+"Operator"
+],
+"answer": 2,
+"explanation": "A gateway links the internal telephone network to outside networks such as the PSTN. Handsets are only the phones used by people."
+},
+{
+"id": "psc-123-2022-77",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "The advantages of Hybrid IP PBX over traditional telephone systems are",
+"options": [
+"Scalability, Lesser Features, Reliable and Better Call Quality",
+"Scalability, More Features, Reliable and Better Call Quality",
+"Scalability, More Features, Reliable and Poor Call Quality",
+"Scalability, More Features, Unreliable and Poor Call Quality"
+],
+"answer": 1,
+"explanation": "A hybrid IP PBX works with both ordinary and internet (IP) lines, so it is easy to expand and has more features. \"Poor quality\" or \"unreliable\" cannot be advantages."
+},
+{
+"id": "psc-123-2022-78",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "In Voip, SIP means",
+"options": [
+"Session Initiation Protocol",
+"Standard Internet Protocol",
+"Standard Internet Procedure",
+"None of the above"
+],
+"answer": 0,
+"explanation": "SIP (Session Initiation Protocol) is the signalling protocol that sets up, changes and ends voice and video calls over the internet."
+},
+{
+"id": "psc-123-2022-79",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "With reference to a Hosted PBX system, which of the following is not correct ?",
+"options": [
+"It has a remote data centre",
+"It is an advanced cloud telephone system",
+"It is an on-premise voIp solutions",
+"It has redundancy in case of outages"
+],
+"answer": 2,
+"explanation": "A hosted PBX is kept in the provider's remote data centre and used over the internet (cloud). A system kept on the customer's own premises is the opposite type."
+},
+{
+"id": "psc-123-2022-80",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "The advantage of an On-Premise PBX system could be",
+"options": [
+"Suitable for the internet powered telephone networks",
+"Initial cost is lower",
+"Offers customers more control over their phone system",
+"None of the above"
+],
+"answer": 2,
+"explanation": "In an on-premise PBX the equipment is owned and kept by the customer, who controls its settings and features. Its initial cost is higher, not lower."
+},
+{
+"id": "psc-123-2022-81",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "To select an appropriate EPABX one need to have proper knowledge about",
+"options": [
+"The traffic pattern inside the office",
+"All the internal and external requirements of the organization",
+"Features required",
+"All the above"
+],
+"answer": 3,
+"explanation": "The number of lines and extensions depends on call traffic, internal and external needs, and the features wanted, so all three must be known."
+},
+{
+"id": "psc-123-2022-82",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "An IVR means",
+"options": [
+"Integrated Voice Recording",
+"Integrated Video Recording",
+"Interactive Voice Response",
+"None of the above"
+],
+"answer": 2,
+"explanation": "IVR lets a caller interact with a computer by voice or keypad, for example \"press 1 for English\". So it is Interactive Voice Response."
+},
+{
+"id": "psc-123-2022-83",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "What is an auto attendant ?",
+"options": [
+"A business phone system feature",
+"Virtual receptionist",
+"Customer self service",
+"All the above"
+],
+"answer": 3,
+"explanation": "An auto attendant is a phone system feature that greets callers and lets them reach an extension by a menu, so it works as a virtual receptionist and as self-service."
+},
+{
+"id": "psc-123-2022-84",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "In call parking feature, which is not correct ?",
+"options": [
+"Caller is directed to a specific department",
+"The caller directed onto a separate line that anyone in the organization can access",
+"Especially important for companies with a large customer call centre or customer service operation",
+"None of the above"
+],
+"answer": 0,
+"explanation": "Call parking puts a call on hold on a shared line so that anyone can pick it up from another phone. Sending a caller to a given department is call transfer or routing."
+},
+{
+"id": "psc-123-2022-85",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "The feature of some call centre applications that allows a supervisor to listen live to agent calls and if necessary, essentially turning them into three-way conference call is called",
+"options": [
+"Call parking",
+"Follow me",
+"Call forwarding",
+"None of the above"
+],
+"answer": 3,
+"explanation": "Listening live and joining the call is called call monitoring with barge-in, which is not among the options. Call parking only holds a call for pick-up elsewhere."
+},
+{
+"id": "psc-123-2022-86",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "When you receive an incoming call, ________ service will attempt to reach you on all your devices-home, office, cell phone, etc. in a consecutive order that you define.",
+"options": [
+"Call forwarding",
+"Call transfer",
+"Follow me",
+"None of the above"
+],
+"answer": 2,
+"explanation": "\"Follow me\" rings your devices one after another in the order you set. Call forwarding simply sends the call to one other number."
+},
+{
+"id": "psc-123-2022-87",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Computer",
+"question": "The feature which stops any incoming calls temporarily from ringing, can put all distractions aside and can send the incoming calls to voicemail",
+"options": [
+"Do not disturb",
+"Call parking",
+"Call camp on",
+"None of the above"
+],
+"answer": 0,
+"explanation": "Do Not Disturb (DND) stops the phone from ringing and sends callers to voicemail. Call camp-on waits for a busy extension to become free."
+},
+{
+"id": "psc-123-2022-88",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "The feature that provides, service for multiple telephone numbers over one or more analogue or digital physical circuits to the PBX and transmits the dialled telephone number to the PBX, so that a PBX extension is directly accessible for an outside caller, possibly by-passing an auto-attendant is called",
+"options": [
+"Call forwarding",
+"Direct inward dialling",
+"Auto attendant",
+"None of the above"
+],
+"answer": 1,
+"explanation": "With Direct Inward Dialling (DID), an outside caller dials a number that rings an extension directly, without an operator or menu."
+},
+{
+"id": "psc-123-2022-89",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "Benefits of EPABX systems are",
+"options": [
+"Internal communications",
+"Centralized control",
+"Automation",
+"All the above"
+],
+"answer": 3,
+"explanation": "An EPABX gives free calls between extensions, one central point of control, and automatic features such as call routing, so all three are benefits."
+},
+{
+"id": "psc-123-2022-90",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "An electronic communication system in which spoken messages are recorded or digitized and stored for later playback to the intended recipient, called as",
+"options": [
+"Short Message Service",
+"IVRS",
+"Voice Mail System",
+"None of the above"
+],
+"answer": 2,
+"explanation": "Voice mail stores a spoken message that the receiver can play later. SMS carries text, and IVRS is a voice menu for callers."
+},
+{
+"id": "psc-123-2022-91",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "താഴെ പറയുന്നവയിൽ ശരിയേത് ?\n1) പത്തു മാങ്ങകൾ | 2) എട്ടുദിക്ക്\n3) അഞ്ചുരൂപകൾ | 4) ആയിരം സ്ത്രീകൾ",
+"options": [
+"1 മാത്രം",
+"2 മാത്രം",
+"2 ഉം 4 ഉം",
+"1 ഉം 4 ഉം"
+],
+"answer": 2,
+"explanation": "After a number, a neuter noun normally stays singular in Malayalam: പത്തു മാങ്ങ, അഞ്ചു രൂപ, എട്ടുദിക്ക്. Nouns for people take the plural: ആയിരം സ്ത്രീകൾ."
+},
+{
+"id": "psc-123-2022-92",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Malayalam",
+"question": "ചേർത്തെഴുതുക – തൺ + താർ.",
+"options": [
+"തൺതാർ",
+"തണ്ണാർ",
+"തണ്ടാർ",
+"തന്താർ"
+],
+"answer": 2,
+"explanation": "After ണ്, the ത of താർ changes to ട, giving തണ്ടാർ. One sound replacing another is ആദേശസന്ധി. The word means lotus."
+},
+{
+"id": "psc-123-2022-93",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Malayalam",
+"question": "‘ഉപ്പു തിന്നവൻ വെള്ളം കുടിക്കും’ എന്ന പഴഞ്ചൊല്ല് നൽകുന്ന സന്ദേശമെന്ത് ?",
+"options": [
+"ദുഷ്പ്രവൃത്തിക്ക് അതിനനുസരിച്ചുള്ള ഫലം കിട്ടും",
+"ഉപ്പു തിന്നാൽ വെള്ളം കുടിക്കണം",
+"ഉപ്പു തിന്നുന്നത് ശരീരത്തിന് ദോഷമാണ്",
+"എല്ലാവരും സൽക്കർമം ചെയ്യണം"
+],
+"answer": 0,
+"explanation": "One who eats salt will surely feel thirsty. In the same way, one who does wrong must face its result."
+},
+{
+"id": "psc-123-2022-94",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "എതിർലിംഗമെഴുതുക – വിദ്വാൻ.",
+"options": [
+"വിദ്വി",
+"വിദ്വത്തി",
+"വിദൂഷകൻ",
+"വിദുഷി"
+],
+"answer": 3,
+"explanation": "The feminine of വിദ്വാൻ (learned man) is വിദുഷി. വിദൂഷകൻ is a different word that means a clown or jester."
+},
+{
+"id": "psc-123-2022-95",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Malayalam",
+"question": "ശൈലി വ്യാഖ്യാനിക്കുക – അജഗളസ്തനം.",
+"options": [
+"ഉചിതമായത്",
+"അനാവശ്യമായിട്ടുള്ളത്",
+"അത്യാവശ്യമായിട്ടുള്ളത്",
+"മനോഹരമായത്"
+],
+"answer": 1,
+"explanation": "അജഗളസ്തനം is the teat-like flesh hanging from a goat's neck (അജം = goat, ഗളം = neck). It gives no milk, so it stands for a useless thing."
+},
+{
+"id": "psc-123-2022-96",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "സമാന പദങ്ങൾ ഏതൊക്കെ ?\n1) അഭിലാഷം | 2) കാംക്ഷ\n3) കല്പന | 4) ആഗ്രഹം",
+"options": [
+"1 ഉം 3 ഉം",
+"1 ഉം 2 ഉം 4 ഉം",
+"2 മാത്രം",
+"1 ഉം 2 ഉം"
+],
+"answer": 1,
+"explanation": "അഭിലാഷം, കാംക്ഷ and ആഗ്രഹം all mean desire. കല്പന means an order or an imagination."
+},
+{
+"id": "psc-123-2022-97",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "Malayalam",
+"question": "ശരിയായ വാക്യം കണ്ടെത്തുക.",
+"options": [
+"ആശുപത്രിയുടെ ഉദ്ഘാടനത്തിന് വിശിഷ്ട വ്യക്തിയെ നേരിട്ട് ചെന്നു കാണുകയും ക്ഷണനക്കത്ത് നൽകുകയും ചെയ്തു",
+"ആശുപത്രിയുടെ ഉദ്ഘാടനത്തിനു വേണ്ടി വിശിഷ്ട വ്യക്തിയെ നേരിട്ടുചെന്നു കാണുകയും ക്ഷണക്കത്ത് നൽകുകയും ചെയ്തു",
+"ആശുപത്രി ഉദ്ഘാടനത്തിനുവേണ്ടി വിശിഷ്ട വ്യക്തിയെ നേരിട്ടുചെന്നു കണ്ട് ക്ഷണനക്കത്ത് നൽകി",
+"ആശുപത്രിയുടെ ഉദ്ഘാടനത്തിനുവേണ്ടി വിശിഷ്ട വ്യക്തിയെ നേരിട്ടുചെന്നുകണ്ട് ക്ഷണനം ചെയ്തു"
+],
+"answer": 1,
+"explanation": "The correct word for an invitation letter is ക്ഷണക്കത്ത്; ക്ഷണനക്കത്ത് in A and C, and ക്ഷണനം in D, are wrong forms."
+},
+{
+"id": "psc-123-2022-98",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "ശരിയായ പദമേത് ?",
+"options": [
+"വിഢിത്തം",
+"വിണ്ടിത്തം",
+"വിഡ്ഢിത്തം",
+"വിഡ്ഡിത്തം"
+],
+"answer": 2,
+"explanation": "The word is വിഡ്ഢി + ത്തം = വിഡ്ഢിത്തം, written with ഡ and ഢ joined (ഡ്ഢ)."
+},
+{
+"id": "psc-123-2022-99",
+"exam": "Kerala PSC",
+"year": 2022,
+"subject": "General Knowledge",
+"question": "സന്ധിയേത് ? അ + അൻ = അവൻ",
+"options": [
+"ലോപസന്ധി",
+"ആദേശ സന്ധി",
+"ആഗമ സന്ധി",
+"സംസ്കൃത സന്ധി"
+],
+"answer": 2,
+"explanation": "When അ and അൻ join, a new sound വ comes in between. A new sound being added is ആഗമസന്ധി; in ലോപസന്ധി a sound is lost."
+}
+]
