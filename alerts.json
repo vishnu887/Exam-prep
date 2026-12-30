@@ -1,10 +1,50 @@
 {
  "checked": {
-  "Kerala PSC": "2026-12-30T04:32:04+00:00",
+  "Kerala PSC": "2026-12-30T19:37:04+00:00",
   "SSC": "2026-12-30T04:32:04+00:00",
-  "UPSC": "2026-12-30T06:35:37+00:00"
+  "UPSC": "2026-12-30T19:37:04+00:00"
  },
  "items": [
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/RankList252202502_20261230.pdf",
+   "source": "Kerala PSC",
+   "type": "Ranked List",
+   "title": "Beat Forest Officer (First NCA - Muslim)(Category No. 252/2025) in Forest and Wildlife Department in Kollam District",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/RankList252202502_20261230.pdf",
+   "date": "2026-12-30T19:37:04+00:00"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/shortlist614_25.pdf",
+   "source": "Kerala PSC",
+   "type": "Short Lists",
+   "title": "ASSISTANT MANAGER (IT) Part I (General Category)- STATEWIDE (Category No. 614/2025 ) in Kerala State Co-operative Federation for Fisheries Development Limited (MATSYAFED) Department",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/shortlist614_25.pdf",
+   "date": "2026-12-30T19:37:04+00:00"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/rl_520_2024.pdf",
+   "source": "Kerala PSC",
+   "type": "Ranked List",
+   "title": "JUNIOR PUBLIC HEALTH NURSE GR.II (Cat.No.520/2024) in the HEALTH SERVICES DEPARTMENT in IDUKKI District",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/rl_520_2024.pdf",
+   "date": "2026-12-30T19:37:04+00:00"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/bfo_nca__schedule_.pdf",
+   "source": "Kerala PSC",
+   "type": "Latest",
+   "title": "PHYSICAL MEASUREMENT AND PHYSICAL EFFICIENCY TEST - Beat Forest Officer - NCA - in Forest and Wild Life Dept. Cat. No. 431-434/2025, 435/2025, 856/2025, 857-859/2025 - SCHEDULE",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/bfo_nca__schedule_.pdf",
+   "date": "2026-12-30T19:37:04+00:00"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/uo_note_press_release_BEAT%20FOREST%20%20OFFICER%20-%20NCA.pdf",
+   "source": "Kerala PSC",
+   "type": "Latest",
+   "title": "PHYSICAL MEASUREMENT AND PHYSICAL EFFICIENCY TEST - Beat Forest Officer - NCA - in Forest and Wild Life Dept. Cat. No. 431-434/2025, 435/2025, 856/2025, 857-859/2025",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/uo_note_press_release_BEAT%20FOREST%20%20OFFICER%20-%20NCA.pdf",
+   "date": "2026-12-30T19:37:04+00:00"
+  },
   {
    "id": "https://www.upsc.gov.in/active-examinations/combined-defence-services-examination-i-2027/",
    "source": "UPSC",
@@ -866,172 +906,14 @@
    "date": "2026-12-02T06:36:56.777Z"
   },
   {
-   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-193-2026.pdf",
-   "source": "Kerala PSC",
-   "type": "Post",
-   "hiring": true,
-   "title": "Assistant Professor in General Surgery - Medical Education (Cat.No.193/2026)",
-   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-193-2026.pdf",
-   "date": "2026-11-30T00:00:00+05:30",
-   "last": "2026-12-30"
-  },
-  {
-   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-194-2026.pdf",
-   "source": "Kerala PSC",
-   "type": "Post",
-   "hiring": true,
-   "title": "Assistant Professor in Orthopaedics - Medical Education (Cat.No.194/2026)",
-   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-194-2026.pdf",
-   "date": "2026-11-30T00:00:00+05:30",
-   "last": "2026-12-30"
-  },
-  {
-   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-195-2026.pdf",
-   "source": "Kerala PSC",
-   "type": "Post",
-   "hiring": true,
-   "title": "Public Prosecutor - Kerala State Legal Advisers (Vigilance and Anti - Corruption Bureau) Service (Cat.No.195/2026)",
-   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-195-2026.pdf",
-   "date": "2026-11-30T00:00:00+05:30",
-   "last": "2026-12-30"
-  },
-  {
-   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-196-2026.pdf",
-   "source": "Kerala PSC",
-   "type": "Post",
-   "hiring": true,
-   "title": "Fire and Rescue Officer (Driver)(Trainee) - Fire and Rescue Services (Cat.No.196/2026)",
-   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-196-2026.pdf",
-   "date": "2026-11-30T00:00:00+05:30",
-   "last": "2026-12-30"
-  },
-  {
-   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-197-2026.pdf",
-   "source": "Kerala PSC",
-   "type": "Post",
-   "hiring": true,
-   "title": "Fitter Grade II - Kerala State Water Transport (Cat.No.197/2026)",
-   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-197-2026.pdf",
-   "date": "2026-11-30T00:00:00+05:30",
-   "last": "2026-12-30"
-  },
-  {
-   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-198-2026.pdf",
-   "source": "Kerala PSC",
-   "type": "Post",
-   "hiring": true,
-   "title": "Dredger Cleaner - Irrigation (Cat.No.198/2026)",
-   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-198-2026.pdf",
-   "date": "2026-11-30T00:00:00+05:30",
-   "last": "2026-12-30"
-  },
-  {
-   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-199-2026.pdf",
-   "source": "Kerala PSC",
-   "type": "Post",
-   "hiring": true,
-   "title": "Fitter (SKB) - Travancore Sugars & Chemicals Limited (Cat.No.199/2026)",
-   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-199-2026.pdf",
-   "date": "2026-11-30T00:00:00+05:30",
-   "last": "2026-12-30"
-  },
-  {
-   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-200-2026.pdf",
-   "source": "Kerala PSC",
-   "type": "Post",
-   "hiring": true,
-   "title": "Welder - Travancore Sugars & Chemicals Limited (Cat.No.200/2026)",
-   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-200-2026.pdf",
-   "date": "2026-11-30T00:00:00+05:30",
-   "last": "2026-12-30"
-  },
-  {
-   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-201-26.pdf",
-   "source": "Kerala PSC",
-   "type": "Post",
-   "hiring": true,
-   "title": "Electrician Gr II - Kerala Ceramics Limited (Cat.No.201/2026)",
-   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-201-26.pdf",
-   "date": "2026-11-30T00:00:00+05:30",
-   "last": "2026-12-30"
-  },
-  {
-   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-202-26.pdf",
-   "source": "Kerala PSC",
-   "type": "Post",
-   "hiring": true,
-   "title": "Assistant Professor in Arabic (I NCA-SC) - Kerala Collegiate Education Department (Cat.No.202/2026)",
-   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-202-26.pdf",
-   "date": "2026-11-30T00:00:00+05:30",
-   "last": "2026-12-30"
-  },
-  {
-   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-203-26.pdf",
-   "source": "Kerala PSC",
-   "type": "Post",
-   "hiring": true,
-   "title": "Veterinary Surgeon Grade II (I NCA-SCCC) - Animal Husbandry (Cat.No.203/2026)",
-   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-203-26.pdf",
-   "date": "2026-11-30T00:00:00+05:30",
-   "last": "2026-12-30"
-  },
-  {
-   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-204-26.pdf",
-   "source": "Kerala PSC",
-   "type": "Post",
-   "hiring": true,
-   "title": "Caretaker (Male) (I NCA-LC/AI) - Women and Child Development (Cat.No.204/2026)",
-   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-204-26.pdf",
-   "date": "2026-11-30T00:00:00+05:30",
-   "last": "2026-12-30"
-  },
-  {
-   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-205-211-26.pdf",
-   "source": "Kerala PSC",
-   "type": "Post",
-   "hiring": true,
-   "title": "Peon/Watchman (II NCA-E/T/B/ST/OBC/M/D/V/LC/AI)- Kerala State Financial Enterprises Limited (Cat.No.205-211/2026)",
-   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-205-211-26.pdf",
-   "date": "2026-11-30T00:00:00+05:30",
-   "last": "2026-12-30"
-  },
-  {
-   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-212-26.pdf",
-   "source": "Kerala PSC",
-   "type": "Post",
-   "hiring": true,
-   "title": "Pharmacist Gr-II (Homoeo) (IV NCA-ST) - Homoeopathy (Cat.No.212/2026)",
-   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-212-26.pdf",
-   "date": "2026-11-30T00:00:00+05:30",
-   "last": "2026-12-30"
-  },
-  {
-   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-213%26214-26.pdf",
-   "source": "Kerala PSC",
-   "type": "Post",
-   "hiring": true,
-   "title": "Pharmacist Grade-II (Ayurveda) (I NCA-LC/AI/V) - ISM/IMS/Ayurveda Colleges (Cat.No.213 &214/2026)",
-   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-213%26214-26.pdf",
-   "date": "2026-11-30T00:00:00+05:30",
-   "last": "2026-12-30"
-  },
-  {
-   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-215-220-26.pdf",
-   "source": "Kerala PSC",
-   "type": "Post",
-   "hiring": true,
-   "title": "Beat Forest Officer (I NCA-SC/ST/M/HN/E/B/T/V) - Forest and Wildlife (Cat.No.215 &220/2026)",
-   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-215-220-26.pdf",
-   "date": "2026-11-30T00:00:00+05:30",
-   "last": "2026-12-30"
-  },
-  {
    "id": "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30112026",
    "source": "Kerala PSC",
    "type": "Notification",
+   "hiring": true,
    "title": "EXTRA ORDINARY GAZETTE DATE 30/11/2026 (CAT.NO.193/2026 TO CAT.NO.220/2026), last date 30-12-2026",
    "link": "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30112026",
-   "date": "2026-11-30T00:00:00+05:30"
+   "date": "2026-11-30T00:00:00+05:30",
+   "last": "2026-12-30"
   },
   {
    "id": "xb5t52wyekmgvo9uwwtzk",
