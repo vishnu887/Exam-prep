@@ -1,9 +1,50 @@
 {
  "checked": {
-  "Kerala PSC": "2026-12-29T20:00:20+00:00",
-  "SSC": "2026-12-29T03:50:56+00:00"
+  "Kerala PSC": "2026-12-30T04:32:04+00:00",
+  "SSC": "2026-12-30T04:32:04+00:00",
+  "UPSC": "2026-12-30T04:32:04+00:00"
  },
  "items": [
+  {
+   "id": "https://www.upsc.gov.in/active-examinations/combined-defence-services-examination-i-2027/",
+   "source": "UPSC",
+   "type": "Exam",
+   "hiring": true,
+   "title": "Combined Defence Services Examination (I), 2027, exam on 11 Apr 2027",
+   "link": "https://www.upsc.gov.in/active-examinations/combined-defence-services-examination-i-2027/",
+   "last": "2026-12-24",
+   "date": "2026-12-30T04:32:04+00:00"
+  },
+  {
+   "id": "https://www.upsc.gov.in/active-examinations/national-defence-academy-and-naval-academy-examination-i-2027/",
+   "source": "UPSC",
+   "type": "Exam",
+   "hiring": true,
+   "title": "National Defence Academy and Naval Academy Examination (I), 2027, exam on 11 Apr 2027",
+   "link": "https://www.upsc.gov.in/active-examinations/national-defence-academy-and-naval-academy-examination-i-2027/",
+   "last": "2026-12-24",
+   "date": "2026-12-30T04:32:04+00:00"
+  },
+  {
+   "id": "https://www.upsc.gov.in/active-examinations/engineering-services-preliminary-examination-2027/",
+   "source": "UPSC",
+   "type": "Exam",
+   "hiring": true,
+   "title": "Engineering Services (Preliminary) Examination, 2027, exam on 31 Jan 2027",
+   "link": "https://www.upsc.gov.in/active-examinations/engineering-services-preliminary-examination-2027/",
+   "last": "2026-10-06",
+   "date": "2026-12-30T04:32:04+00:00"
+  },
+  {
+   "id": "https://www.upsc.gov.in/active-examinations/combined-geo-scientist-preliminary-examination-2027-2/",
+   "source": "UPSC",
+   "type": "Exam",
+   "hiring": true,
+   "title": "Combined Geo-Scientist (Preliminary) Examination, 2027, exam on 10 Jan 2027",
+   "link": "https://www.upsc.gov.in/active-examinations/combined-geo-scientist-preliminary-examination-2027-2/",
+   "last": "2026-09-22",
+   "date": "2026-12-30T04:32:04+00:00"
+  },
   {
    "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/press_release_94_2025%20NVT%20ENGLISH-2_cropped.pdf",
    "source": "Kerala PSC",
@@ -43,6 +84,14 @@
    "title": "INTERVIEW - Higher Secondary School Teacher in Economics in Kerala Higher Secondary Education Department (Cat. No. 715/2025)",
    "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/press_release%20HSST_economics_.pdf",
    "date": "2026-12-29T20:00:20+00:00"
+  },
+  {
+   "id": "23osvb3i6wbuw98t92gzu",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Important Notice-Date of CHT Exam, 2026 (Paper-II)",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/NOTICE_CHT2026_29122026.pdf",
+   "date": "2026-12-29T11:39:49.842Z"
   },
   {
    "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/RL_230_2025_TrainingInstr_Dman_Civil_NCA_ST.pdf",
@@ -325,6 +374,15 @@
    "date": "2026-12-24T09:21:15.569Z"
   },
   {
+   "id": "upsc Advertisement No. - 16 - 2026",
+   "source": "UPSC",
+   "type": "Direct recruitment",
+   "hiring": true,
+   "title": "Advertisement No. - 16 - 2026: posts in Central departments",
+   "link": "https://www.upsc.gov.in/advertisements/",
+   "date": "2026-12-24T00:00:00+05:30"
+  },
+  {
    "id": "h7z24etz19suias71tdys",
    "source": "SSC",
    "type": "Notice",
@@ -365,12 +423,607 @@
    "date": "2026-12-21T08:12:08.921Z"
   },
   {
+   "id": "bbvtoa316up2rzo64h1o2",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Constable (Executive) Male and Female in Delhi Police Examination, 2025 - Declaration of Final Result.",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/CEDP2025_writeup_21122026.pdf",
+   "date": "2026-12-21T08:09:19.154Z"
+  },
+  {
+   "id": "q6bmc5wbcq8lpkgi9br2p",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Multi Tasking (Non-Technical) Staff, and Havaldar (CBIC and CBN) Examination, 2025: Declaration of First Round of Tentative Allocation (FRTA)",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/result_writeup_18122026.pdf",
+   "date": "2026-12-18T13:33:03.183Z"
+  },
+  {
+   "id": "ul3wf6n64nm4ewv6nfh8j",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Assistant Section Officer/ Assistant Grade Limited Departmental Examination, 2025: Declaration of result of Part I (CBE) for evaluation of APARs.",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_18122026.pdf",
+   "date": "2026-12-18T09:37:10.578Z"
+  },
+  {
+   "id": "0883fqovdg95gmwlvk5lo",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Junior Secretariat Assistant/ Lower Division Clerk Grade Limited Departmental Competitive Examination, 2025: Declaration of result of Paper-II (CBE) for evaluation of Paper-I (Written Examination).",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_jsa_english_17122026.pdf",
+   "date": "2026-12-17T12:26:03.404Z"
+  },
+  {
+   "id": "0ffeob8efl9o1dn6b6pku",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Combined Hindi Translators Examination, 2026 - Declaration of result of Paper-I for appearing in Paper-II (Descriptive Paper).",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_17122026.pdf",
+   "date": "2026-12-17T11:20:28.664Z"
+  },
+  {
+   "id": "x18xv0kpxpdnp88d3ykvr",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s) of Computer Based Examination of Coast Guard Enrolled Persons Test (CGEPT) 01/27 and 02/27 batch",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_english_17122026.pdf",
+   "date": "2026-12-17T07:53:07.451Z"
+  },
+  {
+   "id": "bules9tnmqmqio0sor6k3",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Senior Secretariat Assistant/ Upper Division Clerk Grade Limited Departmental Competitive Examination, 2025 [Central Secretariat Clerical Service (CSCS) Cadre of Department of Personnel and Training]: Declaration of result of Part I (CBE) for evaluation of APARs.",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/SSA%20DoPT%20LDCE%202025%20CBE%20Writeup.pdf",
+   "date": "2026-12-16T15:02:12.992Z"
+  },
+  {
+   "id": "0ahjj3nup3m84cxfpyvpq",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Senior Secretariat Assistant/ Upper Division Clerk Grade Limited Departmental Examination, 2025: Declaration of result of Paper-I of Part I (CBE) for evaluation of Paper-II (Written Examination).",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/SSA%20LDCE%202025%20CBE%20Writeup_16122026.pdf",
+   "date": "2026-12-16T14:58:57.619Z"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-221-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Junior Chemist (Hydrochemistry Branch) - Ground Water Department (Cat.No.221/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-221-26.pdf",
+   "date": "2026-12-16T00:00:00+05:30",
+   "last": "2027-01-20"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-222-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Junior Overseer (Civil) - Kerala Livestock Development Board Limited. (Cat.No.222/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-222-26.pdf",
+   "date": "2026-12-16T00:00:00+05:30",
+   "last": "2027-01-20"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-223-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Assistant Personnel officer - Kerala State Cashew Development Corporation Limited (Cat.No.223/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-223-26.pdf",
+   "date": "2026-12-16T00:00:00+05:30",
+   "last": "2027-01-20"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-224-26-.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Deputy Manager (Fertilizer)(Part-I(Grl.Category) - Kerala State Co-operative Rubber Marketing Federation Ltd. (Cat.No.224/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-224-26-.pdf",
+   "date": "2026-12-16T00:00:00+05:30",
+   "last": "2027-01-20"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-225-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Mixingyard Supervisor (Part-I (General Category)) - Kerala State Co-operative Rubber Marketing Federation Ltd. (Cat.No.225/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-225-26.pdf",
+   "date": "2026-12-16T00:00:00+05:30",
+   "last": "2027-01-20"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-226-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Mixingyard Supervisor Part-II (Society Category) - RUBBERMARK (Cat.No.226/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-226-26.pdf",
+   "date": "2026-12-16T00:00:00+05:30",
+   "last": "2027-01-20"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-227-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Police Constable (Trainee) (Armed Police Battalion) - Kerala Police (Cat.No.227/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-227-26.pdf",
+   "date": "2026-12-16T00:00:00+05:30",
+   "last": "2027-01-20"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-228-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Assistant Professor in Arabic (XV NCA-ST) - Kerala Collegiate Education Department (Cat.No.228/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-228-26.pdf",
+   "date": "2026-12-16T00:00:00+05:30",
+   "last": "2027-01-20"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-229-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Assistant Professor in Arabic (XIII NCA-SC) - Kerala Collegiate Education Department (Cat.No.229/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-229-26.pdf",
+   "date": "2026-12-16T00:00:00+05:30",
+   "last": "2027-01-20"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-230-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Assistant Professor in Arabic (VII NCA-SC) - Kerala Collegiate Education Department (Cat.No.230/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-230-26.pdf",
+   "date": "2026-12-16T00:00:00+05:30",
+   "last": "2027-01-20"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-231-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Assistant Professor in Urdu (XIII NCA-SC) - Kerala Collegiate Education (Cat.No.231/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-231-26.pdf",
+   "date": "2026-12-16T00:00:00+05:30",
+   "last": "2027-01-20"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-232-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Assistant Professor in General Surgery (I NCA-LC/AI) - Medical Education (Cat.No.232/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-232-26.pdf",
+   "date": "2026-12-16T00:00:00+05:30",
+   "last": "2027-01-20"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-233-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Assistant Professor in Radiodiagnosis (I NCA-Ezhava/Billava/Thiyya) - Medical Education (Cat.No.233/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-233-26.pdf",
+   "date": "2026-12-16T00:00:00+05:30",
+   "last": "2027-01-20"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-234-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Assistant Professor in Radiodiagnosis (I NCA-LC/AI) - Medical Education (Cat.No.234/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-234-26.pdf",
+   "date": "2026-12-16T00:00:00+05:30",
+   "last": "2027-01-20"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-235%26236-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Assistant Professor in Surgical Oncology (I NCA-LC/AI & Muslim) - Medical Education (Cat.No.235&236/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-235%26236-26.pdf",
+   "date": "2026-12-16T00:00:00+05:30",
+   "last": "2027-01-20"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-237%26238-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Assistant Professor in Neurosurgery (II NCA-ST&LC/AI) - Medical Education (Cat.No.237&238/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-237%26238-26.pdf",
+   "date": "2026-12-16T00:00:00+05:30",
+   "last": "2027-01-20"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-239-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Assistant Manager (II NCA-LC/AI) - Kerala State Backward Classes Development Corporation Ltd. (Cat.No.239/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-239-26.pdf",
+   "date": "2026-12-16T00:00:00+05:30",
+   "last": "2027-01-20"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-240-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Assistant Manager (III NCA-Muslim) - Kerala State Backward Classes Development Corporation Ltd. (Cat.No.240/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-240-26.pdf",
+   "date": "2026-12-16T00:00:00+05:30",
+   "last": "2027-01-20"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-241-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Stores/Purchase Officer - PART-I (GRL.CATEGORY) (II NCA-SC) - Kerala Co-operative Milk Marketing Federation Ltd(Cat.No.241/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-241-26.pdf",
+   "date": "2026-12-16T00:00:00+05:30",
+   "last": "2027-01-20"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-242-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Woman Police Constable (Women Police Battalion) (I NCA-SCCC) - Kerala Police (Cat.No.242/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-242-26.pdf",
+   "date": "2026-12-16T00:00:00+05:30",
+   "last": "2027-01-20"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-243-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Assistant Gr-II/Junior Assistant Part-III (Society Category) (IV NCA-SC) - MATSYAFED (Cat.No.243/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-243-26.pdf",
+   "date": "2026-12-16T00:00:00+05:30",
+   "last": "2027-01-20"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-244-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Accounts Officer - Part-I (Grl.Category) (IV NCA-SC) - Kerala Co-operative Milk Marketing Federation Limited (Cat.No.244/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-244-26.pdf",
+   "date": "2026-12-16T00:00:00+05:30",
+   "last": "2027-01-20"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-245-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Accounts Officer (Part-II(Society Category) (III NCA-E/T/B) - Kerala Co-operative Milk Marketing Federation Ltd(Cat.No.245/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-245-26.pdf",
+   "date": "2026-12-16T00:00:00+05:30",
+   "last": "2027-01-20"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-246-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Driver Cum Office Attendant-Light Motor Vehicle Part- II(Society Category)(I NCA-E/T/B) - KSCARD Bank (Cat.No.246/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-246-26.pdf",
+   "date": "2026-12-16T00:00:00+05:30",
+   "last": "2027-01-20"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-247-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Electrician (IV NCA-Muslim) - Kerala State Film Development Corporation Limited. (Cat.No.247/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-247-26.pdf",
+   "date": "2026-12-16T00:00:00+05:30",
+   "last": "2027-01-20"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-248-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Marketing Mgr.(Fertilizer) Part-I(Grl Category)(II NCA-E/B/T) - State Co-operative Marketing Federation Ltd (Cat.No.248/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-248-26.pdf",
+   "date": "2026-12-16T00:00:00+05:30",
+   "last": "2027-01-20"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-249-250-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Field Officer - Part-I(Grl.Category)(II NCA-SC&LC/AI) - Kerala State Co-operative Marketing Federation Ltd(Cat.No.249&250/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-249-250-26.pdf",
+   "date": "2026-12-16T00:00:00+05:30",
+   "last": "2027-01-20"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-251-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Lower Division Clerk - Part-II (Society Category) (I NCA-SC) - HANTEX (Cat.No.251/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-251-26.pdf",
+   "date": "2026-12-16T00:00:00+05:30",
+   "last": "2027-01-20"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-252%26253-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Clerk - Part-II (Society Category) (II NCA-LC/AI&Viswakarma) - RUBBERMARK (Cat.No.252&253/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-252%26253-26.pdf",
+   "date": "2026-12-16T00:00:00+05:30",
+   "last": "2027-01-20"
+  },
+  {
    "id": "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-16122026",
    "source": "Kerala PSC",
    "type": "Notification",
    "title": "EXTRA ORDINARY GAZETTE DATE 16/12/2026 (CAT.NO.221/2026 TO CAT.NO.253/2026), last date 20-01-2027",
    "link": "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-16122026",
    "date": "2026-12-16T00:00:00+05:30"
+  },
+  {
+   "id": "r26k433ksrlie6q617zan",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Sub Inspector in Delhi Police & CAPFs Examination 2026 (Paper-I): Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s) and inviting challenges thereon",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/SICPO_2026_P1_Tentative_asnwer_key_15122026.pdf",
+   "date": "2026-12-15T12:43:43.637Z"
+  },
+  {
+   "id": "20by1izkyl7u9n58x6a2y",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Annual Departmental Typing (English/Hindi) & Stenographer Skill Test (English/Hindi) (80/100/120 WPM) Examination, 2026 is to be held in the 1st week of March 2027 - WR Region",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Dept_2026_Notice_from_SSC_WR_15142026.pdf",
+   "date": "2026-12-15T12:24:14.170Z"
+  },
+  {
+   "id": "dev6cen4m7mtzgbbehho9",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Combined Hindi Translators Examination, 2025: Declaration of Final Result",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Final%20Result_Write-Up_CHTE_2025_14122026.pdf",
+   "date": "2026-12-14T13:15:11.320Z"
+  },
+  {
+   "id": "atpygt50jm0zmzv7r1bm6",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Updated Final Vacancy for Multi-Tasking(Non-Technical) and Havaldar (CBIC & CBN) Examination 2025 (As on 14.12.2026)",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/MTS_2026_updated%20final%20vacancy%20as%20on%2014.12.2026.pdf",
+   "date": "2026-12-14T13:13:25.320Z"
+  },
+  {
+   "id": "upsc Advertisement No. - 15 - 2026",
+   "source": "UPSC",
+   "type": "Direct recruitment",
+   "hiring": true,
+   "title": "Advertisement No. - 15 - 2026: posts in Central departments",
+   "link": "https://www.upsc.gov.in/advertisements/",
+   "date": "2026-12-11T00:00:00+05:30"
+  },
+  {
+   "id": "lwakzde8cc3my8uoounkp",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Junior Engineer Examination, 2026: Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s) of Paper-I (Telecommunication)",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/JE_Telecommunication_tentative_answer%20key_09122026.pdf",
+   "date": "2026-12-09T12:35:45.713Z"
+  },
+  {
+   "id": "3y05f9ekri4734l7ll64m",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Sub Inspector in Delhi Police and CAPFs Examination 2025 (Paper-II): Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s) and inviting challenges thereon",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Writeup_tentative_04122026.pdf",
+   "date": "2026-12-04T11:59:34.503Z"
+  },
+  {
+   "id": "xnxhrivdagiofzwictihz",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Corrigendum to the Notice of Grade 'C' Stenographers Limited Departmental Competitive Examination, 2026",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_English_04122026.pdf",
+   "date": "2026-12-04T11:54:24.357Z"
+  },
+  {
+   "id": "oq7h0jzdnhomfj32ifbb4",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Important Notice - Scheduling of CAG - SAS/RA/I/CPD-I, II and III Examination-2 of 2026",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_03122026.pdf",
+   "date": "2026-12-03T11:46:27.548Z"
+  },
+  {
+   "id": "i7px8qppgfnhih0zf4jdq",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Annual Departmental Typing Test (English/Hindi) and Stenographer Skill Test (English/Hindi) (80/100/ 120 WPM) Examination 2026 is to be held in the 1st week of March 2027 in the NR Region",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_02122026.pdf",
+   "date": "2026-12-02T06:36:56.777Z"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-193-2026.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Assistant Professor in General Surgery - Medical Education (Cat.No.193/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-193-2026.pdf",
+   "date": "2026-11-30T00:00:00+05:30",
+   "last": "2026-12-30"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-194-2026.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Assistant Professor in Orthopaedics - Medical Education (Cat.No.194/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-194-2026.pdf",
+   "date": "2026-11-30T00:00:00+05:30",
+   "last": "2026-12-30"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-195-2026.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Public Prosecutor - Kerala State Legal Advisers (Vigilance and Anti - Corruption Bureau) Service (Cat.No.195/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-195-2026.pdf",
+   "date": "2026-11-30T00:00:00+05:30",
+   "last": "2026-12-30"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-196-2026.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Fire and Rescue Officer (Driver)(Trainee) - Fire and Rescue Services (Cat.No.196/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-196-2026.pdf",
+   "date": "2026-11-30T00:00:00+05:30",
+   "last": "2026-12-30"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-197-2026.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Fitter Grade II - Kerala State Water Transport (Cat.No.197/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-197-2026.pdf",
+   "date": "2026-11-30T00:00:00+05:30",
+   "last": "2026-12-30"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-198-2026.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Dredger Cleaner - Irrigation (Cat.No.198/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-198-2026.pdf",
+   "date": "2026-11-30T00:00:00+05:30",
+   "last": "2026-12-30"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-199-2026.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Fitter (SKB) - Travancore Sugars & Chemicals Limited (Cat.No.199/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-199-2026.pdf",
+   "date": "2026-11-30T00:00:00+05:30",
+   "last": "2026-12-30"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-200-2026.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Welder - Travancore Sugars & Chemicals Limited (Cat.No.200/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-200-2026.pdf",
+   "date": "2026-11-30T00:00:00+05:30",
+   "last": "2026-12-30"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-201-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Electrician Gr II - Kerala Ceramics Limited (Cat.No.201/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-201-26.pdf",
+   "date": "2026-11-30T00:00:00+05:30",
+   "last": "2026-12-30"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-202-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Assistant Professor in Arabic (I NCA-SC) - Kerala Collegiate Education Department (Cat.No.202/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-202-26.pdf",
+   "date": "2026-11-30T00:00:00+05:30",
+   "last": "2026-12-30"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-203-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Veterinary Surgeon Grade II (I NCA-SCCC) - Animal Husbandry (Cat.No.203/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-203-26.pdf",
+   "date": "2026-11-30T00:00:00+05:30",
+   "last": "2026-12-30"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-204-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Caretaker (Male) (I NCA-LC/AI) - Women and Child Development (Cat.No.204/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-204-26.pdf",
+   "date": "2026-11-30T00:00:00+05:30",
+   "last": "2026-12-30"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-205-211-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Peon/Watchman (II NCA-E/T/B/ST/OBC/M/D/V/LC/AI)- Kerala State Financial Enterprises Limited (Cat.No.205-211/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-205-211-26.pdf",
+   "date": "2026-11-30T00:00:00+05:30",
+   "last": "2026-12-30"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-212-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Pharmacist Gr-II (Homoeo) (IV NCA-ST) - Homoeopathy (Cat.No.212/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-212-26.pdf",
+   "date": "2026-11-30T00:00:00+05:30",
+   "last": "2026-12-30"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-213%26214-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Pharmacist Grade-II (Ayurveda) (I NCA-LC/AI/V) - ISM/IMS/Ayurveda Colleges (Cat.No.213 &214/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-213%26214-26.pdf",
+   "date": "2026-11-30T00:00:00+05:30",
+   "last": "2026-12-30"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-215-220-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Beat Forest Officer (I NCA-SC/ST/M/HN/E/B/T/V) - Forest and Wildlife (Cat.No.215 &220/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-215-220-26.pdf",
+   "date": "2026-11-30T00:00:00+05:30",
+   "last": "2026-12-30"
   },
   {
    "id": "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30112026",
@@ -381,68 +1034,665 @@
    "date": "2026-11-30T00:00:00+05:30"
   },
   {
+   "id": "xb5t52wyekmgvo9uwwtzk",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Important Notice-Re-Exam of SI in DP and CAPFs Examination, 2026 (Paper-1)",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_for_re-exam_SICPO_2026_27112026.pdf",
+   "date": "2026-11-27T14:36:35.863Z"
+  },
+  {
+   "id": "ka1og84ljrqco2e7kvwm0",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Final Vacancy for Multi-Tasking(Non-Technical) and Havaldar (CBIC and CBN) Examination 2025",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/vacancy_27112026.pdf",
+   "date": "2026-11-27T06:01:36.142Z"
+  },
+  {
+   "id": "y89fpqyet8skzs4i1y96a",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Important Notice - Change in PET/PST Centre of candidates in Constable (GD) in Central Armed Police Forces (CAPFs) and SSF, and Rifleman (GD) in Assam Rifles Examination, 2026",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important%20notice%20GD%20Constable%202026_25112026.pdf",
+   "date": "2026-11-25T12:13:36.519Z"
+  },
+  {
+   "id": "9celr6829nkfg1aviocx0",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Information regarding the city of examination and Admission Certificate for the candidates of Combined Higher Secondary (10+2) Level Examination, 2026 (Computer Based Examination) (Tier-I)",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_23112026.pdf",
+   "date": "2026-11-23T17:27:12.964Z"
+  },
+  {
+   "id": "o426fheoi6b23wairdt3k",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Junior Engineer Examination, 2026: Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s).",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Tentative%20answer%20key%20of%20JE_2026_P_1_19112026.pdf",
+   "date": "2026-11-19T12:47:25.161Z"
+  },
+  {
+   "id": "a943569wwhss5h8uedrgu",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Information regarding the city of examination and admission certificate for the candidates of Sub-Inspector in Delhi Police and Central Armed Police Forces Examination, 2025 (Paper-II)",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_18112026.pdf",
+   "date": "2026-11-18T12:57:13.219Z"
+  },
+  {
+   "id": "srarwll27q5aoyfd1j42z",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Important Notice - Rescheduling of PET/PST dates of some candidates of SSC Constable (GD) Examination, 2026, in case of clash with SI in DP and CAPFs Exam, 2026 (Paper-I) and SI in DP and CAPFs Exam, 2025 (Paper-II)",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/noticectgd_17112026.pdf",
+   "date": "2026-11-17T13:33:30.239Z"
+  },
+  {
+   "id": "wen5ivv4mlzz9eqwmzo0h",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Advisory for Candidates regarding Aadhaar Data Updates and Biometric Authentication.",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/DFA_notice_17112026.pdf",
+   "date": "2026-11-17T12:22:14.320Z"
+  },
+  {
+   "id": "i1rgugscddwe9f1o5e2oi",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Notice of Grade 'C' Stenographers Limited Departmental Competitive Examination, 2026",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf",
+   "date": "2026-11-17T11:30:22.772Z"
+  },
+  {
+   "id": "7vsqx2sb6kurcbydk0841",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Combined Higher Secondary (10+2) Level Examination, 2025 (Tier-II): Uploading of Final Answer Key(s) along with Candidates’ Response Sheet(s) and Marks of candidates",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/answer_key_17112026.pdf",
+   "date": "2026-11-17T01:39:17.434Z"
+  },
+  {
+   "id": "6v986pkyn88b6tz1cjjyn",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Sub-Inspector in Delhi Police and CAPFs Examination, 2025: Corrigendum to PET/PST Result published on 29.10.2026",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/corrigendum_16112026.pdf",
+   "date": "2026-11-16T08:42:16.168Z"
+  },
+  {
    "id": "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-16112026",
    "source": "Kerala PSC",
    "type": "Notification",
+   "hiring": true,
    "title": "EXTRA ORDINARY GAZETTE DATE 16/11/2026 (CAT.NO.175/2026 TO CAT.NO.192/2026), last date 16-12-2026",
    "link": "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-16112026",
-   "date": "2026-11-16T00:00:00+05:30"
+   "date": "2026-11-16T00:00:00+05:30",
+   "last": "2026-12-16"
+  },
+  {
+   "id": "1e2qp6zc587qlac0nezbe",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Information regarding the city of examination and admission certificate for the candidates of Sub-Inspector in Delhi Police and Central Armed Police Forces Examination, 2026 (Paper-I).",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/City%20live%20CPO%20Exam%20notice_13112026.pdf",
+   "date": "2026-11-13T13:18:24.025Z"
+  },
+  {
+   "id": "1997jbnok58mxwixyntdm",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Identity Verification (IV) for the candidates shortlisted in FRTA of Combined Hindi Translators Examination, 2025 - reg.",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/CHT%202025%20FRTA%20notice%2007112026.pdf",
+   "date": "2026-11-07T15:35:11.515Z"
+  },
+  {
+   "id": "46l1ioei1wmu889jygtld",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Information regarding city of examination and Admit Card for the candidates of CGEPT-01/27 and 02/27 batches",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Englishnotice_06112026.pdf",
+   "date": "2026-11-06T11:26:21.544Z"
+  },
+  {
+   "id": "l5cx3fnox6070s52jhzmz",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Combined Hindi Translators Examination, 2025 - Declaration of First Round of Tentative Allocation (FRTA)",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_05112026.pdf",
+   "date": "2026-11-05T09:30:15.085Z"
+  },
+  {
+   "id": "jbr9mitm6dn46ef7h073c",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Combined Graduate Level Examination, 2026 (Tier-I):Uploading of Candidate’s Response Sheet(s) along with Tentative Answer Keys and inviting challenges thereon",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_04112026.pdf",
+   "date": "2026-11-04T12:15:37.704Z"
+  },
+  {
+   "id": "osicuszlrfzbqpj54m68w",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Engagement of retired Central Government Officer as Consultant in Staff Selection Commission (HQ)",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/circular_04112026.pdf",
+   "date": "2026-11-04T12:05:30.550Z"
+  },
+  {
+   "id": "q5qc0zgw8hg6itzr5jwzv",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Constable (GD) in Central Armed Police Forces (CAPFs) and SSF, and Rifleman (GD) in Assam Rifles Examination, 2026: Uploading of Final Answer Keys along with Question Papers cum Response Sheets and Marks of Computer Based Examination(CBE)",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_03112026.pdf",
+   "date": "2026-11-03T11:37:46.120Z"
+  },
+  {
+   "id": "n8tz5b1qsch7uibcchn7u",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Important Notice-Dates of CGEPT, 2027, Annual Skill Test, 2025 and SI in DP and CAPFs, Exam, 2025",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Exams_notice_02112026.pdf",
+   "date": "2026-11-02T13:35:03.540Z"
   },
   {
    "id": "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30102026",
    "source": "Kerala PSC",
    "type": "Notification",
+   "hiring": true,
    "title": "EXTRA ORDINARY GAZETTE DATE 30/10/2026 (CAT.NO.162/2026 TO 173/2026), last date 02-12-2026",
    "link": "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30102026",
-   "date": "2026-10-30T00:00:00+05:30"
+   "date": "2026-10-30T00:00:00+05:30",
+   "last": "2026-12-02"
+  },
+  {
+   "id": "5ufxf0ts6671mcxh451qs",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Sub-Inspector in Delhi Police and Central Armed Police Forces Examination, 2025: Declaration of result of PET/PST to shortlist candidates for appearing in Paper-II.",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_29102026.pdf",
+   "date": "2026-10-29T09:24:58.805Z"
+  },
+  {
+   "id": "5jfpb0tey9le4bsgd207x",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Important Notice - Revised dates for Junior Engineer Examination, 2026 and Sub-Inspector in Delhi Police and Central Armed Police Forces Examination, 2026.",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important%20notice_revised_dated_26_10_2026.pdf",
+   "date": "2026-10-26T13:07:31.342Z"
+  },
+  {
+   "id": "p6htr8jumvefqk0l4h2dg",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Information regarding the city of examination and Admission Certificate for the candidates of Junior Engineer Examination, 2026 (Computer Based Examination) Paper-I",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/JE_2026_City_Live_Notice_23102026.pdf",
+   "date": "2026-10-23T16:59:45.637Z"
+  },
+  {
+   "id": "c96uok9wtnz6h5z0kfopt",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Tentative Vacancy of Grade 'C' Stenographers Limited Departmental Competitive Examination, 2025",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/tentative_vacancies_24102026.pdf",
+   "date": "2026-10-23T11:02:28.718Z"
+  },
+  {
+   "id": "hv72inihlv3c3rp1ni034",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Constable (GD) in Central Armed Police Forces (CAPFs) and SSF, and Rifleman (GD) in Assam Rifles Examination, 2026– Information regarding status of categories of shortlisted candidates",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_23102026.pdf",
+   "date": "2026-10-23T07:57:09.548Z"
+  },
+  {
+   "id": "4c7ljfaennt7oqjhq34mu",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Constable (GD) in Central Armed Police Forces (CAPFs) and SSF, and Rifleman (GD) in Assam Rifles Examination, 2026– Shortlisting of candidates to appear in Physical Efficiency Test (PET)/Physical Standard Test (PST)",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_12102026.pdf",
+   "date": "2026-10-12T13:17:07.360Z"
+  },
+  {
+   "id": "bbw0ks6t0zkinggae5ywv",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Phase-XIV/2026/Selection Posts Examination - Uploading of Candidate’s Response Sheet(s) along with Tentative Answer Keys and inviting challenges thereon",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_rhq.pdf",
+   "date": "2026-10-09T10:34:40.589Z"
+  },
+  {
+   "id": "psw9qwjtvvz9qzyxzc5yl",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Tentative Vacancies of Junior Engineer Examination, 2026.",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/JE_Tentative_Vacancy_08102026.pdf",
+   "date": "2026-10-08T07:43:05.605Z"
+  },
+  {
+   "id": "wtu0oigqapytu2kei0kp7",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Stenographer Grade 'C' and 'D' Examination, 2025: Uploading Marks of CBE and Skill Test",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Final_Marks_Writeup_07102026.pdf",
+   "date": "2026-10-07T13:44:58.738Z"
+  },
+  {
+   "id": "032axg8peetdg1f0f8bs1",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Combined Higher Secondary (10+2) Level Examination, 2025: Declaration of Final Result",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_final_chsl_2025_07102026.pdf",
+   "date": "2026-10-07T13:40:47.800Z"
+  },
+  {
+   "id": "4kl4na9q0to0q2s07qgcx",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Multi Tasking (Non-Technical) Staff, and Havaldar (CBIC and CBN) Examination, 2025: Declaration of additional result of Computer Based Examination to shortlist candidates for PET/ PST for the post of Havaldar.",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_07102026.pdf",
+   "date": "2026-10-07T07:38:43.958Z"
+  },
+  {
+   "id": "9paboeatqo0fvg36xpylu",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "NOTIFICATION FOR RECRUITMENT OF ENROLLED PERSONS IN THE INDIAN COAST GUARD THROUGH COAST GUARD ENROLLED PERSONS TEST (CGEPT) –BATCHES 01/2027 and 02/2027",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/advertisement_06102026.pdf",
+   "date": "2026-10-06T12:44:50.498Z",
+   "hiring": true
+  },
+  {
+   "id": "iy1ohvozsq9qq5l34roy4",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Important Notice - Schedule of Examinations",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_01102026.pdf",
+   "date": "2026-10-01T12:43:07.517Z"
+  },
+  {
+   "id": "ov25zsduz2sgmcdn6egrt",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Cancellation Notice for the post of 'Junior Technical Officer', Post Code KK13526, advertised under Selection Posts Examination, Phase-XIV/2026",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_KK13526_01102026.pdf",
+   "date": "2026-10-01T08:48:06.178Z"
+  },
+  {
+   "id": "4o3qezyhjhk7550mpr6lm",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Cancellation Notice for the post of 'Agriculture Assistant', Post Code KK11426, advertised under Selection Posts Examination, Phase-XIV/2026",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_KK11426_01102026.pdf",
+   "date": "2026-10-01T08:47:09.180Z"
   },
   {
    "id": "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30092026",
    "source": "Kerala PSC",
    "type": "Notification",
+   "hiring": true,
    "title": "EXTRA ORDINARY GAZETTE DATE 30/09/2026 (CAT.NO.151/2026 TO CAT.NO.161/2026), last date 04-11-2026",
    "link": "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30092026",
-   "date": "2026-09-30T00:00:00+05:30"
+   "date": "2026-09-30T00:00:00+05:30",
+   "last": "2026-11-04"
+  },
+  {
+   "id": "kdskp1am38v97158ev52g",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Important Notice- Grade 'C' Stenographers Limited Departmental Competitive Examination, 2025",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_25092026.pdf",
+   "date": "2026-09-25T11:01:09.946Z"
+  },
+  {
+   "id": "qsoz5f2593gueisi9550p",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Tentative Vacancy of Combined Graduate Level Examination, 2026 as on 24.09.2026",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Tentative_vacancy_CGLE2026_24092026.pdf",
+   "date": "2026-09-24T11:53:36.250Z"
+  },
+  {
+   "id": "q545vtli5t730h90p62b2",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Stenographer Grade C and D Examination 2026 : Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s) and inviting challenges thereon",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Approved_WriteUp_23092026.pdf",
+   "date": "2026-09-23T17:00:52.733Z"
+  },
+  {
+   "id": "rpuu8bds277opkjvohk1u",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Stenographer Grade C and D Examination 2026, Addendum: Mandatory use of Mangal Font in Hindi Typing/Skill Test for Stenographer Grade ‘C’ and ‘D’ Examination-2026",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/addendum_23092026.pdf",
+   "date": "2026-09-23T15:06:10.260Z"
+  },
+  {
+   "id": "2hl504dhub0ozf4znws8g",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Information regarding the city of examination and Admission Certificate for the candidates of Combined Graduate level Examination, 2026 (Tier-I)",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/cgle_2026_city_live_21092026.pdf",
+   "date": "2026-09-21T18:12:30.985Z"
+  },
+  {
+   "id": "qu4a0e5nm68m2ackh5sjj",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Combined Hindi Translators Examination, 2026: Uploading of Tentative Answer Key(s) along with Candidates’ Response Sheet(s)",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_21092026.pdf",
+   "date": "2026-09-21T17:24:27.893Z"
+  },
+  {
+   "id": "wdh6atwix315qq5kwjdos",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Grade 'C' Stenographers Limited Departmental Competitive Examination, 2025 : Uploading of Final Answer Key and Final Marks",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_finalanswerkey_17092026.pdf",
+   "date": "2026-09-17T12:42:07.766Z"
+  },
+  {
+   "id": "2d062fxo155eecu7aw4f9",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Important Notice - Junior Engineer Examination, 2026",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/English_JE_17092026.pdf",
+   "date": "2026-09-17T10:43:53.946Z"
+  },
+  {
+   "id": "rqi16gcexo98epgb3jt29",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Recruitment of Scientific Assistant in IMD through Junior Engineer Examination, 2026",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_16092026.pdf",
+   "date": "2026-09-16T06:41:14.900Z",
+   "hiring": true
+  },
+  {
+   "id": "knylq6kego1yuc00bxa6l",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Phase-VIII/2020/Selection Posts and Phase-X/2022/Selection Posts and Ladakh/2022 Examinations – Declaration of Marks of Computer Based Examination",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_selectionpost_14092026.pdf",
+   "date": "2026-09-14T16:46:37.816Z"
+  },
+  {
+   "id": "8izvhc6fuh962gwvwiu4r",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Important Notice - Schedule of Examination.",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important%20Notice%202026_cgle_2026_12092026.pdf",
+   "date": "2026-09-12T12:36:48.395Z"
+  },
+  {
+   "id": "bgxqbyckjzkdayd2n6vun",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "IMPORTANT NOTICE - Instructions for PwBD Candidates with Locomotor Disability for Selection Post",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_11092026.pdf",
+   "date": "2026-09-11T10:02:49.619Z"
+  },
+  {
+   "id": "u5sd584nsvenzcjlyl9lu",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Calling Options/Preferences by CBIC from selected candidates for the post of Stenographer Grade II/Grade D for allocation of Zones/Formations - Stenographer Grade C and D Examination, 2025-reg",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Stenographer_GradeD_10092026.pdf",
+   "date": "2026-09-11T04:49:42.938Z"
+  },
+  {
+   "id": "tcdqkpf6dxehxjt1n1ivw",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Calling Options/Preferences by CBIC from selected candidates for the post of Stenographer Grade I/Grade C for allocation of Zones/Formations - Stenographer Grade C and D Examination, 2025- reg.",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Stenographer_GradeC_10092026.pdf",
+   "date": "2026-09-11T04:49:06.356Z"
+  },
+  {
+   "id": "tzb7yxig5rqssipf0qlte",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Notice of Sub-Inspector in Delhi Police and Central Armed Police Forces Examination, 2026.",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_capf_2026.pdf",
+   "date": "2026-09-10T07:35:10.190Z",
+   "hiring": true
+  },
+  {
+   "id": "qib1ol5bl5h2fimwg9c5b",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Addendum- Notice of Junior Engineer Examination, 2026",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Addendum_JE_10092026.pdf",
+   "date": "2026-09-10T05:22:40.004Z"
+  },
+  {
+   "id": "ebnvgls4sxk52fz4gr04w",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Declaration of Result of Annual Departmental Typing Test, 2024",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Result_writeup_typing_09092026.pdf",
+   "date": "2026-09-09T14:46:05.455Z"
+  },
+  {
+   "id": "azh58gykdk64vrk03c799",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Declaration of Result of Annual Departmental Stenography Test, 2024",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Result_writeup_stenography_09092026.pdf",
+   "date": "2026-09-09T14:45:07.280Z"
+  },
+  {
+   "id": "jz70snhcl6wocxrbnkc8t",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Assistant Section Officer/ Assistant Grade Limited Departmental Competitive Examination, 2025: Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s).",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Write_up_answerkey_09092026.pdf",
+   "date": "2026-09-09T13:46:49.067Z"
+  },
+  {
+   "id": "wbg1kvmx3j6atttdle3mc",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Senior Secretariat Assistant/ Upper Division Clerk Grade Limited Departmental Competitive Examination, 2025: Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s).",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Writeup_09092026.pdf",
+   "date": "2026-09-09T13:32:33.750Z"
+  },
+  {
+   "id": "p3182rsztta8b1o9gy096",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Junior Secretariat Assistant/ Lower Division Clerk Grade Limited Departmental Competitive Examination, 2025: Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s)",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Write_up_09092026.pdf",
+   "date": "2026-09-09T13:30:28.680Z"
+  },
+  {
+   "id": "ofowjsqpn28u5irmoi7hk",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Senior Secretariat Assistant / Upper Division Clerk Grade Limited Departmental Competitive Examination, 2025 [Central Secretariat Clerical Service (CSCS) Cadre of Department of Personnel and Training (DoPT)]: Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s).",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_tentative_answer_key_09092026.pdf",
+   "date": "2026-09-09T13:29:05.409Z"
+  },
+  {
+   "id": "k8jfauxzn0ncwyph0wda6",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Final Vacancies of Combined Hindi Translators Examination, 2025 (as on 08.09.2026)",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Final_Vacancies_08092026.pdf",
+   "date": "2026-09-08T13:24:57.675Z"
+  },
+  {
+   "id": "a5czrx39fmog6wdcxp1pp",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Combined Hindi Translators Examination, 2025: Sample Option-cum-Preference Form",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Sample_Option_Form_CHTE_2025_08092026.pdf",
+   "date": "2026-09-08T13:24:29.464Z"
+  },
+  {
+   "id": "cue4f36rte1h7wizdlm93",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Combined Hindi Translators Examination, 2025: Important Notice regarding Option-cum-Preference Form",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important_Notice_Option_Form_CHTE_2025_08092026.pdf",
+   "date": "2026-09-08T13:24:02.495Z"
+  },
+  {
+   "id": "rygnpyv1p9n2u70lvnd7v",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Information regarding the city of examination and Admission Certificate for the candidates of Phase-XIV/2026/Selection Posts Examination (CBE)",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_for_selectionpost_08092026.pdf",
+   "date": "2026-09-08T13:19:29.417Z"
+  },
+  {
+   "id": "7o3nzmpio3jf7m06ipea3",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Tentative vacancy of Assistant Section Officer/Assistant Grade Limited Departmental Competitive Examination, 2025",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Tentative_vacancies_08092026.pdf",
+   "date": "2026-09-08T11:51:51.146Z"
+  },
+  {
+   "id": "dd7znmp89av4jzgqnu2o2",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Notice of Combined Higher Secondary (10+2) Level Examination, 2026",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_chsle_2026.pdf",
+   "date": "2026-09-07T15:59:02.300Z",
+   "hiring": true
+  },
+  {
+   "id": "i40468mk5wj5l2j4gyd61",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Verification of Compensatory Time / Scribe Entitlement and Document Examination for PwBD Candidates with Locomotor Disability",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important%20Notice.pdf",
+   "date": "2026-09-07T12:56:12.148Z"
+  },
+  {
+   "id": "p39ngo5uu9pxp8kpqp5v2",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Advisory to Candidates and Exam Functionaries for Computer Based Examinations of SSC",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/ADVISORY.pdf",
+   "date": "2026-09-07T07:09:31.183Z"
+  },
+  {
+   "id": "mnk2pahkt4m53d0puz16c",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Information regarding the city of examination and Admission Certificate for the candidates of Combined Hindi Translator Examination, 2026(Tier-I) and Stenographer Grade 'C' and 'D' Examination, 2026 (Tier-I) - Corrigendum",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/cht_2026_steno_2026_corrigendum_03092026.pdf",
+   "date": "2026-09-03T18:28:32.028Z"
+  },
+  {
+   "id": "xt78tm0814jiq5e3k7a5n",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Head Constable {Assistant Wireless Operator (AWO)/Tele-Printer Operator (TPO)} in Delhi Police Examination, 2025: Corrigendum - Conduct of PE and MT",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_DPHCT_03092026.pdf",
+   "date": "2026-09-03T12:02:30.617Z"
+  },
+  {
+   "id": "urrsdfei3j6vtqlwmhwgt",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Constable (Executive) Male and Female in the Delhi Police Examination, 2025: Corrigendum- Conduct of PE and MT.",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_DPCE2025_03092026.pdf",
+   "date": "2026-09-03T12:01:02.823Z"
+  },
+  {
+   "id": "m0ycy569p17541off865p",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Head Constable (Ministerial) in Delhi Police Examination, 2025: Corrigendum- Conduct of PE and MT",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_DPHCM2025_03092026.pdf",
+   "date": "2026-09-03T11:59:40.044Z"
+  },
+  {
+   "id": "0aobvy9garqp03jpbqcsn",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Constable (Driver) Male in Delhi Police Examination, 2025: Corrigendum- Conduct of PE and MT",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_DPCD2025_03092026.pdf",
+   "date": "2026-09-03T11:58:10.234Z"
+  },
+  {
+   "id": "r7tegjkyts4r2sht4ec5b",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Notice of Junior Engineer Examination, 2026",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_je_2026.pdf",
+   "date": "2026-09-02T12:38:43.600Z",
+   "hiring": true
+  },
+  {
+   "id": "pl0brupjdwdgfnk93e2rh",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Information regarding the city of examination and Admission Certificate for the candidates of Combined Hindi Translator Examination, 2026(Tier-I) and Stenographer Grade 'C' and 'D' Examination, 2026 (Tier-I).",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_31082026.pdf",
+   "date": "2026-08-31T13:05:00.392Z"
+  },
+  {
+   "id": "v754mtooajic93lvx8aci",
+   "source": "SSC",
+   "type": "Notice",
+   "title": "Important Notice-revised dates for Stenographer Grade 'C' and 'D' Examination, 2026",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Steno_2026_Dates_31082026.pdf",
+   "date": "2026-08-31T11:05:00.392Z"
   },
   {
    "id": "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-31082026",
    "source": "Kerala PSC",
    "type": "Notification",
+   "hiring": true,
    "title": "EXTRA ORDINARY GAZETTE DATE 31/08/2026 (CAT.NO : 130/2026 TO CAT.NO : 150/2026), last date 07-10-2026",
    "link": "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-31082026",
-   "date": "2026-08-31T00:00:00+05:30"
+   "date": "2026-08-31T00:00:00+05:30",
+   "last": "2026-10-07"
   },
   {
    "id": "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30072026",
    "source": "Kerala PSC",
    "type": "Notification",
+   "hiring": true,
    "title": "EXTRA ORDINARY GAZETTE DATE 30/07/2026 (CAT.NO : 73/2026 TO CAT.NO : 128/2026), last date 02-09-2026",
    "link": "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30072026",
-   "date": "2026-07-30T00:00:00+05:30"
+   "date": "2026-07-30T00:00:00+05:30",
+   "last": "2026-09-02"
   },
   {
    "id": "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30062026",
    "source": "Kerala PSC",
    "type": "Notification",
+   "hiring": true,
    "title": "EXTRA ORDINARY GAZETTE DATE 30/06/2026 (CAT.NO : 39/2026 TO CAT.NO : 72/2026), last date 05-08-2026",
    "link": "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30062026",
-   "date": "2026-06-30T00:00:00+05:30"
+   "date": "2026-06-30T00:00:00+05:30",
+   "last": "2026-08-05"
   },
   {
    "id": "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30052026",
    "source": "Kerala PSC",
    "type": "Notification",
+   "hiring": true,
    "title": "EXTRA ORDINARY GAZETTE DATE 30/05/2026 (CAT.NO : 23/2026 TO CAT.NO : 38/2026), last date 01-07-2026",
    "link": "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30052026",
-   "date": "2026-05-30T00:00:00+05:30"
+   "date": "2026-05-30T00:00:00+05:30",
+   "last": "2026-07-01"
   },
   {
    "id": "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30042026",
    "source": "Kerala PSC",
    "type": "Notification",
+   "hiring": true,
    "title": "EXTRA ORDINARY GAZETTE DATE 30/04/2026 (CAT.NO : 19/2026 TO CAT.NO : 22/2026), last date 03-06-2026",
    "link": "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30042026",
-   "date": "2026-04-30T00:00:00+05:30"
+   "date": "2026-04-30T00:00:00+05:30",
+   "last": "2026-06-03"
   }
  ]
 }

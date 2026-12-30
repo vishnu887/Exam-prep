@@ -145,25 +145,38 @@ Real questions from the UPSC papers and the general part of Kerala PSC papers, w
 - The exams share one set of questions, so do not add these numbers together. The 280 English questions come from Kerala PSC papers.
 - NDA and CAPF have real papers but no mock test of their own.
 
-## Maths and reasoning by type
+## Maths, reasoning and physics by type
 
-24 types and 83 kinds of question. Each type has its formula or method, new practice questions with worked answers, and real questions from past papers. The real ones are already counted in the totals above.
+28 types and 155 kinds of question. Each type has its formula or method, new practice questions with worked answers, and real questions from past papers. The real ones are already counted in the totals above.
 
-| Maths | Real | Reasoning | Real | Higher maths | Real |
+| Maths | Real | Reasoning | Real | Higher maths and physics | Real |
 |---|---:|---|---:|---|---:|
-| Speed & Distance | 29 | Odd one out | 34 | Geometry | 6 |
-| Averages | 29 | Series | 29 | Algebra | 2 |
-| Percentages | 27 | Directions | 19 | Trigonometry | 1 |
-| Profit & Loss | 23 | Calendar | 19 | | |
+| Speed & Distance | 30 | Odd one out | 35 | Physics sums | 10 |
+| Averages | 29 | Series | 29 | Geometry | 6 |
+| Percentages | 26 | Calendar | 20 | Algebra | 2 |
+| Profit & Loss | 23 | Directions | 19 | Trigonometry | 1 |
 | SI & CI | 18 | Clocks | 18 | | |
 | Ages | 18 | Rank in a row | 14 | | |
-| Mensuration | 15 | Coding | 12 | | |
-| HCF & LCM | 13 | Analogies | 10 | | |
-| Ratio & Proportion | 13 | Family relations | 9 | | |
-| Time & Work | 10 | | | | |
-| Progressions | 8 | | | | |
+| Numbers | 18 | Coding | 12 | | |
+| Mensuration | 17 | Analogies | 10 | | |
+| HCF & LCM | 15 | Family relations | 9 | | |
+| Ratio & Proportion | 13 | Changed signs | 3 | | |
+| Time & Work | 11 | | | | |
+| Progressions | 10 | | | | |
+| Simple equations | 3 | | | | |
 | Mixtures | 1 | | | | |
-| **Total** | **204** | **Total** | **164** | **Total** | **9** |
+| **Total** | **232** | **Total** | **169** | **Total** | **19** |
+
+New practice was added for formulas the real papers ask:
+
+- **Numbers:** perfect squares, last digit, factors, primes, swapped digits, handshakes
+- **Simple equations** and **changed signs** (+ means ×, and so on)
+- **Averages:** two groups, a wrong entry, a new person. **Percentages:** election votes, failed in both subjects
+- **Profit:** selling price of some = cost price of others, two sales at the same price. **Interest:** half-yearly, rate from CI and SI
+- **Speed:** there and back, two trains. **Work:** more workers join, one leaves
+- **Mensuration:** melting balls, ratios of sizes, circles. **Progressions:** middle term, geometric progression
+- **Physics sums:** force, momentum, energy, electricity, mirrors, gases, gravity, waves
+- **Business sums** has a formula card only, no practice
 
 ## Features
 
@@ -181,14 +194,19 @@ Real questions from the UPSC papers and the general part of Kerala PSC papers, w
 **Learning**
 
 - **Mistake notebook:** saves wrong answers and bookmarks, and lets you try them again
-- **Formulas:** 50 formula and method cards, with search and a self-test
+- **Formulas:** 78 formula and method cards, with search and a self-test
 - **English:** 23 lessons and 328 flashcards, listed above
 - **Syllabus:** 54 topics to tick (Kerala PSC 15, SSC 24, RRB 15)
 - **Progress:** daily streak and accuracy
 
 **Alerts**
 
-- The latest Kerala PSC and SSC notices, 50 now, with official links and a red badge for new ones. Set to update every 6 hours.
+- **State Govt** and **Central Govt** are separate.
+- Jobs you can apply for now come first, with the last date. Kerala PSC jobs are listed post by post, each with its official PDF.
+- Rank lists, short lists, results, answer keys, admit cards and closed jobs are under "Other updates".
+- The red badge is only for new jobs. Set to update every 6 hours.
+- State is Kerala PSC. Central is SSC and UPSC. **Railway and bank sites cannot be checked**, so the app only links to them.
+- SSC notices and UPSC direct recruitment show no last date in the list, so the app shows them for 35 days. Read the last date in the PDF.
 
 **App**
 

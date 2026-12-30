@@ -532,58 +532,410 @@ const MAKERS = {
     const k = rnd(5, 50), d = 2 * k;
     return [`The angle of elevation of a tower's top is 30°. After walking ${d} m straight towards the tower it is 60°. How high is the tower?`, root3(k), [root3(d), `${d} m`, `${k} m`, root3(k + 1)],
       `If the height is h, the distances are h√3 and h/√3. The difference is 2h/√3 = ${d}, so h = ${k}√3 m.`, String];
+  },
+
+  // Kinds the real papers ask that had no practice before.
+  avgGroups() {
+    const p = rnd(1, 4), q = p % 4 + 1, k = rnd(2, 6) * 5, e = rnd(1, 4), a = rnd(20, 50), b = a + (p + q) * e, x = a + q * e;
+    return [`The average mark of ${p * k} students is ${a}, and the average mark of ${q * k} other students is ${b}. What is the average mark of all of them?`,
+      x, [(a + b) / 2, a + p * e, b - 1], `Total = ${p * k} × ${a} + ${q * k} × ${b} = ${num(p * k * a + q * k * b)}. Divide by ${(p + q) * k} students = ${x}.`, num];
+  },
+  avgWrong() {
+    const n = rnd(3, 10) * 2, d = oneOf([0.5, 1, 1.5, 2]), a = rnd(45, 65), w = rnd(35, 60), r = w + n * d;
+    return [`The average weight of ${n} people was found to be ${a} kg. Later, one weight was seen to be written as ${w} kg in place of ${r} kg. What is the correct average?`,
+      a + d, [a - d, a + 2 * d, a], `The total goes up by ${r} − ${w} = ${n * d}. The average goes up by ${n * d}/${n} = ${d}, so it is ${num(a + d)} kg.`, unit('kg')];
+  },
+  avgReplace() {
+    const n = rnd(6, 20), d = rnd(1, 2), old = rnd(22, 40), x = old + n * d;
+    return [`An office has ${n} workers. One worker aged ${old} leaves and a new worker takes the place. The average age rises by ${d} year${d > 1 ? 's' : ''}. How old is the new worker?`,
+      x, [old + d, old + (n + 1) * d, old + (n - 1) * d], `New age = age of the one who left + number × rise = ${old} + ${n} × ${d} = ${x}.`, unit('years')];
+  },
+  avgFirst() {
+    const n = rnd(8, 60), k = oneOf([1, 1, 2, 3, 4, 5, 6, 7]);
+    return [`What is the average of the first ${n} ${k === 1 ? 'natural numbers' : 'multiples of ' + k}?`, k * (n + 1) / 2, [k * n / 2, k * (n + 1), k * n * (n + 1) / 2],
+      `First = ${k}, last = ${k * n}. Average = (first + last)/2 = ${num(k * (n + 1) / 2)}.`, num];
+  },
+  pctElection() {
+    const p = rnd(30, 48), total = rnd(4, 60) * 100, m = total * (100 - 2 * p) / 100;
+    return [`In an election with two candidates, one gets ${p}% of the votes and loses by ${num(m)} votes. How many votes were cast?`,
+      total, [m * 100 / (100 - p), m * 100 / p, total / 2], `The winner gets ${100 - p}%. The gap is ${100 - 2 * p}% = ${num(m)}. Total = ${num(m)} × 100/${100 - 2 * p} = ${num(total)}.`, num];
+  },
+  pctBoth() {
+    const a = rnd(20, 45), b = rnd(20, 45), c = rnd(5, 15), x = 100 - (a + b - c);
+    return [`In an exam, ${a}% of the students failed in Maths, ${b}% failed in English and ${c}% failed in both. What percentage passed in both?`,
+      x, [100 - a - b, a + b - c, 100 - c], `Failed in at least one = ${a} + ${b} − ${c} = ${a + b - c}%. Passed in both = 100 − ${a + b - c} = ${x}%.`, percent];
+  },
+  pctEqual() {
+    const p = rnd(1, 9) * 5, q = p === 45 ? 20 : p + rnd(1, 8) * 5, g = gcd(p, q), u = q / g, v = p / g;
+    return [`If ${p}% of A is equal to ${q}% of B, what is A : B?`, `${u} : ${v}`, [`${v} : ${u}`, `${u + 1} : ${v}`, `${u} : ${v + 1}`, `${u + 2} : ${v}`],
+      `${p} × A = ${q} × B, so A : B = ${q} : ${p} = ${u} : ${v}. The numbers change sides.`, String];
+  },
+  pctLeft() {
+    const s = rnd(10, 80) * 1000, a = oneOf([50, 60, 70, 75, 80]), b = oneOf([5, 10, 20]), left = s * (100 - a) * (100 - b) / 10000;
+    return [`A person spends ${a}% of a salary and gives ${b}% of the rest to charity. ${rs(left)} is left. What is the salary?`,
+      s, [left * 100 / (100 - a - b), left * 100 / a, s + 1000], `Left = ${100 - a}% × ${100 - b}% = ${num((100 - a) * (100 - b) / 100)}% of the salary. Salary = ${num(left)} × 100/${num((100 - a) * (100 - b) / 100)} = ${rs(s)}.`, rs];
+  },
+  profitCount() {
+    const [m, n] = oneOf([[10, 15], [8, 10], [20, 25], [10, 12], [5, 6], [4, 5], [20, 23], [25, 30], [10, 11], [40, 50], [25, 28]]), x = 100 * (n - m) / m;
+    return [`The selling price of ${m} pens is equal to the cost price of ${n} pens. What is the profit percentage?`, x, [100 * (n - m) / n, x + 5, n - m],
+      `Selling ${m} pens brings the cost of ${n}, so the gain is the cost of ${n - m} pens. Profit % = ${n - m}/${m} × 100 = ${num(x)}%.`, percent];
+  },
+  profitPair() {
+    const x = oneOf([5, 10, 15, 20, 25, 30, 40]), s = rnd(2, 30) * 500;
+    return [`Two tables are sold for ${rs(s)} each, one at a profit of ${x}% and the other at a loss of ${x}%. What is the result on the whole?`, -x * x / 100, [0, x * x / 100, -x / 10],
+      `Same selling price, same percent up and down: always a loss of x²/100 % = ${x} × ${x}/100 = ${num(x * x / 100)}%.`, n => n === 0 ? 'No profit, no loss' : `${num(Math.abs(n))}% ${n > 0 ? 'profit' : 'loss'}`];
+  },
+  profitGap() {
+    const cp = rnd(4, 60) * 100, l = rnd(1, 5) * 5, g = rnd(1, 5) * 5, d = cp * (l + g) / 100;
+    return [`An article is sold at a loss of ${l}%. If it were sold for ${rs(d)} more, there would be a gain of ${g}%. What is its cost price?`, cp, [d * 100 / l, d * 100 / g, cp + 100],
+      `From ${l}% loss to ${g}% gain is ${l + g}% of the cost = ${rs(d)}. Cost = ${num(d)} × 100/${l + g} = ${rs(cp)}.`, rs];
+  },
+  siExtra() {
+    const p = rnd(4, 60) * 500, t = rnd(2, 6), d = rnd(1, 4), e = p * t * d / 100;
+    return [`A sum is lent at simple interest for ${t} years. At a rate ${d}% higher, it would earn ${rs(e)} more. What is the sum?`, p, [e * 100 / t, e * 100 / d, p + 500],
+      `Extra interest = ${d}% × ${t} years = ${d * t}% of the sum. Sum = ${num(e)} × 100/${d * t} = ${rs(p)}.`, rs];
+  },
+  ciTimes() {
+    const n = rnd(2, 4), k = rnd(2, 3), t = rnd(3, 12);
+    return [`A sum becomes ${n} times itself in ${t} years at compound interest. In how many years will it become ${n ** k} times itself?`, k * t, [t * n ** (k - 1), t * (n ** k - 1) / (n - 1), t + k],
+      `${n ** k} = ${Array(k).fill(n).join(' × ')}, so it takes ${k} periods of ${t} years = ${k * t} years.`, unit('years')];
+  },
+  ciRate() {
+    const p = rnd(2, 40) * 1000, r = rnd(3, 12), si = p * r / 50, d = p * r * r / 10000;
+    return [`The compound interest on a sum for 2 years is ${rs(si + d)}. The simple interest at the same rate for the same time is ${rs(si)}. What is the rate per annum?`, r, [r / 2, 2 * r, r + 1],
+      `Simple interest for one year = ${num(si / 2)}. The extra ${num(d)} is one year's interest on it. Rate = ${num(d)}/${num(si / 2)} × 100 = ${r}%.`, percent];
+  },
+  ciNext() {
+    const a = rnd(20, 90) * 100, r = rnd(4, 15), b = a * (100 + r) / 100;
+    return [`At compound interest a sum becomes ${rs(a)} in 2 years and ${rs(b)} in 3 years. What is the rate per annum?`, r, [100 * (b - a) / b, r + 2, r / 2],
+      `The third year adds ${num(b)} − ${num(a)} = ${num(b - a)}. Rate = ${num(b - a)}/${num(a)} × 100 = ${r}%.`, percent];
+  },
+  ciHalf() {
+    const p = rnd(1, 20) * 1000, r = rnd(2, 10) * 2, ci = p * ((1 + r / 200) ** 2 - 1);
+    return [`Find the compound interest on ${rs(p)} for one year at ${r}% per annum, compounded half-yearly.`, Math.round(ci * 100) / 100, [p * r / 100, p * ((1 + r / 100) ** 2 - 1), ci / 2],
+      `Half the rate, twice the periods: ${r / 2}% for 2 half-years. CI = ${num(p)} × (1 + ${r / 2}/100)² − ${num(p)} = ${rs(ci)}.`, rs];
+  },
+  speedRound() {
+    const [x, y, l] = oneOf([[30, 20, 60], [40, 60, 120], [30, 120, 120], [60, 90, 180], [30, 60, 60], [30, 45, 90], [60, 20, 60], [40, 120, 120]]), d = l * rnd(1, 3), h = d / x + d / y;
+    return [`A person goes to a place at ${x} km/h and comes back at ${y} km/h. The whole trip takes ${h} hours. How far away is the place?`, d, [(x + y) / 2 * h / 2, 2 * d, d + 20],
+      `Distance = total time × xy/(x + y) = ${h} × ${x} × ${y}/${x + y} = ${d} km.`, unit('km')];
+  },
+  speedConvert() {
+    const k = rnd(1, 8);
+    return [`A vehicle runs at ${18 * k} km/h. How many metres does it cover in one second?`, 5 * k, [18 * k * 18 / 5, 18 * k, 5 * k + 5], `km/h to m/s: × 5/18. ${18 * k} × 5/18 = ${5 * k} m.`, unit('m')];
+  },
+  trainsCross() {
+    const k = rnd(5, 9), t = rnd(4, 12), total = 5 * k * t, l1 = Math.round(total * 0.08) * 5, v1 = rnd(35, 60), v2 = 18 * k - v1;
+    return [`Two trains, ${l1} m and ${total - l1} m long, run towards each other at ${v1} km/h and ${v2} km/h. In how many seconds do they cross each other?`, t, [total / (Math.abs(v1 - v2) * 5 / 18), l1 / (5 * k), t + 2],
+      `Opposite directions add: ${v1} + ${v2} = ${18 * k} km/h = ${5 * k} m/s. Distance = ${total} m. Time = ${total}/${5 * k} = ${t} s.`, unit('seconds')];
+  },
+  workOther() {
+    const [x, y, t] = oneOf([[10, 15, 6], [12, 24, 8], [20, 30, 12], [6, 12, 4], [12, 36, 9], [9, 18, 6], [15, 30, 10], [20, 60, 15], [30, 45, 18]]), [a, b] = rnd(0, 1) ? [x, y] : [y, x];
+    return [`A and B together finish a job in ${t} days. A alone takes ${a} days. How many days does B alone take?`, b, [a - t, a + t, (a + b) / 2],
+      `B's work in one day = 1/${t} − 1/${a} = 1/${b}. So B takes ${a} × ${t}/(${a} − ${t}) = ${b} days.`, unit('days')];
+  },
+  workLeave() {
+    const a = oneOf([10, 12, 15, 20, 24]), b = oneOf([8, 12, 16, 18, 20, 30, 36]), k = rnd(2, a - 2);
+    if (a === b || b * k % a) return MAKERS.workLeave();
+    return [`A can finish a job in ${a} days and B in ${b} days. A works alone for ${k} days and leaves. In how many days does B finish the rest?`, b - b * k / a, [b - k, b * k / a, b],
+      `A does ${k}/${a} of the job, so ${a - k}/${a} is left. B takes ${b} × ${a - k}/${a} = ${b - b * k / a} days.`, unit('days')];
+  },
+  workMore() {
+    const p = rnd(2, 5), q = rnd(1, 3), j = rnd(1, 6) * 5, s = rnd(2, 6), k = rnd(2, 10), d = k + (p + q) * s, x = p * s;
+    return [`${p * j} workers can finish a job in ${d} days. After ${k} days, ${q * j} more workers join them. In how many more days will the job be finished?`, x, [d - k, x + k, x + 2],
+      `Work left = ${p * j} × (${d} − ${k}) = ${p * j * (d - k)} worker-days. Now there are ${(p + q) * j} workers: ${p * j * (d - k)}/${(p + q) * j} = ${x} days.`, unit('days')];
+  },
+  workHours() {
+    const [m1, m2] = [rnd(2, 12) * 5, rnd(2, 12) * 5], [h1, h2] = [rnd(5, 10), rnd(5, 10)], d1 = rnd(6, 30), x = m1 * h1 * d1 / (m2 * h2);
+    if (m1 === m2 || h1 === h2 || x % 1 || x < 3) return MAKERS.workHours();
+    return [`${m1} workers, working ${h1} hours a day, finish a job in ${d1} days. In how many days will ${m2} workers finish it, working ${h2} hours a day?`, x, [m1 * d1 / m2, d1 * h1 / h2, x + 3],
+      `M1 × H1 × D1 = M2 × H2 × D2. Days = ${m1} × ${h1} × ${d1}/(${m2} × ${h2}) = ${x}.`, unit('days')];
+  },
+  hcfOf() {
+    const h = rnd(3, 18), [p, q, r] = oneOf([[2, 3, 5], [3, 4, 7], [2, 5, 9], [4, 5, 6], [1, 5, 6], [2, 3, 8]]);
+    return [`Find the HCF of ${p * h}, ${q * h} and ${r * h}.`, h, [2 * h, 3 * h, p * h], `${p * h} = ${h} × ${p}, ${q * h} = ${h} × ${q}, ${r * h} = ${h} × ${r}. No number above 1 divides ${p}, ${q} and ${r}, so the HCF is ${h}.`, num];
+  },
+  lcmOf() {
+    const [a, b, c] = oneOf([[12, 16, 18], [36, 50, 75], [10, 12, 15], [8, 14, 21], [9, 12, 18], [15, 20, 25], [6, 10, 14], [16, 20, 24], [12, 21, 28]]), l2 = a * b / gcd(a, b), l = l2 * c / gcd(l2, c);
+    return [`Find the LCM of ${a}, ${b} and ${c}.`, l, [2 * l, l / 2, a * b * c], `LCM of ${a} and ${b} = ${a} × ${b}/${gcd(a, b)} = ${l2}. LCM of ${l2} and ${c} = ${l2} × ${c}/${gcd(l2, c)} = ${num(l)}.`, num];
+  },
+  lcmRemainder() {
+    const [a, b, c] = oneOf([[8, 9, 10], [12, 15, 20], [6, 8, 12], [9, 12, 15], [10, 15, 25], [12, 16, 18], [6, 9, 15]]), r = rnd(1, 5), l2 = a * b / gcd(a, b), l = l2 * c / gcd(l2, c);
+    return [`Which is the smallest number above ${c} that leaves a remainder of ${r} when it is divided by ${a}, ${b} and ${c}?`, l + r, [l, l - r, 2 * l + r], `LCM of ${a}, ${b} and ${c} = ${l}. Add the remainder: ${l} + ${r} = ${l + r}.`, num];
+  },
+  ageBefore() {
+    const n = rnd(3, 5), m = n + rnd(1, 4), y = rnd(2, 10), s = y * (m - 1) / (m - n);
+    if (s % 1 || s <= y || n * s > 75 || (n - 1) * s < 18) return MAKERS.ageBefore();
+    return [`A father is now ${n} times as old as his son. ${y} years ago he was ${m} times as old as his son. How old is the son now?`, s, [n * s, s - y, s + y],
+      `${n}s − ${y} = ${m}(s − ${y}), so s = ${y} × ${m - 1}/${m - n} = ${s}.`, unit('years')];
+  },
+  ageGap() {
+    const [p, q] = oneOf([[7, 3], [5, 2], [7, 2], [8, 3], [9, 4]]), k = rnd(5, 8);
+    return [`The ages of a mother and her daughter are in the ratio ${p} : ${q}. The mother is ${(p - q) * k} years older. How old is the daughter?`, q * k, [p * k, (p - q) * k, q * k + k],
+      `${p} − ${q} = ${p - q} parts = ${(p - q) * k} years, so one part = ${k}. Daughter = ${q} × ${k} = ${q * k}.`, unit('years')];
+  },
+  ageLater() {
+    const [a, b] = oneOf([[3, 5], [2, 3], [4, 5], [5, 6], [9, 10], [3, 4]]), k = rnd(2, 8), y = rnd(3, 12), g = gcd(a * k + y, b * k + y), c = (a * k + y) / g, d = (b * k + y) / g, [one, two] = shuffle(NAMES);
+    return [`The ages of ${one} and ${two} are in the ratio ${a} : ${b}. After ${y} years the ratio will be ${c} : ${d}. How old is ${one} now?`, a * k, [b * k, a * k + y, (a + 1) * k],
+      `(${a}k + ${y})/(${b}k + ${y}) = ${c}/${d} gives k = ${k}. ${one} is ${a} × ${k} = ${a * k}.`, unit('years')];
+  },
+  ratioJoin() {
+    const [a, b] = oneOf([[2, 3], [4, 7], [3, 4], [5, 3]]), [c, d] = oneOf([[4, 5], [9, 13], [5, 8], [2, 5]]), k = rnd(2, 9), t = (a * c + b * c + b * d) * k;
+    return [`The sum of three numbers is ${num(t)}. The first and second are in the ratio ${a} : ${b}, and the second and third are in the ratio ${c} : ${d}. What is the second number?`, b * c * k, [a * c * k, b * d * k, t / 3],
+      `Make the second equal: ${a * c} : ${b * c} : ${b * d}. One part = ${num(t)}/${a * c + b * c + b * d} = ${k}. Second = ${b * c} × ${k} = ${b * c * k}.`, num];
+  },
+  ratioProduct() {
+    const [a, b] = oneOf([[3, 4], [2, 3], [3, 5], [4, 5], [2, 5], [5, 7]]), k = rnd(3, 14);
+    return [`Two numbers are in the ratio ${a} : ${b} and their product is ${num(a * b * k * k)}. What is the smaller number?`, a * k, [b * k, k, a * k + a],
+      `${a}k × ${b}k = ${num(a * b * k * k)}, so k² = ${k * k} and k = ${k}. Smaller = ${a} × ${k} = ${a * k}.`, num];
+  },
+  ratioCoins() {
+    const [a, b, c] = shuffle([2, 3, 4, 5, 6, 7, 8, 9]), k = rnd(3, 12), one = 2 * a + 5 * b + 10 * c;
+    return [`A bag has Rs. 2, Rs. 5 and Rs. 10 coins in the ratio ${a} : ${b} : ${c}. Their total value is ${rs(one * k)}. How many Rs. 5 coins are there?`, b * k, [a * k, c * k, k],
+      `One set is worth 2 × ${a} + 5 × ${b} + 10 × ${c} = Rs. ${one}. Sets = ${num(one * k)}/${one} = ${k}. Rs. 5 coins = ${b} × ${k} = ${b * k}.`, num];
+  },
+  ratioFourth() {
+    const a = rnd(2, 9), b = a + rnd(1, 9), k = rnd(3, 12);
+    return [`If ${a} : ${b} = x : ${b * k}, what is x?`, a * k, [b * k, k, a * k + a], `x = ${a} × ${b * k}/${b} = ${a * k}.`, num];
+  },
+  apDiff() {
+    const m = rnd(3, 9), n = m + rnd(4, 12), d = rnd(2, 9), a = rnd(1, 20), A = a + (m - 1) * d, B = a + (n - 1) * d;
+    return [`The ${ord(m)} term of an arithmetic progression is ${A} and the ${ord(n)} term is ${B}. What is the common difference?`, d, [(B - A) / n, d + 1, 2 * d],
+      `Difference = (${B} − ${A})/(${n} − ${m}) = ${B - A}/${n - m} = ${d}.`, num];
+  },
+  apMiddle() {
+    const k = rnd(3, 12), t = rnd(8, 40), n = 2 * k - 1;
+    return [`The ${ord(k)} term of an arithmetic progression is ${t}. What is the sum of its first ${n} terms?`, n * t, [k * t, 2 * k * t, (n - 1) * t],
+      `The ${ord(k)} is the middle one of ${n} terms, so it is their average. Sum = ${n} × ${t} = ${num(n * t)}.`, num];
+  },
+  gpTerm() {
+    const r = rnd(2, 3), a = rnd(1, 5), n = r === 2 ? rnd(6, 10) : rnd(5, 7), x = a * r ** (n - 1);
+    return [`What is the ${ord(n)} term of the series ${a}, ${a * r}, ${a * r * r}, ...?`, x, [x / r, x * r, a + (n - 1) * (a * r - a)],
+      `Each term is × ${r}. The ${ord(n)} term = first × ratio to the power (n − 1) = ${a} × ${num(r ** (n - 1))} = ${num(x)}.`, num];
+  },
+  mensMelt() {
+    const [a, b, c, x] = oneOf([[3, 4, 5, 6], [1, 6, 8, 9]]), k = rnd(1, 4);
+    return [`Three metal balls of radius ${a * k} cm, ${b * k} cm and ${c * k} cm are melted to make one ball. What is its radius?`, x * k, [(a + b + c) * k, (a + b) * k, x * k + 1],
+      `The volume stays the same, so add the cubes: ${(a * k) ** 3} + ${(b * k) ** 3} + ${(c * k) ** 3} = ${(x * k) ** 3} = ${x * k}³. Radius = ${x * k} cm.`, cm];
+  },
+  mensRatio() {
+    const [p, q] = oneOf([[2, 3], [3, 4], [5, 6], [1, 2], [3, 5], [4, 5], [2, 5]]), v = rnd(0, 1), e = v + 2;
+    return [`The ${v ? 'volumes' : 'surface areas'} of two spheres are in the ratio ${p ** e} : ${q ** e}. What is the ratio of their radii?`, `${p} : ${q}`, [`${p ** e} : ${q ** e}`, `${q} : ${p}`, `${p} : ${q + 1}`, `${p} : ${q + 2}`],
+      `${v ? 'Volume goes with r³, so take cube roots' : 'Area goes with r², so take square roots'}: ${p} : ${q}.`, String];
+  },
+  mensSquare() {
+    const s = rnd(15, 60), d = rnd(2, 12);
+    return [`A rectangle is ${s + d} m long and ${s - d} m wide. A square has the same perimeter. What is the side of the square?`, s, [2 * s, 4 * s, s + d], `Perimeter = 2 × (${s + d} + ${s - d}) = ${4 * s} m. Side = ${4 * s}/4 = ${s} m.`, unit('m')];
+  },
+  mensTriangle() {
+    const b = rnd(4, 20), h = rnd(2, 12) * 2;
+    return [`The base of a triangle is ${b} cm and its height is ${h} cm. What is its area?`, b * h / 2, [b * h, b + h, b * h / 4], `Area = ½ × ${b} × ${h} = ${b * h / 2} sq. cm.`, unit('sq. cm')];
+  },
+  mensCircle() {
+    const k = rnd(1, 8), a = 154 * k * k;
+    return [`The circumference of a circle is ${44 * k} cm. What is its area? (π = 22/7)`, a, [2 * a, 154 * k, a + 154], `2 × 22/7 × r = ${44 * k}, so r = ${7 * k} cm. Area = 22/7 × ${7 * k}² = ${num(a)} sq. cm.`, unit('sq. cm')];
+  },
+  mixProfit() {
+    const u = rnd(1, 3), v = rnd(1, 3), e = rnd(2, 4), w = rnd(2, 8) * 2, c = rnd(1, 3) * 20, g = rnd(1, 5) * 5, p = c - v * e, q = c + u * e, s = c * (100 + g) / 100, mean = (p + q) / 2;
+    return [`A trader mixes ${u * w} kg of rice at Rs. ${p} per kg with ${v * w} kg at Rs. ${q} per kg and sells the mixture at Rs. ${s} per kg. What is the profit percentage?`, g, [100 * (s - mean) / mean, 100 * (s - c) / s, g + 5],
+      `Cost = ${u * w * p} + ${v * w * q} = ${(u + v) * w * c} for ${(u + v) * w} kg = Rs. ${c} per kg. Profit = ${s - c}/${c} × 100 = ${g}%.`, percent];
+  },
+
+  numSquareAdd() {
+    const r = rnd(12, 40), n = r * r - rnd(3, 2 * r - 3), x = r * r - n;
+    return [`What is the least number that must be added to ${num(n)} to get a perfect square?`, x, [n - (r - 1) ** 2, x + 2, x + 5], `${r - 1}² = ${num((r - 1) ** 2)} and ${r}² = ${num(r * r)}. ${num(r * r)} − ${num(n)} = ${x}.`, num];
+  },
+  numSquareTimes() {
+    const k = oneOf([2, 3, 5, 6, 7, 10, 11, 15]), s = rnd(4, 15), n = k * s * s;
+    return [`What is the least number by which ${num(n)} must be multiplied to get a perfect square?`, k, [2 * k, s, k + 1], `${num(n)} = ${s}² × ${k}. Only ${k} has no pair, so multiply by ${k}.`, num];
+  },
+  numOddSum() {
+    const n = rnd(8, 40), odd = rnd(0, 1), x = odd ? n * n : n * (n + 1);
+    return [`What is the sum of the first ${n} ${odd ? 'odd' : 'even'} numbers?`, x, [odd ? n * (n + 1) : n * n, n * (n + 1) / 2, (n + 1) ** 2], odd ? `Sum of the first n odd numbers = n² = ${n}² = ${num(x)}.` : `Sum of the first n even numbers = n(n + 1) = ${n} × ${n + 1} = ${num(x)}.`, num];
+  },
+  numConsecutive() {
+    const k = oneOf([3, 5, 7]), m = rnd(10, 80), h = (k - 1) / 2;
+    return [`The sum of ${k} consecutive numbers is ${k * m}. What is the largest of them?`, m + h, [m, m - h, m + k], `Middle number = ${k * m}/${k} = ${m}. The largest is ${h} more: ${m + h}.`, num];
+  },
+  numUnit() {
+    const l = [0, 0, 0, 0].map(() => rnd(10, 99) * 10 + oneOf([1, 2, 3, 4, 6, 7, 8, 9])), last = l.map(n => n % 10), x = last.reduce((a, b) => a * b) % 10;
+    return [`What is the last digit of ${l.join(' × ')}?`, x, shuffle([1, 2, 3, 4, 5, 6, 7, 8, 9]), `Multiply only the last digits: ${last.join(' × ')} = ${last.reduce((a, b) => a * b)}, which ends in ${x}.`, String];
+  },
+  numPower() {
+    const e = oneOf([2, 3, 7, 8]), b = rnd(0, 4) * 10 + e, n = rnd(11, 99), cycle = [1, 2, 3, 4].map(i => e ** i % 10), r = n % 4, x = cycle[(r + 3) % 4];
+    return [`What is the last digit of ${b} to the power ${n}?`, x, shuffle([1, 2, 3, 4, 5, 6, 7, 8, 9]), `The last digits repeat in fours: ${cycle.join(', ')}. ${n} ÷ 4 leaves ${r}, so take the ${ord(r || 4)}: ${x}.`, String];
+  },
+  numFactors() {
+    const a = rnd(1, 4), b = rnd(1, 3), c = rnd(0, 1), n = 2 ** a * 3 ** b * 5 ** c, up = i => '⁰¹²³⁴'[i], split = `${n} = 2${up(a)} × 3${up(b)}${c ? ' × 5¹' : ''}`.replace(/¹/g, '');
+    const count = (a + 1) * (b + 1) * (c + 1), sums = [2 ** (a + 1) - 1, (3 ** (b + 1) - 1) / 2, ...(c ? [6] : [])], sum = sums.reduce((x, y) => x * y);
+    return rnd(0, 1) ? [`How many factors does ${n} have?`, count, [count - 2, count + 2, a * b * (c || 1)], `${split}. Add 1 to each power and multiply: ${[a, b, ...(c ? [1] : [])].map(i => i + 1).join(' × ')} = ${count}.`, num]
+      : [`What is the sum of the factors of ${n}?`, sum, [sum - n, sum - 1, sum + n], `${split}. Add up the powers of each prime from 1, then multiply: ${sums.join(' × ')} = ${num(sum)}.`, num];
+  },
+  numPrimes() {
+    const lo = rnd(1, 8) * 10, hi = lo + rnd(1, 3) * 10, list = [];
+    for (let i = lo; i <= hi; i++) if (isPrime(i)) list.push(i);
+    return [`How many prime numbers are there between ${lo} and ${hi}?`, list.length, [list.length + 1, list.length - 1, list.length + 2], `They are ${list.join(', ')}: ${list.length} in all.`, num];
+  },
+  numReverse() {
+    const d = rnd(2, 7);
+    return [`When the two digits of a number change places, the number goes up by ${9 * d}. What is the difference between the digits?`, d, [d + 1, 9 - d, d - 1], `Swapping the digits changes a number by 9 × their difference. ${9 * d}/9 = ${d}.`, num];
+  },
+  numDecimal() {
+    const a = rnd(101, 4999) / 100, b = oneOf([50, 100, 75.5]), x = Math.round((b - a) * 100) / 100;
+    return [`What must be added to ${num(a)} to get ${num(b)}?`, x, [x + 1, x + 0.1, x - 0.9], `${num(b)} − ${num(a)} = ${num(x)}. Write the decimal points one under the other.`, num];
+  },
+  numShake() {
+    const n = rnd(8, 50);
+    return [`${n} people at a party each shake hands once with every other person. How many handshakes are there?`, n * (n - 1) / 2, [n * (n - 1), n * (n + 1) / 2, n * (n - 3) / 2], `Handshakes = n(n − 1)/2 = ${n} × ${n - 1}/2 = ${num(n * (n - 1) / 2)}.`, num];
+  },
+  eqTimes() {
+    const k = rnd(2, 6), x = rnd(3, 20);
+    return [`A pen costs ${k} times as much as a pencil. Together they cost ${rs((k + 1) * x)}. What is the price of the pen?`, k * x, [x, (k + 1) * x, k * x - k], `Pencil = 1 part, pen = ${k} parts, total ${k + 1} parts. One part = ${(k + 1) * x}/${k + 1} = ${x}. Pen = ${rs(k * x)}.`, rs];
+  },
+  eqTables() {
+    const a = rnd(2, 4), b = rnd(2, 6), k = rnd(3, 7), m = rnd(3, 12), c = rnd(2, 20) * 50, t = (a * k + b) * c;
+    return [`${a} tables and ${b} chairs cost ${rs(t)}. One table costs as much as ${k} chairs. What is the cost of ${m} chairs?`, m * c, [t / (a + b) * m, (m + 1) * c, (m - 1) * c],
+      `${a} tables = ${a * k} chairs, so ${a * k + b} chairs cost ${rs(t)}. One chair = ${rs(c)}. ${m} chairs = ${rs(m * c)}.`, rs];
+  },
+  eqSumDiff() {
+    const y = rnd(5, 60), d = rnd(2, 30), x = y + d;
+    return [`The sum of two numbers is ${x + y} and their difference is ${d}. What is the larger number?`, x, [y, x + y - d, x + d], `Larger = (sum + difference)/2 = (${x + y} + ${d})/2 = ${x}.`, num];
+  },
+  signSwap() {
+    const real = ['+', '−', '×', '÷'], shown = rnd(0, 1) ? shuffle(real) : shuffle(['P', 'Q', 'R', 'S']);
+    if (shown.some((s, i) => s === real[i])) return MAKERS.signSwap();
+    const as = r => shown[real.indexOf(r)], t = rnd(2, 9), b = rnd(2, 6), c = rnd(2, 9), d = rnd(4, 20), e = rnd(1, d), v = t * c + d - e, say = real.map(r => `${as(r)} means ${r}`);
+    return [`If ${say.slice(0, 3).join(', ')} and ${say[3]}, what is ${t * b} ${as('÷')} ${b} ${as('×')} ${c} ${as('+')} ${d} ${as('−')} ${e}?`, v, [t * (c + d) - e, v + e, v + 2 * e, v - d],
+      `Put the real signs in: ${t * b} ÷ ${b} × ${c} + ${d} − ${e}. First ÷ and ×: ${t} × ${c} = ${t * c}. Then ${t * c} + ${d} − ${e} = ${v}.`, String];
+  },
+  seriesStep() {
+    const m = rnd(1, 2), c = rnd(1, 2), t = [rnd(1, 4)], plus = i => `× ${m + i} + ${c}`;
+    for (let i = 0; i < 5; i++) t.push(t[i] * (m + i) + c);
+    return [`Find the next number: ${t.slice(0, 5).join(', ')}, ?`, t[5], [t[4] * (m + 3) + c, t[4] * (m + 4) - c, t[4] * (m + 5) + c], `The rule grows: ${[0, 1, 2, 3].map(plus).join(', ')}. Next is ${plus(4)}: ${t[4]} ${plus(4)} = ${t[5]}.`, String];
+  },
+  seriesFib() {
+    const t = [rnd(1, 9), rnd(2, 12)];
+    for (let i = 0; i < 5; i++) t.push(t[i] + t[i + 1]);
+    return [`Find the next number: ${t.slice(0, 6).join(', ')}, ?`, t[6], [t[6] + 1, t[6] - 2, 2 * t[5] - t[4]], `Each number is the sum of the two before it: ${t[4]} + ${t[5]} = ${t[6]}.`, String];
+  },
+  algTimesRecip() {
+    const k = rnd(3, 20);
+    return [`A positive number is ${k * k} times its reciprocal. What is the number?`, k, [k * k, 2 * k, k + 1], `x = ${k * k} × 1/x, so x² = ${k * k} and x = ${k}.`, num];
+  },
+  trigMax() {
+    const k = rnd(1, 4), [a, b, c] = oneOf(TRIPLES).map(n => n * k), [p, q] = shuffle([a, b]);
+    return [`What is the greatest value of ${p} sin θ + ${q} cos θ?`, c, [a + b, b, b - a], `Greatest value = √(a² + b²) = √(${p * p} + ${q * q}) = ${c}. The least value is −${c}.`, String];
+  },
+  geoCentroid() {
+    const x = rnd(2, 9), y = rnd(2, 9), [a, c] = [rnd(0, x), rnd(0, x)], [b, d] = [rnd(0, y), rnd(0, y)];
+    return [`The corners of a triangle are (${a}, ${b}), (${c}, ${d}) and (${3 * x - a - c}, ${3 * y - b - d}). Where is its centroid?`, `(${x}, ${y})`, [`(${3 * x}, ${3 * y})`, `(${y}, ${x})`, `(${x + 1}, ${y})`, `(${x}, ${y + 1})`],
+      `Average the x values: ${3 * x}/3 = ${x}. Average the y values: ${3 * y}/3 = ${y}. Centroid = (${x}, ${y}).`, String];
+  },
+
+  phyForce() {
+    const m = rnd(2, 40), a = rnd(2, 15);
+    return [`What force gives a body of mass ${m} kg an acceleration of ${a} m/s²?`, m * a, [m + a, m / a, 2 * m * a], `Force = mass × acceleration = ${m} × ${a} = ${m * a} N.`, unit('N')];
+  },
+  phyMomentum() {
+    const m = rnd(2, 40), v = rnd(3, 25);
+    return [`A body of mass ${m} kg moves at ${v} m/s. What is its momentum?`, m * v, [m * v * v / 2, m + v, m * v / 2], `Momentum = mass × velocity = ${m} × ${v} = ${m * v} kg m/s.`, unit('kg m/s')];
+  },
+  phyEnergy() {
+    const m = rnd(1, 20) * 2, v = rnd(3, 20), w = rnd(0, 1);
+    return [w ? `A body of mass ${m} kg starts from rest and reaches ${v} m/s. How much work is done on it?` : `What is the kinetic energy of a body of mass ${m} kg moving at ${v} m/s?`, m * v * v / 2, [m * v * v, m * v, m * v / 2],
+      `${w ? 'Work = gain in kinetic energy' : 'Kinetic energy'} = ½mv² = ½ × ${m} × ${v}² = ${num(m * v * v / 2)} J.`, unit('J')];
+  },
+  phyOhm() {
+    const i = rnd(2, 12), r = rnd(3, 40);
+    return [`A resistance of ${r} ohm is connected to ${i * r} volts. What current flows through it?`, i, [i * r * r, i * r - r, r / i], `Current = voltage/resistance = ${i * r}/${r} = ${i} A.`, unit('A')];
+  },
+  phyResist() {
+    const [a, b] = oneOf([[3, 6], [10, 15], [12, 24], [20, 30], [6, 12], [4, 12], [20, 60], [30, 45]]), s = rnd(0, 1), p = a * b / (a + b);
+    return [`Two resistances of ${a} ohm and ${b} ohm are connected in ${s ? 'series' : 'parallel'}. What is the total resistance?`, s ? a + b : p, [s ? p : a + b, (a + b) / 2, b - a],
+      s ? `In series, add: ${a} + ${b} = ${a + b} ohm.` : `In parallel, two resistances give ab/(a + b) = ${a} × ${b}/${a + b} = ${p} ohm.`, unit('ohm')];
+  },
+  phyUnits() {
+    const w = rnd(1, 20) * 100, h = rnd(2, 10), d = oneOf([10, 20, 30]);
+    return [`A ${w} watt appliance is used for ${h} hours a day. How many units of electricity does it use in ${d} days?`, w * h * d / 1000, [w * h / 1000, w * h * d / 100, w * h * d / 1000 + 5], `Units = watts × hours/1000 = ${w} × ${h} × ${d}/1000 = ${num(w * h * d / 1000)}.`, unit('units')];
+  },
+  phyMirror() {
+    const f = rnd(4, 40), back = rnd(0, 1);
+    return back ? [`The focal length of a spherical mirror is ${f} cm. What is its radius of curvature?`, 2 * f, [f / 2, f, 4 * f], `R = 2f = 2 × ${f} = ${2 * f} cm.`, unit('cm')]
+      : [`The radius of curvature of a spherical mirror is ${2 * f} cm. What is its focal length?`, f, [4 * f, 2 * f, f / 2], `f = R/2 = ${2 * f}/2 = ${f} cm.`, unit('cm')];
+  },
+  phyBoyle() {
+    const [a, b] = oneOf([[2, 3], [3, 2], [1, 4], [4, 5], [3, 5], [5, 2], [1, 2]]), k = rnd(2, 20), j = rnd(2, 12);
+    return [`A gas fills ${b * j} litres at a pressure of ${a * k} atm. The temperature does not change. What is its volume at ${b * k} atm?`, a * j, [b * j * b / a, b * j, a * j + 2],
+      `Boyle's law: P₁V₁ = P₂V₂. Volume = ${a * k} × ${b * j}/${b * k} = ${a * j} litres.`, unit('litres')];
+  },
+  phyGravity() {
+    const n = rnd(2, 9);
+    return [`The distance between two bodies is cut to 1/${n} of what it was. How many times its old value is the force of gravity between them?`, n * n, [n, 2 * n, n ** 3], `Force goes with 1/distance². The distance is ${n} times less, so the force is ${n}² = ${n * n} times more.`, unit('times')];
+  },
+  phyWave() {
+    const l = rnd(2, 20), f = rnd(2, 40) * 10;
+    return [`A wave travels at ${num(l * f)} m/s with a frequency of ${f} Hz. What is its wavelength?`, l, [f / l, 2 * l, l * f - f], `Speed = frequency × wavelength. Wavelength = ${num(l * f)}/${f} = ${l} m.`, unit('m')];
   }
 };
 
 // The first topic whose pattern fits wins, so narrow topics come before broad ones.
 const QUANT = [
-  { topic: 'HCF & LCM', re: /H\.? ?C\.? ?F|L\.? ?C\.? ?M|ഉ\.? ?സാ\.? ?ഘ|ല\.? ?സാ\.? ?ഗു/, makers: ['hcfLcmOther', 'lcmBells'] },
-  { topic: 'SI & CI', re: /(simple|compound) interest|പലിശ|(sum|amount) of money (is |becomes)|sum becomes/i, makers: ['siAmount', 'siTimes', 'ciMinusSi', 'ciAmount'] },
-  { topic: 'Speed & Distance', re: /km ?\/ ?h|m\/s|\bspeed\b|വേഗ|ട്രെയിൻ|തീവണ്ടി/i, makers: ['trainPole', 'trainPlatform', 'speedReturn', 'speedMeet'] },
-  { topic: 'Averages', re: /average|ശരാശരി|മാധ്യം/i, makers: ['avgJoin', 'avgLeave', 'avgMissing'] },
-  { topic: 'Time & Work', re: /(complete|finish|repair|construct|work).*\bdays\b|(ജോലി|പണി).*ദിവസ/is, makers: ['workTogether', 'workMen'] },
-  { topic: 'Mixtures', re: /\bmix|മിശ്രിത/i, makers: ['mixPrice', 'mixRatio'] },
-  { topic: 'Profit & Loss', re: /profit|\bloss\b|cost price|selling price|discount|ലാഭ|നഷ്ട(ം|ത്തിൽ| ?ശതമാന)|കിഴിവ്|വിറ്റ|വിൽക്ക/i, makers: ['profitPct', 'profitNewPrice', 'profitDiscount'] },
-  { topic: 'Ages', re: /\bages?\b|years? older|വയസ|പ്രായ/i, makers: ['ageRatio', 'ageTimes'] },
-  { topic: 'Mensuration', re: /\barea\b|perimeter|radius|വിസ്തീർണ|പരപ്പളവ|ചുറ്റളവ|സമചതുര/i, makers: ['areaChange', 'rectangle'] },
-  { topic: 'Progressions', re: /\bAP\b|arithmetic (progression|series)|geometric progression|sum of (all|the first)|സമാന്തര ?ശ്രേണി|ഗുണിതങ്ങ/i, makers: ['apSum', 'apCount'] },
-  { topic: 'Ratio & Proportion', re: /\bratio\b|\d ?: ?\d|അനുപാത|അംശബന്ധ/i, makers: ['ratioShare', 'ratioAdd'] },
-  { topic: 'Percentages', re: /%|percent|ശതമാന/i, makers: ['pctWhole', 'pctSuccessive', 'pctPass'] }
+  { topic: 'HCF & LCM', re: /H\.? ?C\.? ?F|L\.? ?C\.? ?M|ഉ\.? ?സാ\.? ?ഘ|ല\.? ?സാ\.? ?ഗു|ഹരിക്കുമ്പോൾ.*ശിഷ്ടം|ഹരിക്കാൻ കഴിയുന്ന ഏറ്റവും ചെറിയ/, makers: ['hcfLcmOther', 'lcmBells', 'hcfOf', 'lcmOf', 'lcmRemainder'] },
+  { topic: 'SI & CI', re: /(simple|compound) interest|പലിശ|(sum|amount) of money (is |becomes)|sum becomes/i, makers: ['siAmount', 'siTimes', 'ciMinusSi', 'ciAmount', 'siExtra', 'ciTimes', 'ciRate', 'ciNext', 'ciHalf'] },
+  { topic: 'Speed & Distance', re: /km ?\/ ?h|m\/s|\bspeed\b|വേഗ|ട്രെയിൻ|തീവണ്ടി|കി\.? ?മീ\.? ?\/ ?മണിക്കൂർ/i, makers: ['trainPole', 'trainPlatform', 'speedReturn', 'speedMeet', 'speedRound', 'speedConvert', 'trainsCross'] },
+  { topic: 'Averages', re: /average|ശരാശരി|മാധ്യം/i, makers: ['avgJoin', 'avgLeave', 'avgMissing', 'avgGroups', 'avgWrong', 'avgReplace', 'avgFirst'] },
+  { topic: 'Time & Work', re: /(complete|finish|repair|construct|work).*\bdays\b|(ജോലി|പണി).*ദിവസ/is, makers: ['workTogether', 'workMen', 'workOther', 'workLeave', 'workMore', 'workHours'] },
+  { topic: 'Mixtures', re: /\bmix|മിശ്രിത/i, makers: ['mixPrice', 'mixRatio', 'mixProfit'] },
+  { topic: 'Profit & Loss', re: /profit|\bloss\b|cost price|selling price|discount|ലാഭ|നഷ്ട(ം|ത്തിൽ| ?ശതമാന)|കിഴിവ്|വിറ്റ|വിൽക്ക/i, makers: ['profitPct', 'profitNewPrice', 'profitDiscount', 'profitCount', 'profitPair', 'profitGap'] },
+  { topic: 'Ages', re: /\bages?\b|years? older|വയസ|പ്രായ/i, makers: ['ageRatio', 'ageTimes', 'ageBefore', 'ageGap', 'ageLater'] },
+  { topic: 'Mensuration', re: /\barea\b|perimeter|radius|വിസ്തീർണ|പരപ്പളവ|ചുറ്റളവ|സമചതുര|ഗോളത്തിന്റെ ആരം/i, makers: ['areaChange', 'rectangle', 'mensMelt', 'mensRatio', 'mensSquare', 'mensTriangle', 'mensCircle'] },
+  { topic: 'Progressions', re: /\bAP\b|arithmetic (progression|series)|geometric progression|sum of (all|the first)|സമാന്തര ?ശ്രേണി|ഗുണിതങ്ങ|പദങ്ങളുടെ തുക|ഹരിക്കാവുന്ന എത്ര/i, makers: ['apSum', 'apCount', 'apDiff', 'apMiddle', 'gpTerm'] },
+  { topic: 'Ratio & Proportion', re: /\bratio\b|\d ?: ?\d|അനുപാത|അംശബന്ധ/i, makers: ['ratioShare', 'ratioAdd', 'ratioJoin', 'ratioProduct', 'ratioCoins', 'ratioFourth'] },
+  { topic: 'Percentages', re: /%|percent|ശതമാന/i, makers: ['pctWhole', 'pctSuccessive', 'pctPass', 'pctElection', 'pctBoth', 'pctEqual', 'pctLeft'] },
+  // Last, so they only take questions that fit no type above.
+  { topic: 'Numbers', re: /perfect square|sum of the factors|shook hands|digits of two-digit|prime numbers|പൂർണ്ണ ?വർഗ്ഗ|ഒറ്റ ?സംഖ്യകളുടെ തുക|ഒറ്റയുടെ സ്ഥാന|അഭാജ്യ|എണ്ണൽ ?സംഖ്യ|ദശാംശസംഖ്യ|രണ്ടക്കസംഖ്യ|ഏതു? ?സംഖ്യ(യോട്| ?കൊണ്ട്| ?കൂട്ടിയാ)|സംഖ്യകൾ അവരോഹണ|എന്ന സംഖ്യ/i,
+    makers: ['numSquareAdd', 'numSquareTimes', 'numOddSum', 'numConsecutive', 'numUnit', 'numPower', 'numFactors', 'numPrimes', 'numReverse', 'numDecimal', 'numShake'] },
+  { topic: 'Simple equations', re: /tables? and \d+ chairs|പെൻസിലിനും|രണ്ട് സംഖ്യകളിൽ ആദ്യ/i, makers: ['eqTimes', 'eqTables', 'eqSumDiff'] }
 ];
 const REASONING = [
   { topic: 'Clocks', re: /\bclock\b|hour (hand|needle)|ക്ലോക്ക|(മണിക്കൂർ|മിനി(റ്റ്|ട്ട്|ട്ടു)) ?സൂചി/i, makers: ['clockAngle', 'clockMirror', 'clockMeet'] },
   { topic: 'Coding', re: /^(?![^]*വിവരങ്ങ)(?=[^]*\b[A-Z]{3,}\b)[^]*(\b[Cc]oded\b|[Cc]ode language|കോഡ|എഴുതിയാൽ|എന്നെഴുതി)/, makers: ['codeShift', 'codeStep', 'codeOpposite', 'codeNumbers', 'codeSum'] },
-  { topic: 'Odd one out', re: /^(?![^]*(\(?ii\)|\bii\.))[^]*(odd one|ഒറ്റയാ|കൂട്ടത്തിൽ ?പെടാത്ത)/i, makers: ['oddPower', 'oddPrime', 'oddMultiple', 'oddLetters'] },
-  { topic: 'Series', re: /^(?![^]*(സമാന്തര|arithmetic|geometric|(sum|average) of))(?=[^]*([A-Z\d]+ ?, ?){2})[^]*(next (number|term|item)|missing (number|term)|sequence|series|ശ്രേണി|അടുത്ത (പദം|സംഖ്യ)|വിട്ടുപോയ|ചോദ്യചിഹ്നം)/i, makers: ['seriesGaps', 'seriesTimes', 'seriesPowers', 'seriesTwo', 'seriesLetters'] },
+  { topic: 'Odd one out', re: /^(?![^]*(\(?ii\)|\bii\.))[^]*(odd one|ഒറ്റയാ|കൂട്ടത്തിൽ ?(പെടാത്ത|ബന്ധമില്ലാത്ത))/i, makers: ['oddPower', 'oddPrime', 'oddMultiple', 'oddLetters'] },
+  { topic: 'Series', re: /^(?![^]*(സമാന്തര|arithmetic|geometric|(sum|average) of))(?=[^]*([A-Z\d]+ ?, ?){2})[^]*(next (number|term|item)|missing (number|term)|sequence|series|ശ്രേണി|അടുത്ത (പദം|സംഖ്യ)|വിട്ടുപോയ|ചോദ്യചിഹ്നം)/i, makers: ['seriesGaps', 'seriesTimes', 'seriesPowers', 'seriesTwo', 'seriesLetters', 'seriesStep', 'seriesFib'] },
   { topic: 'Rank in a row', re: /\bqueue\b|\branks? .*from the (top|bottom|last)|(വരിയിൽ|നിരയിൽ|ക്യൂവിൽ|റാങ്ക്)[^]*(മുന്നിൽ|പിന്നിൽ|ഇടത|വലത)/i, makers: ['rankTotal', 'rankOther', 'rankBetween', 'rankSwap'] },
   { topic: 'Directions', re: /^(?![^]*\bii[.)])[^]*(\b(walk|mov|went|turn|facing|travel)[^]*\b(north|south|east|west)\b|(കിഴക്ക|പടിഞ്ഞാ|വടക്ക|തെക്ക|ഇടത്തോട്ട|വലത്തോട്ട)[^]*(നടന്ന|നടക്ക|സഞ്ചരിച്ച))/i, makers: ['dirDistance', 'dirWhere', 'dirFacing'] },
-  { topic: 'Calendar', re: /\b(sun|mon|tues|wednes|thurs|fri|satur)day\b[^]*\bday\b|\bday\b[^]*\b(sun|mon|tues|wednes|thurs|fri|satur)day\b|(sun|mon|tues|wednes|thurs|fri|satur)day,? then which|(ഞായ|തിങ്ക|ചൊവ്വ|ബുധന|വ്യാഴ|വെള്ളി|ശനി)[^]*(ഏത്|ഏതു) ?(ദിവസ|ആഴ്ച)|(ഞായ|തിങ്ക|ചൊവ്വ|ബുധന|വ്യാഴ|വെള്ളി|ശനി)[^]*ആഴ്ചയിലെ ഏത്|കലണ്ടർ വീണ്ടും/i, makers: ['calAfter', 'calYears', 'calDates', 'calSame'] },
+  { topic: 'Calendar', re: /\b(sun|mon|tues|wednes|thurs|fri|satur)day\b[^]*\bday\b|\bday\b[^]*\b(sun|mon|tues|wednes|thurs|fri|satur)day\b|(sun|mon|tues|wednes|thurs|fri|satur)day,? then which|(ഞായ|തിങ്ക|ചൊവ്വ|ബുധന|വ്യാഴ|വെള്ളി|ശനി)[^]*(ഏത്|ഏതു) ?(ദിവസ|ആഴ്ച)|(ഞായ|തിങ്ക|ചൊവ്വ|ബുധന|വ്യാഴ|വെള്ളി|ശനി)[^]*ആഴ്ചയിലെ ഏത്|കലണ്ടർ വീണ്ടും|identical calendar/i, makers: ['calAfter', 'calYears', 'calDates', 'calSame'] },
   { topic: 'Family relations', re: /[Hh]ow (is|are) [^?]*\brelated\b|is the (brother|sister|father|mother|son|daughter|husband|wife) (of )?[A-Z]\b|(സഹോദര|അച്ഛ|മകളാ|മകനാ|അമ്മ|ഭാര്യ|ഭർത്താ)[^]*(ബന്ധം|എന്നതിനെ സംബന്ധിച്ച്)|കുടുംബത്തിൽ[^]*ആണുങ്ങ/, makers: ['famChain', 'famCode', 'famPhoto'] },
-  { topic: 'Analogies', re: / ?: ?: ?/, makers: ['anaPower', 'anaNext', 'anaDigits', 'anaLetters', 'anaWords'] }
+  { topic: 'Analogies', re: / ?: ?: ?/, makers: ['anaPower', 'anaNext', 'anaDigits', 'anaLetters', 'anaWords'] },
+  { topic: 'Changed signs', re: /[+×÷–−][’'”"]? (എന്നാൽ|means)[^]*[+×÷–−]|ന്യൂനം[^]*ഗുണനം/, makers: ['signSwap'] }
 ];
 // These go by the wording alone, because the papers' questions on them are often sorted under GK.
 const HIGHER = [
-  { topic: 'Algebra', re: /x ?\+ ?1\/x|[xz] ?= ?x ?\+ ?y|\broots? of (the|x)|വ്യുൽക്രമ/, makers: ['algRecip', 'algSumProduct', 'algRemainder', 'algPair', 'algRoot'] },
-  { topic: 'Trigonometry', re: /\b(sin|cos|tan|cot|cosec) ?[²\dxAθ]|angle of (elevation|depression)/, makers: ['trigRatio', 'trigValue', 'trigNinety', 'trigHeight', 'trigWalk'] },
-  { topic: 'Geometry', re: /\bchord\b|tangent to a circle|centroid|(equilateral|right|similar) triangles?|regular polygon|cyclic quad|ത്രികോണത്തിലെ കോണ/i, makers: ['geoAngles', 'geoPolygon', 'geoChord', 'geoTangent', 'geoCircle', 'geoSimilar'] }
+  { topic: 'Algebra', re: /x ?\+ ?1\/x|[xz] ?= ?x ?\+ ?y|\broots? of (the|x)|വ്യുൽക്രമ/, makers: ['algRecip', 'algSumProduct', 'algRemainder', 'algPair', 'algRoot', 'algTimesRecip'] },
+  { topic: 'Trigonometry', re: /\b(sin|cos|tan|cot|cosec) ?[²\dxAθ]|angle of (elevation|depression)/, makers: ['trigRatio', 'trigValue', 'trigNinety', 'trigHeight', 'trigWalk', 'trigMax'] },
+  { topic: 'Geometry', re: /\bchord\b|tangent to a circle|centroid|(equilateral|right|similar) triangles?|regular polygon|cyclic quad|ത്രികോണത്തിലെ കോണ/i, makers: ['geoAngles', 'geoPolygon', 'geoChord', 'geoTangent', 'geoCircle', 'geoSimilar', 'geoCentroid'] }
 ];
-const GROUPS = { Maths: QUANT, 'Higher maths': HIGHER, Reasoning: REASONING };
+const SCIENCE = [
+  { topic: 'Physics sums', re: /(ഫോക്കസ് ?ദൂരം|വക്രതാ ആരം) \d|\d ?cm[^]*(ഫോക്കസ് ?ദൂര|വക്രതാ ആര|പ്രതിബിംബ)|^(?=[^]*\d ?(kg|m\/s|ohm|cm|[NVA]|atm)\b)[^]*(momentum|kinetic energy|focal length|resistance of|pressure is increased|പ്രവേഗത്തിൽ|പ്രവേഗം ആർജി)|ദൂരം പകുതി[^]*ഗുരുത്വ/i,
+    makers: ['phyForce', 'phyMomentum', 'phyEnergy', 'phyOhm', 'phyResist', 'phyUnits', 'phyMirror', 'phyBoyle', 'phyGravity', 'phyWave'] }
+];
+const GROUPS = { Maths: QUANT, 'Higher maths': HIGHER, Reasoning: REASONING, Science: SCIENCE };
 // Law, accounts and science questions also contain numbers and percentages.
-const NOT_MATHS = /\bLtd|\bunits?\b|\bAct\b|statement|account|contract|insur|partner|debenture|software|നിയമ|ഭരണഘടന|സംവരണ|പെർമിറ്റ|വായു|മന്ത്രി|പ്രസ്താവന|സാന്ദ്രത|ഗുരുത്വ|ദുരന്ത|മലയാള|കൂട്ടത്തിൽ|P\/V|Economic Order|വ്യക്തിഗത|പ്രവേഗ|ഡ്രൈവിംഗ്|ഹൈവേ|ദേശീയ|ക്ലോക്ക|ബന്ധം കണ്ടെത്തി|: ?:/i;
+const NOT_MATHS = /\bLtd|\bunits?\b|\bAct\b|statement|account|contract\b|insur|partner|debenture|software|നിയമ|ഭരണഘടന|സംവരണ|പെർമിറ്റ|വായു|മന്ത്രി|പ്രസ്താവന|സാന്ദ്രത|ഗുരുത്വ|ദുരന്ത|മലയാള|കൂട്ടത്തിൽ|P\/V|Economic Order|വ്യക്തിഗത|പ്രവേഗ|ഡ്രൈവിംഗ്|ഹൈവേ|ദേശീയ|ക്ലോക്ക|ബന്ധം കണ്ടെത്തി|: ?:/i;
 const quantTopic = q => ['Quantitative Aptitude', 'Reasoning'].includes(q.subject) && !NOT_MATHS.test(q.question) && q.options.some(o => /\d/.test(o))
   ? QUANT.find(t => t.re.test(q.question))?.topic : undefined;
 
 // Reasoning questions are often sorted under GK, so these go by the wording alone.
-const topicOf = q => ['Computer', 'English'].includes(q.subject) ? undefined : [...REASONING, ...HIGHER].find(t => t.re.test(q.question))?.topic ?? quantTopic(q);
+const topicOf = q => ['Computer', 'English'].includes(q.subject) ? undefined : [...REASONING, ...HIGHER, ...SCIENCE].find(t => t.re.test(q.question))?.topic ?? quantTopic(q);
 
 function makeQuestion(maker, topic) {
   const [question, answer, wrong, explanation, print] = MAKERS[maker]();
-  const group = REASONING.some(t => t.topic === topic) ? 'Reasoning' : 'Maths';
+  const group = REASONING.some(t => t.topic === topic) ? 'Reasoning' : SCIENCE.some(t => t.topic === topic) ? 'Science' : 'Maths';
   const right = print(answer), options = new Set([right]);
   for (const w of wrong) if (options.size < 4 && (typeof w !== 'number' || Number.isFinite(w) && (w > 0 || answer <= 0))) options.add(print(w));
   for (let i = 1; options.size < 4; i++) options.add(print(answer + (answer < 0 ? -i : i) * (Math.abs(answer) >= 200 ? 50 : 3)));
   const shuffled = [...options].map(o => [Math.random(), o]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
-  return { id: `drill-${maker}-${question.toLowerCase().replace(/[^a-z0-9²³+−×÷?]+/g, '-')}`, exam: group + ' drill', year: topic, subject: group === 'Maths' ? 'Quantitative Aptitude' : 'Reasoning', question,
+  return { id: `drill-${maker}-${question.toLowerCase().replace(/[^a-z0-9²³+−×÷?]+/g, '-')}`, exam: group + ' drill', year: topic, subject: { Maths: 'Quantitative Aptitude', Reasoning: 'Reasoning', Science: 'General Knowledge' }[group], question,
     options: shuffled, answer: shuffled.indexOf(right), explanation };
 }
 // n different questions, from one topic or from a whole group.
@@ -639,5 +991,34 @@ const QUANT_FORMULAS = [
   { id: 'r12', topic: 'Calendar', title: 'Same calendar again', formula: 'Leap year: + 28\nYear after a leap year: + 6\nOther years: + 11', trick: 'This changes around a year like 2100, which is not a leap year.', example: '2024 is a leap year: next in 2052.' },
   { id: 'r13', topic: 'Family relations', title: 'Draw the family', formula: '1. Older people above, younger below\n2. Husband = wife on one line\n3. Brothers and sisters side by side\n4. Read "my father’s only son" from "my"', trick: 'Never guess man or woman from a name. Use only what the question says.', example: 'His son is the brother of my daughter’s mother. My daughter’s mother is me, so his son is my brother and I am his daughter.' },
   { id: 'r14', topic: 'Rank in a row', title: 'Rank and total', formula: 'Total = front + back − 1\nBack = Total − front + 1\nBetween = difference of places − 1', trick: 'After two people change places, use the new place of one with the old place of the other.', example: '17th from the front and 14th from the back: 17 + 14 − 1 = 30.' },
-  { id: 'r15', topic: 'Analogies', title: 'What to try, in order', formula: '1. Squares or cubes, ± 1\n2. Next square or next cube\n3. Multiply or divide\n4. Sum of the digits\nLetters: count the shift\nWords: say the link in a sentence', trick: 'Test the rule on the complete pair first, then use it on the other pair.', example: '26 : 63 is 3³ − 1 : 4³ − 1. So 124 = 5³ − 1 goes with 6³ − 1 = 215.' }
+  { id: 'r15', topic: 'Analogies', title: 'What to try, in order', formula: '1. Squares or cubes, ± 1\n2. Next square or next cube\n3. Multiply or divide\n4. Sum of the digits\nLetters: count the shift\nWords: say the link in a sentence', trick: 'Test the rule on the complete pair first, then use it on the other pair.', example: '26 : 63 is 3³ − 1 : 4³ − 1. So 124 = 5³ − 1 goes with 6³ − 1 = 215.' },
+  // Cards for formulas the real papers ask that had none before.
+  { id: 'n1', topic: 'Averages', title: 'Two groups, wrong entry, new person', formula: 'Two groups: (n₁ × a₁ + n₂ × a₂)/(n₁ + n₂)\nWrong entry: new average = old + (right − wrong)/n\nOne leaves, one joins: new = the one who left + n × rise', trick: 'The first 7 and the last 7 of 13: the middle one is counted twice, so subtract the total of 13.', example: '15 people, one 32-year-old replaced, average up 1: new age = 32 + 15 = 47.' },
+  { id: 'n2', topic: 'Percentages', title: 'Election votes', formula: 'Loser gets p %: winner gets (100 − p) %\nGap = (100 − 2p) % of the votes\nTotal = gap × 100/(100 − 2p)', trick: 'Turn the gap into one percent first, then multiply by 100.', example: '48% loses by 256 votes: gap 4%, total = 256 × 100/4 = 6,400.' },
+  { id: 'n3', topic: 'Percentages', title: 'p% of A = q% of B, and what is left', formula: 'p% of A = q% of B → A : B = q : p\nSpend a %, then b % of the rest:\nleft = (100 − a)(100 − b)/100 %', trick: 'x% more than a third number and y% more: ratio = (100 + x) : (100 + y).', example: '30% of a = 20% of b: a : b = 2 : 3.' },
+  { id: 'n4', topic: 'Profit & Loss', title: 'SP of m = CP of n, and the gap rule', formula: 'SP of m articles = CP of n articles:\nProfit % = (n − m)/m × 100\nLoss l % becomes gain g % for d rupees more:\nCost = d × 100/(l + g)', trick: 'If n is less than m, the answer is a loss.', example: 'SP of 10 pens = CP of 15 pens: profit = 5/10 × 100 = 50%.' },
+  { id: 'n5', topic: 'SI & CI', title: 'Half-yearly interest and a higher rate', formula: 'Half-yearly: use R/2 and 2T\nQuarterly: use R/4 and 4T\nRate d% higher for T years:\nSum = extra interest × 100/(d × T)', trick: 'With months, T = months/12.', example: 'Rs. 1,200 at 10% for 1 year, half-yearly: 1200 × 1.05² − 1200 = Rs. 123.' },
+  { id: 'n6', topic: 'SI & CI', title: 'Rate from CI and SI, and instalments', formula: 'For 2 years:\nRate = 2 × (CI − SI)/SI × 100\nBorrowed sum repaid in yearly parts:\nP = x₁/(1 + R/100) + x₂/(1 + R/100)²', trick: 'CI − SI for 2 years is one year’s interest on the first year’s interest.', example: 'CI 315, SI 300: rate = 2 × 15/300 × 100 = 10%.' },
+  { id: 'n7', topic: 'Speed & Distance', title: 'There and back', formula: 'Whole trip takes T hours at x and y:\nDistance = T × xy/(x + y)\nAverage for any trip = total distance/total time', trick: 'Two trains crossing: add both lengths. Add the speeds if they run opposite ways, subtract if the same way.', example: '30 and 20 km/h, 10 hours: 10 × 600/50 = 120 km.' },
+  { id: 'n8', topic: 'Time & Work', title: 'Workers join, or one is unknown', formula: 'B alone = a × t/(a − t)\n(A and B together t days, A alone a days)\nExtra workers after k days:\nDays more = M(D − k)/(M + extra)', trick: 'Work left is always counted in worker-days.', example: '210 men, 60 days, 70 join after 12 days: 210 × 48/280 = 36 days.' },
+  { id: 'n9', topic: 'HCF & LCM', title: 'Numbers that leave a remainder', formula: 'Same remainder r each time:\nsmallest number = LCM + r\nLargest number that divides a, b, c\nleaving r: HCF of (a − r), (b − r), (c − r)', trick: 'If one number is a multiple of another, leave out the smaller one before taking the LCM.', example: '8, 9, 10, 15, 20 with remainder 5: 360 + 5 = 365.' },
+  { id: 'n10', topic: 'Ages', title: 'n times now, m times before', formula: 'n times now, m times y years ago:\nson = y(m − 1)/(m − n)\nn times now, m times after y years:\nson = y(m − 1)/(n − m)\nRatio p : q, difference d: one part = d/(p − q)', trick: 'The difference between two ages never changes.', example: '5 times now, 9 times 4 years ago: son = 4 × 8/4 = 8.' },
+  { id: 'n11', topic: 'Ratio & Proportion', title: 'Product, coins and the missing term', formula: 'Ratio a : b, product P: k = √(P/ab)\nCoins a : b : c: sets = total value/value of one set\na : b = x : d → x = ad/b', trick: 'First : second = a : b and second : third = c : d join as ac : bc : bd.', example: '3 : 4 with product 1,728: k = √144 = 12, so 36 and 48.' },
+  { id: 'n12', topic: 'Progressions', title: 'Middle term, and common difference', formula: 'Odd number of terms:\nsum = number of terms × middle term\nd = (nth term − mth term)/(n − m)', trick: 'Sum given and an odd number of terms? Divide to get the middle term.', example: '5 terms add up to 145: the 3rd term is 145/5 = 29.' },
+  { id: 'n13', topic: 'Progressions', title: 'Geometric progression', formula: 'nth term = a × rⁿ⁻¹\nSum = a(rⁿ − 1)/(r − 1)\nThree terms: a/r, a, ar (product = a³)', trick: '1, 2, 4, …: the nth term is 2ⁿ⁻¹.', example: '1, 2, 4, …: 10th term = 2⁹ = 512.' },
+  { id: 'n14', topic: 'Mensuration', title: 'Melting, and ratios of sizes', formula: 'Melted into one: volumes are equal\nBalls into one ball: R³ = r₁³ + r₂³ + r₃³\nAreas a : b → sides √a : √b\nVolumes a : b → sides ∛a : ∛b', trick: 'Radii 3, 4 and 5 make a ball of radius 6. Radii 1, 6 and 8 make 9.', example: 'Sphere areas 25 : 36: radii 5 : 6.' },
+  { id: 'n15', topic: 'Mensuration', title: 'Surface areas', formula: 'Sphere = 4πr²\nHemisphere: curved 2πr², total 3πr²\nCylinder: curved 2πrh, total 2πr(r + h)\nCone: curved πrl, l = √(r² + h²)\nCube = 6a², cuboid = 2(lb + bh + hl)', trick: 'Cutting a sphere in two adds two flat circles.', example: 'Sphere 120 sq. cm: πr² = 30, so one solid half = 90 sq. cm.' },
+  { id: 'n16', topic: 'Trigonometry', title: 'Greatest and least value', formula: 'a sin θ + b cos θ lies between\n−√(a² + b²) and +√(a² + b²)\ncosec = 1/sin, sec = 1/cos, cot = 1/tan\n2 sin θ cos θ = sin 2θ', trick: 'Change 6 sin x cos x to 3 sin 2x first.', example: '3 sin 2x + 4 cos 2x: from −5 to 5.' },
+  { id: 'n17', topic: 'Geometry', title: 'Points on a graph', formula: 'Centroid = average of the three corners\nMidpoint = average of the two ends\nDistance = √((x₂ − x₁)² + (y₂ − y₁)²)\nSlope = (y₂ − y₁)/(x₂ − x₁)', trick: 'On the x-axis y = 0. On the y-axis x = 0.', example: '(1, 2), (4, 5), (4, 2): centroid (3, 3).' },
+  { id: 'n18', topic: 'Numbers', title: 'Perfect squares', formula: 'To add: next square − number\nTo take away: number − square below\nTo multiply or divide: split into primes and\nuse the primes that have no pair', trick: 'A perfect square never ends in 2, 3, 7 or 8.', example: '750: 28² = 784, so add 34. 2,940 = 14² × 15, so multiply by 15.' },
+  { id: 'n19', topic: 'Numbers', title: 'Last digit', formula: 'Product: multiply only the last digits\nPower: 2, 3, 7, 8 repeat in fours\nDivide the power by 4, use the remainder\n0, 1, 5, 6 never change', trick: 'Remainder 0 means take the 4th digit of the cycle.', example: '7: 7, 9, 3, 1. 7 to the power 45: 45 ÷ 4 leaves 1, so 7.' },
+  { id: 'n20', topic: 'Numbers', title: 'Factors of a number', formula: 'N = pᵃ × qᵇ\nHow many = (a + 1)(b + 1)\nSum = (1 + p + … + pᵃ)(1 + q + … + qᵇ)', trick: 'Only perfect squares have an odd number of factors.', example: '3,240 = 2³ × 3⁴ × 5: sum = 15 × 121 × 6 = 10,890.' },
+  { id: 'n21', topic: 'Numbers', title: 'Sums and swapped digits', formula: 'First n odd numbers = n²\nFirst n even numbers = n(n + 1)\nConsecutive numbers: middle = sum/how many\nTwo digits swapped: difference = 9 × (a − b)\nAdded: 11 × (a + b)', trick: 'A two-digit number plus its reverse always divides by 11.', example: '5 consecutive numbers add up to 300: middle 60, largest 62.' },
+  { id: 'n22', topic: 'Simple equations', title: 'Make one unknown', formula: 'A is k times B: B = total/(k + 1)\nSum s, difference d:\nlarger = (s + d)/2, smaller = (s − d)/2\nPrices: change everything into one article', trick: 'Put each option into the question. The right one fits.', example: 'Pen = 3 × pencil, together Rs. 20: pencil 5, pen 15.' },
+  { id: 'n23', topic: 'Changed signs', title: 'When the signs change', formula: '1. Write the question again with the real signs\n2. Brackets first\n3. Then ÷ and ×, from left to right\n4. Then + and −, from left to right', trick: 'Write the new line down. Do not swap in your head.', example: '+ is ×, − is ÷: 10 + 18 − 6 = 10 × 18 ÷ 6 = 30.' },
+  { id: 'n24', topic: 'Physics sums', title: 'Force, momentum and energy', formula: 'Force = ma (N)\nWeight = mg\nMomentum = mv (kg m/s)\nWork = force × distance (J)\nKinetic energy = ½mv²\nPotential energy = mgh\nPower = work/time (W)', trick: 'Speed × 2 makes kinetic energy × 4. 1 horsepower = 746 W.', example: '20 kg from rest to 20 m/s: work = ½ × 20 × 400 = 4,000 J.' },
+  { id: 'n25', topic: 'Physics sums', title: 'Electricity', formula: 'V = IR\nPower = VI = I²R = V²/R\nSeries: R = R₁ + R₂\nParallel: 1/R = 1/R₁ + 1/R₂\nUnits (kWh) = watts × hours/1000', trick: 'n equal resistances in parallel: R/n.', example: '10 and 15 ohm in parallel: 150/25 = 6 ohm.' },
+  { id: 'n26', topic: 'Physics sums', title: 'Mirrors, lenses and waves', formula: 'f = R/2\nMirror: 1/f = 1/v + 1/u\nLens: 1/f = 1/v − 1/u\nLens power = 1/f (f in metres)\nWave speed = frequency × wavelength', trick: 'Concave mirror and convex lens bring light together. Echo: distance = speed × time/2.', example: 'Radius of curvature 30 cm: focal length 15 cm.' },
+  { id: 'n27', topic: 'Physics sums', title: 'Gravity, gases and pressure', formula: 'Gravity: F goes with m₁m₂/r²\nEscape speed from Earth = 11.2 km/s, for any mass\nBoyle: P₁V₁ = P₂V₂ (same temperature)\nCharles: V₁/T₁ = V₂/T₂ (T in kelvin)\nPressure = force/area, density = mass/volume', trick: 'Kelvin = Celsius + 273.', example: 'Distance cut to half: gravity becomes 4 times.' },
+  { id: 'n28', topic: 'Business sums', title: 'Cost and profit of a company', formula: 'Contribution = sales − variable cost\nP/V ratio = contribution/sales × 100\nProfit = contribution − fixed cost\nBreak-even sales = fixed cost/(P/V ratio)\nBest order size = √(2 × yearly use × order cost/storage cost)', trick: 'Asked in Accountant and commerce papers.', example: 'Sales 1,00,000, P/V 25%, fixed 15,000: profit = 25,000 − 15,000 = 10,000.' }
 ];

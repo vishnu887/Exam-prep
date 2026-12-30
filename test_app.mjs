@@ -2,8 +2,8 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 const src = readFileSync(new URL('index.html', import.meta.url), 'utf8').match(/\/\/ <pure>([\s\S]*?)\/\/ <\/pure>/)[1];
-const { esc, nextStreak, liveStreak, scoreTest, parseContent, mergeById, inLanguage, CENTRAL_EXAMS, suitsCentral, fitsExam, gkTopic } =
-  new Function(src + 'return { esc, nextStreak, liveStreak, scoreTest, parseContent, mergeById, inLanguage, CENTRAL_EXAMS, suitsCentral, fitsExam, gkTopic };')();
+const { esc, nextStreak, liveStreak, scoreTest, parseContent, mergeById, inLanguage, CENTRAL_EXAMS, suitsCentral, fitsExam, gkTopic, isOpenJob } =
+  new Function(src + 'return { esc, nextStreak, liveStreak, scoreTest, parseContent, mergeById, inLanguage, CENTRAL_EXAMS, suitsCentral, fitsExam, gkTopic, isOpenJob };')();
 
 assert.equal(esc(`<a b="'">&`), '&#60;a b=&#34;&#39;&#34;&#62;&#38;');
 
@@ -14,6 +14,9 @@ assert.deepEqual(s, { count: 2, last: '2026-03-01' });
 assert.equal(liveStreak(s, d(3, 2)), 2);
 assert.equal(liveStreak(s, d(3, 3)), 0);
 assert.equal(nextStreak(s, d(3, 3)).count, 1);
+
+const job = x => isOpenJob({ hiring: true, date: '2026-12-01T00:00:00+05:30', ...x }, d(12, 30));
+assert.deepEqual([job({ last: '2026-12-30' }), job({ last: '2026-12-29' }), job({}), job({ date: '2026-11-01' }), job({ hiring: undefined })], [true, false, true, false, false]);
 
 const qs = [0, 1, 2, 3, 0].map(answer => ({ answer }));
 const r = scoreTest(qs, [0, 1, 0, 0, null], 1 / 3);
@@ -58,13 +61,15 @@ assert.deepEqual([about(STATE_PATTERNS, 'Who founded the Atmavidya Sangham?'), a
   ['Kerala reformers', 'Parliament and law-making', '']);
 for (const [patterns, prefix] of [[STATE_PATTERNS, 'psc-'], [CENTRAL_PATTERNS, 'upsc-']]) for (const t of countPatterns(patterns, bank.filter(x => x.id.startsWith(prefix)))) assert.ok(t.questions.length, t.name);
 // FEATURES.md must be updated together with the app.
-const { LESSONS, ENGLISH_CARDS } = load('english.js', 'LESSONS, ENGLISH_CARDS'), { QUANT_FORMULAS } = load('quant.js', 'QUANT_FORMULAS');
+const { LESSONS, ENGLISH_CARDS } = load('english.js', 'LESSONS, ENGLISH_CARDS'), { QUANT_FORMULAS, GROUPS, MAKERS, topicOf } = load('quant.js', 'QUANT_FORMULAS, GROUPS, MAKERS, topicOf');
 const app = readFileSync(new URL('index.html', import.meta.url), 'utf8'), n = x => x.toLocaleString('en-US'), doc = readFileSync(new URL('FEATURES.md', import.meta.url), 'utf8');
 const row = (name, list) => `| ${name} | ${list.length} | ${n(list.reduce((sum, x) => sum + x.count, 0))} |`;
 const samples = kind => [...app.match(new RegExp(`  ${kind}: \\[\\n([\\s\\S]*?)\\n  \\]`))[1].matchAll(/^    \{ id:/gm)].length;
+const types = Object.values(GROUPS).flat();
 for (const say of [row('Kerala PSC, general papers', index.filter(x => x.id.startsWith('psc-') && !x.job)), row('Kerala PSC, papers for one job', index.filter(x => x.job)), row('UPSC', index.filter(x => x.id.startsWith('upsc-'))),
   `| **Total** | **${index.length}** | **${n(every.length)}** |`, ...[...new Set(index.map(x => x.exam))].map(e => row(e.replace('UPSC ', ''), index.filter(x => x.exam === e))),
   `${LESSONS.length} lessons`, `${ENGLISH_CARDS.length + samples('flashcards')} flashcards`, `${QUANT_FORMULAS.length + samples('formulas')} formula and method cards`,
+  `${types.length} types and ${Object.keys(MAKERS).length} kinds of question`, ...types.map(t => `| ${t.topic} | ${bank.filter(x => topicOf(x) === t.topic).length} |`),
   `${repeats.state.length} questions asked again`, `${repeats.central.length} points asked again`, `${Object.values(repeats.jobs).flat().length} questions asked again in job papers`, `${STATE_PATTERNS.length} topics`, `${CENTRAL_PATTERNS.length} topics`])
   assert.ok(doc.includes(say), `FEATURES.md is out of date. It should say: ${say}`);
 // The scripts share one global scope in the browser, so a name used twice stops the app.

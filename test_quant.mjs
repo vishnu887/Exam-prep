@@ -133,10 +133,84 @@ const CHECK = {
   trigValue: ([p, a, q, b, r, c], x) => { const R = Math.PI / 180; return near(p * Math.sin(a * R) ** 2 + q * Math.cos(b * R) ** 2 + r * Math.tan(c * R) ** 2, x); },
   trigNinety: ([m, a, b], x, _, o, s) => { const R = Math.PI / 180, f = { sin: Math.sin, cos: Math.cos, tan: Math.tan, cot: t => 1 / Math.tan(t) }, [, g, h] = s.match(/If (\w+) .*= (\w+) \d/); return m * x + a < 90 && Math.abs(f[g]((m * x + a) * R) - f[h](b * R)) < 1e-9; },
   trigHeight: ([d, e], x, _, o) => near(Math.atan(x * (o.includes('√3') ? Math.sqrt(3) : 1) / d) * 180 / Math.PI, e),
-  trigWalk: ([, d], x, _, o) => { const h = x * (o.includes('√3') ? Math.sqrt(3) : 1), R = Math.PI / 180; return near(h / Math.tan(30 * R) - h / Math.tan(60 * R), d); }
+  trigWalk: ([, d], x, _, o) => { const h = x * (o.includes('√3') ? Math.sqrt(3) : 1), R = Math.PI / 180; return near(h / Math.tan(30 * R) - h / Math.tan(60 * R), d); },
+  // Kinds added from real questions that had no practice.
+  avgGroups: ([n1, a, n2, b], x) => near((n1 * a + n2 * b) / (n1 + n2), x),
+  avgWrong: ([n, a, w, r], x) => near((n * a - w + r) / n, x),
+  avgReplace: ([n, old, d], x) => near((x - old) / n, d),
+  avgFirst: ([n, k = 1], x) => { let s = 0; for (let i = 1; i <= n; i++) s += i * k; return near(s / n, x); },
+  pctElection: ([p, m], x) => near(x - 2 * x * p / 100, m),
+  pctBoth: ([a, b, c], x) => near(x + (a - c) + (b - c) + c, 100),
+  pctEqual: ([p, q], _, [u, v]) => p * u === q * v,
+  pctLeft: ([a, b, left], x) => { const rest = x - x * a / 100; return near(rest - rest * b / 100, left); },
+  profitCount: ([m, n], x) => near(n / m, 1 + x / 100),
+  profitPair: ([s, x0], x) => { const cost = s / (1 + x0 / 100) + s / (1 - x0 / 100); return near((2 * s - cost) / cost * 100, x); },
+  profitGap: ([l, d, g], x) => near(x * (1 - l / 100) + d, x * (1 + g / 100)),
+  siExtra: ([t, d, e], x) => near(x * d / 100 * t, e),
+  ciTimes: ([n, t, m], x) => near(n ** (x / t), m),
+  ciRate: ([, ci, si], x) => { const p = si / 2 / x * 100; return near(p * (1 + x / 100) ** 2 - p, ci); },
+  ciNext: ([a, , b], x) => near(a + a * x / 100, b),
+  ciHalf: ([p, r], x) => { const half = p * r / 200; return near(half + (p + half) * r / 200, x); },
+  speedRound: ([a, b, h], x) => near(x / a + x / b, h),
+  speedConvert: ([v], x) => near(x * 3600 / 1000, v),
+  trainsCross: ([l1, l2, a, b], x) => near((l1 + l2) / x * 3.6, a + b),
+  workOther: ([t, a], x) => Math.abs(t / a + t / x - 1) < 1e-9,
+  workLeave: ([a, b, k], x) => Math.abs(k / a + x / b - 1) < 1e-9,
+  workMore: ([m, d, k, e], x) => near(m * k + (m + e) * x, m * d),
+  workHours: ([m1, h1, d1, m2, h2], x) => near(m1 * h1 * d1, m2 * h2 * x),
+  hcfOf: (l, x) => { let h = 1; for (let i = 1; i <= l[0]; i++) if (l.every(n => n % i === 0)) h = i; return h === x; },
+  lcmOf: (l, x) => { let t = 1; while (l.some(n => t % n)) t++; return t === x; },
+  lcmRemainder: ([c0, r, ...l], x) => { let t = c0 + 1; while (l.some(n => t % n !== r)) t++; return t === x; },
+  ageBefore: ([n, y, m], x) => near(n * x - y, m * (x - y)),
+  ageGap: ([p, q, d], x) => near(x / q * p - x, d),
+  ageLater: ([p, q, y, r, s], x) => near((x + y) * s, (x / p * q + y) * r),
+  ratioJoin: ([t, a, b, c, d], x) => near(x / b * a + x + x / c * d, t),
+  ratioProduct: ([a, b, p], x) => near(x * x / a * b, p),
+  ratioCoins: ([, , , a, b, c, v], x) => near(x / b * (2 * a + 5 * b + 10 * c), v),
+  ratioFourth: ([a, b, d], x) => near(a * d, b * x),
+  apDiff: ([m, A, n, B], x) => A + (n - m) * x === B,
+  apMiddle: ([k, t, n], x) => [1, 3].every(d => { let s = 0; for (let i = 1; i <= n; i++) s += t + (i - k) * d; return s === x; }),
+  gpTerm: ([n, a, b], x) => { let v = a; for (let i = 1; i < n; i++) v = v * b / a; return v === x; },
+  mensMelt: (l, x) => l.reduce((s, r) => s + r ** 3, 0) === x ** 3,
+  mensRatio: ([p, q], _, [u, v], o, s) => { const e = s.includes('volumes') ? 3 : 2; return u ** e * q === v ** e * p; },
+  mensSquare: ([l, b], x) => l + b + l + b === x + x + x + x,
+  mensTriangle: ([b, h], x) => near(x + x, b * h),
+  mensCircle: ([c], x) => near(x, 22 / 7 * (c * 7 / 44) ** 2),
+  mixProfit: ([a, p, b, q, s], x) => near((a * p + b * q) * (1 + x / 100), s * (a + b)),
+  numSquareAdd: ([n], x) => { let i = 0; while (!power(n + i, 2)) i++; return i === x; },
+  numSquareTimes: ([n], x) => { let i = 1; while (!power(n * i, 2)) i++; return i === x; },
+  numOddSum: ([n], x, _, o, s) => { let t = 0; for (let i = 0; i < n; i++) t += 2 * i + (s.includes('odd') ? 1 : 2); return t === x; },
+  numConsecutive: ([k, t], x) => { let s = 0; for (let i = 0; i < k; i++) s += x - i; return s === t; },
+  numUnit: (l, x) => Number(l.reduce((a, b) => a * BigInt(b), 1n) % 10n) === x,
+  numPower: ([b, n], x) => Number(BigInt(b) ** BigInt(n) % 10n) === x,
+  numFactors: ([n], x, _, o, s) => { const l = []; for (let i = 1; i <= n; i++) if (n % i === 0) l.push(i); return x === (s.includes('sum') ? l.reduce((a, b) => a + b) : l.length); },
+  numPrimes: ([a, b], x) => { let c = 0; for (let i = a; i <= b; i++) c += prime(i); return c === x; },
+  numReverse: ([up], x) => { for (let a = 1; a < 10; a++) for (let b = 1; b < 10; b++) if (10 * b + a - 10 * a - b === up) return b - a === x; },
+  numDecimal: ([a, b], x) => near(a + x, b),
+  numShake: ([n], x) => { let c = 0; for (let i = 1; i < n; i++) c += i; return c === x; },
+  eqTimes: ([k, t], x) => near(x + x / k, t),
+  eqTables: ([a, b, t, k, m], x) => near((a * k + b) * x / m, t),
+  eqSumDiff: ([s, d], x) => x - (s - x) === d,
+  signSwap: (_, x, __, o, s) => { const m = Object.fromEntries([...s.matchAll(/(\S) means (\S?)/g)].map(a => [a[1], a[2]])), js = { '+': '+', '−': '-', '×': '*', '÷': '/' };
+    return near(new Function('return ' + s.match(/what is (.*)\?/)[1].split(' ').map(t => js[m[t]] || t).join(' '))(), x); },
+  seriesStep: (t, x) => [1, 2, 3].some(m => { const c = t[1] - t[0] * m; return [...t, x].slice(1).every((n, i) => n === t[i] * (m + i) + c); }),
+  seriesFib: (t, x) => [...t, x].slice(2).every((n, i) => n === t[i] + t[i + 1]),
+  algTimesRecip: ([n], x) => near(x, n * (1 / x)),
+  trigMax: ([a, b], x) => { const t = Math.atan2(a, b); return near(a * Math.sin(t) + b * Math.cos(t), x); },
+  geoCentroid: ([a, b, c, d, e, f], _, [x, y]) => a + c + e === 3 * x && b + d + f === 3 * y,
+  phyForce: ([m, a], x) => near(x / m, a),
+  phyMomentum: ([m, v], x) => near(x / v, m),
+  phyEnergy: ([m, v], x) => { const f = m * 2, a = 2; return near(f * v * v / (2 * a), x); },   // force × distance needed to reach v
+  phyOhm: ([r, v], x) => near(r * x, v),
+  phyResist: ([a, b], x, _, o, s) => s.includes('series') ? x === a + b : near(1 / x * 1000, 1000 / a + 1000 / b),
+  phyUnits: ([w, h, d], x) => near(x * 1000 / w / h, d),
+  phyMirror: ([n], x, _, o, s) => s.startsWith('The focal') ? x === n + n : x + x === n,
+  phyBoyle: ([v, p, q], x) => near(v * p, q * x),
+  phyGravity: ([, n], x) => near(1 / (1 / n) ** 2, x),
+  phyWave: ([v, f], x) => near(x * f, v)
 };
 const numbers = s => (s.replace(/,(?=\d)/g, '').match(/\d+(\.\d+)?/g) || []).map(Number);
-const valueOf = s => s === 'No change' ? 0 : numbers(s.replace('Rs. ', ''))[0] * (s.includes('decrease') ? -1 : 1);
+const valueOf = s => /^No /.test(s) ? 0 : numbers(s.replace('Rs. ', ''))[0] * (/decrease|loss$/.test(s) ? -1 : 1);
 
 assert.deepEqual(Object.keys(CHECK).sort(), Object.keys(MAKERS).sort());
 assert.deepEqual(QUANT.flatMap(t => t.makers).sort(), Object.keys(MAKERS).sort());
@@ -173,4 +247,9 @@ assert.equal(real('A person walks 5 km towards north, then turns right'), 'Direc
 assert.equal(real('Book : Knowledge : : Food : ?'), 'Analogies');
 assert.equal(real('From a point P, the length of the tangent to a circle is 15 cm'), 'Geometry');
 assert.equal(real('The minimum and maximum values of 6 sin x cos x + 4 cos 2x are'), 'Trigonometry');
+assert.equal(real('750 നോട് ഏത് സംഖ്യ കൂട്ടിയാലാണ് ഒരു പൂർണ്ണവർഗ്ഗമാകുന്നത്?'), 'Numbers');
+assert.equal(real('The cost of 2 tables and 4 chairs is Rs. 16,000 while the cost of one table is equal to the cost of 6 chairs.'), 'Simple equations');
+assert.equal(real('‘+’ എന്നാൽ ‘×’, ‘–’ എന്നാൽ ‘÷’ ആയാൽ 10 + 18 – 6 എത്ര ?'), 'Changed signs');
+assert.equal(real('ഒരു ഗോളീയ ദർപ്പണത്തിന്റെ വക്രതാ ആരം 30 cm ആണ്. ഈ ദർപ്പണത്തിന്റെ ഫോക്കസ് ദൂരം എത്ര ?'), 'Physics sums');
+assert.ok(makeDrill('Science', 20).every(q => q.subject === 'General Knowledge' && q.exam === 'Science drill'));
 console.log('ok');
