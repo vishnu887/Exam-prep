@@ -9,6 +9,8 @@ from urllib.parse import quote, urljoin
 
 import requests
 from bs4 import BeautifulSoup
+from requests.adapters import HTTPAdapter
+from urllib3.util import Retry
 
 FILE = Path(__file__).with_name("alerts.json")
 PSC = "https://www.keralapsc.gov.in/"
@@ -21,10 +23,15 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/
 SSC_HIRING = re.compile(r"^(important )?notice (of|for) .*(exam|selection post)|notification for recruitment|^recruitment (of|to)", re.I)
 NOT_FOR_ALL = re.compile(r"departmental|LDCE|mock test|preference form|cancel|scribe|section officers", re.I)
 KEEP_OLD = 50  # notices kept per source after they leave the site's first pages
+# The sites sometimes refuse GitHub's computers for a moment, so try again twice before giving up.
+web = requests.Session()
+for scheme in ("https://", "http://"):
+    web.mount(scheme, HTTPAdapter(max_retries=Retry(total=2, backoff_factor=5, status_forcelist=[403, 429, 500, 502, 503, 504],
+                                                    raise_on_status=False, respect_retry_after_header=False)))
 
 
 def get(url, **params):
-    r = requests.get(url, params=params, headers=HEADERS, timeout=40)
+    r = web.get(url, params=params, headers=HEADERS, timeout=40)
     r.raise_for_status()
     return r
 
@@ -159,7 +166,7 @@ def main():
             print(f"{name}: {len({i['id'] for i in merged} - {i['id'] for i in old})} new")
         except Exception as e:  # one site being down must not lose the other's notices
             merged, failed = old, failed + 1
-            print(f"{name} failed: {e}", file=sys.stderr)
+            print(f"::warning title={name} could not be checked::{type(e).__name__}: {clean(str(e))}")  # GitHub shows this on the run's page
         items += merged
     items.sort(key=lambda i: i["date"][:19], reverse=True)
     FILE.write_text(json.dumps({"checked": saved["checked"], "items": items}, ensure_ascii=False, indent=1), encoding="utf-8")

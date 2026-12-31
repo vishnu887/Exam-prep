@@ -36,4 +36,30 @@ m = merge(old, [{"id": "b"}, {"id": "a"}, {"id": "a"}], "2")
 assert [(i["id"], i["date"]) for i in m] == [("b", "2"), ("a", "1"), ("gone", "0")]
 assert merge([{"id": "p", "type": "Post", "date": "0"}], [], "2") == []
 assert len(merge([{"id": str(i), "date": "0"} for i in range(90)], [], "2")) == 50
+# a site that fails twice still gets read; one that keeps failing raises
+from http.server import BaseHTTPRequestHandler, HTTPServer
+from threading import Thread
+import check_alerts
+
+class Site(BaseHTTPRequestHandler):
+    hits = 0
+    def do_GET(self):
+        Site.hits += 1
+        self.send_response(200 if self.path == "/slow" and Site.hits == 3 else 503)
+        self.send_header("Content-Length", "0")
+        self.end_headers()
+    def log_message(self, *args): pass
+
+site = HTTPServer(("127.0.0.1", 0), Site)
+Thread(target=site.serve_forever, daemon=True).start()
+for scheme in ("https://", "http://"):
+    adapter = check_alerts.web.get_adapter(scheme)
+    adapter.max_retries = adapter.max_retries.new(backoff_factor=0)
+base = f"http://127.0.0.1:{site.server_port}"
+assert check_alerts.get(base + "/slow").status_code == 200 and Site.hits == 3
+try:
+    check_alerts.get(base + "/down")
+    raise SystemExit("a dead site must raise")
+except check_alerts.requests.HTTPError:
+    assert Site.hits == 6
 print("ok")

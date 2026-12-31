@@ -32,7 +32,7 @@ The workflow commits to the repository, so run `git pull` before you push your o
 
 ## If alerts stop updating
 
-The Alerts tab shows when each site was last checked. If one is old, open the latest run in the **Actions** tab and read the "Fetch notices" step.
+The Alerts tab shows when each site was last checked. If one is old, open the latest run in the **Actions** tab. The reason is under "Annotations". Each site is tried three times.
 Some Indian government sites refuse visitors from abroad, and GitHub's servers are abroad. If that happens, run the script on your own computer and push the result:
 
 ```powershell

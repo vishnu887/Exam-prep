@@ -214,7 +214,7 @@ New practice was added for formulas the real papers ask:
 - **State Govt** and **Central Govt** are separate.
 - Jobs you can apply for now come first, with the last date. Kerala PSC jobs are listed post by post, each with its official PDF.
 - Rank lists, short lists, results, answer keys, admit cards and closed jobs are under "Other updates".
-- The red badge is only for new jobs. Set to update every 6 hours.
+- The red badge is only for new jobs. Set to update every 6 hours. Each site is tried three times.
 - State is Kerala PSC. Central is SSC and UPSC. **Railway and bank sites cannot be checked**, so the app only links to them.
 - SSC notices and UPSC direct recruitment show no last date in the list, so the app shows them for 35 days. Read the last date in the PDF.
 
