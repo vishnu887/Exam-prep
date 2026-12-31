@@ -228,6 +228,10 @@ for (const t of QUANT) {
 }
 assert.equal(new Set(makeDrill('Higher maths', 60).map(q => q.id)).size, 60);
 assert.equal(new Set(makeDrill('Maths', 20).map(q => q.id)).size, 20);
+// Test again: none of the same questions while there are others, and still a full set when there are not.
+const before = new Set(makeDrill('Maths', 100).map(q => q.id));
+assert.ok(makeDrill('Maths', 100, before).every(q => !before.has(q.id)));
+assert.equal(makeDrill('Maths', 10, { has: () => true }).length, 10);
 const [square, cube] = ['²', '³'].map(p => { for (;;) { const q = makeQuestion('algRecip', 'Algebra'); if (q.question.includes('x' + p) && q.question.includes('= 5,')) return q; } });
 assert.notEqual(square.id, cube.id);
 assert.ok(makeDrill('Higher maths', 30).every(q => q.subject === 'Quantitative Aptitude' && q.exam === 'Maths drill'));

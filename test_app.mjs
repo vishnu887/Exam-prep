@@ -2,8 +2,8 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 const src = readFileSync(new URL('index.html', import.meta.url), 'utf8').match(/\/\/ <pure>([\s\S]*?)\/\/ <\/pure>/)[1];
-const { esc, nextStreak, liveStreak, scoreTest, parseContent, mergeById, inLanguage, CENTRAL_EXAMS, suitsCentral, fitsExam, gkTopic, isOpenJob, addTopics, weakTopics, searchQuestions } =
-  new Function(src + 'return { esc, nextStreak, liveStreak, scoreTest, parseContent, mergeById, inLanguage, CENTRAL_EXAMS, suitsCentral, fitsExam, gkTopic, isOpenJob, addTopics, weakTopics, searchQuestions };')();
+const { esc, nextStreak, liveStreak, scoreTest, parseContent, mergeById, inLanguage, CENTRAL_EXAMS, suitsCentral, fitsExam, gkTopic, isOpenJob, addTopics, weakTopics, searchQuestions, isDue, afterAnswer, daysTo, lowest } =
+  new Function(src + 'return { esc, nextStreak, liveStreak, scoreTest, parseContent, mergeById, inLanguage, CENTRAL_EXAMS, suitsCentral, fitsExam, gkTopic, isOpenJob, addTopics, weakTopics, searchQuestions, isDue, afterAnswer, daysTo, lowest };')();
 
 assert.equal(esc(`<a b="'">&`), '&#60;a b=&#34;&#39;&#34;&#62;&#38;');
 
@@ -22,6 +22,17 @@ const qs = [0, 1, 2, 3, 0].map(answer => ({ answer }));
 const r = scoreTest(qs, [0, 1, 0, 0, null], 1 / 3);
 assert.deepEqual([r.right, r.wrong, r.skipped, r.accuracy, r.score.toFixed(2)], [2, 2, 1, 50, '1.33']);
 assert.equal(scoreTest(qs, [null, null, null, null, null], 0.25).accuracy, 0);
+
+// A wrong answer comes back after 1, 3, 7 and 15 days, then leaves. Answering it early changes nothing.
+let m = afterAnswer(undefined, false, d(12, 30));
+assert.deepEqual([m.due, isDue(m, d(12, 30)), isDue(m, d(12, 31)), afterAnswer(m, true, d(12, 30)) === m], ['2026-12-31', false, true, true]);
+const dues = [];
+for (let at = d(12, 31); m.wrong; at = new Date(m.due + 'T09:00')) { m = afterAnswer(m, true, at); dues.push(m.due); if (dues.length > 9) break; }
+assert.deepEqual(dues, ['2027-01-03', '2027-01-10', '2027-01-25', '2027-01-25']);
+assert.ok(isDue({ wrong: true }, d(12, 30)) && !isDue({ bookmarked: true }, d(12, 30)));
+assert.equal(afterAnswer(undefined, true, d(12, 30)), undefined);
+assert.deepEqual([daysTo('2027-03-15', d(12, 31)), daysTo('2026-12-31', d(12, 31)), daysTo('2026-12-30', d(12, 31))], [74, 0, -1]);
+assert.deepEqual(lowest([5, 1, 4, 2], 3, x => x > 3 ? 1 : 0), [1, 2, 5]);
 
 const topics = addTopics({ A: { right: 1, wrong: 3 } }, [...'AABC'].map(n => ({ n, answer: 0 })), [0, 1, 0, null], x => x.n);
 assert.deepEqual(topics, { A: { right: 2, wrong: 4 }, B: { right: 1, wrong: 0 } });

@@ -1,0 +1,872 @@
+[
+{
+"id": "psc-148-2023-10",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Who was the first Indian woman to win the Nobel Prize?",
+"options": [
+"Indira Gandhi",
+"Sarojini Naidu",
+"Mother Teresa",
+"Lata Mangeshkar"
+],
+"answer": 2,
+"explanation": "Mother Teresa received the Nobel Peace Prize in 1979. She was born in Skopje and became an Indian citizen; she worked for the poor in Kolkata."
+},
+{
+"id": "psc-148-2023-11",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "To place something in the same position on every slide of presentation automatically, insert into :",
+"options": [
+"Slide Master",
+"Notes Master",
+"Handout Master",
+"None of the above"
+],
+"answer": 0,
+"explanation": "The Slide Master controls the layout of all slides, so a logo or text placed on it appears at the same place on each one. The Handout Master affects only printed handouts."
+},
+{
+"id": "psc-148-2023-12",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "The –––––––––– feature in MS word automatically corrects certain spelling errors.",
+"options": [
+"Auto correct",
+"Auto spell",
+"AutoFix",
+"AutoFill"
+],
+"answer": 0,
+"explanation": "AutoCorrect changes common typing mistakes as you type, for example \"teh\" to \"the\". AutoFill is an Excel feature that continues a series."
+},
+{
+"id": "psc-148-2023-13",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "From which panel you can insert header and footer in MS Word 2007?",
+"options": [
+"Format Panel",
+"Review Panel",
+"Home Panel",
+"Insert Panel"
+],
+"answer": 3,
+"explanation": "In Word 2007, Header, Footer and Page Number are on the Insert tab."
+},
+{
+"id": "psc-148-2023-14",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Where does the minimised application resides in Windows?",
+"options": [
+"My Computer",
+"My Documents",
+"Recent Documents",
+"Task Bar"
+],
+"answer": 3,
+"explanation": "A minimised program keeps running, and its button stays on the task bar. Clicking that button opens the window again."
+},
+{
+"id": "psc-148-2023-15",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Short cut key for Redo an action :",
+"options": [
+"Ctrl + R",
+"Ctrl + D",
+"Ctrl + Y",
+"Ctrl + V"
+],
+"answer": 2,
+"explanation": "Ctrl + Y repeats or redoes the action that was undone with Ctrl + Z. Ctrl + V is paste."
+},
+{
+"id": "psc-148-2023-16",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "–––––––––– option helps to break lines between syllables of words in MS word.",
+"options": [
+"Hyperlink",
+"Hyphenation",
+"Wrap text",
+"Break lines"
+],
+"answer": 1,
+"explanation": "Hyphenation splits a long word between syllables with a hyphen at the end of a line, giving more even lines. Wrap text controls how text flows around pictures."
+},
+{
+"id": "psc-148-2023-18",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "When you enter data in a cell in Excel, it also appears in the :",
+"options": [
+"Status bar",
+"Row heading",
+"Name box",
+"Formula bar"
+],
+"answer": 3,
+"explanation": "The formula bar shows what is typed in the active cell, including the formula. The name box shows only the cell's address."
+},
+{
+"id": "psc-148-2023-21",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Font size is measured in :",
+"options": [
+"Inches",
+"Points",
+"Millimeters",
+"Pixels"
+],
+"answer": 1,
+"explanation": "Font size is given in points; 72 points make one inch. So 12-point text is based on a height of one-sixth of an inch."
+},
+{
+"id": "psc-148-2023-22",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Find and Replace short cut key is :",
+"options": [
+"Ctrl+H",
+"Alt + R",
+"Ctrl + R",
+"Shift + R"
+],
+"answer": 0,
+"explanation": "Ctrl + H opens Find and Replace. Ctrl + F is only for Find, and Ctrl + R aligns text to the right in Word."
+},
+{
+"id": "psc-148-2023-23",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Which tool allows us to send same letter to different addresses in MS Word?",
+"options": [
+"Reference",
+"Mailing",
+"Mail Merge",
+"Markup"
+],
+"answer": 2,
+"explanation": "Mail Merge joins one main letter with a list of names and addresses to make a separate copy for each person. \"Mailings\" is the tab where it is found."
+},
+{
+"id": "psc-148-2023-24",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Short cut key to move cursor to the beginning of document :",
+"options": [
+"Ctrl+Home",
+"Ctrl+Start",
+"Ctrl+up arrow",
+"None of the Above"
+],
+"answer": 0,
+"explanation": "Ctrl + Home goes to the beginning of the document, and Ctrl + End goes to the end. Home alone goes to the start of the line."
+},
+{
+"id": "psc-148-2023-25",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Ctrl+X is used to :",
+"options": [
+"Copy the selected text",
+"Cut the selected Text",
+"Paste the text",
+"Print the page"
+],
+"answer": 1,
+"explanation": "Ctrl + X cuts the selected text to the clipboard. Ctrl + C copies, Ctrl + V pastes and Ctrl + P prints."
+},
+{
+"id": "psc-148-2023-26",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Which button in MS Word 2007 contains basic file management commands?",
+"options": [
+"Start Button",
+"Home Button",
+"Basic Button",
+"None of the above"
+],
+"answer": 3,
+"explanation": "In Word 2007, New, Open, Save and Print were under the Office Button at the top left. It is not in the list, so the answer is none of the above."
+},
+{
+"id": "psc-148-2023-27",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "To Select an entire column in Excel use :",
+"options": [
+"Ctrl+Space bar",
+"Ctrl+C",
+"Ctrl+arrow key",
+"Shift+S"
+],
+"answer": 0,
+"explanation": "Ctrl + Spacebar selects the whole column of the active cell. Shift + Spacebar selects the whole row."
+},
+{
+"id": "psc-148-2023-29",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Cell B12 on sheet 2 can be referred from sheet1 like :",
+"options": [
+"Sheet2!B12",
+"Sheet1!B12",
+"Sheet2.B12",
+"B12 ()"
+],
+"answer": 0,
+"explanation": "To refer to another sheet, write the sheet name, an exclamation mark and the cell: =Sheet2!B12."
+},
+{
+"id": "psc-148-2023-30",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Which short cut key opens Font Dialog Box in MS Word?",
+"options": [
+"Ctrl+F",
+"Ctrl+Shift+F",
+"Alt+Ctrl+F",
+"Alt+F"
+],
+"answer": 1,
+"explanation": "Ctrl + Shift + F opens the Font dialog box in Word, as does Ctrl + D. Ctrl + F is for Find."
+},
+{
+"id": "psc-148-2023-31",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "In Excel a valid cell address is like :",
+"options": [
+"A10",
+"10A",
+"&A",
+"&A10"
+],
+"answer": 0,
+"explanation": "A cell address gives the column letter first and then the row number, so A10 means column A, row 10."
+},
+{
+"id": "psc-148-2023-32",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "The feature of MS Excel quickly completes a series of data :",
+"options": [
+"Auto complete",
+"Auto Fill",
+"Fill handle",
+"Sorting"
+],
+"answer": 1,
+"explanation": "AutoFill continues a pattern such as Monday, Tuesday or 1, 2, 3. The fill handle is the small square at the cell corner that you drag to use it."
+},
+{
+"id": "psc-148-2023-34",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which is not a Unicode encoding form?",
+"options": [
+"UTF-8",
+"UTF-16",
+"UTF-EBCDIC",
+"UTF-64"
+],
+"answer": 3,
+"explanation": "The Unicode encodings include UTF-8, UTF-16 and UTF-32, and UTF-EBCDIC exists for IBM mainframes. There is no UTF-64."
+},
+{
+"id": "psc-148-2023-35",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Full Form for EBCDIC :",
+"options": [
+"Extended Binary Coded Device Interchange Code",
+"Extended Binary Control Device Interchange Code",
+"Extended Binary Coded Decimal Interchange Code",
+"None of the above"
+],
+"answer": 2,
+"explanation": "EBCDIC is Extended Binary Coded Decimal Interchange Code, an 8-bit character code developed by IBM."
+},
+{
+"id": "psc-148-2023-36",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Excel displays the address of the active cell in :",
+"options": [
+"Formula Bar",
+"Status Bar",
+"Title Bar",
+"Name Box"
+],
+"answer": 3,
+"explanation": "The Name Box, at the left of the formula bar, shows the active cell's address, such as B5. The formula bar shows the cell's contents."
+},
+{
+"id": "psc-148-2023-38",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "A valid range of cells in Excel is like :",
+"options": [
+"A1-A10",
+"A1:A10",
+"A1 to A10",
+"A1!A10"
+],
+"answer": 1,
+"explanation": "Excel uses a colon between the first and last cell of a range: A1:A10. \"A1-A10\" would mean subtraction."
+},
+{
+"id": "psc-148-2023-40",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which of the following views is the best view to use when you need to reorganize your slides?",
+"options": [
+"normal",
+"outline view",
+"slide sorter view",
+"reading view"
+],
+"answer": 2,
+"explanation": "Slide Sorter view shows all slides as small pictures, so you can drag them into a new order. Normal view is mainly for editing one slide."
+},
+{
+"id": "psc-148-2023-41",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Which of the following cannot be part of an E-mail address?",
+"options": [
+"At sign (@)",
+"Period (.)",
+"Space ( )",
+"Underscore (_)"
+],
+"answer": 2,
+"explanation": "An email address cannot contain a space. The @ sign is compulsory, and periods and underscores are allowed, as in ravi_k.nair@example.com."
+},
+{
+"id": "psc-148-2023-43",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Which is the short cut key to insert a new slide in a PowerPoint presentation?",
+"options": [
+"Ctrl+N",
+"Ctrt+K",
+"Ctrl+M",
+"Ctrl+O"
+],
+"answer": 2,
+"explanation": "Ctrl + M inserts a new slide. Ctrl + N opens a new presentation, Ctrl + O opens a file, and Ctrl + K inserts a hyperlink."
+},
+{
+"id": "psc-148-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Which menu allows us to change the slide size in PowerPoint?",
+"options": [
+"Home",
+"Edit",
+"Design",
+"View"
+],
+"answer": 2,
+"explanation": "Slide size is changed from the Design tab, where the Slide Size (earlier Page Setup) command is placed."
+},
+{
+"id": "psc-148-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Full form of MB is :",
+"options": [
+"Mega Bytes",
+"Mini Bytes",
+"Micro Bytes",
+"Milli Bytes"
+],
+"answer": 0,
+"explanation": "MB is megabyte, equal to 1024 kilobytes. \"Micro\" and \"milli\" mean small fractions, which are not used for bytes."
+},
+{
+"id": "psc-148-2023-46",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Which part of the computer is used for calculating and comparing?",
+"options": [
+"ALU",
+"CU",
+"Memory Unit",
+"RAM"
+],
+"answer": 0,
+"explanation": "The Arithmetic Logic Unit does calculations (arithmetic) and comparisons (logic). The Control Unit directs the other parts."
+},
+{
+"id": "psc-148-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "The effect applied to display when slides changes in slide show view is :",
+"options": [
+"Slide Transition",
+"Slide Animation",
+"Custom Transition",
+"Custom Animation"
+],
+"answer": 0,
+"explanation": "A slide transition is the effect seen when one slide changes to the next. Animation is applied to objects within a slide."
+},
+{
+"id": "psc-148-2023-48",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which key is used to start a slide show?",
+"options": [
+"F1",
+"f2",
+"F5",
+"F10"
+],
+"answer": 2,
+"explanation": "F5 starts the slide show from the beginning. F1 opens Help."
+},
+{
+"id": "psc-148-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "————— refer to text that are positioned slightly higher than the text on the line.",
+"options": [
+"Subscript",
+"Superscript",
+"Superiorscript",
+"Extended script"
+],
+"answer": 1,
+"explanation": "A superscript is raised above the line, as the 2 in x². A subscript is lowered, as the 2 in H₂O."
+},
+{
+"id": "psc-148-2023-50",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Which function displays current date and time in MS Excel?",
+"options": [
+"Today()",
+"Time()",
+"Now()",
+"Date()"
+],
+"answer": 2,
+"explanation": "=NOW() gives both date and time, while =TODAY() gives only the date. TIME() and DATE() build a value from numbers you supply."
+},
+{
+"id": "psc-148-2023-51",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "————— and ————— are called guide keys.",
+"options": [
+"k and j",
+"n and m",
+"a and s",
+"a and ;"
+],
+"answer": 3,
+"explanation": "In touch typing the little fingers rest on \"a\" and \";\" in the home row, and these guide the other fingers to their places."
+},
+{
+"id": "psc-148-2023-52",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Due to over tension of main spring ————— happened.",
+"options": [
+"Jerky movement",
+"Sluggish movement",
+"Stoppage",
+"None of the above"
+],
+"answer": 0,
+"explanation": "The main spring pulls the carriage. If it is too tight, the carriage is pulled too hard and moves in jerks; if too loose, it moves sluggishly."
+},
+{
+"id": "psc-148-2023-54",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Carriage tension can also be called :",
+"options": [
+"Main spring tension",
+"Pinion wheel tension",
+"Escapement wheel tension",
+"Ratchet wheel tension"
+],
+"answer": 0,
+"explanation": "The carriage is pulled by the main spring through the draw band, so carriage tension is the same as main spring tension."
+},
+{
+"id": "psc-148-2023-56",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "The shape of the type segment is :",
+"options": [
+"Circle",
+"Semi-circle",
+"Triangle",
+"Rectangle"
+],
+"answer": 1,
+"explanation": "The type segment is a semi-circular slotted part that holds the type bars, so that every bar strikes at the same printing point."
+},
+{
+"id": "psc-148-2023-57",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "————— Wheel connect escapement wheel and the carriage rack.",
+"options": [
+"Pinion wheel",
+"Thumb wheel",
+"Ratchet wheel",
+"None of the above"
+],
+"answer": 0,
+"explanation": "The pinion wheel meshes with the carriage rack and is linked to the escapement wheel, so the escapement can control the movement of the carriage."
+},
+{
+"id": "psc-148-2023-58",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "————— helps the carriage moves instantly to predetermined position.",
+"options": [
+"Shift key",
+"Master key",
+"Home keys",
+"Tabulator key"
+],
+"answer": 3,
+"explanation": "The tabulator key makes the carriage jump at once to a tab stop that was set earlier, which is useful for typing columns."
+},
+{
+"id": "psc-148-2023-59",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "In official letter, complementary close generally used is :",
+"options": [
+"Yours sincerely",
+"Yours truly",
+"Yours faithfully",
+"Yours lovingly"
+],
+"answer": 2,
+"explanation": "\"Yours faithfully\" closes official letters beginning with \"Sir\" or \"Madam\". \"Yours sincerely\" is used when the person is addressed by name."
+},
+{
+"id": "psc-148-2023-61",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which among the following statements is FALSE?",
+"options": [
+"The colours of flowers come from genes in the DNA",
+"Pigments in the genes of colours produce DNA",
+"Genes in the DNA of a plant produce colours",
+"Pigments of various colours are produced by cells of a plant"
+],
+"answer": 1,
+"explanation": "Statement B reverses the order: genes in the DNA carry the instructions for making pigments. Pigments do not produce DNA."
+},
+{
+"id": "psc-148-2023-62",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "(i) Flowers are meant for reproduction.\n(ii) Flowers make insects stay away from them.",
+"options": [
+"Only (i) is true",
+"Only (ii) is true",
+"Both (i) and (ii) are true",
+"Both (i) and (ii) are false"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-148-2023-63",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "When the colour of some flowers fade in time, it :",
+"options": [
+"hints that the flowers are going to wither",
+"hints that the cells in the flowers are drying up",
+"hints that pollination is not required",
+"hints that pollinators are going to crowd around it"
+],
+"answer": 2,
+"explanation": "In some plants the colour fades or changes after pollination. This tells pollinators that no visit is needed, so they go to other flowers."
+},
+{
+"id": "psc-148-2023-64",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Anthocyanins :",
+"options": [
+"are chemicals in the petals of a flower",
+"belong to a bigger class of chemicals called flavonoids",
+"are compounds that are soluble in water",
+"all the above"
+],
+"answer": 3,
+"explanation": "Anthocyanins are water-soluble flavonoid pigments that give red, purple and blue colours to petals, so all three statements are correct."
+},
+{
+"id": "psc-148-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Carotene, Chlorophyll and Xanthophyll are :",
+"options": [
+"flowers",
+"pollinators",
+"reproductive parts",
+"pigments"
+],
+"answer": 3,
+"explanation": "These are plant pigments: carotene is orange, chlorophyll is green and xanthophyll is yellow."
+},
+{
+"id": "psc-148-2023-66",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "One of the following words is misspelt. Identify the word :",
+"options": [
+"continuos",
+"congenital",
+"contemporary",
+"contaminate"
+],
+"answer": 0,
+"explanation": "The correct spelling is \"continuous\", with \"uous\" at the end. The other three words are spelt correctly."
+},
+{
+"id": "psc-148-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "The music band played a beautiful melody on the occasion’. Change the voice :",
+"options": [
+"On the occasion played the music band a beautiful melody",
+"The music band was played a beautiful melody on the occasion",
+"A beautiful melody was been played by the music band",
+"A beautiful melody was played by the music band on the occasion"
+],
+"answer": 3,
+"explanation": "\"Played\" is simple past, so the passive is \"was played\", and the object \"a beautiful melody\" becomes the subject. \"Was been played\" is not a valid form."
+},
+{
+"id": "psc-148-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "“Did the cricket team come for practice yesterday?” asked the principal. Change to Reported Speech :",
+"options": [
+"The principal asked that whether the cricket team came for practice the previous day",
+"The principal asked whether the cricket team had come for practice the previous day",
+"The principal asked whether the cricket team had been come for practice the previous day",
+"The principal asked whether the cricket team have come for practice the previous day"
+],
+"answer": 1,
+"explanation": "A yes/no question is reported with \"whether\" or \"if\". \"Did ... come\" becomes \"had come\", and \"yesterday\" becomes \"the previous day\". \"That whether\" is wrong."
+},
+{
+"id": "psc-148-2023-70",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "She promised me to return in ————— hour.",
+"options": [
+"an",
+"a",
+"the",
+"only"
+],
+"answer": 0,
+"explanation": "\"Hour\" begins with a silent h, so its first sound is a vowel, and it takes \"an\"."
+},
+{
+"id": "psc-148-2023-72",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "“Did you forget what this project is designed —————?”",
+"options": [
+"of",
+"for",
+"off",
+"above"
+],
+"answer": 1,
+"explanation": "\"Designed for\" shows the purpose of a thing: what is this project designed for?"
+},
+{
+"id": "psc-148-2023-73",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "The pack of elephants ————— the lake late in the evening.",
+"options": [
+"made up",
+"made in",
+"made for",
+"made of"
+],
+"answer": 2,
+"explanation": "\"Make for\" means to move towards a place. \"Made up\" means invented or became friends again, and \"made of\" tells the material."
+},
+{
+"id": "psc-148-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "“She keeps on repeating the mistake, —————”.",
+"options": [
+"doesn’t she?",
+"does she?",
+"isn’t she?",
+"is she?"
+],
+"answer": 0,
+"explanation": "\"Keeps\" is a positive simple present verb with \"she\", so the tag is \"doesn't she?\""
+},
+{
+"id": "psc-148-2023-75",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "I could give her the money, if she ————— me.",
+"options": [
+"contacted",
+"contacting",
+"will contact",
+"had contact"
+],
+"answer": 0,
+"explanation": "Second conditional: \"could give\" in the main clause goes with a simple past verb in the if-clause, so \"contacted\"."
+},
+{
+"id": "psc-148-2023-76",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "“Shall we call it a day?” means :",
+"options": [
+"Shall we declare a holiday?",
+"Shall we invite a special guest for the day?",
+"Shall we stop working?",
+"Shall we fix a day for the celebrations?"
+],
+"answer": 2,
+"explanation": "\"Call it a day\" is an idiom meaning to stop working for the day because enough has been done."
+},
+{
+"id": "psc-148-2023-77",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "‘I would rather, you went there to make the enquiry’ means :",
+"options": [
+"My suggestion is that you should go there and make the enquiry",
+"My suggestion is that you should not go there and make the enquiry",
+"I know that you are not willing to go there and make the enquiry",
+"I know that you went there to make the enquiry"
+],
+"answer": 0,
+"explanation": "\"I would rather you went\" is a polite way of saying what I want you to do. The past form \"went\" refers to the present or future, not to a past visit."
+},
+{
+"id": "psc-148-2023-78",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "The sentence that is correct is :",
+"options": [
+"I thought you will ring her up",
+"I think you would ring her up",
+"I thought you would ring her up",
+"I think you would have ring her up"
+],
+"answer": 2,
+"explanation": "\"Thought\" is past, so \"will\" must become \"would\": I thought you would ring her up. After \"I think\", \"will\" is used."
+},
+{
+"id": "psc-148-2023-79",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "This is his signature style means :",
+"options": [
+"His signature is stylish",
+"His style is to put his signature everywhere",
+"His style is like his signature",
+"He has a unique style"
+],
+"answer": 3,
+"explanation": "Here \"signature\" is an adjective meaning typical of one person and easily recognised, as in \"signature dish\". It is not about signing a name."
+},
+{
+"id": "psc-148-2023-80",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Five kilometres ————— a short distance.",
+"options": [
+"were",
+"is",
+"are",
+"will"
+],
+"answer": 1,
+"explanation": "A distance, sum of money or period taken as one whole takes a singular verb: Five kilometres is a short distance."
+}
+]

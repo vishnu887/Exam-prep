@@ -1,0 +1,752 @@
+[
+{
+"id": "psc-93-2026-1",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Consider the following statements regarding administrative reforms of marthanda Varma in Travancore.\n1. marthanda Varma introduced the annual budget called the ‘Pativukanakku’.\n2. The title of Chempaka Raman was conferred upon the officials for their meritorious service.\n3. marthanda Varma built the famous Nadum Kotta on the borders of Thiruvithamkur to prevent the ensuring attack of the mysoreans.\n4. mavelikara was made the headquarters of the commercial department.\nWhich of the statements given above are correct ?",
+"options": [
+"1, 2 and 3",
+"1, 2 and 4",
+"1, 3 and 4",
+"All the above"
+],
+"answer": 1,
+"explanation": "3 is wrong: Nedumkotta was built in the reign of his successor, Karthika Thirunal Rama Varma (Dharma Raja), against attacks from Mysore."
+},
+{
+"id": "psc-93-2026-2",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Quantitative Aptitude",
+"question": "match list – I with list – II and select the correct answer by using the codes given below.\nList – I | List – II\n1. Stroming of the Bastille prison | a. June, 1789\n2. Oath of the Tennis Court | b. July, 1789\n3. The declaration of the Rights | c. January, 1793 of man, and of the Citizen\n4. Execution of louis XVI | d. August, 1789",
+"options": [
+"1-a, 2-b, 3-c, 4-d",
+"1-b, 2-c, 3-d, 4-a",
+"1-b, 2-a, 3-d, 4-c",
+"1-a, 2-d, 3-b, 4-c"
+],
+"answer": 2,
+"explanation": "The order is Tennis Court Oath (June 1789), Bastille (14 July 1789), Declaration of Rights (August 1789) and the execution of Louis XVI (January 1793)."
+},
+{
+"id": "psc-93-2026-3",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Arrange the following events regarding Aikya Kerala movement as per its chronological order.\na. Aikya Kerala Conference held at Thrissur\nb. Payyannur Political Conference\nc. Travancore Cochin Integration\nd. Formation of Kerala State",
+"options": [
+"a, b, c, d",
+"a, c, b, d",
+"b, a, d, c",
+"b, a, c, d"
+],
+"answer": 3,
+"explanation": "Payyannur conference (1928), Thrissur Aikya Kerala conference (April 1947), Travancore-Cochin union (July 1949), Kerala State (1 November 1956)."
+},
+{
+"id": "psc-93-2026-5",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "match list – I with list – II and select the correct answer by using the codes given below.\nList – I | List – II\n(news Papers) | (Founders)\n1. The Hindu | a. G. Subramaniya Iyer\n2. Amrita Bazar Patrika | b. Sisir Kumar Ghosh\n3. Bombay Chronicle | c. Annie Besant\n4. New India | d. Pherozeshah mehta",
+"options": [
+"1-a, 2-b, 3-c, 4-d",
+"1-a, 2-b, 3-d, 4-c",
+"1-b, 2-a, 3-d, 4-c",
+"1-b, 2-c, 3-d, 4-a"
+],
+"answer": 1,
+"explanation": "The Hindu: G. Subramania Iyer. Amrita Bazar Patrika: Sisir Kumar Ghosh. Bombay Chronicle: Pherozeshah Mehta. New India: Annie Besant, who used it for the Home Rule movement."
+},
+{
+"id": "psc-93-2026-6",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Quantitative Aptitude",
+"question": "Consider the following statements regarding the 18th BRICS Summit.\n1. The theme of summit is strengthening Global South cooperation for a more inclusive and sustainable governance.\n2. The summit was held at Bharat mandapam in New delhi.\n3. The BRICS members unanimously adopted the New delhi declaration.\n4. Brazil President luiz Inacio lula da Silva represented Brazil in the summit.\nWhich of the statements given above are correct ?",
+"options": [
+"1 and 2",
+"1 and 3",
+"2 and 3",
+"3 and 4"
+],
+"answer": 2,
+"explanation": "1 is wrong: that was the theme of the 17th summit at Rio de Janeiro in 2025. India's 2026 theme was 'Building for Resilience, Innovation, Cooperation and Sustainability'."
+},
+{
+"id": "psc-93-2026-7",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which layer of the atmosphere is generally absent or disappears during the night due to the absence of solar radiation ?",
+"options": [
+"Troposphere",
+"Ionosphere",
+"Stratosphere",
+"mesosphere"
+],
+"answer": 1,
+"explanation": "The Sun's rays make the ions in the ionosphere. At night there is no sunlight, so its lower part (the D layer) disappears and the rest becomes weaker."
+},
+{
+"id": "psc-93-2026-8",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which of the following statements regarding a recumbent fold is/are correct ?\ni. The axial plane of a recumbent fold is approximately horizontal.\nii. The limbs of a recumbent fold are commonly nearly parallel to the axial plane.\niii. Recumbent folds are generally associated with intense compressional deformation.\niv. A recumbent fold necessarily has a vertical axial plane.",
+"options": [
+"i and ii only",
+"i, ii and iii only",
+"ii, iii and iv only",
+"All of the above"
+],
+"answer": 1,
+"explanation": "iv is wrong because it contradicts i. A recumbent fold is lying on its side, so its axial plane is nearly horizontal; a vertical axial plane belongs to an upright fold."
+},
+{
+"id": "psc-93-2026-10",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which of the following is/are an advantage of along-track sensors in remote sensing ?\ni. They provide a longer dwell time over each ground target.\nii. They generally offer high radiometric resolution and improved geometric accuracy.\niii. They eliminate the need for calibration of individual detectors.\niv. They have higher reliability and longer life expectancy.",
+"options": [
+"i, ii and iii only",
+"ii, iii and iv only",
+"i, ii and iv only",
+"i, iii and iv only"
+],
+"answer": 2,
+"explanation": "iii is wrong: along-track (pushbroom) sensors use a long line of many detectors, and all of them must be calibrated to match. Having no moving mirror makes them more reliable."
+},
+{
+"id": "psc-93-2026-11",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which of the following statements best describes the uniqueness of urbanisation in Kerala ?\ni. Emergence of an intensive rural-urban interaction zone.\nii. Increasing coexistence between rural and urban functions.\niii. Absence of a single primate city.\niv. High Spatial diffusion of small cities.",
+"options": [
+"i only",
+"i and ii only",
+"i, ii and iii only",
+"All of the above"
+],
+"answer": 2,
+"explanation": "In Kerala towns and villages merge into one another, called a rural-urban continuum. No single city is far larger than all the others, so there is no primate city."
+},
+{
+"id": "psc-93-2026-13",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "The Indian Critical Minerals Identification process tries to address which of the following core objectives ?\ni. Supporting economic growth, competitiveness and job creation.\nii. Geological mapping by the Geological Survey of India.\niii. manufacturing and advanced technology production.\niv. Enhancing global security and partnerships with allies.",
+"options": [
+"Only i and iii",
+"Only ii and iv",
+"Only i and iv",
+"Only ii and iii"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2026-16",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "NITI TARA is a knowledge product system under the",
+"options": [
+"Aspirational districts Programme",
+"Champions of Change",
+"Aspirational Blocks Programme",
+"State Support mission"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-93-2026-17",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Consider the following statements regarding the Five year Plans of India.\ni. The first plan was based on Harrod-Domar Model.\nii. The fifth plan proposed to achieve removal of poverty and attainment of self-reliance.\niii. The seventh plan focussed on growth with social justice and equality. Which of the statements given above is/are correct ?",
+"options": [
+"Only i",
+"Only i and ii",
+"Only ii and iii",
+"All of the above (i, ii and iii)"
+],
+"answer": 1,
+"explanation": "iii is wrong: 'growth with social justice and equality' was the focus of the Ninth Plan (1997-2002). The Seventh Plan (1985-90) stressed food, work and productivity."
+},
+{
+"id": "psc-93-2026-18",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which Country is hosting the G20 leaders’ Summit in december 2026 ?",
+"options": [
+"India",
+"Australia",
+"The United States of America",
+"Brazil"
+],
+"answer": 2,
+"explanation": "The United States holds the G20 presidency for 2026, and the summit venue is Miami, Florida. South Africa hosted in 2025."
+},
+{
+"id": "psc-93-2026-19",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Who proposed the Objectives Resolution on 13th december 1946 ?",
+"options": [
+"B. R. Ambedkar",
+"Rajendra Prasad",
+"Jawaharlal Nehru",
+"Sardar Patel"
+],
+"answer": 2,
+"explanation": "Nehru moved it on 13 December 1946 and the Constituent Assembly adopted it on 22 January 1947. It became the basis of the Preamble."
+},
+{
+"id": "psc-93-2026-20",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which Constitutional Amendments are primarily responsible for the establishment of local Self-government Institutions (lSGIs) in Kerala ?",
+"options": [
+"73rd and 74th Amendments",
+"42nd and 44th Amendments",
+"73rd and 75th Amendments",
+"86th and 91st Amendments"
+],
+"answer": 0,
+"explanation": "The 73rd Amendment (1992) gave constitutional status to Panchayats, and the 74th (1992) to Municipalities."
+},
+{
+"id": "psc-93-2026-22",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which writ is issued to inquire into the legality of a person’s detention ?",
+"options": [
+"mandamus",
+"Certiorari",
+"Prohibition",
+"Habeas Corpus"
+],
+"answer": 3,
+"explanation": "Habeas corpus means 'you may have the body'. The court orders the detained person to be produced and frees him if the detention is illegal."
+},
+{
+"id": "psc-93-2026-23",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Who among the following is the Chairperson of the GST Council ?",
+"options": [
+"Prime minister",
+"Union minister of State for Finance",
+"Union Finance minister",
+"Union Revenue Secretary"
+],
+"answer": 2,
+"explanation": "Under Article 279A the Union Finance Minister chairs the GST Council. The Union Minister of State for Finance is only a member."
+},
+{
+"id": "psc-93-2026-24",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which Article declares that the directive Principles are not enforceable by any court ?",
+"options": [
+"Article 36",
+"Article 37",
+"Article 38",
+"Article 39"
+],
+"answer": 1,
+"explanation": "Article 37 says they are not enforceable by courts but are fundamental in the governance of the country. Article 36 defines 'the State'."
+},
+{
+"id": "psc-93-2026-30",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Between 2019 and 2020, Parliament consolidated 29 existing Central labour laws into four labour Codes (on Wages ; Industrial Relations ; Social Security ; and Occupational Safety, Health and Working Conditions). Which of the following best explains the primary administrative rationale offered for this consolidation ?",
+"options": [
+"To abolish all statutory protections previously available to workers under the earlier labour laws.",
+"To transfer the entire subject of labour regulation from the Concurrent list to the Union list, removing any role for State Governments.",
+"To remove judicial review of labour disputes entirely and replace it with compulsory private arbitration in all cases.",
+"To simplify and harmonize overlapping and sometimes inconsistent definitions and compliance requirements spread across a large number of separate enactments, thereby easing compliance while consolidating labour rights under fewer, more coherent statutes."
+],
+"answer": 3,
+"explanation": "The four Codes joined 29 laws to give common definitions and simpler compliance. Labour stays in the Concurrent List, so B is wrong."
+},
+{
+"id": "psc-93-2026-37",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which of the following is the most essential nutrient for women during their initial stages of pregnancy to prevent birth defect ?",
+"options": [
+"Vitamin C",
+"Vitamin d",
+"Folic acid",
+"Thiamine"
+],
+"answer": 2,
+"explanation": "Folic acid is needed for the baby's neural tube, which forms in the first month. Lack of it can cause defects such as spina bifida."
+},
+{
+"id": "psc-93-2026-38",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "When organic matter present in sanitary land fills decomposes it will generate",
+"options": [
+"methane",
+"Nitrogen",
+"Hydrogen",
+"Oxygen"
+],
+"answer": 0,
+"explanation": "Buried waste has no air, so anaerobic bacteria break it down and release methane along with carbon dioxide."
+},
+{
+"id": "psc-93-2026-39",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "The most appropriate test to assess the prevalence of tuberculosis infection in community is",
+"options": [
+"mass miniature radiography",
+"Sputum examination",
+"Tuberculin test",
+"Clinical examination"
+],
+"answer": 2,
+"explanation": "The tuberculin (Mantoux) test shows whether a person has been infected, even without illness. Sputum examination finds active cases of the disease."
+},
+{
+"id": "psc-93-2026-40",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which of the following disease caused by plasmodium parasite ?",
+"options": [
+"malaria",
+"Filariasis",
+"Kala Azar",
+"Japanese encephalitis"
+],
+"answer": 0,
+"explanation": "Plasmodium is spread by the female Anopheles mosquito. Filariasis is caused by worms, kala-azar by Leishmania and Japanese encephalitis by a virus."
+},
+{
+"id": "psc-93-2026-41",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which is the most appropriate site for assessing a pulse during an emergency in an adult ?",
+"options": [
+"Radial artery",
+"Carotid artery",
+"TemporaI artery",
+"dorsalis pedis artery"
+],
+"answer": 1,
+"explanation": "The carotid artery in the neck is large and close to the heart, so its pulse can be felt even when blood pressure is too low for a wrist (radial) pulse."
+},
+{
+"id": "psc-93-2026-42",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "The hormone primarily responsible for regulating blood calcium levels is",
+"options": [
+"Insulin",
+"Parathyroid hormone",
+"Thyroxine",
+"Adrenaline"
+],
+"answer": 1,
+"explanation": "Parathyroid hormone raises blood calcium by releasing it from bones and saving it in the kidneys. Insulin controls blood sugar."
+},
+{
+"id": "psc-93-2026-43",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which organization coordinates organ and tissue transplantation activities in Kerala ?",
+"options": [
+"K-SOTTO",
+"K-CdC",
+"NHm",
+"Ayushman Bharat"
+],
+"answer": 0,
+"explanation": "K-SOTTO stands for Kerala State Organ and Tissue Transplant Organisation."
+},
+{
+"id": "psc-93-2026-44",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "India won its first medal at the 2026 Asian Games in which sports ?",
+"options": [
+"Hockey",
+"Cricket",
+"Shooting",
+"Badminton"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-93-2026-47",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "If the speed of a body is doubled, its kinetic energy becomes",
+"options": [
+"Half",
+"double",
+"Four times",
+"Eight times"
+],
+"answer": 2,
+"explanation": "KE = ½mv². If v becomes 2v, KE = ½m(4v²), which is four times the first value."
+},
+{
+"id": "psc-93-2026-54",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which of the following statements about the literary work Nalini are correct ?\nI. Nalini is a short narrative poem (Khandakavya) written by Kumaran Asan.\nII. Nalini is also known by another name, Oru Sneham (‘‘A love’’).\nIII. Nalini is the first work of Kumaran Asan.\nIV. The foreword (introduction) for Nalini was written by A. R. Raja Raja Varma.",
+"options": [
+"Only I and III",
+"Only II",
+"Only I and IV",
+"Only I, II and IV"
+],
+"answer": 3,
+"explanation": "III is wrong: 'വീണ പൂവ്' came before 'നളിനി' (1911), so 'നളിനി' is not Asan's first work."
+},
+{
+"id": "psc-93-2026-55",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which art form of Kerala, dynamic for its rhythmic footwork and theatrical battle scenes, was introduced during the Portuguese era in the coastal regions ?",
+"options": [
+"margamkali",
+"Chavittu Nadakam",
+"Oppana",
+"Parichamuttukali"
+],
+"answer": 1,
+"explanation": "Chavittu Nadakam is a Latin Christian art form in which actors stamp on a wooden stage. It grew under Portuguese missionaries and shows stories such as that of Charlemagne."
+},
+{
+"id": "psc-93-2026-57",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Who is the first Indian to win olympic gold in athletics ?",
+"options": [
+"milka Singh",
+"P. T. Usha",
+"Anju Bobby George",
+"Neeraj Chopra"
+],
+"answer": 3,
+"explanation": "Neeraj Chopra won the javelin gold at the Tokyo Olympics, held in 2021. Milkha Singh and P. T. Usha each finished fourth in their finals."
+},
+{
+"id": "psc-93-2026-58",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Kho Kho during Game consist in the team ____________ Players.",
+"options": [
+"7",
+"9",
+"8",
+"11"
+],
+"answer": 1,
+"explanation": "Nine players of each team take the field in kho-kho. The rest of the squad are substitutes."
+},
+{
+"id": "psc-93-2026-59",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "‘‘Tee’’ is the term related to which sports and games ?",
+"options": [
+"Boxing",
+"Chess",
+"Billiards",
+"Golf"
+],
+"answer": 3,
+"explanation": "A tee is the small peg that holds the golf ball for the first shot of a hole. The starting area is also called the tee."
+},
+{
+"id": "psc-93-2026-61",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Which of the following is an example of an output operation ?",
+"options": [
+"Reading a student’s mark from the keyboard",
+"Loading a file from a hard disk",
+"displaying a calculated result on the monitor",
+"Moving a file from one folder to another"
+],
+"answer": 2,
+"explanation": "Output sends results from the computer to the user, as on a monitor. Reading from the keyboard is input, and moving files is a storage task."
+},
+{
+"id": "psc-93-2026-64",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "In its August 2026 policy meeting, the Reserve Bank of India kept the policy repo rate unchanged at",
+"options": [
+"4.50%",
+"5.25%",
+"5.00%",
+"6.00%"
+],
+"answer": 1,
+"explanation": "The repo rate had been cut to 5.25% in December 2025, and the RBI left it there in the August 2026 meeting."
+},
+{
+"id": "psc-93-2026-66",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Who is authorized to issue the Certificate of Identity to a transgender person under Section 6 of the Transgender Persons (Protection of Rights) Act, 2019 ?",
+"options": [
+"State Government",
+"district magistrate",
+"district Collector",
+"None of the above"
+],
+"answer": 1,
+"explanation": "The person applies to the District Magistrate under section 5, and the District Magistrate issues the certificate under section 6."
+},
+{
+"id": "psc-93-2026-67",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Punishment for sexual harassment under POCSO Act, 2012 is provided under which Section ?",
+"options": [
+"Section 9",
+"Section 10",
+"Section 11",
+"Section 12"
+],
+"answer": 3,
+"explanation": "Section 11 defines sexual harassment of a child and section 12 gives the punishment, up to three years in prison and a fine. Sections 9 and 10 are on aggravated sexual assault."
+},
+{
+"id": "psc-93-2026-69",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Who is the Ninth Chairperson of National Human Rights Commission ?",
+"options": [
+"Justice Arun Kumar mishra",
+"Justice H. l. dattu",
+"Justice V. Ramasubramanian",
+"Justice K. G. Balakrishnan"
+],
+"answer": 2,
+"explanation": "Justice V. Ramasubramanian, a former Supreme Court judge, was appointed in December 2024. Justice Arun Kumar Mishra held the post before him."
+},
+{
+"id": "psc-93-2026-72",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "The following question consist of two words each that have a certain relationship to each other, followed by four lettered pairs of words. Select the lettered pair that has the same relationship as the original pair of words. Triangle : Hexagon",
+"options": [
+"Cone : Sphere",
+"Rectangle : Octagon",
+"Pentagon : Heptagon",
+"Angle : Quadrilateral"
+],
+"answer": 1,
+"explanation": "A hexagon has twice as many sides as a triangle (3 → 6). An octagon has twice as many sides as a rectangle (4 → 8)."
+},
+{
+"id": "psc-93-2026-73",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Reasoning",
+"question": "Given below is a sequence of groups of letters and numbers with one term missing as shown by (?). Choose the missing term out of the given alternatives. Q1F, S2E, U6d, W21C, ?",
+"options": [
+"z88B",
+"y88B",
+"y44B",
+"y66B"
+],
+"answer": 1,
+"explanation": "First letters skip one: Q, S, U, W, Y. Numbers: 1×1+1 = 2, 2×2+2 = 6, 6×3+3 = 21, 21×4+4 = 88. Last letters go back: F, E, D, C, B. So Y88B."
+},
+{
+"id": "psc-93-2026-74",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Reasoning",
+"question": "Introducing a man, a woman said, “His wife is the only daughter of my father.” How is that man related to the woman ?",
+"options": [
+"Brother",
+"Father-in-law",
+"maternal Uncle",
+"Husband"
+],
+"answer": 3,
+"explanation": "The only daughter of the woman's father is the woman herself. She is the man's wife, so he is her husband."
+},
+{
+"id": "psc-93-2026-75",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Reasoning",
+"question": "Two ladies and two men are playing cards and are seated at North, East, South and West of a table. No lady is facing East. Persons sitting opposite to each other are not of the same sex. One man is facing South. Which directions are the ladies facing ?",
+"options": [
+"North and West",
+"North and East",
+"South and East",
+"East and West"
+],
+"answer": 0,
+"explanation": "The man facing South must be opposite a lady, so a lady faces North. No lady faces East, so a man faces East and the other lady, opposite him, faces West."
+},
+{
+"id": "psc-93-2026-76",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Quantitative Aptitude",
+"question": "In a class, there are 24 students. The average age of 24 students and the class teacher is 16 years of the class teacher’s age is excluded, the average age reduces by 1 year. What is the age of the class teacher ?",
+"options": [
+"25 years",
+"42 years",
+"40 years",
+"50 years"
+],
+"answer": 2,
+"explanation": "Total with teacher = 25 × 16 = 400. Total of students = 24 × 15 = 360. Teacher's age = 40 years."
+},
+{
+"id": "psc-93-2026-77",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Quantitative Aptitude",
+"question": "A cloth dealer professes to sell cotton at cost price, but uses a meter having a length of 80 cm only and charges for the meter. Find his gain percent.",
+"options": [
+"25%",
+"30%",
+"20%",
+"40%"
+],
+"answer": 0,
+"explanation": "He gives 80 cm and charges for 100 cm. Gain = 20 on 80 = 20/80 × 100 = 25%."
+},
+{
+"id": "psc-93-2026-78",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "Quantitative Aptitude",
+"question": "If the difference between the Compound Interest and Simple Interest on a certain sum of money for 3 years at 5% per annum is Rs. 30.50. Find the sum.",
+"options": [
+"Rs. 8,000",
+"Rs. 4,000",
+"Rs. 3,050",
+"Rs. 457.50"
+],
+"answer": 1,
+"explanation": "For 3 years, CI − SI = P × r² × (3 + r) = P × 0.0025 × 3.05 = 0.007625P. P = 30.50 ÷ 0.007625 = Rs. 4,000."
+},
+{
+"id": "psc-93-2026-79",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Ammu and Balu walk from P to Q at a distance of 21 km at rates 3 and 4 km an hour respectively. Balu reaches Q and returns immediately and meets Ammu at R. The distance from P to R is",
+"options": [
+"7 km",
+"12 km",
+"18 km",
+"81 km"
+],
+"answer": 2,
+"explanation": "Together they cover 2 × 21 = 42 km at 3 + 4 = 7 km/h, so they meet after 6 hours. Ammu has walked 3 × 6 = 18 km from P."
+},
+{
+"id": "psc-93-2026-81",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "The observatory was built on ________ isolated plateau far from the city lights.",
+"options": [
+"a",
+"an",
+"the",
+"no article"
+],
+"answer": 1,
+"explanation": "'Isolated' begins with a vowel sound, so 'an' is used. 'The' does not fit because the plateau is mentioned for the first time."
+},
+{
+"id": "psc-93-2026-82",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "English",
+"question": "Choose the correctly spelt word.",
+"options": [
+"accomodation",
+"accommmodation",
+"accommodation",
+"acommodation"
+],
+"answer": 2,
+"explanation": "Accommodation has double c and double m."
+},
+{
+"id": "psc-93-2026-87",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "Choose the correct completion. Had the early warnings been taken seriously, the damage to the wetlands __________.",
+"options": [
+"could have been reduced",
+"could be reduced",
+"can have been reduced",
+"had been reduced"
+],
+"answer": 0,
+"explanation": "'Had the warnings been taken' is an inverted third conditional (If the warnings had been taken). The main clause needs 'could have' + past participle, in the passive."
+},
+{
+"id": "psc-93-2026-88",
+"exam": "Kerala PSC",
+"year": 2026,
+"subject": "General Knowledge",
+"question": "The exhibition brought together several paintings whose apparent simplicity concealed considerable",
+"options": [
+"sophisticated",
+"sophistication",
+"sophisticate",
+"sophisticating"
+],
+"answer": 1,
+"explanation": "The adjective 'considerable' must be followed by a noun, and 'sophistication' is the noun. 'Sophisticated' is an adjective."
+}
+]

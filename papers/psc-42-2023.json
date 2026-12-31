@@ -1,0 +1,977 @@
+[
+{
+"id": "psc-42-2023-1",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "In India which Five Year Plan focussed upon the target of \"Faster, more inclusive and Sustainable growth\"?",
+"options": [
+"Eleventh Five Year Plan",
+"Twelfth Five Year Plan",
+"Tenth Five Year Plan",
+"Ninth Five Year Plan"
+],
+"answer": 1,
+"explanation": "\"Faster, more inclusive and sustainable growth\" was the Twelfth Plan's theme (2012-17). The Eleventh Plan (2007-12) aimed at \"faster and more inclusive growth\", without \"sustainable\"."
+},
+{
+"id": "psc-42-2023-2",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which of the following statements is/are correct about \"Pele\", the Brazilian professional footballer?",
+"options": [
+"Diego Armando Maradona",
+"Christiano Ronaldo Dos Santos Aveiro GOIH ComM",
+"Edson Arantes do Nascimento",
+"Lionel Andres Messi"
+],
+"answer": 2,
+"explanation": "Pele's real name was Edson Arantes do Nascimento. He won three World Cups with Brazil, in 1958, 1962 and 1970. Maradona and Messi are from Argentina."
+},
+{
+"id": "psc-42-2023-3",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which one of the following is correct about the tributary of Bharathapuzha?",
+"options": [
+"Korayar",
+"Mullayar",
+"Muthirapuzha",
+"Kakkiyar"
+],
+"answer": 0,
+"explanation": "Korayar, in Palakkad district, belongs to the Bharathapuzha system. Mullayar and Muthirapuzha are tributaries of the Periyar."
+},
+{
+"id": "psc-42-2023-4",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "________specifies the symbol used internationally to certify the safety of Electronic and Electrical Appliances.",
+"options": [
+"ISI Stamp",
+"ISO",
+"BIS",
+"CE"
+],
+"answer": 3,
+"explanation": "The CE mark shows that a product meets European safety, health and environmental rules, and it is seen on electronic goods worldwide. ISI is an Indian mark, given by BIS."
+},
+{
+"id": "psc-42-2023-5",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which among the following statements is/are correct about the local winds experienced in India?\n(i) Loo local winds\n(ii) Chinook local winds\n(iii) Harmattan local winds\n(iv) Mango shower local winds",
+"options": [
+"only ii and iii",
+"only iii and iv",
+"only i and iv",
+"All of the above"
+],
+"answer": 2,
+"explanation": "Loo is the hot dry summer wind of north India, and mango showers are pre-monsoon rains of Kerala and Karnataka. Chinook blows in the Rockies and Harmattan in West Africa."
+},
+{
+"id": "psc-42-2023-6",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which of the following is the major nuclear power plant in Gujarat?\n(i) Kaiga | (ii) Kakrapar | (iii) Narora | (iv) Tarapur",
+"options": [
+"only (i)",
+"only (ii)",
+"only (iii)",
+"only (iv)"
+],
+"answer": 1,
+"explanation": "Kakrapar is in Gujarat. Kaiga is in Karnataka, Narora in Uttar Pradesh and Tarapur in Maharashtra."
+},
+{
+"id": "psc-42-2023-7",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which of the following statements is/are correct about Ramakrishna Mission?\n(i) The ideologies of Ramakrishna Mission to oppose caste system and social evils\n(ii) Propagated the concepts of liberty, equality and freedom of thought.\n(iii) Campaigned against idol worship.",
+"options": [
+"only (ii and iii)",
+"only (i and ii)",
+"All of the above",
+"only (i and iii)"
+],
+"answer": 1,
+"explanation": "Statement iii is wrong: the Mission did not oppose idol worship; Sri Ramakrishna himself worshipped the image of Kali. Campaigning against idols was the work of Brahmo Samaj and Arya Samaj."
+},
+{
+"id": "psc-42-2023-8",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which among the following statements is / are correct regarding the contributions of Kuriakose Elias Chavara?\n(i) Admavidhya Sangham\n(ii) Prathyaksha Raksha Daiva Sabha\n(iii) Established educational institutions and orphanages\n(iv) Print Media",
+"options": [
+"only (i and ii)",
+"only (i and iii)",
+"only (iii and iv)",
+"All of the above"
+],
+"answer": 2,
+"explanation": "Chavara started schools and set up a printing press at Mannanam. Atmavidya Sangham was founded by Vagbhatananda, and Prathyaksha Raksha Daiva Sabha by Poykayil Yohannan."
+},
+{
+"id": "psc-42-2023-11",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which of the following are features of primary storage?",
+"options": [
+"Large capacity and volatile",
+"Small capacity and volatile large",
+"Large capacity and non-volatile",
+"Small capacity and non-volatile"
+],
+"answer": 1,
+"explanation": "Primary storage here means RAM: it is small compared with a hard disk and loses its data when power goes off (volatile). Secondary storage is large and non-volatile."
+},
+{
+"id": "psc-42-2023-12",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Which component of a computer system manages and coordinates the operations of all other components?",
+"options": [
+"CPU",
+"ALU",
+"CU",
+"I/O Unit"
+],
+"answer": 2,
+"explanation": "The Control Unit (CU) directs all other parts by reading instructions and sending control signals. The ALU only does calculations and comparisons."
+},
+{
+"id": "psc-42-2023-13",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "________is used to store programs and data, which do not change and are frequently used.",
+"options": [
+"ROM",
+"Cache",
+"RAM",
+"Registers"
+],
+"answer": 0,
+"explanation": "ROM holds permanent programs such as the start-up instructions and keeps them without power. RAM and cache are volatile, so their contents change and are lost."
+},
+{
+"id": "psc-42-2023-14",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "WORM Disk is",
+"options": [
+"CD-ROM",
+"CD-RW",
+"CD-R",
+"DVD"
+],
+"answer": 2,
+"explanation": "WORM means Write Once, Read Many. A CD-R can be recorded once by the user; a CD-RW can be rewritten, and a CD-ROM is already recorded at the factory."
+},
+{
+"id": "psc-42-2023-15",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "The super computer used for playing chess is",
+"options": [
+"Gravity Pipe",
+"Deep Blue",
+"Deep Crack",
+"None of the above"
+],
+"answer": 1,
+"explanation": "IBM's Deep Blue defeated world chess champion Garry Kasparov in a match in 1997."
+},
+{
+"id": "psc-42-2023-17",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Which of the following enables loading the operating system within the computer memory when a computer is started or booted up?",
+"options": [
+"Compile and Go loader",
+"Boot loader",
+"Bootstrap loader",
+"Bootstrap"
+],
+"answer": 1,
+"explanation": "The boot loader is the small program that brings the operating system from the disk into memory at start-up."
+},
+{
+"id": "psc-42-2023-18",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Which one of the following is not an application software?",
+"options": [
+"CentOS",
+"Canva",
+"Firefox",
+"MS Office"
+],
+"answer": 0,
+"explanation": "CentOS is a Linux operating system, so it is system software. Canva, Firefox and MS Office are applications for the user's work."
+},
+{
+"id": "psc-42-2023-19",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "The binary number corresponding to 25 is",
+"options": [
+"10111",
+"11011",
+"11001",
+"11111"
+],
+"answer": 2,
+"explanation": "25 = 16 + 8 + 1 = 2⁴ + 2³ + 2⁰, so the binary form is 11001."
+},
+{
+"id": "psc-42-2023-20",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "The decimal values of ASCII code and EBCDIC code for A are",
+"options": [
+"129 and 97",
+"193 and 65",
+"240 and 48",
+"201 and 73"
+],
+"answer": 1,
+"explanation": "For the letter A, the ASCII code is 65 and the EBCDIC code is 193. Option B has the right two numbers, but they are printed in the reverse order."
+},
+{
+"id": "psc-42-2023-21",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Thesaurus in MS Word allows us to",
+"options": [
+"view synonyms",
+"check the spelling and grammar",
+"count the words",
+"translate into a different language"
+],
+"answer": 0,
+"explanation": "A thesaurus lists words of similar meaning (synonyms), and often opposites too. In Word it opens with Shift + F7."
+},
+{
+"id": "psc-42-2023-22",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Short key used to select the entire content of a word document is",
+"options": [
+"[Ctrl]+[S]",
+"[Alt]+[S]",
+"[Ctrl]+[A]",
+"[Alt]+[A]"
+],
+"answer": 2,
+"explanation": "Ctrl + A means \"select All\". Ctrl + S saves the document."
+},
+{
+"id": "psc-42-2023-23",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Drop Cap in MS Word is used to",
+"options": [
+"Decrease the font size",
+"Convert into lower case",
+"Toggle the case",
+"Create a large capital letter at the beginning of a paragraph"
+],
+"answer": 3,
+"explanation": "A drop cap is a large first letter at the start of a paragraph that covers several lines, as seen in magazines and story books."
+},
+{
+"id": "psc-42-2023-24",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "A document can be zoomed upto",
+"options": [
+"150%",
+"500%",
+"250%",
+"600%"
+],
+"answer": 1,
+"explanation": "Word allows zoom from 10% to 500%, so 500% is the maximum."
+},
+{
+"id": "psc-42-2023-25",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Maximum number of levels a formula can be nested in MS Excel 2007 is",
+"options": [
+"7",
+"64",
+"16",
+"32"
+],
+"answer": 1,
+"explanation": "Excel 2007 and later allow up to 64 levels of nested functions. The limit of 7 belonged to Excel 2003 and earlier."
+},
+{
+"id": "psc-42-2023-26",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "By default, Excel 2007 workbooks use the file extension.",
+"options": [
+"XLS",
+"XML",
+"EML",
+"XLSX"
+],
+"answer": 3,
+"explanation": "Excel 2007 introduced the XML-based .xlsx format. The older versions, up to Excel 2003, used .xls."
+},
+{
+"id": "psc-42-2023-27",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "A hidden row is actually a row with its height set to",
+"options": [
+"one",
+"two",
+"zero",
+"five"
+],
+"answer": 2,
+"explanation": "! A hidden row in Excel has a row height of zero (option C), not two; setting the height to 0 hides the row."
+},
+{
+"id": "psc-42-2023-28",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Column letters in the modern versions of MS Excel ranges from A to _______.",
+"options": [
+"XFD",
+"IV",
+"ZZ",
+"ZZZ"
+],
+"answer": 0,
+"explanation": "From Excel 2007, a sheet has 16,384 columns, and the last one is XFD. Older versions had 256 columns, ending at IV."
+},
+{
+"id": "psc-42-2023-29",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "_______are non-printing dotted lines at regularly spaced intervals that can help you line up objects on a slide.",
+"options": [
+"View tab",
+"Gridlines",
+"Guides",
+"Ruler"
+],
+"answer": 1,
+"explanation": "Gridlines form a regular grid of dotted lines on the slide and are not printed. Guides are a few movable lines that you place yourself."
+},
+{
+"id": "psc-42-2023-30",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "In MS PowerPoint, key used to run the slide show from the beginning is",
+"options": [
+"F5",
+"Shift+F5",
+"Ctrl+F5",
+"Alt+F5"
+],
+"answer": 0,
+"explanation": "F5 starts from the first slide, whichever slide is open. Shift + F5 starts from the current slide."
+},
+{
+"id": "psc-42-2023-31",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Classes in Object Oriented Programming are",
+"options": [
+"Structures",
+"Abstract Data Types",
+"Union",
+"Data encapsulation"
+],
+"answer": 1,
+"explanation": "A class joins data and the functions that work on it, hiding the inner details, so it is called an abstract data type. Encapsulation is the act of joining them, not the class itself."
+},
+{
+"id": "psc-42-2023-32",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which one of the following is an area for application of OOP?",
+"options": [
+"Object-oriented databases",
+"CIM/CAM/CAD Systems",
+"Hypertext, hypermedia and expertext",
+"All of the above"
+],
+"answer": 3,
+"explanation": "Object-oriented programming suits large systems with many related objects, so it is used in object databases, CAD/CAM systems and hypermedia alike."
+},
+{
+"id": "psc-42-2023-33",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "The inline function takes the format as a normal function but when it is compiled it is compiled as_______",
+"options": [
+"outline code",
+"inline code",
+"function code",
+"data member code"
+],
+"answer": 1,
+"explanation": "For an inline function, the compiler places the function's code at the point of the call instead of jumping to it. This saves the calling time for small functions."
+},
+{
+"id": "psc-42-2023-34",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "The copy constructor",
+"options": [
+"Creates an object from any object",
+"Creates an object from an object of the same class",
+"Creates an object that is a pointer to the copied object",
+"None of the these"
+],
+"answer": 1,
+"explanation": "A copy constructor makes a new object by copying an existing object of the same class. In C++ its form is ClassName(const ClassName &obj)."
+},
+{
+"id": "psc-42-2023-35",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which of the following is not a key component of .Net framework ?",
+"options": [
+"CTS",
+"VB.NET",
+"CLR",
+"CLS"
+],
+"answer": 1,
+"explanation": "VB.NET is a programming language that uses the framework. CLR (runtime), CTS (common types) and CLS (language rules) are parts of the framework."
+},
+{
+"id": "psc-42-2023-36",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "A control that displays a list of items from which the user can choose",
+"options": [
+"List Box",
+"Combo box",
+"List View",
+"Select list"
+],
+"answer": 0,
+"explanation": "A list box shows several items at once for the user to choose from. A combo box joins a text box with a drop-down list."
+},
+{
+"id": "psc-42-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "MSIL stands for",
+"options": [
+"Microsoft Interface Language",
+"Microsoft Information Language",
+"Microsoft Intermediate Language",
+"None of the these"
+],
+"answer": 2,
+"explanation": ".NET source code is first compiled into Microsoft Intermediate Language (MSIL), and then the JIT compiler turns it into machine code."
+},
+{
+"id": "psc-42-2023-38",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Variables inherited from a base class can be identically redeclared in the derived class with the ____modifier, which does not affect the accessibility provided in the base declaration in VB.NET",
+"options": [
+"Private",
+"Read only",
+"Protected",
+"Shadows"
+],
+"answer": 3,
+"explanation": "In VB.NET, \"Shadows\" lets a derived class redeclare a member with the same name, hiding the base one. Private and Protected set who can access a member."
+},
+{
+"id": "psc-42-2023-39",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "An entity is represented by a set of_______",
+"options": [
+"Attributes",
+"Object",
+"Both A and B",
+"None of the these"
+],
+"answer": 0,
+"explanation": "Attributes are the properties that describe an entity. For example, a Student entity has roll number, name and date of birth."
+},
+{
+"id": "psc-42-2023-40",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "_______attempts to transform a user's request into an equivalent but more efficient form, thus finding a good strategy for executing the query.",
+"options": [
+"DML compiler",
+"DDL",
+"MSIL",
+"None of these"
+],
+"answer": 0,
+"explanation": "The DML compiler translates queries and also optimises them, choosing the lowest-cost way to run them. DDL is the language for defining tables."
+},
+{
+"id": "psc-42-2023-41",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which constraint is used to specify that values of columns cannot be repeated or left blank?",
+"options": [
+"Not Null",
+"Primary Key",
+"Foreign Key",
+"Check"
+],
+"answer": 1,
+"explanation": "A primary key must be both unique and not null. NOT NULL alone stops blanks but allows repeated values."
+},
+{
+"id": "psc-42-2023-42",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "___________is used to remove an object from the database",
+"options": [
+"DROP command",
+"TRUNCATE statement",
+"Update command",
+"None of these"
+],
+"answer": 0,
+"explanation": "DROP removes the whole object, such as a table with its structure. TRUNCATE removes only the rows and keeps the empty table."
+},
+{
+"id": "psc-42-2023-43",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "All fields for a specific entity can be grouped together as a ________",
+"options": [
+"File",
+"Record",
+"Field",
+"Database"
+],
+"answer": 1,
+"explanation": "A record is a row of related fields about one entity, such as one student. Many records of the same kind form a file or table."
+},
+{
+"id": "psc-42-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Aggregate functions are frequently used with the GROUP BY clause of the ______\nstatement.",
+"options": [
+"INSERT",
+"CREATE",
+"UPDATE",
+"SELECT"
+],
+"answer": 3,
+"explanation": "GROUP BY is a clause of SELECT. Example: SELECT dept, COUNT(*) FROM staff GROUP BY dept."
+},
+{
+"id": "psc-42-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which one of the following is not a component of URL?",
+"options": [
+"Protocol identifier",
+"Resource name",
+"Scheme",
+"None of these"
+],
+"answer": 3,
+"explanation": "A URL has a protocol identifier, also called the scheme (such as https), and a resource name (such as www.example.com/page). All three terms belong to it, so the answer is none."
+},
+{
+"id": "psc-42-2023-46",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "________client is an application that is used to read, write and send email",
+"options": [
+"SMTP",
+"IP",
+"FTP",
+"Email"
+],
+"answer": 3,
+"explanation": "An email client, such as Outlook or Thunderbird, is a program for reading, writing and sending mail. SMTP is the protocol used to send mail, not the application."
+},
+{
+"id": "psc-42-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Which HTML element that have no content ?",
+"options": [
+"<br>",
+"<P>",
+"<a>",
+"None of these"
+],
+"answer": 0,
+"explanation": "<br> only makes a line break, so it is an empty element with no content and no closing tag. <p> and <a> enclose text."
+},
+{
+"id": "psc-42-2023-48",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "________is used to display a web page within a web page",
+"options": [
+"frame",
+"iframe",
+"page",
+"new tab"
+],
+"answer": 1,
+"explanation": "<iframe> (inline frame) puts another web page inside the current one. The old <frame> tag divided the browser window and is not supported in HTML5."
+},
+{
+"id": "psc-42-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "________is used to program the behaviour of web pages",
+"options": [
+"HTML",
+"CSS",
+"PHP",
+"JAVASCRIPT"
+],
+"answer": 3,
+"explanation": "HTML gives the content, CSS gives the appearance, and JavaScript controls the behaviour of the page. PHP runs on the server."
+},
+{
+"id": "psc-42-2023-50",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Which one of the following is not a loop in JavaScript?",
+"options": [
+"for loop",
+"while loop",
+"for-in loop",
+"None of these"
+],
+"answer": 3,
+"explanation": "JavaScript has for, while and for-in loops, and also do-while and for-of. So all three options are loops."
+},
+{
+"id": "psc-42-2023-51",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Like any other machine, a typewriter also should be properly cleaned, oiled and maintained. Choose the correct reason from the following.\n(i) Machine works smoothly\n(ii) It prolongs the life of machine\n(iii) We can type easily with less strain\n(iv) It ensures high class performance.",
+"options": [
+"(i) and (ii)",
+"(ii) and (iii)",
+"(iii) and (iv)",
+"All of these"
+],
+"answer": 3,
+"explanation": "Cleaning and oiling reduce friction and wear. So the machine works smoothly, lasts longer, needs less effort and types neatly; all four reasons hold."
+},
+{
+"id": "psc-42-2023-52",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Reasoning",
+"question": "Some keys in the middle row of the typewriter have guide keys. Select the guide keys from the following\n(i) a,s,d,f | (ii) ;,l,k,j\n(iii) a and ; | (iv) f and j",
+"options": [
+"(i) and (ii)",
+"(iii) only",
+"(ii) only",
+"(i) only"
+],
+"answer": 1,
+"explanation": "In the home row the little fingers rest on \"a\" and \";\", which are called the guide keys. The keys a s d f and ; l k j together are the home keys."
+},
+{
+"id": "psc-42-2023-55",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Due to the improper locking action at the end of the line, letters are falling one over the other. This is called\n(i) Piling | (ii) Locking\n(iii) Jerking | (iv) Bleeding",
+"options": [
+"(i) only",
+"(ii) only",
+"None of these",
+"All of these"
+],
+"answer": 0,
+"explanation": "Piling means letters typed one over another because the carriage does not move forward properly."
+},
+{
+"id": "psc-42-2023-57",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "It is very essential that every official letter should have a complementary clause. Select the suitable complementary clause from the following options\n(i) Yours Truly | (ii) Dear Sir\n(iii) Yours faithfully | (iv) Sir/Madam",
+"options": [
+"(i) Only",
+"(i) and (ii)",
+"(ii) and (iii)",
+"(iii) Only"
+],
+"answer": 3,
+"explanation": "\"Yours faithfully\" is the standard close in an official letter. \"Dear Sir\" and \"Sir/Madam\" are salutations at the beginning, not closings."
+},
+{
+"id": "psc-42-2023-58",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Pick out the correct statement/s from the following\n(i) There are 50 keys for Halda typewriter\n(ii) While pressing spacebar, the carriage moves one letter space towards left.\n(iii) Cylinder is covered with metal\n(iv) Push button is provided in the left side of the cylinder.",
+"options": [
+"All of the above",
+"None of these",
+"(iv) only",
+"(i) and (ii)"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-42-2023-59",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "The force of the main spring is exerted to the carriage by means of the following\n(i) Draw band | (ii) Rigid dog\n(iii) Pinion wheel | (iv) Loose dog",
+"options": [
+"(i) only",
+"(iii) only",
+"(ii) and (iv)",
+"(i) and (iii)"
+],
+"answer": 0,
+"explanation": "The draw band joins the main spring drum to the carriage and pulls it to the left. The dogs control the escapement and only let the carriage move one step at a time."
+},
+{
+"id": "psc-42-2023-60",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "While pressing the following, the carriage moves towards left.\n(i) Carriage release levers | (ii) Tabulator key lever\n(iii) Key lever | (iv) Back space key",
+"options": [
+"(i) and (ii)",
+"(ii) and (iii)",
+"(ii), (iii) and (iv)",
+"(i), (ii) and (iii)"
+],
+"answer": 3,
+"explanation": "The back space key moves the carriage one space to the right, that is, back. The release lever, tabulator and character keys let the main spring pull it to the left."
+},
+{
+"id": "psc-42-2023-61",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "My father rarely smoked a pipe,_______",
+"options": [
+"did he?",
+"didn't he?",
+"were he?",
+"was he?"
+],
+"answer": 0,
+"explanation": "\"Rarely\" has a negative meaning, so the tag is positive. \"Smoked\" is simple past, so it is \"did he?\""
+},
+{
+"id": "psc-42-2023-62",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "If she reached there early, she_______him.",
+"options": [
+"could have met",
+"could met",
+"could meet",
+"could have meet"
+],
+"answer": 2,
+"explanation": "Second conditional: If + simple past (reached), then could/would + base verb. So \"could meet\". \"Could have met\" needs \"had reached\"."
+},
+{
+"id": "psc-42-2023-63",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Maya: \"Mother, watch him carefully\". Maya asked her mother_______ carefully.",
+"options": [
+"whether she watched him",
+"to watch him",
+"that she watched him",
+"if she had watched him"
+],
+"answer": 1,
+"explanation": "An imperative sentence is reported with \"asked/told\" + object + \"to\" + verb: Maya asked her mother to watch him carefully."
+},
+{
+"id": "psc-42-2023-64",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "Find the part of the sentence which is incorrect. one of the boys / in our class / have won the prize.\n(a) | (b) | (c)",
+"options": [
+"(a)",
+"(b)",
+"(c)",
+"(a & b)"
+],
+"answer": 2,
+"explanation": "The subject is \"one\", which is singular, so the verb must be \"has won\", not \"have won\"."
+},
+{
+"id": "psc-42-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "She always keeps her room tidy. Which of the following sentences conveys the same idea?",
+"options": [
+"She never keeps her room tidy.",
+"She never keeps her room untidy",
+"She always keeps her room untidy.",
+"She at times keeps her room tidy."
+],
+"answer": 1,
+"explanation": "\"Always tidy\" means the same as \"never untidy\"; the two negatives, \"never\" and \"un-\", cancel each other."
+},
+{
+"id": "psc-42-2023-66",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "The director has decided to cast a new actor as the _______ in his new film.",
+"options": [
+"protogonist",
+"protagonist",
+"protagonest",
+"pretagonist"
+],
+"answer": 1,
+"explanation": "Protagonist means the main character in a story or film. The opposite character is the antagonist."
+},
+{
+"id": "psc-42-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "The word which means 'a student with the highest academic rank in a class' is _______",
+"options": [
+"Predestinarian",
+"Majoritarian",
+"Valetudinarian",
+"Valedictorian"
+],
+"answer": 3,
+"explanation": "A valedictorian is the top student who usually gives the farewell speech (\"valedictory\" means saying goodbye). A valetudinarian is a person who worries too much about ill health."
+},
+{
+"id": "psc-42-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "When Rita says, 'This subject is Greek and Latin to me' she means",
+"options": [
+"It is known to her",
+"It is new to her",
+"It is ignored by her",
+"It is liked by her"
+],
+"answer": 1,
+"explanation": "\"It is Greek to me\" is an idiom meaning \"I cannot understand it at all\". Among the options, \"new to her\" (unfamiliar) comes nearest."
+},
+{
+"id": "psc-42-2023-69",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which word is similar in meaning to the word 'amateur'?",
+"options": [
+"professional",
+"desirable",
+"unwanted",
+"unskilled"
+],
+"answer": 3,
+"explanation": "An amateur does something for pleasure and not as a trained professional, so \"unskilled\" is nearest. \"Professional\" is the opposite."
+},
+{
+"id": "psc-42-2023-70",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "David eats too much now-a-days. He has _______ a few pounds recently.",
+"options": [
+"put up",
+"put in",
+"put on",
+"put aside"
+],
+"answer": 2,
+"explanation": "\"Put on\" weight means to gain weight. \"Put aside\" means to save or keep away, and \"put up\" means to raise or to give a place to stay."
+},
+{
+"id": "psc-42-2023-97",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Reasoning",
+"question": "BC : KL : : MN : ________",
+"options": [
+"LM",
+"VW",
+"BM",
+"YZ"
+],
+"answer": 1,
+"explanation": "Each letter moves 9 places: B + 9 = K and C + 9 = L. So M + 9 = V and N + 9 = W, giving VW."
+}
+]

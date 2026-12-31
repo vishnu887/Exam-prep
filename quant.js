@@ -939,14 +939,15 @@ function makeQuestion(maker, topic) {
     options: shuffled, answer: shuffled.indexOf(right), explanation };
 }
 // n different questions, from one topic or from a whole group.
-function makeDrill(name, n) {
+// Questions whose ids are in `avoid` are used only when the types have too few others.
+function makeDrill(name, n, avoid = new Set()) {
   const list = (GROUPS[name] || Object.values(GROUPS).flat().filter(t => t.topic === name)).flatMap(t => t.makers.map(m => [m, t.topic]));
-  const out = new Map();
+  const out = new Map(), extra = new Map();
   for (let i = rnd(0, list.length - 1), tries = 0; out.size < n && tries < n * 50; i++, tries++) {
     const q = makeQuestion(...list[i % list.length]);
-    out.set(q.id, q);
+    (avoid.has(q.id) ? extra : out).set(q.id, q);
   }
-  return [...out.values()];
+  return [...out.values(), ...extra.values()].slice(0, n);
 }
 
 const QUANT_FORMULAS = [

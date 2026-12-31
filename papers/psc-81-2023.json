@@ -1,0 +1,1022 @@
+[
+{
+"id": "psc-81-2023-4",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which among the following statements is/are correct about NITI Aayog?\n(i) The NITI Aayog came into being on 1st January 2014\n(ii) The chairman of NITI Aayog is the Prime minister\n(iii) There are four ex officio members in it\n(iv) The chief executive officer is appointed by the prime minister Select the answers from the code below",
+"options": [
+"(i) and (ii) only",
+"(ii), (iii) and (iv) only",
+"(ii) and (iv) only",
+"(i), (ii), (iii) and (iv)"
+],
+"answer": 1,
+"explanation": "Statement (i) is wrong: NITI Aayog came into being on 1 January 2015, not 2014. It replaced the Planning Commission."
+},
+{
+"id": "psc-81-2023-6",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Match the items of the first set with that of the second set in respect of socio religious reform movements in Kerala :\nSet A | Set B\n(a) Vaikunda Swamikal | (i) Editor of Pashupatam\n(b) Ayyankali | (ii) Atmanuthapam\n(c) V.T. Bhattathiripad | (iii) Raised voice aginst uzhiyamvela\n(d) Markuriakose Elias Chavara (iv) Chaliyam street Riot\n(a) (b) (c) (d)",
+"options": [
+"(ii) (i) (iii) (iv)",
+"(iii) (iv) (ii) (i)",
+"(i) (iii) (iv) (ii)",
+"(iii) (iv) (i) (ii)"
+],
+"answer": 3,
+"explanation": "Vaikunda Swamikal - opposed uzhiyamvela (forced unpaid labour); Ayyankali - Chaliyam street riot; V.T. Bhattathiripad - Pashupatam; Chavara - Atmanuthapam."
+},
+{
+"id": "psc-81-2023-7",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Given below are two statements, one is labelled as Assertion A and the other is labelled as\nReason R.:\nAssertion A : The idea of satyagraha emphasised the power of truth and need to search for truth.\nReason R : People, including the oppressors had to be persuaded to see the truth, instead of being forced to accept truth through the use of violence\nIn the light of the above statement, choose the correct answer from the option given below",
+"options": [
+"Both A and R are true and R is the correct explanation of A",
+"Both A and R true and R is not the correct explanation of A",
+"A is true, but R is false",
+"A is false, but R is true"
+],
+"answer": 0,
+"explanation": "Satyagraha means holding on to truth. Since truth cannot be forced, the opponent had to be persuaded through non-violence, so R explains A."
+},
+{
+"id": "psc-81-2023-8",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which one of the following is not associated with pandit Karuppan?",
+"options": [
+"He was born on 24th May, 1885 at cheranelloor near Ernakulam",
+"He was the founder of Travancore pulaya Mahasabha in 1913",
+"He is the author of Jathi Kummi, a Malayalam composition, criticising caste system",
+"In 1925, he was nominated to the Cochin Legislative council as a representative of the down trodden section"
+],
+"answer": 1,
+"explanation": "Pandit Karuppan worked in the Cochin State, not in Travancore. In Travancore the leader of the Pulaya community was Ayyankali, founder of the Sadhu Jana Paripalana Sangham (1907)."
+},
+{
+"id": "psc-81-2023-9",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "The second G-20 sherpas meeting under India’s G-20 presidency was held at :",
+"options": [
+"Udaipur, Rajasthan",
+"Mumbai, Maharashtra",
+"Kumarakom, Kerala",
+"Noida, Uttarpradesh"
+],
+"answer": 2,
+"explanation": "The second Sherpa meeting was held at Kumarakom, Kottayam, from 30 March to 2 April 2023. The first was at Udaipur in December 2022."
+},
+{
+"id": "psc-81-2023-10",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "The campaign introduced by president draupadi murmu for maintaining the sustainability of drinking water sources :",
+"options": [
+"Get fill with Rain 2023",
+"Bharath varsha 2023",
+"Jal Jeevan 2023",
+"Catch the Rain 2023"
+],
+"answer": 3,
+"explanation": "President Murmu launched 'Jal Shakti Abhiyan: Catch the Rain 2023' in March 2023, with source sustainability for drinking water as its theme."
+},
+{
+"id": "psc-81-2023-11",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "What among the following are used to move a particular data from one place to another?",
+"options": [
+"Copy and Paste",
+"Copy and Undo",
+"Cut and Delete",
+"Cut and Paste"
+],
+"answer": 3,
+"explanation": "Cut removes the data from its first place and Paste puts it in the new place, so it is moved. Copy and Paste leaves the original where it was."
+},
+{
+"id": "psc-81-2023-12",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Microsoft Word is a/an –––––––––– software.",
+"options": [
+"System",
+"Compiling",
+"Application",
+"Programming"
+],
+"answer": 2,
+"explanation": "Application software helps the user do a particular task, here typing documents. System software such as Windows runs the computer itself."
+},
+{
+"id": "psc-81-2023-13",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "What is the blank space outside the printing area of a page ?",
+"options": [
+"Header",
+"Footer",
+"Margins",
+"ClipArt"
+],
+"answer": 2,
+"explanation": "Margins are the blank borders on the four sides of a page. Header and footer are areas for text within the top and bottom margins."
+},
+{
+"id": "psc-81-2023-14",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Internal components of a computer are housed in :",
+"options": [
+"Central Processing Unit",
+"Register",
+"Port",
+"Motherboard"
+],
+"answer": 3,
+"explanation": "The motherboard is the main circuit board on which the CPU, RAM and other parts are fixed and connected. A register is a tiny storage unit inside the CPU."
+},
+{
+"id": "psc-81-2023-15",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Name the group in which Date and Time option is available in MS Word :",
+"options": [
+"Home",
+"Design",
+"Insert",
+"None of these"
+],
+"answer": 3,
+"explanation": "Home, Design and Insert are names of tabs, not groups. Date & Time is in the Text group of the Insert tab."
+},
+{
+"id": "psc-81-2023-16",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "A Nibble is equal to :",
+"options": [
+"4 bits",
+"2 bits",
+"4 bytes",
+"2 bytes"
+],
+"answer": 0,
+"explanation": "A nibble is half a byte. A byte has 8 bits, so a nibble has 4 bits."
+},
+{
+"id": "psc-81-2023-17",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "The horizontal bar at the bottom of the computer screen is :",
+"options": [
+"Taskbar",
+"Menu bar",
+"Toolbar",
+"Title bar"
+],
+"answer": 0,
+"explanation": "The taskbar shows the Start button, open programs and the clock. The title bar is at the top of a window and shows the file name."
+},
+{
+"id": "psc-81-2023-18",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "What is ‘motion path’ in MS Power point?",
+"options": [
+"It is the path where the power point file is saved",
+"It is a path to move an item on the slide",
+"It is the order in which animation appears on the slide",
+"None of these"
+],
+"answer": 1,
+"explanation": "Motion Paths are animations that move an object along a line, curve or drawn path on the slide. The order of animations is seen in the Animation Pane."
+},
+{
+"id": "psc-81-2023-19",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which among the following is not a social media app?",
+"options": [
+"Instagram",
+"Myntra",
+"Twitter",
+"Linkedin"
+],
+"answer": 1,
+"explanation": "Myntra is an online shopping app, mainly for fashion. The other three are used to connect with people and share posts."
+},
+{
+"id": "psc-81-2023-20",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "A formula in MS Excel starts with which among the following symbol :",
+"options": [
+"#",
+"&",
+"=",
+"$"
+],
+"answer": 2,
+"explanation": "Excel treats an entry as a formula only if it begins with =, for example =SUM(A1:A5). $ is used for absolute cell references."
+},
+{
+"id": "psc-81-2023-22",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Which shortcut key is used to Add a New Slide in the presentation software?",
+"options": [
+"Ctrl+N",
+"Ctrl+M",
+"Shift+M",
+"Shift+N"
+],
+"answer": 1,
+"explanation": "Ctrl+M inserts a new slide in PowerPoint. Ctrl+N creates a new presentation."
+},
+{
+"id": "psc-81-2023-23",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "To run a slideshow, press :",
+"options": [
+"F6",
+"F5",
+"Esc",
+"Spacebar"
+],
+"answer": 1,
+"explanation": "F5 starts the show from the first slide, and Shift+F5 from the current slide. Esc ends the show, and Spacebar goes to the next slide."
+},
+{
+"id": "psc-81-2023-24",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Which of these buttons is not found in the status bar of MS Power Point?",
+"options": [
+"Reading View",
+"Slide Show",
+"Slide Sorter",
+"Outline View"
+],
+"answer": 3,
+"explanation": "The status bar has buttons for Normal, Slide Sorter, Reading View and Slide Show. Outline View is opened from the View tab."
+},
+{
+"id": "psc-81-2023-25",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "The keyboard shortcut for inserting footnote is :",
+"options": [
+"Ctrl+Alt+D",
+"Ctrl+Alt+F",
+"Ctrl+Shift+D",
+"Ctrl+Shift+F"
+],
+"answer": 1,
+"explanation": "Ctrl+Alt+F inserts a footnote (F for footnote). Ctrl+Alt+D inserts an endnote."
+},
+{
+"id": "psc-81-2023-26",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which one is not an option related to animation effect?",
+"options": [
+"Movement",
+"Entrance",
+"Exit",
+"Emphasis"
+],
+"answer": 0,
+"explanation": "PowerPoint has four kinds of animation effects: Entrance, Emphasis, Exit and Motion Paths. There is none called 'Movement'."
+},
+{
+"id": "psc-81-2023-27",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which one is not an option in the Delete dialogue box?",
+"options": [
+"Shift cell up",
+"Entire row",
+"Shift cell left",
+"Shift cell right"
+],
+"answer": 3,
+"explanation": "When cells are deleted, the others fill the gap by moving left or up. 'Shift cells right' belongs to the Insert dialogue box."
+},
+{
+"id": "psc-81-2023-28",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Computer virus is a",
+"options": [
+"Malware",
+"Spyware",
+"Hardware",
+"None of the above"
+],
+"answer": 0,
+"explanation": "Malware is the general name for harmful software, and a virus is one type of it. Spyware is another type, which secretly collects information."
+},
+{
+"id": "psc-81-2023-29",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Electronic mail exchange can be achieved by using which protocol?",
+"options": [
+"FTP",
+"HTTP",
+"SMTP",
+"TCP/IP"
+],
+"answer": 2,
+"explanation": "SMTP is Simple Mail Transfer Protocol, used to send mail. FTP is for transferring files and HTTP is for web pages."
+},
+{
+"id": "psc-81-2023-30",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which menu option has the commands Save, Print and Close?",
+"options": [
+"Insert",
+"File",
+"Tools",
+"Format"
+],
+"answer": 1,
+"explanation": "Save, Print and Close act on the whole file, so they are placed in the File menu."
+},
+{
+"id": "psc-81-2023-31",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Which shortcut key is used to start a spellcheck?",
+"options": [
+"F7",
+"F5",
+"F1",
+"F9"
+],
+"answer": 0,
+"explanation": "F7 opens the spelling and grammar check in Word. F1 opens Help, and F5 opens Find and Replace (Go To)."
+},
+{
+"id": "psc-81-2023-32",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which of the following statement is true?",
+"options": [
+"Header are text or images inserted in the bottom area of a document page",
+"If you insert a footer in one page, it will appear on all pages",
+"Headers are used to insert borders in a document",
+"U cannot insert date, time, page number, etc in a header or footer"
+],
+"answer": 1,
+"explanation": "A footer repeats on every page of the section. A header is at the top, not the bottom, and both can contain date, time and page numbers."
+},
+{
+"id": "psc-81-2023-34",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which one of the following is not a horizontal alignment?",
+"options": [
+"Left",
+"Centre",
+"Middle",
+"Right"
+],
+"answer": 2,
+"explanation": "Horizontal alignment is left, centre or right. Middle is a vertical alignment, along with top and bottom."
+},
+{
+"id": "psc-81-2023-35",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "The slide is seen on the full screen in the –––––––––– view :",
+"options": [
+"Reading View",
+"Normal",
+"Slide Sorter",
+"Notes Page"
+],
+"answer": 0,
+"explanation": "Reading View shows only the slide, without the editing tools. The other three are working views, where the slide shares the screen with panes, notes or other slides."
+},
+{
+"id": "psc-81-2023-36",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Portable device for high-speed internet connection",
+"options": [
+"Router",
+"Modem",
+"Dongle",
+"Bridge"
+],
+"answer": 2,
+"explanation": "A dongle is a small USB device that uses a mobile SIM to give internet access. A router shares one connection among many devices, and a bridge joins networks."
+},
+{
+"id": "psc-81-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "How to select all the cells in a single column?",
+"options": [
+"Press Ctrl+A",
+"Click column header",
+"Right click column header",
+"All of the above"
+],
+"answer": 1,
+"explanation": "Clicking the column letter at the top selects the whole column. Ctrl+A selects the whole sheet, and a right click opens a menu."
+},
+{
+"id": "psc-81-2023-38",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which among the following is a valid cell address?",
+"options": [
+"15B2",
+"2B15",
+"21A",
+"A21"
+],
+"answer": 3,
+"explanation": "A cell address is the column letter followed by the row number, so A21 means column A, row 21."
+},
+{
+"id": "psc-81-2023-39",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Example of magnetic disk",
+"options": [
+"Blu-ray Disk",
+"Hard Disk",
+"Compact Disk",
+"Digital Video Disk"
+],
+"answer": 1,
+"explanation": "A hard disk stores data on magnetically coated platters. Blu-ray, CD and DVD are optical disks read by laser."
+},
+{
+"id": "psc-81-2023-40",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Which among the following is not an example of system software?",
+"options": [
+"Operating System",
+"Device Drivers",
+"Utility Software",
+"Database Management Software"
+],
+"answer": 3,
+"explanation": "A database management system such as MS Access is generally classed as application software here. Operating systems, drivers and utilities keep the computer itself working."
+},
+{
+"id": "psc-81-2023-41",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "An example of anti-virus software",
+"options": [
+"Quick Heal",
+"Kaspersky",
+"McAfee",
+"All of the above"
+],
+"answer": 3,
+"explanation": "All three are anti-virus products. Quick Heal is an Indian company."
+},
+{
+"id": "psc-81-2023-43",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Unique Address of each webpage is known as",
+"options": [
+"Unique Resource Locator",
+"Uniform Resource Locator",
+"Unique Address Locator",
+"Uniform Address Locator"
+],
+"answer": 1,
+"explanation": "URL stands for Uniform Resource Locator, the full web address, such as https://www.example.com/page. 'Unique' in option A is the common mistake."
+},
+{
+"id": "psc-81-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which tab contains Ruler option?",
+"options": [
+"Home",
+"Insert",
+"View",
+"Design"
+],
+"answer": 2,
+"explanation": "The Ruler check box is in the Show group of the View tab."
+},
+{
+"id": "psc-81-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "The address of the active cell is displayed In",
+"options": [
+"Title Bar",
+"In the cell",
+"Formula Bar",
+"Name Box"
+],
+"answer": 3,
+"explanation": "The Name Box, at the left of the formula bar, shows the active cell's address, such as B5. The formula bar shows the content of the cell."
+},
+{
+"id": "psc-81-2023-46",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Which of the following is not a valid field in email?",
+"options": [
+"Cc",
+"Ccc",
+"Bcc",
+"Subject"
+],
+"answer": 1,
+"explanation": "Cc is carbon copy and Bcc is blind carbon copy, whose receivers are hidden from others. There is no Ccc field."
+},
+{
+"id": "psc-81-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "At the most how many sheets can be set as default while creating a new workbook?",
+"options": [
+"253",
+"254",
+"255",
+"256"
+],
+"answer": 2,
+"explanation": "In Excel Options, 'Include this many sheets' accepts at most 255. More sheets can be added later, as memory allows."
+},
+{
+"id": "psc-81-2023-48",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "To select a word, you should –––––––––– on the word.",
+"options": [
+"Click",
+"Right click",
+"Double click",
+"Triple click"
+],
+"answer": 2,
+"explanation": "A double click selects a word and a triple click selects the whole paragraph. A single click only places the cursor."
+},
+{
+"id": "psc-81-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "The row height can be adjusted from the format button in the –––––––––– group.",
+"options": [
+"Alignment",
+"Cells",
+"Editing",
+"None of these"
+],
+"answer": 1,
+"explanation": "Home tab, Cells group, Format button gives Row Height and Column Width."
+},
+{
+"id": "psc-81-2023-50",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "The extension .flv is used for :",
+"options": [
+"Text File",
+"Picture File",
+"Music File",
+"Video File"
+],
+"answer": 3,
+"explanation": "FLV stands for Flash Video, a format once common for web videos."
+},
+{
+"id": "psc-81-2023-51",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "For what purpose do we use the line space disengaging lever?\n(1) Paper release\n(2) Marginal release\n(3) Variable line spacing\n(4) None of the above",
+"options": [
+"(2) and (3)",
+"(1) and (3)",
+"(3) Only",
+"(4) Only"
+],
+"answer": 2,
+"explanation": "This lever frees the cylinder from its fixed line spacing, so typing can be done at any height, for example on ruled lines. The paper release lever is a separate part."
+},
+{
+"id": "psc-81-2023-52",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which among is not involved in Rocker Mechanism?\n(1) Way Rod\n(2) Pinion Wheel\n(3) Loose Dog\n(4) Escapement Wheel",
+"options": [
+"(1) Only",
+"(2) and (4)",
+"(1) and (2)",
+"(1) and (3)"
+],
+"answer": 0,
+"explanation": "The rocker works through the loose dog, rigid dog, escapement wheel and pinion wheel. The way rod is only a rail on which the carriage moves."
+},
+{
+"id": "psc-81-2023-53",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Ribbon Carrier is fixed behind the :\n(1) Carriage\n(2) Type Guide\n(3) Spool\n(4) None of the above",
+"options": [
+"(1) only",
+"(2) Only",
+"(3) only",
+"(4) Only"
+],
+"answer": 1,
+"explanation": "The ribbon carrier sits just behind the type guide, so that it can lift the ribbon between the type and the paper."
+},
+{
+"id": "psc-81-2023-54",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "In Demi Official Letter the ‘To address’ is used at :\n(1) Left Top\n(2) Left Bottom\n(3) Right Bottom\n(4) Right Top",
+"options": [
+"(1) Only",
+"(2) Only",
+"(4) OnIy",
+"(3) Only"
+],
+"answer": 1,
+"explanation": "A D.O. letter begins directly with the salutation by name, and the addressee's name and address are typed at the bottom left. In ordinary official letters the address comes at the top."
+},
+{
+"id": "psc-81-2023-55",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "The Loose Dog helps in :\n(1) Ribbon Reverse Movement\n(2) Up and Down Movement\n(3) Step by Step Movement\n(4) None of these",
+"options": [
+"(1) and (2) Only",
+"(3) OnIy",
+"(2) and (3)",
+"(4) Only"
+],
+"answer": 1,
+"explanation": "The loose dog and rigid dog hold and free the escapement wheel in turn, so the carriage moves one space for each key pressed."
+},
+{
+"id": "psc-81-2023-56",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "In Government Order below the abstract content usually leave –––––––––– space between two lines.\n(1) Double Line\n(2) Three Line\n(3) One and Half Line\n(4) Single line",
+"options": [
+"(3) Only",
+"(2) Only",
+"(1) Only",
+"(4) Only"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-81-2023-57",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "The punctuation mark used after ‘from’ and ‘to’ to be written while typing the address in a letter?\n(1) No Mark\n(2) Comma\n(3) Fullstop\n(4) Quotation",
+"options": [
+"(3) only",
+"(4) only",
+"(1) only",
+"(2) only"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-81-2023-58",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Jerky movement of the carriage is due to :\n(1) Excess tension of main spring\n(2) Damage of dogs in the dog block\n(3) Damage of the tooth of escapement/pinion wheel\n(4) Accumulation of dirt on the carriage rack",
+"options": [
+"(1), (2) and (3)",
+"(1) and (3)",
+"(2) and (3)",
+"(1) and (4)"
+],
+"answer": 0,
+"explanation": "Too strong a pull from the mainspring, or damaged dogs or wheel teeth, makes the carriage jump instead of moving evenly. Dirt on the rack would slow it down instead."
+},
+{
+"id": "psc-81-2023-59",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Ribbon Movement is not associated with :\n(1) Ribbon Throw\n(2) Step by Step Movement\n(3) Ribbon Reverse Movement\n(4) Lengthwise Movement",
+"options": [
+"(1), (2) and (3)",
+"(1) and (3)",
+"(1) and (2)",
+"(2) only"
+],
+"answer": 3,
+"explanation": "Step by step movement belongs to the carriage, through the escapement. The ribbon moves up (ribbon throw), lengthwise, and in reverse at the end of the spool."
+},
+{
+"id": "psc-81-2023-60",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which among the following part should not be oiled?\n(1) Escapement Wheel\n(2) Pinion Wheel\n(3) Type Segment\n(4) Ribbon Gear",
+"options": [
+"(2) only",
+"(1), (2) and (3)",
+"(3) only Questions 61-63. Read the given passage and Forced to follow an unchanging routine, intolerably dull. At such times, having something tedium or gloom and reignite the spark of enthusiasm It can be anything so long as it peps one up the hills, a crucial IPL cricket match, a pursuing a hobby that one’s passionate about. book by one’s favourite author or checking out the outcome) can be a mood enhancer. Indeed the very act of looking forward to something though little appreciated and often overlooked, expectancy it brings can help banish the blues. Eagerly awaiting or anticipating something gloominess. An avid Agatha Christie fan, against hers while trying to spot the culprit outsmarts me with her devilishly ingenious renowned crime writer buoys me up even when",
+"(1) and (2) answer the questions that follow : life sometimes does become dreary and to look forward to can dispel boredom, in one’s life. - a forthcoming family reunion, a holiday in much-publicized movie or the prospect of Even the exciting thought of reading a a bumper lottery ticket (irrespective of exciting is one of life’s distinct, pleasures. The exhilarating sense of can also be an antidote to ennui and I always look forward to pitting my wits in her whodunits — though she invariably plots! Yet, the prospect of taking on the things are bleak."
+],
+"answer": 2,
+"explanation": "Oil in the type segment collects dust and makes the type bars stick, so it is only cleaned, not oiled."
+},
+{
+"id": "psc-81-2023-63",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "The past participle form of the word ‘become’ is:",
+"options": [
+"became",
+"become",
+"becomes",
+"becoming"
+],
+"answer": 1,
+"explanation": "The verb forms are become - became - become. 'Became' is only the simple past."
+},
+{
+"id": "psc-81-2023-64",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "Fill in with appropriate auxiliary verb : Either the students or their teacher –––––––––– responsible for this incident.",
+"options": [
+"are",
+"were",
+"is",
+"have been"
+],
+"answer": 2,
+"explanation": "With 'either ... or' the verb agrees with the nearer subject. 'Teacher' is singular, so 'is'."
+},
+{
+"id": "psc-81-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "Which is the correct sentence that can be made by properly arranging these words? Dressed/Indian/gown/a/ silk/in/was/Fabulous/she",
+"options": [
+"She was dressed in a fabulous silk Indian gown.",
+"She was dressed in a silk fabulous Indian gown.",
+"She was dressed in a fabulous Indian silk gown.",
+"She was dressed in an Indian fabulous silk gown."
+],
+"answer": 2,
+"explanation": "Adjectives follow the order opinion - origin - material: fabulous (opinion), Indian (origin), silk (material), then the noun gown."
+},
+{
+"id": "psc-81-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "Fill in with appropriate preposition : It is the duty of the parents to provide –––––––––– children",
+"options": [
+"With",
+"To",
+"On",
+"For"
+],
+"answer": 3,
+"explanation": "'Provide for' someone means to give what the person needs to live. 'Provide with' is followed by the thing given: provide them with food."
+},
+{
+"id": "psc-81-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "Choose the correctly spelled word :",
+"options": [
+"heirarchy",
+"hierarchy",
+"hairarchy",
+"hirearchy"
+],
+"answer": 1,
+"explanation": "Hierarchy is a system of ranks. Remember 'hier' + 'archy', with i before e."
+},
+{
+"id": "psc-81-2023-70",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "Choose the passive voice of the sentence: The principal was congratulating our cricket team.",
+"options": [
+"Our cricket team is congratulated by the principal",
+"Our team was congratulated by the principal",
+"Our team is being congratulated by the principal",
+"Our team was being congratulated by the principal"
+],
+"answer": 3,
+"explanation": "'Was congratulating' is past continuous, so the passive is 'was being + past participle'."
+},
+{
+"id": "psc-81-2023-71",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "Fill in with appropriate question tag. Tom has never won a prize,",
+"options": [
+"Hasn’t he?",
+"Wasn’t he?",
+"Has he?",
+"Was he?"
+],
+"answer": 2,
+"explanation": "'Never' makes the sentence negative, so the tag is positive: has he?"
+},
+{
+"id": "psc-81-2023-72",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "Fill in with appropriate tense. My best friend –––––––––– up early every morning.",
+"options": [
+"wakes",
+"woke",
+"is waking",
+"was waking"
+],
+"answer": 0,
+"explanation": "'Every morning' shows a habit, so the simple present is used; the singular subject takes -s."
+},
+{
+"id": "psc-81-2023-73",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Correct the following sentence. The police officer attended duty despite of his illness.",
+"options": [
+"The police officer attended duty even though his illness.",
+"The police officer attended duty in spite his illness.",
+"The police officer attended duty despite his illness.",
+"The police officer attended duty but his illness."
+],
+"answer": 2,
+"explanation": "'Despite' is never followed by 'of'. The correct forms are 'despite his illness' or 'in spite of his illness'."
+},
+{
+"id": "psc-81-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "What is the reported speech form of the following sentence? “I am starting this project from tomorrow”, said the manager",
+"options": [
+"The manager asked he was starting this project from tomorrow.",
+"The manager said that he was starting that project from the next day.",
+"The manager said that he was starting that project from tomorrow.",
+"The manager told that he was starting this project from the previous day."
+],
+"answer": 1,
+"explanation": "In reported speech 'am' becomes 'was', 'this' becomes 'that' and 'tomorrow' becomes 'the next day'. 'Told' would need an object, such as 'told us'."
+},
+{
+"id": "psc-81-2023-75",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "Fill in the blanks with appropriate articles : –––––––––– artist drew –––––––––– life-sized portrait of Jawaharlal Nehru.",
+"options": [
+"the, a",
+"an, the",
+"a, the",
+"the, the"
+],
+"answer": 0,
+"explanation": "A particular artist is 'the artist', and 'a' is used for one portrait mentioned for the first time, before the consonant sound of 'life-sized'."
+},
+{
+"id": "psc-81-2023-76",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "Fill in with appropriate form of the verb. If she started earlier, she –––––––––– the flight.",
+"options": [
+"had not missed",
+"has not missed",
+"would not have missed",
+"would not miss"
+],
+"answer": 3,
+"explanation": "Second conditional: If + simple past, then would + base verb. 'Would not have missed' would need 'had started'."
+},
+{
+"id": "psc-81-2023-78",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Rewrite the following sentence using ‘had better’. I suggest you get your vaccination if you are going abroad.",
+"options": [
+"I suggest you had better get vaccination if you are going abroad.",
+"I advise you had better get your vaccination if you are going abroad.",
+"You had better get your vaccination if you are going abroad.",
+"Get your vaccination if you had better go abroad."
+],
+"answer": 2,
+"explanation": "'Had better' itself gives the advice, so 'I suggest' or 'I advise' is dropped. The pattern is subject + had better + base verb."
+},
+{
+"id": "psc-81-2023-79",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Combine the following sentences. David is a friend of the chairman. So he is often invited to official gatherings.",
+"options": [
+"Since David is a friend of the chairman, so he is often invited to official gatherings.",
+"David is a friend of the chairman because he is often invited to official gatherings.",
+"Having a friend of the chairman, David is often invited to official gatherings.",
+"Being a friend of the chairman, David is often invited to official gatherings."
+],
+"answer": 3,
+"explanation": "'Being' gives the reason in a short form. Option A wrongly uses both 'since' and 'so', and option B reverses cause and result."
+},
+{
+"id": "psc-81-2023-80",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "Rewrite these sentences using ‘not only –––––––––– but also’. My uncle is arrogant. He is selfish too.",
+"options": [
+"My uncle is not only arrogant but also selfish.",
+"Not only my uncle is arrogant but also selfish.",
+"My uncle is not only arrogant but he selfish also.",
+"My uncle is not only arrogant but also he is selfish."
+],
+"answer": 0,
+"explanation": "'Not only' and 'but also' must come before the same kind of word, here two adjectives: arrogant and selfish."
+}
+]

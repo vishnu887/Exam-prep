@@ -1,0 +1,812 @@
+[
+{
+"id": "psc-60-2023-2",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Consider the following Social Reformers :\ni. Sree Narayana Guru\nii. dr. Palpu\niii. Kumaran Asan\niv. T. K. madhavan Who of the above was/were actively associated with SNdP yogam ?",
+"options": [
+"Only i and ii",
+"Only i",
+"Only i and iii",
+"All of the above (i, ii, iii and iv)"
+],
+"answer": 3,
+"explanation": "Sree Narayana Guru was the first president of the SNDP Yogam (1903) and Kumaran Asan its first general secretary. Dr. Palpu helped to found it and T.K. Madhavan was later its organising secretary."
+},
+{
+"id": "psc-60-2023-5",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which of the following is/are related to American War of Independence ?\ni. divine Right Theory of Kingship\nii. Boston Protests\niii. Intolerable Acts Select the correct answer using the code given below.",
+"options": [
+"i and ii only",
+"iii only",
+"ii and iii only",
+"i, ii and iii"
+],
+"answer": 2,
+"explanation": "The Boston protests and the Intolerable Acts (1774) pushed the American colonies to war. The divine right of kings belongs to the background of the English and French revolutions."
+},
+{
+"id": "psc-60-2023-6",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "The present managing director of International monetary Fund (ImF)",
+"options": [
+"Kristalina Georgieva",
+"Camille Gutt",
+"Antonio Guterres",
+"dr. Tedros Adhanom Ghebreyesus"
+],
+"answer": 0,
+"explanation": "Kristalina Georgieva of Bulgaria has led the IMF since 2019. Camille Gutt was its first head, Guterres headed the UN and Tedros the WHO."
+},
+{
+"id": "psc-60-2023-7",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "The volcanic pipe filled with breccia is exposed after prolonged erosion above the ground surface is called",
+"options": [
+"Barrancas",
+"Volcanic Butte",
+"diatreme",
+"Tors"
+],
+"answer": 2,
+"explanation": "A diatreme forms when hot magma meets water and explodes, filling the pipe with broken rock (breccia). Tors are piles of weathered rock, not volcanic pipes."
+},
+{
+"id": "psc-60-2023-11",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Pineapple Research Center is located at",
+"options": [
+"Chengannur",
+"Aanakkayam",
+"Chalakkudy",
+"Vellanikkara"
+],
+"answer": 3,
+"explanation": "The Pineapple Research Station of Kerala Agricultural University is at Vellanikkara in Thrissur, the university's main campus."
+},
+{
+"id": "psc-60-2023-12",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which is the most polluted city in South India as per the Green Peace India’s Study Report ?",
+"options": [
+"Puducherry",
+"Vijayawada",
+"Visakhapatnam",
+"Hyderabad"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-60-2023-14",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "match the following Schemes and the Purpose :\nScheme | Purpose\nI. Project Insight | A. To reduce physical interaction between tax payers and the department\nII. Vivad Se Vishwas Scheme | B. dedicated e-mail Id for tax payers to register their grievances\nIII. Samadhan | C. To settle outstanding disputes\nIV. Faceless Assessment Scheme | d. An integrated platform created to leverage data received from various agencies",
+"options": [
+"I – A, II – d, III – B, IV – C",
+"I – d, II – C, III – B, IV – A",
+"I – A, II – C, III – d, IV – B",
+"I – d, II – C, III – A, IV – B"
+],
+"answer": 1,
+"explanation": "Project Insight uses data from many agencies, Vivad Se Vishwas settles tax disputes, Samadhan takes grievances by e-mail, and Faceless Assessment avoids direct contact with officers."
+},
+{
+"id": "psc-60-2023-17",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "As per the Statistics of 2021, the highest production of the crops and the respective States are given below :\nI. Sugarcane – Uttar Pradesh\nII. Cotton – maharashtra\nIII. Rice – Punjab\nIV. Wheat – Uttar Pradesh Which one of the pairs is wrongly matched ?",
+"options": [
+"I only",
+"II only",
+"III only",
+"IV only"
+],
+"answer": 2,
+"explanation": "West Bengal is the largest producer of rice. Punjab is known for its high yield per hectare."
+},
+{
+"id": "psc-60-2023-19",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Consider the following statements : The montague Chelmsford Act of 1919\n1. Provided for “dyarchy” in the provinces.\n2. Introduced bicameralism at the National level.\n3. Established Provincial Public Service Commission. Which of the above statement/s is/are correct ?",
+"options": [
+"1 only",
+"1 and 2 only",
+"1 and 3 only",
+"2 and 3 only"
+],
+"answer": 1,
+"explanation": "3 is wrong: the 1919 Act provided for a central Public Service Commission, set up in 1926. Provincial commissions came with the Government of India Act, 1935."
+},
+{
+"id": "psc-60-2023-20",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Quantitative Aptitude",
+"question": "The phrase “Union of States” in Article 1 of the Indian Constitution indicates :\n1. The Indian federation is not the result of an agreement by the units.\n2. In India, the States can secede from the Union. Which of the above is/are correct ?",
+"options": [
+"1 only",
+"2 only",
+"1 and 2",
+"Neither 1 nor 2"
+],
+"answer": 0,
+"explanation": "Ambedkar explained that the federation did not come from an agreement among the States. So no State has the right to leave it, which makes 2 wrong."
+},
+{
+"id": "psc-60-2023-22",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Consider the statements regarding Amendment procedure of the Indian Constitution :\n1. The State legislatures can initiate a proposal for Amendment of the Constitution.\n2. An Amendment which affects the federal structure must be ratified by half of the State legislatures by special majority.\nWhich of the above is/are correct ?",
+"options": [
+"1 only",
+"2 only",
+"1 and 2",
+"Neither 1 nor 2"
+],
+"answer": 3,
+"explanation": "1 is wrong: an amendment can begin only in either House of Parliament. 2 is wrong: the State legislatures ratify by a simple majority."
+},
+{
+"id": "psc-60-2023-23",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Consider the following provisions under Fundamental Rights as enshrined in the Indian Constitution :\n1. Equality of opportunity in public employment.\n2. Right to freedom of speech and expression.\n3. Equality before the law. Which of the above Fundamental Rights is/are available only to Indian citizens ?",
+"options": [
+"1 only",
+"2 only",
+"1 and 2 only",
+"1, 2 and 3"
+],
+"answer": 2,
+"explanation": "Articles 16 and 19 are only for citizens. Article 14, equality before the law, covers every person, including foreigners."
+},
+{
+"id": "psc-60-2023-24",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "The recent Amendment of life Insurance Corporation (lIC) Act of 1956 in the Parliament was done by way of",
+"options": [
+"Appropriation Bill",
+"Finance Bill",
+"money Bill",
+"None of the above"
+],
+"answer": 2,
+"explanation": "The LIC Act was changed through the Finance Act, 2021, which was passed as a Money Bill. The change prepared LIC for its public share sale in 2022."
+},
+{
+"id": "psc-60-2023-25",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which among the following statements are not true with regard to the Kerala model of development ?\n1. The Kerala model of development was initiated by the first Ministry of United Kerala.\n2. The wealth and resource redistribution programmes have largely brought about the high material quality-of-life indicators.\n3. High level of political participation and activism is a key element of Kerala model.\n4. Quality of life indicators in Kerala are at par with developed nations.",
+"options": [
+"1 and 2",
+"1, 2 and 4",
+"4 only",
+"1 only"
+],
+"answer": 3,
+"explanation": "1 is wrong because the roots are older: missionary schools, social reform movements and the rulers of Travancore and Cochin had already spread education and health care."
+},
+{
+"id": "psc-60-2023-28",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which among the following statement is false with regard to the Kerala Bank ?\n1. The Kerala Bank has the vision to become a Universal bank.\n2. This is the second largest bank in Kerala in terms of business and number of branches.\n3. The bank aims to become the backbone of the rural financial sector.\n4. The bank passes on the refinance assistance to small entrepreneurs.",
+"options": [
+"1 and 2",
+"2 and 3",
+"3 and 4",
+"None of the above"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-60-2023-30",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which among the following department act as Nodal Agency for Pradhan mantri Krishi Sinchayee yojana (Watershed Component) ?",
+"options": [
+"department of Agriculture",
+"department of Revenue",
+"local Self Government",
+"department of Finance"
+],
+"answer": 0,
+"explanation": ""
+},
+{
+"id": "psc-60-2023-31",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "What is the context of implementation of ‘Subiksha Keralam’ Project ?",
+"options": [
+"Floods 2018",
+"Covid – 19",
+"FAO directives",
+"Food Policy of India Government"
+],
+"answer": 1,
+"explanation": "Subhiksha Keralam began in 2020 to grow more food within Kerala and give work during the Covid-19 crisis."
+},
+{
+"id": "psc-60-2023-33",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which among the following is not a project of Kerala Social Security mission ?\n1. Snehapoorvam\n2. Thalolam\n3. Vayomithram\n4. Nirbhaya",
+"options": [
+"1 only",
+"1 and 2 only",
+"3 only",
+"4 only"
+],
+"answer": 3,
+"explanation": "Nirbhaya is for women and children who are victims of sexual violence. Snehapoorvam helps orphans, Thalolam helps sick children, and Vayomithram gives health care to the elderly."
+},
+{
+"id": "psc-60-2023-36",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which among the following is not a power of Kerala State Information Commission ?",
+"options": [
+"Imposing penalties",
+"Awarding compensation",
+"Recommending disciplinary action",
+"None of the above"
+],
+"answer": 3,
+"explanation": "Under sections 19 and 20 of the RTI Act a Commission can fine an officer, order compensation and recommend disciplinary action. So all three are its powers."
+},
+{
+"id": "psc-60-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "diabetes insipidus is due to the lack of hormone",
+"options": [
+"Glucagon",
+"Insulin",
+"AdH",
+"Thyroxine"
+],
+"answer": 2,
+"explanation": "ADH (vasopressin) makes the kidneys save water. Without it a person passes a lot of dilute urine; lack of insulin causes diabetes mellitus."
+},
+{
+"id": "psc-60-2023-38",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Pernicious anemia occurs when the intestine cannot properly absorb",
+"options": [
+"Iron",
+"Vitamin B12",
+"Protein",
+"minerals"
+],
+"answer": 1,
+"explanation": "The stomach makes intrinsic factor, which is needed to absorb vitamin B12. When it is missing, red blood cells do not form properly."
+},
+{
+"id": "psc-60-2023-42",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which interventions significantly reduce the incidence and impact of stroke ?\ni. Community intervention\nii. Life style modification\niii. Increased public literacy in the FAST method.",
+"options": [
+"Only i and ii",
+"Only i and iii",
+"Only ii and iii",
+"All the above (i, ii, iii)"
+],
+"answer": 3,
+"explanation": "FAST stands for Face, Arms, Speech, Time. Healthy habits prevent strokes, and public awareness brings patients to hospital sooner."
+},
+{
+"id": "psc-60-2023-43",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "The level of pollution to which the organism and the local community were exposed is determined by",
+"options": [
+"Biomagnification",
+"Biomonitoring",
+"Bioassessment",
+"None of the above"
+],
+"answer": 1,
+"explanation": "Biomonitoring measures pollutants or their effects in living things, such as in blood or in lichens. Biomagnification is the rise of a poison along the food chain."
+},
+{
+"id": "psc-60-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Intranasal covid vaccine recipients demonstrated increased level of mucosal antibody",
+"options": [
+"lgA",
+"lgd",
+"lgE",
+"lgm"
+],
+"answer": 0,
+"explanation": "IgA is the main antibody of moist linings such as the nose, throat and gut, where the virus enters."
+},
+{
+"id": "psc-60-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Quantitative Aptitude",
+"question": "Find the shortest wavelength present in the radiation from an x-ray machine whose accelerating potential is 40 kV. [Assume that the work-function is much less than the accelerating potential.]",
+"options": [
+"0.025 nm",
+"0.031 nm",
+"0.021 nm",
+"0.041 nm"
+],
+"answer": 1,
+"explanation": "λ(min) = hc/eV = 1240 ÷ 40000 nm = 0.031 nm."
+},
+{
+"id": "psc-60-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which of the following is not a test for alkaloids ?",
+"options": [
+"mayer test",
+"Hager test",
+"Wagner test",
+"Salkowski test"
+],
+"answer": 3,
+"explanation": "The Salkowski test uses sulphuric acid to detect cholesterol and other sterols. Mayer, Hager and Wagner reagents give a precipitate with alkaloids."
+},
+{
+"id": "psc-60-2023-51",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Reasoning",
+"question": "In the emission spectrum of Hydrogen, the series resulted from the transition of an electron from fifth energy level to first energy level is seen in",
+"options": [
+"Ultraviolet region",
+"Visible region",
+"Infrared region",
+"Far infrared region"
+],
+"answer": 0,
+"explanation": "Jumps that end at the first level form the Lyman series, which is in the ultraviolet. Those ending at the second level form the Balmer series, seen mostly in visible light."
+},
+{
+"id": "psc-60-2023-52",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Among the Nobel Prize winners of Chemistry in 2022, the person who receives the Nobel prize for second time is",
+"options": [
+"Barry Sharpless",
+"morten meldal",
+"Anton Zeilinger",
+"Carolyn Bertozzi"
+],
+"answer": 0,
+"explanation": "Barry Sharpless also won in 2001 for chiral oxidation reactions. The 2022 prize was for click chemistry."
+},
+{
+"id": "psc-60-2023-53",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Name of the unpublished work of S.K. Pottekkatt",
+"options": [
+"Vallikadevi",
+"Prema Shiksha",
+"North Avenue",
+"Nile Diary"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-60-2023-55",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Who is the author of Pluto Priyapetta Pluto ?",
+"options": [
+"P. Balachandran",
+"d. Vinayachandran",
+"m. Govindan",
+"P. K. Balakrishnan"
+],
+"answer": 3,
+"explanation": "'പ്ലൂട്ടോ പ്രിയപ്പെട്ട പ്ലൂട്ടോ' is by P.K. Balakrishnan, who also wrote 'ഇനി ഞാൻ ഉറങ്ങട്ടെ', a novel based on the Mahabharata."
+},
+{
+"id": "psc-60-2023-56",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which institution has urged stock exchanges to set up Investor Risk Reduction Access (IRRA) platform ?",
+"options": [
+"Supreme Court",
+"NITI Aayog",
+"SEBI",
+"RBI"
+],
+"answer": 2,
+"explanation": "SEBI regulates the stock market. The IRRA platform lets investors close their open positions if their broker's trading system fails."
+},
+{
+"id": "psc-60-2023-57",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "In which Indian city the game of KhoKho originate ?",
+"options": [
+"Pune",
+"mumbai",
+"Raipur",
+"mysore"
+],
+"answer": 0,
+"explanation": "Modern kho-kho took shape in Pune, where the Deccan Gymkhana framed early rules for the game."
+},
+{
+"id": "psc-60-2023-58",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Who invented sound effects in movies ?",
+"options": [
+"Jack Foley",
+"Eric m. C. Tigerstedt",
+"James Cagney",
+"lee de Forest"
+],
+"answer": 0,
+"explanation": "Jack Foley of Universal Studios made everyday sounds such as footsteps in time with the picture. This work is still called 'Foley'."
+},
+{
+"id": "psc-60-2023-59",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Who started ‘‘Panthibhojanam’’ in Kerala ?",
+"options": [
+"Vaikunda Swamikal",
+"Chattambi Swamikal",
+"Sree Narayana Guru",
+"Thycaud Ayya"
+],
+"answer": 3,
+"explanation": "Thycaud Ayya seated people of all castes together for meals. A later, similar effort was the 'മിശ്രഭോജനം' of Sahodaran Ayyappan at Cherai (1917)."
+},
+{
+"id": "psc-60-2023-60",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Which is the HTml tag used to create a hyperlink ?",
+"options": [
+"<link>",
+"<a>",
+"<b>",
+"<meta>"
+],
+"answer": 1,
+"explanation": "The 'a' means anchor, and its href attribute holds the address. The <link> tag connects a page to files such as a style sheet."
+},
+{
+"id": "psc-60-2023-61",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Which of the following are used to store data permanently ?\ni. RAm\nii. Hard disk\niii. Cache memory\niv. dVd",
+"options": [
+"i, ii and iii",
+"ii and iii",
+"ii and iv",
+"ii, iii and iv"
+],
+"answer": 2,
+"explanation": "A hard disk and a DVD keep data without power. RAM and cache are volatile and lose their data when the power is off."
+},
+{
+"id": "psc-60-2023-62",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Select the malicious software from those given below.",
+"options": [
+"device driver",
+"Antivirus",
+"Firewall",
+"Keylogger"
+],
+"answer": 3,
+"explanation": "A keylogger secretly records what is typed, such as passwords. Antivirus and firewall protect the computer, and a device driver runs hardware."
+},
+{
+"id": "psc-60-2023-64",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Choose the Super Computer developed by Indian scientists.",
+"options": [
+"PARAm",
+"SUmmIT",
+"mIRA",
+"SIERRA"
+],
+"answer": 0,
+"explanation": "PARAM was developed by C-DAC, Pune, under Vijay Bhatkar and came out in 1991. Summit, Mira and Sierra are American machines."
+},
+{
+"id": "psc-60-2023-65",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which of the following statement is/are correct about the POCSO Act, 2012 ? The medical examination of a child in respect of whom any offence has been committed under this Act shall be conducted\ni. In accordance with Section 164A of the Code of Criminal Procedure, 1973.\nii. The medical examination shall be conducted in the presence of the parent of the child or any other person in whom the child reposes trust or confidence.\niii. In the absence of parent or any other person in whom the child reposes trust or confidence, the medical examination shall be conducted in the presence of a woman nominated by the head of the medical institution.",
+"options": [
+"Only i",
+"Only i and ii",
+"Only ii and iii",
+"All of the above (i, ii and iii)"
+],
+"answer": 3,
+"explanation": "All three come from section 27 of the POCSO Act. It also says that a girl child must be examined by a woman doctor."
+},
+{
+"id": "psc-60-2023-69",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which of the following statement is/are correct about the National Women’s Commission Act, 1990 ?\ni. Petitions having a civil nature such as violations of contractual rights or obligations are not considered in the Commission.\nii. The Commission shall fund litigation involving issues affecting a large body of women.\niii. The Commission shall participate and advise on the planning process of socio-economic development of women.",
+"options": [
+"Only i and iii",
+"Only i and ii",
+"Only ii and iii",
+"All of the above (i, ii and iii)"
+],
+"answer": 3,
+"explanation": "Section 10 of the Act lists funding litigation that affects a large body of women and advising on planning. Purely civil contract disputes are not taken up as complaints."
+},
+{
+"id": "psc-60-2023-71",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "In the given question if + means – , × means /, – means + and / means × then find out the answer of the following question. – 576 – 46 + 30 – 52",
+"options": [
+"620",
+"610",
+"530",
+"644"
+],
+"answer": 3,
+"explanation": "Changing the signs: + 576 + 46 − 30 + 52 = 644."
+},
+{
+"id": "psc-60-2023-72",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Quantitative Aptitude",
+"question": "The ratio of the 21st term to the 30th term of an A.P. is 3 : 4. Then the ratio of the sum of the first 10 terms to the sum of the first 31 terms is",
+"options": [
+"115 : 682",
+"115 : 131",
+"5 : 31",
+"23 : 22"
+],
+"answer": 0,
+"explanation": "(a + 20d)/(a + 29d) = 3/4 gives a = 7d. S₁₀ = 5(14d + 9d) = 115d and S₃₁ = (31/2)(14d + 30d) = 682d, so 115 : 682."
+},
+{
+"id": "psc-60-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Quantitative Aptitude",
+"question": "Average mark of ten students of a class in certain subject is 45. However it is seen that 4 of the 10 students also have an average mark of 45. What will be the average mark of the remaining six students of the class ?",
+"options": [
+"30",
+"43",
+"50",
+"45"
+],
+"answer": 3,
+"explanation": "Total = 10 × 45 = 450 and four students have 4 × 45 = 180. The other six average (450 − 180) ÷ 6 = 45."
+},
+{
+"id": "psc-60-2023-75",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Quantitative Aptitude",
+"question": "A shopkeeper sells a article at a profit of 10%. If he had bought it at 8% less and sold it for Rs. 8 more, he would have gained 20% profit. The cost price of the article is",
+"options": [
+"Rs. 200",
+"Rs. 2,000",
+"Rs. 1,000",
+"Rs. 125"
+],
+"answer": 1,
+"explanation": "Let the cost be C. First price = 1.1C. New price = 0.92C × 1.2 = 1.104C. The difference 0.004C = 8, so C = Rs. 2,000."
+},
+{
+"id": "psc-60-2023-76",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "A train for New delhi leaves every 50 minutes from a railway station. An enquiry clerk told a man that the train had already left 20 minutes ago and the next train will leave at 10 : 25 a.m. At what time was the information given to the man ?",
+"options": [
+"9 : 35 a.m.",
+"9 : 25 a.m.",
+"9 : 55 a.m.",
+"9 : 45 a.m."
+],
+"answer": 2,
+"explanation": "The last train left 50 minutes before 10:25, at 9:35. The man was told 20 minutes later, at 9:55 a.m."
+},
+{
+"id": "psc-60-2023-77",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Raju left home and walked 3 km towards South, then turned right and walked 2 km and again turned right and walked 3 km. After this he turned left and walked 5 km. How many kilometers will he have to walk to reach his home straight ?",
+"options": [
+"10 km",
+"5 km",
+"6 km",
+"7 km"
+],
+"answer": 3,
+"explanation": "The 3 km south and 3 km north cancel. He goes 2 km west and then 5 km more west, so home is 7 km away."
+},
+{
+"id": "psc-60-2023-79",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Reasoning",
+"question": "The next term of the following letter series will be : CAW, HFT, mKQ, RPN,",
+"options": [
+"UTy",
+"WUy",
+"WUK",
+"URJ"
+],
+"answer": 2,
+"explanation": "First letters: C, H, M, R, W (+5). Second: A, F, K, P, U (+5). Third: W, T, Q, N, K (−3). So WUK."
+},
+{
+"id": "psc-60-2023-81",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "Provide a suitable question tag for the following statement : They are coming to the party,",
+"options": [
+"Isn’t it ?",
+"Won’t they ?",
+"Aren’t they ?",
+"Will they ?"
+],
+"answer": 2,
+"explanation": "The helping verb 'are' in a positive statement gives the negative tag 'aren't they?'"
+},
+{
+"id": "psc-60-2023-84",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "Fill up with the correct preposition : I prefer coffee ___________ tea.",
+"options": [
+"than",
+"to",
+"above",
+"upon"
+],
+"answer": 1,
+"explanation": "'Prefer' is followed by 'to', not 'than': prefer coffee to tea."
+},
+{
+"id": "psc-60-2023-85",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "Fill up with the correct tense of the verb given in bracket : What would the girl do if she ____________ (miss) the train ?",
+"options": [
+"missed",
+"misses",
+"miss",
+"would miss"
+],
+"answer": 0,
+"explanation": "'Would' in the main clause shows the second conditional, so the if-clause takes the simple past, 'missed'."
+},
+{
+"id": "psc-60-2023-86",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "Choose the correct synonym for the following word : Extravagant",
+"options": [
+"Wealthy",
+"Frugal",
+"lavish",
+"Thrifty"
+],
+"answer": 2,
+"explanation": "Extravagant means spending or using too much, which is close to lavish. Frugal and thrifty are its opposites."
+},
+{
+"id": "psc-60-2023-87",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "Fill up with the correct phrasal verb : The public meeting was ___________ because of bad weather.",
+"options": [
+"called in",
+"called off",
+"called out",
+"called away"
+],
+"answer": 1,
+"explanation": "'Call off' means to cancel. 'Call in' means to ask someone to come and help."
+},
+{
+"id": "psc-60-2023-88",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "Rewrite the sentence using a single word instead of the phrase in italics : The teachers said the boy was incapable of being corrected , after he misbehaved repeatedly.",
+"options": [
+"Incorrigible",
+"Uncorrectable",
+"disobedient",
+"Unbearable"
+],
+"answer": 0,
+"explanation": "Incorrigible means so bad in behaviour that it cannot be corrected. Disobedient only means not obeying."
+},
+{
+"id": "psc-60-2023-89",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "Choose the correct option to fill in the blank : The school therapist ___________ students who have problems in studying.",
+"options": [
+"Councils",
+"Counsels",
+"Consuls",
+"Consults"
+],
+"answer": 1,
+"explanation": "'Counsel' as a verb means to give advice. A council is a group of people who meet to decide things, and a consul is an official in a foreign city."
+}
+]

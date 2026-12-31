@@ -7,12 +7,12 @@ STOP = set('which one of the following is are was were in a an and who what for 
            'choose from given below with has not does it as at its be called known name word sentence'.split())
 # These wordings are used with different content every time, so the same words do not mean the same question.
 FORMAT = re.compile(r'odd (one|man)|spel[lt]|misspelt|(correct|wrong|incorrect) (sentence|statement|pair|match)|match the|ഒറ്റയാ|പെടാത്ത|ചേരാത്ത|പ്രസ്താവന|ജോഡി|ചേരുംപടി|grammatically|fill in|error|question tag|_{3,}|—{3,}|–{3,}|ending of the sentence', re.I)
-# The two questions must both ask for what is true, or both for what is not.
-NOT = re.compile(r'\bnot\b|അല്ലാത്ത|ഇല്ലാത്ത|മല്ലാത്ത', re.I)
+# The two questions must both ask for what is true, or both for what is not. The same for a chairman and a vice chairman.
+NOT = re.compile(r'\bnot\b|\bvice\b|വൈസ്|അല്ലാത്ത|ഇല്ലാത്ത|മല്ലാത്ത', re.I)
 # The answer to these changes with time, so an old paper's answer may be wrong now.
 NOW = re.compile(r'\bcurrent(ly)? (chair|president|minister|governor|chief)|\bpresent (chair|president|minister|governor|chief)|ഇപ്പോഴത്തെ|നിലവിലെ', re.I)
 # Read by eye: alike in words, but two different questions. The first id of the group.
-SKIP = {'upsc-cds-2023-1-41', 'upsc-capf-2019-45', 'upsc-nda-2018-1-96'}
+SKIP = {'upsc-cds-2023-1-41', 'upsc-capf-2019-45', 'upsc-nda-2018-1-96', 'psc-109-2026-84', 'psc-50-2025-5', 'psc-83-2025-98'}
 
 
 def norm(s):

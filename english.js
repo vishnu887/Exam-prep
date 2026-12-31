@@ -506,7 +506,7 @@ const cardQuestion = (cards, c) => {
   return others.length < 3 ? null : englishQuestion(c.type, `${c.type}\n${c.front}`, c.back, shuffleWords(others).slice(0, 3), `${c.front}: ${c.back}`);
 };
 // n new questions for one lesson, or for all of them. cards: the flashcards to use.
-function makeEnglish(topic, n, cards) {
+function makeEnglish(topic, n, cards, avoid = new Set()) {
   const lessons = LESSONS.filter(l => !topic || l.topic === topic), decks = lessons.flatMap(l => [l.deck, l.deck2]).filter(Boolean);
-  return shuffleWords([...lessons.flatMap(l => PAIRS_OF(l).map(p => sentenceQuestion(l, p))), ...cards.filter(c => decks.includes(c.type)).map(c => cardQuestion(cards, c)).filter(Boolean)]).slice(0, n);
+  return shuffleWords([...lessons.flatMap(l => PAIRS_OF(l).map(p => sentenceQuestion(l, p))), ...cards.filter(c => decks.includes(c.type)).map(c => cardQuestion(cards, c)).filter(Boolean)]).sort((a, b) => avoid.has(a.id) - avoid.has(b.id)).slice(0, n);
 }

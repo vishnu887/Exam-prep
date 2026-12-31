@@ -1,0 +1,1007 @@
+[
+{
+"id": "psc-4-2023-1",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which among the following statements are not true with regard to basic objectives of Indian National Congress established by A. O. Hume ?\n1. Formulation of popular demands and their representation before the government\n2. Training and organization of public opinion in the country\n3. Attainment of national independence through continuous struggles\n4. Development and consolidation of the feeling of national unity",
+"options": [
+"1 and 3",
+"2 and 4",
+"4 only",
+"3 only"
+],
+"answer": 3,
+"explanation": "In 1885 the Congress asked only for reforms and representation within British rule. Independence through continuous struggle became its aim much later; Purna Swaraj was declared in 1929."
+},
+{
+"id": "psc-4-2023-3",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Given below are the list of cities in India. Find out the right sequence in terms of population in the cities as per the last census in India (Highest to lowest).\n1. Delhi\n2. Pune\n3. Mumbai\n4. Bengaluru",
+"options": [
+"1 – 3 – 4 – 2",
+"1 – 3 – 2 – 4",
+"3 – 1 – 4 – 2",
+"3 – 1 – 2 – 4"
+],
+"answer": 2,
+"explanation": "In the 2011 census city populations were about: Mumbai 1.24 crore, Delhi 1.10 crore, Bengaluru 84 lakh and Pune 31 lakh."
+},
+{
+"id": "psc-4-2023-4",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Following is the list of rivers originating from India and flows to Pakistan. Find out the wrong group.\n1. Jhelum, Chenab, Ravi, Beas\n2. Jhelum, Chenab, Ravi, Sutlej\n3. Jhelum, Brahmaputra, Ravi, Sutlej\n4. Jhelum, Brahmaputra, Ravi, Kaveri",
+"options": [
+"1 and 2",
+"1 only",
+"4 only",
+"3 and 4"
+],
+"answer": 3,
+"explanation": "Groups 3 and 4 include the Brahmaputra, which flows into Bangladesh, not Pakistan. Group 4 also has the Kaveri, which flows through Karnataka and Tamil Nadu to the Bay of Bengal."
+},
+{
+"id": "psc-4-2023-5",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which among the following organization is attached to NITI Aayog ?",
+"options": [
+"National Institute of Labour Economics Research and Development",
+"V. V. Giri National Labour Institute",
+"Indian Institute of Public Administration",
+"Indian Institute of Advanced Studies"
+],
+"answer": 0,
+"explanation": "NILERD, formerly the Institute of Applied Manpower Research, is an autonomous institute under NITI Aayog. V. V. Giri National Labour Institute is under the Labour Ministry."
+},
+{
+"id": "psc-4-2023-6",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Who among the following are not associated with the school of militant nationalism in India ?",
+"options": [
+"Rajnarain Bose",
+"Ashwini Kumar Dutt",
+"Bal Gangadhara Tilak",
+"None of the above"
+],
+"answer": 3,
+"explanation": "Tilak was a leading extremist, Ashwini Kumar Dutt led the Swadeshi movement in Barisal, and Rajnarain Bose was an early inspirer of militant nationalism. So none of them is an outsider."
+},
+{
+"id": "psc-4-2023-7",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which among the following is not related to Kerala model of development ?",
+"options": [
+"Industrial development",
+"Higher per capita income",
+"High life expectancy",
+"High literacy rate"
+],
+"answer": 0,
+"explanation": "The Kerala model means high literacy, long life and good health without matching industrial growth. In its original form, per capita income was also low, so option B is a weak option."
+},
+{
+"id": "psc-4-2023-8",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which among the following is the first vaccine approved by WHO against Covid-19 ?",
+"options": [
+"Oxford/AstraZeneca",
+"Pfizer/BioNTech vaccine",
+"Sputnik V",
+"Moderna"
+],
+"answer": 1,
+"explanation": "WHO gave the Pfizer/BioNTech vaccine its first emergency-use listing for COVID-19 on 31 December 2020. The Oxford/AstraZeneca vaccine was listed in February 2021."
+},
+{
+"id": "psc-4-2023-10",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "What was the major goal of ‘Nivarthana agitation’ ?",
+"options": [
+"Representation in Government jobs",
+"Representation in state legislature",
+"Freedom from foreign rule",
+"None of the above"
+],
+"answer": 1,
+"explanation": "Nivarthana (abstention) agitation in Travancore began in the early 1930s. Ezhavas, Muslims and Christians stayed away from elections, demanding fair representation in the legislature."
+},
+{
+"id": "psc-4-2023-11",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Which one is the example of non-impact printer ?",
+"options": [
+"Dot-Matrix printer",
+"Inkjet printer",
+"Daisy wheel printer",
+"All of these"
+],
+"answer": 1,
+"explanation": "An inkjet printer sprays ink without striking the paper. Dot-matrix and daisy wheel printers hit an inked ribbon, so they are impact printers."
+},
+{
+"id": "psc-4-2023-12",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which of the following is not an input device ?",
+"options": [
+"Web camera",
+"Scanner",
+"OMR",
+"VDU"
+],
+"answer": 3,
+"explanation": "VDU (Visual Display Unit) is the monitor, an output device. OMR (Optical Mark Reader) reads marked answer sheets, so it is an input device."
+},
+{
+"id": "psc-4-2023-13",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "__________ symbol is used to keep the cell reference constant in MS-Excel application.",
+"options": [
+"$",
+"#",
+"=",
+"/"
+],
+"answer": 0,
+"explanation": "A dollar sign fixes the row or column when a formula is copied, as in $A$1. This is called an absolute reference."
+},
+{
+"id": "psc-4-2023-14",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "To move one slide to another during a PowerPoint presentation a special effect called ___________ is used.",
+"options": [
+"Slide Animation",
+"Custom Animation",
+"Slide Transition",
+"Custom Transition"
+],
+"answer": 2,
+"explanation": "A transition is the effect shown when moving from one slide to the next. Animation applies to objects such as text or pictures within a slide."
+},
+{
+"id": "psc-4-2023-15",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "____________ is the shortcut key for undo the previous action in MS-Word application.",
+"options": [
+"Ctrl + Z",
+"Alt + Z",
+"Ctrl + Y",
+"Alt + Y"
+],
+"answer": 0,
+"explanation": "Ctrl + Z undoes the last action. Ctrl + Y does the opposite: it redoes or repeats it."
+},
+{
+"id": "psc-4-2023-16",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "SATA stands for",
+"options": [
+"Standard Advance Technology Attachment",
+"Serial Attachment Technology Advance",
+"Standard Attachment Technology Advance",
+"Serial Advance Technology Attachment"
+],
+"answer": 3,
+"explanation": "SATA is Serial Advanced Technology Attachment, an interface that connects hard disks and SSDs to the motherboard. It sends data serially, unlike the older parallel ATA."
+},
+{
+"id": "psc-4-2023-17",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "In MS-Excel application, the ___________ function is used to count the number of values in the list of arguments.",
+"options": [
+"COUNT",
+"COUNT IF",
+"COUNT A",
+"COUNT BLANK"
+],
+"answer": 2,
+"explanation": "COUNTA counts all non-empty cells, including text. COUNT counts only numbers, COUNTIF counts cells that meet a condition, and COUNTBLANK counts empty cells."
+},
+{
+"id": "psc-4-2023-18",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "In MS-Word application, the keystroke Ctrl + V is used to",
+"options": [
+"Cut",
+"Copy",
+"Paste",
+"Delete"
+],
+"answer": 2,
+"explanation": "Ctrl + V pastes the clipboard contents. Ctrl + X is cut and Ctrl + C is copy."
+},
+{
+"id": "psc-4-2023-19",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "All of the following font effects are available in PowerPoint presentation except",
+"options": [
+"Underline",
+"Shadow",
+"Emboss",
+"Strike through"
+],
+"answer": 3,
+"explanation": "The Font box in old versions such as PowerPoint 2003 had underline, shadow and emboss, but no strikethrough. Newer versions do offer strikethrough."
+},
+{
+"id": "psc-4-2023-21",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "In MS-Excel application, the border that appears when a range of cells is selected is known as",
+"options": [
+"Cell address",
+"Range",
+"Marquee",
+"Function"
+],
+"answer": 2,
+"explanation": "Marquee is the name for the border drawn around a selected range; the moving dashed form seen after copying is also called \"marching ants\". A range is the group of cells itself."
+},
+{
+"id": "psc-4-2023-22",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "To insert a new slide in current presentation, we can use",
+"options": [
+"Ctrl + N",
+"Ctrl + M",
+"Ctrl + O",
+"Ctrl + K"
+],
+"answer": 1,
+"explanation": "Ctrl + M adds a new slide. Ctrl + N opens a new presentation, Ctrl + O opens a file, and Ctrl + K inserts a hyperlink."
+},
+{
+"id": "psc-4-2023-23",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Reasoning",
+"question": "Odd one out.",
+"options": [
+"PDF",
+"TXT",
+"PPT",
+"CSV"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-4-2023-24",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "SMPS stands for",
+"options": [
+"Switch Mode Power Supply",
+"Serial Mode Power Supply",
+"Standard Mode Power Supply",
+"Single Mode Power Supply"
+],
+"answer": 0,
+"explanation": "SMPS is Switch Mode Power Supply. It converts the AC mains supply into the low DC voltages that computer parts need."
+},
+{
+"id": "psc-4-2023-25",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "___________ file system supports security features in PC.",
+"options": [
+"FAT",
+"HFS",
+"EXT",
+"NTFS"
+],
+"answer": 3,
+"explanation": "NTFS, used by Windows, supports file permissions and encryption. FAT has no such file-level security."
+},
+{
+"id": "psc-4-2023-26",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Which one is not used as spreadsheet software ?",
+"options": [
+"Libre Office",
+"Google Sheet",
+"Keynote",
+"Numbers"
+],
+"answer": 2,
+"explanation": "Keynote is Apple's presentation software, like PowerPoint. Numbers is Apple's spreadsheet program, and LibreOffice has a spreadsheet called Calc."
+},
+{
+"id": "psc-4-2023-27",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Choose the shortcut key for inserting a hyperlink in slide.",
+"options": [
+"Ctrl + K",
+"Ctrl + H",
+"Ctrl + A",
+"Ctrl + O"
+],
+"answer": 0,
+"explanation": "Ctrl + K opens the Insert Hyperlink box in PowerPoint, Word and Excel. Ctrl + H is replace, and Ctrl + A is select all."
+},
+{
+"id": "psc-4-2023-28",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "The printing speed of printer is usually expressed in",
+"options": [
+"ppm",
+"dpi",
+"Hz",
+"Megabytes"
+],
+"answer": 0,
+"explanation": "ppm means pages per minute, a measure of speed. dpi (dots per inch) measures print quality, not speed."
+},
+{
+"id": "psc-4-2023-29",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "All of the following are examples of antivirus software except",
+"options": [
+"Amiti",
+"Panda",
+"Baidu",
+"Bing"
+],
+"answer": 3,
+"explanation": "Bing is Microsoft's search engine. The other three names have been used for antivirus products."
+},
+{
+"id": "psc-4-2023-30",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Which function is not used in MS-Excel application ?",
+"options": [
+"SUM",
+"AVG",
+"MAX",
+"MIN"
+],
+"answer": 1,
+"explanation": "Excel has no AVG function; the correct name is AVERAGE, as in =AVERAGE(A1:A5). SUM, MAX and MIN are valid."
+},
+{
+"id": "psc-4-2023-32",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "____________ illustrate the comparisons among individual items in MS-Excel application.",
+"options": [
+"Bar chart",
+"Pie chart",
+"Doughnut chart",
+"Line chart"
+],
+"answer": 0,
+"explanation": "Bar charts compare separate items by bar length. Pie and doughnut charts show parts of a whole, and line charts show a trend over time."
+},
+{
+"id": "psc-4-2023-33",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "BIOS stands for",
+"options": [
+"Basic Interface Output System",
+"Basic Instruction Output System",
+"Basic Input Output System",
+"None of the above"
+],
+"answer": 2,
+"explanation": "BIOS is the Basic Input Output System, firmware on the motherboard that tests the hardware and starts loading the operating system."
+},
+{
+"id": "psc-4-2023-35",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Expand URL.",
+"options": [
+"United Resource Locator",
+"Uniform Resource Locator",
+"Universal Resource Locator",
+"Unicode Resource Locator"
+],
+"answer": 1,
+"explanation": "URL is Uniform Resource Locator, the address of a resource on the web. \"Universal\" is a common mistake."
+},
+{
+"id": "psc-4-2023-36",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Reasoning",
+"question": "Odd one out.",
+"options": [
+"Keyboard",
+"Mouse",
+"Cooling fan",
+"Scanner"
+],
+"answer": 2,
+"explanation": "A cooling fan only removes heat from the computer. The keyboard, mouse and scanner are input devices."
+},
+{
+"id": "psc-4-2023-37",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "DTP stands for",
+"options": [
+"Desk Top Printing",
+"Desk Top Processing",
+"Design Type Printing",
+"Desk Top Publishing"
+],
+"answer": 3,
+"explanation": "DTP is Desk Top Publishing: designing pages for print on a computer with software such as PageMaker or InDesign."
+},
+{
+"id": "psc-4-2023-38",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Full form of LCD is",
+"options": [
+"Light Crystal Display",
+"Liquid Crystal Display",
+"Laser Crystal Display",
+"None of the above"
+],
+"answer": 1,
+"explanation": "LCD is Liquid Crystal Display. Liquid crystals control how much of the backlight passes through at each point."
+},
+{
+"id": "psc-4-2023-39",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "To highlight the entire column in spreadsheet we can choose",
+"options": [
+"Ctrl + C",
+"Ctrl + Enter",
+"Ctrl + Page Up",
+"Ctrl + Spacebar"
+],
+"answer": 3,
+"explanation": "Ctrl + Spacebar selects the entire column. Shift + Spacebar selects the entire row."
+},
+{
+"id": "psc-4-2023-40",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "IDE stands for",
+"options": [
+"International Drive Electronics",
+"International Data Electronics",
+"Integrated Drive Electronics",
+"Integrated Data Electronics"
+],
+"answer": 2,
+"explanation": "IDE is Integrated Drive Electronics, a disk interface in which the controller is built into the drive itself."
+},
+{
+"id": "psc-4-2023-41",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Trojan horse is an example of",
+"options": [
+"Malicious software",
+"Application software",
+"System software",
+"Database software"
+],
+"answer": 0,
+"explanation": "A Trojan horse looks like useful software but does harm once installed. Unlike a virus, it does not copy itself."
+},
+{
+"id": "psc-4-2023-42",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Shortcut key for viewing slides from beginning of presentation",
+"options": [
+"F3",
+"F5",
+"F7",
+"F11"
+],
+"answer": 1,
+"explanation": "F5 starts the slide show from the first slide. Shift + F5 starts it from the current slide."
+},
+{
+"id": "psc-4-2023-43",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "SCSI stands for",
+"options": [
+"Small Computer System Interconnect",
+"Serial Computer System Interface",
+"Standard Computer System Interface",
+"Small Computer System Interface"
+],
+"answer": 3,
+"explanation": "SCSI (read as \"scuzzy\") is Small Computer System Interface, a standard for connecting disks, scanners and other devices to a computer."
+},
+{
+"id": "psc-4-2023-44",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "__________ allows to send telephone calls (voice data) using standard Internet protocol.",
+"options": [
+"SMTP",
+"FTP",
+"VoIP",
+"PoP"
+],
+"answer": 2,
+"explanation": "VoIP is Voice over Internet Protocol, used by services such as Skype. SMTP and POP are for email, and FTP is for file transfer."
+},
+{
+"id": "psc-4-2023-45",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Ping Command is used to",
+"options": [
+"To test a hard disk fault",
+"To test a bug in application",
+"To test a device on network",
+"None of the above"
+],
+"answer": 2,
+"explanation": "Ping sends small test packets to a device and waits for a reply, showing whether it can be reached on the network and how fast it responds."
+},
+{
+"id": "psc-4-2023-46",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "Which key is used for help in MS-Excel Application ?",
+"options": [
+"F2",
+"F1",
+"F3",
+"F5"
+],
+"answer": 1,
+"explanation": "F1 opens Help in Excel and most Windows programs. F2 edits the active cell, and F5 opens Go To."
+},
+{
+"id": "psc-4-2023-47",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Example of Firmware",
+"options": [
+"Ransom ware",
+"Word Processor",
+"Whats App",
+"BIOS"
+],
+"answer": 3,
+"explanation": "Firmware is software stored permanently in a hardware chip, and the BIOS on the motherboard is the standard example. Ransomware is malicious software."
+},
+{
+"id": "psc-4-2023-48",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Which one is the primary memory device ?",
+"options": [
+"ROM",
+"Floppy Disk",
+"DVD ROM",
+"HDD"
+],
+"answer": 0,
+"explanation": "ROM and RAM are primary memory, which the CPU can access directly. Floppy disk, DVD and hard disk are secondary storage."
+},
+{
+"id": "psc-4-2023-49",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "The word RAM is",
+"options": [
+"Read Access Memory",
+"Random Access Memory",
+"Random Arithmetic Memory",
+"Read Arithmetic Memory"
+],
+"answer": 1,
+"explanation": "RAM is Random Access Memory: any location can be reached directly in about the same time. It is volatile, so its data is lost when power goes off."
+},
+{
+"id": "psc-4-2023-50",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Expand CDROM.",
+"options": [
+"Common Data Read Only Memory",
+"Compact Data Read Only Memory",
+"Common Disc Read Only Memory",
+"Compact Disc Read Only Memory"
+],
+"answer": 3,
+"explanation": "CD-ROM is Compact Disc Read Only Memory. The data is pressed at manufacture and can be read but not changed."
+},
+{
+"id": "psc-4-2023-51",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Computer",
+"question": "The standard typewriter keyboard layout used throughout the world is",
+"options": [
+"ABCD Keyboard",
+"QWERTY Keyboard",
+"Portable Keyboard",
+"None of these"
+],
+"answer": 1,
+"explanation": "QWERTY is named after the first six letters of the top letter row. The layout came from Sholes's early typewriters."
+},
+{
+"id": "psc-4-2023-52",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "Reasoning",
+"question": "Choose the odd one out.",
+"options": [
+"Remington and Sons",
+"IBM",
+"Godrej",
+"CANON"
+],
+"answer": 3,
+"explanation": "Remington, IBM and Godrej are well known as typewriter makers. Canon is mainly known for cameras and printers."
+},
+{
+"id": "psc-4-2023-53",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "div. stands for",
+"options": [
+"Dividend",
+"Division",
+"Divert",
+"None of these"
+],
+"answer": 0,
+"explanation": "In commercial abbreviations, \"div.\" stands for dividend, the share of profit paid to shareholders."
+},
+{
+"id": "psc-4-2023-54",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Alphabet ‘G’ should typed with _________ finger.",
+"options": [
+"Right Little",
+"Right Middle",
+"Right Index",
+"Left Index"
+],
+"answer": 3,
+"explanation": "G is next to F, the home key of the left index finger, so that finger types both. The right index finger types H and J."
+},
+{
+"id": "psc-4-2023-55",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "The minimum number of keys in a standard typewriter is",
+"options": [
+"56",
+"26",
+"44",
+"31"
+],
+"answer": 2,
+"explanation": "A standard typewriter has at least 44 character keys. Each key prints two characters using the shift, giving 88 characters."
+},
+{
+"id": "psc-4-2023-56",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "The problem of printing both capital and small letters without increasing the number of keys was solved by",
+"options": [
+"Shifting mechanism",
+"Using space bar",
+"Carriage mechanism",
+"None of these"
+],
+"answer": 0,
+"explanation": "Each type bar carries two characters, such as small and capital letters. The shift key changes the position so that the other one strikes the paper."
+},
+{
+"id": "psc-4-2023-57",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "A key, that when typed does not advance the typing position, thus allowing another character to be imprinted at the same location is",
+"options": [
+"Tab key",
+"Dead key",
+"Shift key",
+"Eraser key"
+],
+"answer": 1,
+"explanation": "A dead key prints without moving the carriage, so another character can be typed in the same place. It is used for accents such as é."
+},
+{
+"id": "psc-4-2023-58",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "While typing on a typewriter the position of the paper moves from",
+"options": [
+"Left to right",
+"Middle",
+"Right to left",
+"No change"
+],
+"answer": 2,
+"explanation": "Typing goes from left to right on the paper, so the carriage holding the paper must move from right to left."
+},
+{
+"id": "psc-4-2023-59",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Blade against which paper is placed in a typewriter ?",
+"options": [
+"Paper bail",
+"Paper release",
+"Margin release",
+"Paper guide"
+],
+"answer": 3,
+"explanation": "The paper guide is the blade against which the left edge of the sheet is set, so each sheet goes in at the same place. The paper bail holds the sheet against the roller."
+},
+{
+"id": "psc-4-2023-67",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "In the sentence given below, there are three blanks. Each blank has to be filled with an appropriate article. Choose the option which has the most suitable set of articles that can fill the blanks correctly. I met ________ university student on ________ way to buy ________ Italian Pizza.",
+"options": [
+"the, an, a",
+"an, a, the",
+"an, the, the",
+"a, the, an"
+],
+"answer": 3,
+"explanation": "\"University\" begins with a \"y\" sound, so \"a\"; \"on the way\" is a fixed phrase; \"Italian\" begins with a vowel sound, so \"an\"."
+},
+{
+"id": "psc-4-2023-68",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "Use the appropriate preposition. We should abstain __________ insulting others.",
+"options": [
+"in",
+"from",
+"of",
+"on"
+],
+"answer": 1,
+"explanation": "\"Abstain\" always takes \"from\": abstain from insulting, abstain from voting. It means to stop oneself from doing something."
+},
+{
+"id": "psc-4-2023-69",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "Select the most appropriate word for the given group of words. ‘Just begun and not so fully formed or developed.’",
+"options": [
+"Incoherent",
+"Inchoate",
+"Incur",
+"Inoculate"
+],
+"answer": 1,
+"explanation": "Inchoate means just begun and not fully formed. Incoherent means unclear or not connected, incur means to bring upon oneself, and inoculate means to vaccinate."
+},
+{
+"id": "psc-4-2023-70",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Given below are four jumbled sentences. Out of the given options pick the one that gives their correct order.\na. Sir Ronald Ross discovered that the disease was transmitted by the female Anopheles mosquito.\nb. One method to fight the disease is to attack the breeding places of the mosquitoes.\nc. Malaria has been the scourge of humanity since earliest times.\nd. A more flexible method is to take protective drugs such as quinine.",
+"options": [
+"cabd",
+"bacd",
+"dcab",
+"dbac"
+],
+"answer": 0,
+"explanation": "c introduces malaria, a tells how \"the disease\" spreads, b gives \"one method\" to fight it, and d gives \"a more flexible method\". So the order is c-a-b-d."
+},
+{
+"id": "psc-4-2023-71",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "Select the correctly spelt word.",
+"options": [
+"Lathargy",
+"Lieutenant",
+"Conscientiouos",
+"Satallite"
+],
+"answer": 1,
+"explanation": "Lieutenant is correct; remember it as \"lieu\" + \"tenant\". The others should be lethargy, conscientious and satellite."
+},
+{
+"id": "psc-4-2023-72",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Select the correct passive form of the given sentence. The teachers had trained all the students.",
+"options": [
+"All the students has been trained by the teachers",
+"All the students were trained by the teachers",
+"All the students had been trained by the teachers",
+"All the students are trained by the teachers"
+],
+"answer": 2,
+"explanation": "\"Had trained\" is past perfect active, so the passive is \"had been trained\". The subject and tense must stay the same in meaning."
+},
+{
+"id": "psc-4-2023-73",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "General Knowledge",
+"question": "Select the correct ‘indirect’ form of the given sentence. Anil said to Chris, “I lost my purse two days ago”.",
+"options": [
+"Anil told Chris that I lost my purse two days ago",
+"Anil told Chris that he lost my purse two days before",
+"Anil told Chris that he had lost his purse two days before",
+"Anil told Chris that he lost his purse two days ago"
+],
+"answer": 2,
+"explanation": "In reported speech \"lost\" becomes \"had lost\", \"I/my\" become \"he/his\", and \"two days ago\" becomes \"two days before\"."
+},
+{
+"id": "psc-4-2023-74",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "Fill in the blank with the correct tense form of the verb given in the bracket. Do you know whether the minister _______ yet ? (be)",
+"options": [
+"is",
+"been",
+"has been",
+"was"
+],
+"answer": 2,
+"explanation": "\"Yet\" refers to a period up to now, so the present perfect \"has been\" is used. \"Been\" alone is incomplete without a helping verb."
+},
+{
+"id": "psc-4-2023-75",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "Complete the sentence with the correct question tag. There is a school on the top of the hill, _______ ?",
+"options": [
+"isn’t it",
+"isn’t there",
+"is it",
+"is the"
+],
+"answer": 1,
+"explanation": "When a sentence begins with \"There is\", the tag repeats \"there\": \"There is a school ..., isn't there?\""
+},
+{
+"id": "psc-4-2023-76",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "Identify the correct sentence.",
+"options": [
+"One of my friend live in Assam.",
+"One of my friends live in Assam.",
+"One of my friend lives in Assam.",
+"One of my friends lives in Assam."
+],
+"answer": 3,
+"explanation": "\"One of\" is followed by a plural noun (friends), but the real subject is \"one\", so the verb is singular (lives)."
+},
+{
+"id": "psc-4-2023-77",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "Identify the segment of the sentence which contains an error. If there is no error, mark “No error” as your answer. This is the more difficult problem I have ever solved.",
+"options": [
+"I have ever solved",
+"difficult problem",
+"the more difficult",
+"No error"
+],
+"answer": 2,
+"explanation": "\"I have ever solved\" compares with all problems, so the superlative is needed: \"the most difficult problem I have ever solved\"."
+},
+{
+"id": "psc-4-2023-78",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "Complete the sentence appropriately. If you had completed the project, you _______ gone on a tour.",
+"options": [
+"could",
+"could have",
+"had",
+"could have been"
+],
+"answer": 1,
+"explanation": "Third conditional: If + had + past participle, then could/would have + past participle. So \"could have gone\". It speaks of something that did not happen."
+},
+{
+"id": "psc-4-2023-79",
+"exam": "Kerala PSC",
+"year": 2023,
+"subject": "English",
+"question": "Complete the sentence with the correct option. She is not only a teacher _______ an artist.",
+"options": [
+"however",
+"but also",
+"also",
+"nevertheless"
+],
+"answer": 1,
+"explanation": "\"Not only\" is paired with \"but also\": She is not only a teacher but also an artist."
+}
+]

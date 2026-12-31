@@ -196,6 +196,21 @@ function scoreTest(questions, answers, negative) {
     accuracy: right + wrong ? Math.round(100 * right / (right + wrong)) : 0 };
 }
 
+// Revision: a question you got wrong comes back after 1, 3, 7 and 15 days. Right each time, it leaves the notebook.
+const REVISE = [1, 3, 7, 15];
+const dayAfter = (d, n) => dayKey(new Date(d.getFullYear(), d.getMonth(), d.getDate() + n));
+const isDue = (m, now) => !!m.wrong && !(m.due > dayKey(now));
+function afterAnswer(m, ok, now) {
+  if (!ok) return { ...m, wrong: true, step: 0, due: dayAfter(now, REVISE[0]) };
+  if (!m || !isDue(m, now)) return m;
+  const step = (m.step || 0) + 1;
+  return step < REVISE.length ? { ...m, step, due: dayAfter(now, REVISE[step]) } : { ...m, wrong: false };
+}
+// Whole days from today to an exam date like 2027-03-15.
+const daysTo = (date, now) => { const [y, m, d] = date.split('-').map(Number); return Math.round((Date.UTC(y, m - 1, d) - Date.UTC(now.getFullYear(), now.getMonth(), now.getDate())) / 864e5); };
+// n questions, the lowest rank first. Questions of equal rank stay in the order given.
+const lowest = (list, n, rank) => list.map(q => [rank(q), q]).sort((a, b) => a[0] - b[0]).slice(0, n).map(x => x[1]);
+
 const text = v => typeof v === 'string' && v.trim() !== '';
 const hasId = x => x && typeof x === 'object' && (text(x.id) || Number.isFinite(x.id));
 const VALID = {
@@ -235,10 +250,14 @@ const CENTRAL_EXAMS = [
   { id: 'gramin', group: 'Bank', name: 'IBPS RRB Office Assistant', posts: 'Regional rural banks, prelims', wrong: 1 / 4, tests: [['Prelims', 45, [[RE, 40], [QA, 40]]]] },
   { id: 'cse', papers: /^upsc-csp/, group: 'UPSC', name: 'UPSC Civil Services', posts: 'IAS, IPS and others, prelims paper 1', wrong: 1 / 3, tests: [['General Studies 1', 120, [[GK, 100]]]] },
   // higher: how much of the maths is algebra, geometry and trigonometry. UPSC gives no fixed split, so this is an estimate.
-  { id: 'cds', papers: /^upsc-(cds|nda)/, higher: 0.6, group: 'UPSC', name: 'UPSC CDS', posts: 'Army, Navy and Air Force officers: three separate papers', wrong: 1 / 3, tests: [['English', 120, [[EN, 120]]], ['General Knowledge', 120, [[GK, 120]]], ['Maths', 120, [[QA, 100]]]] }
+  { id: 'cds', papers: /^upsc-(cds|nda)/, higher: 0.6, group: 'UPSC', name: 'UPSC CDS', posts: 'Army, Navy and Air Force officers: three separate papers', wrong: 1 / 3, tests: [['English', 120, [[EN, 120]]], ['General Knowledge', 120, [[GK, 120]]], ['Maths', 120, [[QA, 100]]]] },
+  { id: 'nda', papers: /^upsc-(cds|nda)/, higher: 0.8, group: 'UPSC', name: 'UPSC NDA and NA', posts: 'Army, Navy and Air Force after Plus Two: two papers', wrong: 1 / 3, tests: [['Mathematics', 150, [[QA, 120]]], ['General Ability', 150, [[EN, 50], [GK, 100]]]] },
+  { id: 'capf', papers: /^upsc-(capf|cds)/, group: 'UPSC', name: 'UPSC CAPF', posts: 'Assistant Commandant: paper 1. The split by subject is an estimate', wrong: 1 / 3, tests: [['Paper 1', 120, [[GK, 100], [RE, 15], [QA, 10]]]] }
 ];
 // PSC papers whose first questions are general knowledge, and how many. The rest of each paper is about the job.
-const GENERAL_PART = { '56-2025': 50, '72-2025': 50, '48-2026': 50, '69-2026': 50, '102-2026': 50, '119-2025': 50, '101-2026': 50, '114-2024': 50, '38-2024': 50, '122-2025': 50, '109-2025': 25, '106-2026': 10, '132-2025': 10, '115-2024': 10, '16-2023': 10, '38-2023': 10, '116-2024': 10 };
+const GENERAL_PART = { '56-2025': 50, '72-2025': 50, '48-2026': 50, '69-2026': 50, '102-2026': 50, '119-2025': 50, '101-2026': 50, '114-2024': 50, '38-2024': 50, '122-2025': 50, '109-2025': 25, '106-2026': 10, '132-2025': 10, '115-2024': 10, '16-2023': 10, '38-2023': 10, '116-2024': 10,
+  '71-2024': 50, '47-2024': 50, '31-2023': 50, '37-2023': 50, '47-2023': 50, '116-2022': 50, '101-2022': 50, '54-2026': 50, '43-2026': 50, '96-2026': 50, '95-2026': 50, '93-2026': 50, '103-2026': 50, '97-2023': 40, '130-2022': 50, '118-2022': 35,
+  '110-2026': 40, '41-2024': 50, '76-2023': 50, '60-2023': 50, '106-2022': 50, '3-2026': 50, '174-2025': 50, '83-2025': 50, '102-2024': 50 };
 const ABOUT_KERALA = /kerala|malabar|travancore|cochi|kochi|zamorin|malayal|thiruvan|idukki|wayanad|kozhikode|calicut|kannur|palakkad|thrissur|kollam|alappuzha|ernakulam|kottayam|kasar|sree |narayana guru|ayyan ?kali|ayyappan|vaikom|kadamman|padmanabh|marthanda|swathi|cherai|manipravalam|neelakkuyil|mathrubhash|karalar|panchayat|basheer|kurup|kunhi|menon|pillai|panick?er|vallathol|pazhassi|nair\b|namboo|chattampi|sangam/i;
 // shortcut: Kerala questions are found by name, so an unusual name can slip through; add it to ABOUT_KERALA.
 function suitsCentral(q) {
@@ -291,7 +310,9 @@ const KEY = 'exam-prep-v1';
 const defaults = () => ({
   streak: { count: 0, last: '' },
   stats: { attempted: 0, correct: 0 },
-  mistakes: {},     // question id -> { wrong, bookmarked }
+  mistakes: {},     // question id -> { wrong, bookmarked, step, due, q }
+  plan: { goal: 30, name: '', date: '' },   // questions a day, and the exam you are preparing for
+  days: {},         // day -> { n, right }
   cards: {},        // flashcard id -> { known, at }
   syllabus: {},     // "exam|subject|topic" -> true
   custom: { questions: [], formulas: [], grammar: [], flashcards: [] },
@@ -333,7 +354,7 @@ const syllabusPct = exam => {
 
 /* ============ 5. SCREENS ============ */
 let view = 'home';
-const ui = { asked: 'state', alertsOf: 'state', find: '', exam: '', subject: '', count: 10, minutes: null, negative: 0, search: '', selfTest: false, revealed: new Set(),
+const ui = { asked: 'state', alertsOf: 'state', find: '', show: '', avoid: new Set(), did: null, exam: '', subject: '', count: 10, minutes: null, negative: 0, search: '', selfTest: false, revealed: new Set(),
   open: new Set(), english: 'grammar', deck: '', flipped: false, newAlerts: new Set(), dataMsg: '' };
 let alerts = null, alertsError = '';
 let papers = [], papersError = '';   // papers/index.json
@@ -342,24 +363,22 @@ const bank = new Map();              // paper id -> its questions, once loaded
 
 const allQuestions = () => [...all('questions'), ...[...bank.values()].flat()];
 const mixed = () => allQuestions().filter(q => inLanguage(q, state.language));
-// Questions you have not answered yet come first, so drills do not repeat until you have done them all.
-function pickNew(list, n) {
-  const a = pick(list.filter(q => !state.seen[q.id]), n);
-  return a.length === n ? a : [...a, ...pick(list.filter(q => state.seen[q.id]), n - a.length)];
-}
+// Questions you have not answered yet come first, so drills do not repeat until you have done them all. Those of the test being taken again come last.
+const used = q => ui.avoid.has(q.id) ? 2 : state.seen[q.id] ? 1 : 0;
+const pickNew = (list, n) => lowest(pick(list, list.length), n, used);
 const topicName = q => / drill$/.test(q.exam) ? q.year : topicOf(q) || lessonOf(q) || patternOf(q.id.startsWith('upsc-') ? CENTRAL_PATTERNS : STATE_PATTERNS, q) || (q.subject === GK ? 'Other general knowledge' : q.subject);
 const official = () => [...bank.values()].flat().filter(q => inLanguage(q, state.language));   // no samples or imports
 const centralBank = exam => [...bank.values()].flat().filter(q => fitsExam(q, exam) && (!topicOf(q) || SCIENCE.some(t => t.topic === topicOf(q))));
 const pscPapers = () => papers.filter(p => p.id.startsWith('psc-')), jobPapers = () => papers.filter(p => p.job), upscPapers = () => papers.filter(p => p.id.startsWith('upsc-'));
 const paperGroups = list => [...new Set(list.map(p => p.exam))].map(exam => { const some = list.filter(p => p.exam === exam); return `
         <details data-open="${esc(exam)}" ${ui.open.has(exam) ? 'open' : ''}><summary class="row"><span class="font-medium">${esc(exam)}</span><span class="muted ml-auto whitespace-nowrap">${plural(some.length, 'paper')}</span>${icon('chev', 'chev w-4 h-4')}</summary>
-          <div class="split" style="background:var(--sunk);border-top:1px solid var(--line)">${some.map(p => line(esc(p.title),
+          <div class="split" style="background:var(--sunk);border-top:1px solid var(--line)">${some[0].job ? '' : line('New mock test', `Up to 100 real questions, mixed like the ${esc(exam)} papers. New ones first, −⅓ for a wrong answer.`, btn('mock', 'Start mock test', exam, 'btn-main w-full sm:w-auto', `aria-label="Start new mock test: ${esc(exam)}"`))}${some.map(p => line(esc(p.title),
             `${esc(p.date.slice(0, 4))}${/^psc-\d/.test(p.id) ? ` · Paper ${esc(p.id.replace('psc-', '').replace('-', '/'))}` : ''} · ${p.count} questions · ${p.language ? esc(p.language) + ' · ' : ''}${esc(p.keyType)} key · <a class="link inline-block py-2" href="${esc(p.paper)}" target="_blank" rel="noopener noreferrer">Official paper (PDF)</a>`,
             pair(btn('practise', 'Practice', p.id), btn('paper', 'Timed test', p.id, 'btn-main')))).join('')}</div></details>`; }).join('');
 // Questions for one subject of a Central exam. Maths and reasoning are made fresh; the rest come from real papers.
 function centralQuestions(exam, subject, n) {
-  const own = pick(all('questions').filter(q => q.exam === exam.group && q.subject === subject), n), left = n - own.length, higher = Math.round(left * (exam.higher || 0));
-  const more = subject === QA ? [...makeDrill('Maths', left - higher), ...makeDrill('Higher maths', higher)] : subject === RE ? makeDrill('Reasoning', left)
+  const own = pick(all('questions').filter(q => q.exam === exam.group && q.subject === subject && !used(q)), n), left = n - own.length, higher = Math.round(left * (exam.higher || 0));
+  const more = subject === QA ? [...makeDrill('Maths', left - higher, ui.avoid), ...makeDrill('Higher maths', higher, ui.avoid)] : subject === RE ? makeDrill('Reasoning', left, ui.avoid)
     : pickNew(centralBank(exam).filter(q => q.subject === subject), left);
   return pick([...own, ...more], n);
 }
@@ -367,7 +386,7 @@ const GK_ORDER = ['Current affairs', 'History', 'Polity', 'Geography', 'Economy'
 // Current affairs go out of date, so those come from the newest exams.
 function gkQuestions(topic, n) {
   const list = centralBank().filter(q => topic ? q.gk === topic : q.gk);
-  return topic === 'Current affairs' ? pick(pick(list, list.length).sort((a, b) => b.year - a.year).slice(0, n * 3), n) : pickNew(list, n);
+  return topic === 'Current affairs' ? pickNew(pick(list, list.length).sort((a, b) => b.year - a.year).slice(0, n * 3 + ui.avoid.size), n) : pickNew(list, n);
 }
 // What the papers repeat. repeats.json is made by find_repeats.py; the topics are in patterns.js.
 const ASKED = {
@@ -390,12 +409,21 @@ const lessonQuestions = topic => official().filter(q => lessonOf(q) === topic);
 // PSC and UPSC publish answers only. Explanations were written for this app; a UPSC question without one names its answer key instead.
 const explain = q => !q.explanation || !/^(psc|upsc)-/.test(q.id) || q.explanation.startsWith('Official UPSC') ? esc(q.explanation)
   : q.explanation.startsWith('! ') ? `<b>The official answer looks doubtful (unofficial note):</b> ${esc(q.explanation.slice(2))}` : `<b>Why (unofficial):</b> ${esc(q.explanation)}`;
+// New questions with the same number per subject and the same language as `like`, from papers of the same exam if it has enough.
+function similar(like, exam) {
+  const mates = new Set(papers.filter(p => p.exam === exam && !p.job).map(p => p.id)), kind = like[0].id.split('-')[0], count = {};
+  for (const q of like) count[q.subject] = (count[q.subject] || 0) + 1;
+  const fit = [...bank.values()].flat().filter(q => q.id.startsWith(kind + '-') && q.language === like[0].language);
+  return Object.entries(count).flatMap(([subject, n]) => { const some = fit.filter(q => q.subject === subject);
+    return lowest(pick(some, some.length), n, q => used(q) * 2 + !mates.has(q.id.replace(/-\d+$/, ''))); });
+}
 const centralExam = id => CENTRAL_EXAMS.find(e => e.id === id);
 const languageField = () => `<label class="block">Question language<select class="field mt-1" data-field="language">${options([['', 'Both'], ['Malayalam', 'Malayalam papers'], ['English', 'English papers']], state.language)}</select></label>`;
 const pool = () => mixed().filter(q => (!ui.exam || q.exam === ui.exam) && (!ui.subject || q.subject === ui.subject));
 const defaultMinutes = n => Math.max(1, Math.ceil(n * 0.75)); // 75 minutes per 100 questions
 // Each mistake carries its own question, so the notebook works without loading its paper.
 const mistakeQuestions = () => Object.entries(state.mistakes).map(([id, m]) => m.q || all('questions').find(q => q.id === id)).filter(VALID.questions);
+const dueQuestions = () => { const now = new Date(); return mistakeQuestions().filter(q => isDue(state.mistakes[q.id], now)); };
 const unseen = () => (alerts?.items || []).filter(a => !state.alertsSeen.includes(a.id));
 
 const ICONS = {
@@ -427,13 +455,14 @@ const VIEWS = {
     const count = list => list.reduce((n, p) => n + p.count, 0), total = count(pscPapers()), upsc = count(upscPapers()), t = state.test && !state.test.result ? state.test : null, today = state.streak.last === dayKey(now);
     const done = t ? t.answers.filter(a => a != null).length : 0;
     const [title, text, action] = t ? ['Pick up where you stopped', `${esc(t.title || 'Your test')}: ${done} of ${t.questions.length} answered`, btn('go', 'Continue', 'test', 'btn w-full sm:w-auto')]
-      : [today ? 'Done for today' : days ? 'Keep your streak going' : 'Start with 10 questions', today ? 'You have studied today. Another 10 questions?' : 'A quick mixed drill, about 8 minutes.', btn('quick', today ? 'Start another drill' : "Start today's drill", 10, 'btn w-full sm:w-auto')];
+      : [today ? (Number(state.days[dayKey(now)]?.n) || 0) < state.plan.goal ? 'Good start today' : 'Done for today' : days ? 'Keep your streak going' : 'Start with 10 questions', today ? 'You have studied today. Another 10 questions?' : 'A quick mixed drill, about 8 minutes.', btn('quick', today ? 'Start another drill' : "Start today's drill", 10, 'btn w-full sm:w-auto')];
     const tile = (v, name, sub, cls) => btn('go', `${icon(v, 'w-7 h-7')}<span class="min-w-0"><span class="block text-lg font-semibold">${name}</span><span class="block muted mt-0.5">${sub}</span></span>${icon('chev', 'w-5 h-5 ml-auto self-center')}`, v, `tile ${cls}`);
     const meter = (label, value, note) => `<div class="space-y-2"><div class="flex items-baseline justify-between gap-3"><span class="font-medium">${label}</span><span class="muted">${note}</span></div>${bar(value)}</div>`;
     return `
       <section class="hero flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
         <div class="space-y-4 min-w-0 flex-1"><div><h2>${title}</h2><p class="mt-1 break-words">${text}</p></div>${t ? `<div class="max-w-md">${bar(pct(done, t.questions.length))}</div>` : ''}${action}</div>
         ${days ? `<div class="streak flex items-baseline gap-2 sm:block sm:pl-8 sm:pr-4"><b>${days}</b><p>day${days === 1 ? '' : 's'} in a row</p></div>` : ''}</section>
+      ${planCard(now)}
       <section class="space-y-3"><h3>Choose your exam</h3><div class="grid gap-3 sm:grid-cols-2">
         ${tile('state', 'State Govt', total ? `${plural(total, 'question')} from ${pscPapers().length} Kerala PSC papers` : 'Kerala PSC papers', 'green')}
         ${tile('central', 'Central Govt', upsc ? `${plural(upsc, 'question')} from ${upscPapers().length} UPSC papers, plus SSC, RRB and Bank practice` : 'SSC, RRB, Bank and UPSC', '')}</div></section>
@@ -555,6 +584,8 @@ const VIEWS = {
     if (!qs.length) return `${head('Mistake Notebook')}<p class="card">Nothing here yet. Wrong answers and bookmarks from your tests are saved here.</p>`;
     const subjects = [...new Set(qs.map(q => q.subject))];
     return `${head('Mistake Notebook', plural(qs.length, 'saved question'), btn('retry', 'Re-attempt Weak Questions', '', 'btn-main w-full sm:w-auto'))}
+      <div class="list">${line('Revision', dueQuestions().length ? `${plural(dueQuestions().length, 'question')} due today` : 'Nothing is due today', dueQuestions().length ? btn('revise', 'Revise now', '', 'btn w-full sm:w-auto') : '')}</div>
+      <p class="muted max-w-2xl">A wrong answer comes back after 1, 3, 7 and 15 days. If you get it right each time, it leaves the notebook.</p>
       ${subjects.map(s => `<section class="space-y-3"><h3>${esc(s)}</h3><div class="list">` + qs.filter(q => q.subject === s).map(q => `
         <details><summary class="row"><span class="min-w-0"><span class="block whitespace-pre-line break-words">${esc(q.question)}</span>
           <span class="block muted mt-1">${[state.mistakes[q.id].wrong ? '<span class="bad font-medium">Wrong</span>' : '', state.mistakes[q.id].bookmarked ? 'Bookmarked' : '', tag(q)].filter(Boolean).join(' · ')}</span></span>${chev}</summary>
@@ -565,6 +596,7 @@ const VIEWS = {
   results() {
     const weak = weakTopics(state.topics), done = Object.keys(state.seen).length;
     return `${head('Results and weak topics', done ? `You have answered ${plural(done, 'different paper question')}. New ones come first in mixed practice.` : '')}
+      <section class="space-y-3"><h3>Last 7 days</h3>${weekChart()}</section>
       <section class="space-y-3"><h3>Weak topics</h3>${weak.length ? `<p class="muted">Under 70% right, after 5 or more answers. The weakest is first.</p><div class="list">${weak.map(([name, t]) =>
         line(esc(name), `${pct(t.right, t.right + t.wrong)}% right, ${t.right} of ${t.right + t.wrong}`, canPractise(name) ? btn('weak', 'Practise', name, 'btn w-full sm:w-auto', `aria-label="Practise: ${esc(name)}"`) : '')).join('')}</div>`
         : '<p class="card">No weak topics yet. A topic is listed here when you have answered 5 or more of its questions and under 70% are right.</p>'}</section>
@@ -634,16 +666,35 @@ const VIEWS = {
       <section class="card space-y-3 lg:col-span-2"><h3>Backup</h3>
         ${btn('export', 'Export Progress', '', 'btn w-full')}
         ${btn('reset', 'Reset Progress', '', 'btn w-full bad')}
-        <p class="muted">Reset clears stats, results, streak, mistakes, flashcards and syllabus ticks. Imported content stays.</p></section></div>`;
+        <p class="muted">Reset clears stats, results, streak, mistakes, flashcards and syllabus ticks. Imported content, your exam date and daily goal stay.</p></section></div>`;
   }
 };
 
+// Today's goal, questions due for revision, and days left to the exam.
+function planCard(now) {
+  const { goal, name, date } = state.plan, done = Number(state.days[dayKey(now)]?.n) || 0, due = dueQuestions().length, left = date ? daysTo(date, now) : null;
+  const exam = left == null ? '' : left < 0 ? 'The exam date has passed' : left ? `${plural(left, 'day')} to ${esc(name || 'your exam')}` : `${esc(name || 'Your exam')} is today. Good luck!`;
+  return `<section class="space-y-3"><h3>Today's plan</h3><div class="list">
+    <div class="p-4 space-y-2"><div class="flex items-baseline justify-between gap-3"><span class="font-medium">Daily goal</span><span class="muted">${done >= goal ? 'Goal reached: ' : ''}${done} of ${goal} questions</span></div>${bar(Math.min(100, pct(done, goal)))}</div>
+    ${line('Revision', due ? `${plural(due, 'question')} you got wrong ${due === 1 ? 'is' : 'are'} due today` : 'Nothing is due today. Wrong answers come back after 1, 3, 7 and 15 days.', due ? btn('revise', 'Revise now', '', 'btn w-full sm:w-auto') : '')}
+    <details data-open="plan" ${ui.open.has('plan') ? 'open' : ''}><summary class="row"><span class="min-w-0"><span class="block font-medium">${exam || 'Set your exam date'}</span><span class="block muted">Exam date and daily goal</span></span>${chev}</summary>
+      <div class="grid gap-4 p-4 sm:grid-cols-3" style="background:var(--sunk);border-top:1px solid var(--line)">
+        <label class="block">Exam<input class="field mt-1" data-plan="name" maxlength="40" placeholder="For example: LD Clerk" value="${esc(name)}"></label>
+        <label class="block">Exam date<input class="field mt-1" type="date" data-plan="date" value="${esc(date)}"></label>
+        <label class="block">Questions a day<select class="field mt-1" data-plan="goal">${options([10, 20, 30, 50, 100, 200].map(x => [x, x]), goal)}</select></label></div></details></div></section>`;
+}
 const askedRow = (kind, sub) => `<div class="list">${btn('openAsked', `<span class="min-w-0"><span class="block font-medium">Most asked questions and topics</span><span class="block muted">${sub}</span></span>${chev}`, kind, 'row')}</div>`;
 const subjectCard = exam => `<section class="card space-y-4"><h3>Practise 20 by subject</h3>
   <div class="sm:max-w-xs">${languageField()}</div>
   <div class="seg">${SUBJECTS.filter(s => s !== 'Current Affairs' && (s !== 'Malayalam' || exam === 'Kerala PSC' && state.language !== 'English')).map(s => btn('subject', esc(SHORT[s] || s), `${exam}|${s}`, 'chip')).join('')}</div>
   <p class="muted">Subjects are sorted automatically, so a few may be in the wrong group.</p></section>`;
 
+function weekChart() {
+  const now = new Date(), week = [6, 5, 4, 3, 2, 1, 0].map(n => { const d = new Date(now.getFullYear(), now.getMonth(), now.getDate() - n), x = state.days[dayKey(d)] || {}; return { d, n: Number(x.n) || 0, right: Number(x.right) || 0 }; });
+  const most = Math.max(1, ...week.map(x => x.n)), total = week.reduce((a, x) => a + x.n, 0), right = week.reduce((a, x) => a + x.right, 0);
+  return `<div class="card space-y-3"><p class="muted">${total ? `${plural(total, 'question')} answered, ${pct(right, total)}% right` : 'No questions answered this week.'}</p>
+    <ul class="grid grid-cols-7 gap-2 text-center">${week.map(x => `<li class="flex flex-col justify-end gap-1"><span class="muted">${x.n}</span><span aria-hidden="true" style="display:block;height:${Math.round(72 * x.n / most) + 2}px;background:${x.n ? 'var(--accent)' : 'var(--line)'};border-radius:4px 4px 0 0"></span><span class="muted">${x.d.toLocaleDateString('en-IN', { weekday: 'short' })}</span></li>`).join('')}</ul></div>`;
+}
 const bookmarkBtn = (q, cls) => btn('bookmark', state.mistakes[q.id]?.bookmarked ? 'Bookmarked' : 'Bookmark', q.id, cls, `aria-pressed="${!!state.mistakes[q.id]?.bookmarked}"`);
 const submitButton = (t, cls) => btn('submit', t.practice ? 'Finish practice' : 'Submit test', '', cls);
 function questionView() {
@@ -671,11 +722,18 @@ function questionView() {
         <p class="muted flex flex-wrap gap-x-4 gap-y-2">${t.practice ? key('right', 'Right') + key('wrong', 'Wrong') : key('on', 'Answered')}${key('', 'Unanswered')}${key('flag', 'Marked')}</p></div></div>`;
 }
 function resultView() {
-  const t = state.test, r = t.result;
+  const t = state.test, r = t.result, missed = r.wrong + r.skipped;
+  const subjects = [...new Set(t.questions.map(q => q.subject))].map(name => { const at = t.questions.map((q, i) => i).filter(i => t.questions[i].subject === name); return [name, scoreTest(at.map(i => t.questions[i]), at.map(i => t.answers[i]), 0)]; });
   return `${head('Scorecard', esc(t.title || ''), btn('new', 'New test', '', 'btn-main w-full sm:w-auto'))}
     ${metrics([[`${+r.score.toFixed(2)} / ${t.questions.length}`, 'Score', 'col-span-2 lg:col-span-1'], [r.right, 'Right'], [r.wrong, 'Wrong'], [r.skipped, 'Skipped'], [r.accuracy + '%', 'Accuracy'], [clock(r.seconds), 'Time taken'], [t.negative ? '−' + t.negative.toFixed(2) : 'None', 'Negative marking']], 'grid-cols-2 lg:grid-cols-7')}
-    <section class="space-y-3"><h3>Answers</h3><div class="list">
-    ${t.questions.map((q, i) => { const a = t.answers[i], ok = a === q.answer; return `
+    <section class="space-y-3"><h3>Test again</h3><div class="list">
+      ${t.again ? line('New questions', 'The same kind of test with different questions. Ones you have not answered come first.', btn('again', 'Start with new questions', '', 'btn-main w-full sm:w-auto')) : ''}
+      ${line('Same questions', 'See if you do better this time', btn('repeat', 'Take it again', '', 'btn w-full sm:w-auto'))}
+      ${missed ? line('Only the ones you missed', `${plural(missed, 'wrong or skipped question')}, with answers shown as you go`, btn('missed', 'Practise', '', 'btn w-full sm:w-auto', 'aria-label="Practise the questions you missed"')) : ''}</div></section>
+    ${subjects.length > 1 ? `<section class="space-y-3"><h3>By subject</h3><div class="list">${subjects.map(([name, x]) => `<div class="p-4 space-y-2"><div class="flex items-baseline justify-between gap-3"><span class="font-medium">${esc(name)}</span><span class="muted">${x.right} right, ${x.wrong} wrong, ${x.skipped} skipped</span></div>${bar(pct(x.right, x.right + x.wrong + x.skipped))}</div>`).join('')}</div></section>` : ''}
+    <section class="space-y-3"><h3>Answers</h3><div class="seg">${[['', 'All'], ['wrong', 'Wrong'], ['skipped', 'Skipped'], ['right', 'Right']].map(([v, l]) => btn('show', `${l} ${v ? r[v] : t.questions.length}`, v, ui.show === v ? 'chip-on' : 'chip', `aria-pressed="${ui.show === v}"`)).join('')}</div>
+    ${ui.show && !r[ui.show] ? '<p class="card">None in this test.</p>' : ''}<div class="list">
+    ${t.questions.map((q, i) => { const a = t.answers[i], ok = a === q.answer; if (ui.show && ui.show !== (a == null ? 'skipped' : ok ? 'right' : 'wrong')) return ''; return `
       <div class="p-4 space-y-2"><p class="muted">${i + 1}. ${a == null ? '<b>Skipped</b>' : ok ? '<b class="ok">Right</b>' : '<b class="bad">Wrong</b>'} · ${tag(q)}</p><p class="whitespace-pre-line break-words">${esc(q.question)}</p>
         ${a != null && !ok ? `<p class="bad">Your answer: ${esc(q.options[a])}</p>` : ''}
         <p class="ok">Correct answer: ${esc(q.options[q.answer])}</p>${q.explanation ? `<p class="muted">${explain(q)}</p>` : ''}
@@ -798,15 +856,20 @@ const loadBank = () => Promise.allSettled(papers.filter(p => !p.job).map(p => lo
 
 async function runPaper(id, practice) {
   const p = papers.find(x => x.id === id);
+  ui.did = p.job ? null : { act: 'like', v: `${id}|${practice ? 1 : ''}` };
   try { startTest(await loadPaper(id), 0, practice ? 0 : 1 / 3, { practice, title: p.title }); }
   catch (e) { alert('Could not load this paper: ' + e.message); }
 }
 // minutes 0 means the usual 0.75 minutes a question
 function startTest(questions, minutes, negative, { practice = false, title = '' } = {}) {
+  const again = ui.did;
+  ui.avoid = new Set();
+  ui.did = null;
   if (state.test && !state.test.result && !confirm('A test is still running. Discard it and start a new one?')) return go('test');
   if (!questions.length) return alert('No questions found for this choice.');
   const now = Date.now();
-  state.test = { from: view, practice, title, questions, answers: questions.map(() => null), marked: questions.map(() => false), at: 0, negative, start: now, end: practice ? null : now + (minutes || defaultMinutes(questions.length)) * 60000, result: null };
+  state.test = { from: view, practice, title, questions, answers: questions.map(() => null), marked: questions.map(() => false), at: 0, negative, again, start: now, end: practice ? null : now + (minutes || defaultMinutes(questions.length)) * 60000, result: null };
+  ui.show = '';
   save();
   go('test');
 }
@@ -820,9 +883,15 @@ function finishTest() {
   t.result = { ...scoreTest(t.questions, t.answers, t.negative), seconds: Math.round((Math.min(Date.now(), t.end ?? Infinity) - t.start) / 1000) };
   state.stats.attempted += t.result.right + t.result.wrong;
   state.stats.correct += t.result.right;
-  t.questions.forEach((q, i) => { if (t.answers[i] != null && t.answers[i] !== q.answer) state.mistakes[q.id] = { ...state.mistakes[q.id], wrong: true, q }; });
+  const now = new Date(), today = dayKey(now), old = state.days[today] || {};
+  t.questions.forEach((q, i) => {
+    if (t.answers[i] == null) return;
+    const m = afterAnswer(state.mistakes[q.id], t.answers[i] === q.answer, now);
+    if (m?.wrong || m?.bookmarked) state.mistakes[q.id] = { ...m, q }; else delete state.mistakes[q.id];
+  });
   if (t.result.right + t.result.wrong) {
     studiedToday();
+    state.days[today] = { n: (Number(old.n) || 0) + t.result.right + t.result.wrong, right: (Number(old.right) || 0) + t.result.right };
     state.topics = addTopics(state.topics, t.questions, t.answers, topicName);
     t.questions.forEach((q, i) => { if (t.answers[i] != null && /^(psc|upsc)-/.test(q.id)) state.seen[q.id] = 1; });
     state.history = [{ at: Date.now(), title: t.title, practice: t.practice, score: t.result.score, right: t.result.right, wrong: t.result.wrong, total: t.questions.length }, ...state.history].slice(0, 100);
@@ -867,9 +936,10 @@ function importJson(raw) {
   if (json?.app === KEY) {
     if (!confirm('Restore this backup? It replaces the progress on this phone.')) return 'Restore cancelled.';
     const fresh = defaults(), { skipped, ...custom } = parseContent(json.state?.custom);
-    for (const k of ['streak', 'stats', 'mistakes', 'cards', 'syllabus', 'alertsSeen', 'history', 'topics', 'seen'])
+    for (const k of ['streak', 'stats', 'mistakes', 'cards', 'syllabus', 'alertsSeen', 'history', 'topics', 'seen', 'plan', 'days'])
       if (json.state?.[k] && typeof json.state[k] === 'object' && Array.isArray(json.state[k]) === Array.isArray(fresh[k])) fresh[k] = json.state[k];
     for (const [o, k] of [['stats', 'attempted'], ['stats', 'correct'], ['streak', 'count']]) fresh[o][k] = Number(fresh[o][k]) || 0;
+    fresh.plan = { goal: Number(fresh.plan.goal) || 30, name: String(fresh.plan.name || ''), date: /^\d{4}-\d\d-\d\d$/.test(fresh.plan.date) ? fresh.plan.date : '' };
     state = { ...fresh, custom, language: state.language };
     save();
     return 'Backup restored.';
@@ -889,10 +959,46 @@ function exportJson() {
 }
 
 /* ============ 10. EVENTS ============ */
+// Tests that can be made again with other questions. Papers set their own, in runPaper.
+const REMAKE = ['quick', 'start', 'subject', 'mock', 'centralMock', 'centralPractise', 'drill', 'mixTest', 'realTopic', 'gkPractise', 'gkTest', 'askedTopic', 'askedAgain', 'askedJob', 'englishDrill', 'englishReal', 'weak', 'practiseFound'];
+const FORM = ['exam', 'subject', 'count', 'minutes', 'negative', 'find'];
 const ACTIONS = {
   go,
   async quick(v) { await loadBank(); startTest(pickNew(mixed(), +v), 0, v === '100' ? 1 / 3 : 0); },
   start() { startTest(pickNew(pool(), ui.count), ui.minutes, ui.negative); },
+  async mock(exam) {
+    await loadBank();
+    const of = papers.filter(p => p.exam === exam && !p.job).flatMap(p => bank.get(p.id) || []), lang = pick(of, 1)[0]?.language, same = of.filter(q => q.language === lang);
+    startTest(same.length ? similar(pick(same, 100), exam) : [], 0, 1 / 3, { title: `${exam}: mock test` });
+  },
+  async like(v) {
+    const [id, practice] = v.split('|'), p = papers.find(x => x.id === id);
+    await loadBank();
+    ui.did = { act: 'like', v };
+    try { startTest(similar(await loadPaper(id), p.exam), 0, practice ? 0 : 1 / 3, { practice: !!practice, title: `${p.exam}: new questions` }); }
+    catch (e) { alert('Could not load this paper: ' + e.message); }
+  },
+  again() {
+    const t = state.test;
+    ui.avoid = new Set(t.questions.map(q => q.id));
+    ui.did = t.again;
+    for (const k of FORM) if (k in (t.again.form || {})) ui[k] = t.again.form[k];
+    view = VIEWS[t.from] ? t.from : 'home';
+    ACTIONS[t.again.act](t.again.v);
+  },
+  repeat() {
+    const t = state.test;
+    ui.did = t.again;
+    view = VIEWS[t.from] ? t.from : 'home';
+    startTest(t.questions, t.end ? (t.end - t.start) / 60000 : 0, t.negative, { practice: t.practice, title: t.title });
+  },
+  missed() {
+    const t = state.test;
+    view = VIEWS[t.from] ? t.from : 'home';
+    startTest(t.questions.filter((q, i) => t.answers[i] !== q.answer), 0, 0, { practice: true, title: 'Questions you missed' });
+  },
+  show(v) { ui.show = v; },
+  revise() { startTest(pick(dueQuestions(), 30), 0, 0, { practice: true, title: 'Revision' }); },
   retry() { startTest(pick(mistakeQuestions(), 100), 0, 0); },
   paper(id) { runPaper(id, false); },
   practise(id) { runPaper(id, true); },
@@ -914,9 +1020,9 @@ const ACTIONS = {
     await loadBank();
     startTest(centralQuestions(e, subject, 20), 0, 0, { practice: true, title: `${e.name}: ${subject}` });
   },
-  drill(name) { startTest(makeDrill(name, GROUPS[name] ? 20 : 10), 0, 0, { practice: true, title: name }); },
-  mixTest(name) { startTest(makeDrill(name, 20), 0, 0, { title: name }); },
-  realTopic(topic) { startTest(pick(official().filter(q => topicOf(q) === topic), 20), 0, 0, { practice: true, title: `${topic}: real questions` }); },
+  drill(name) { startTest(makeDrill(name, GROUPS[name] ? 20 : 10, ui.avoid), 0, 0, { practice: true, title: name }); },
+  mixTest(name) { startTest(makeDrill(name, 20, ui.avoid), 0, 0, { title: name }); },
+  realTopic(topic) { startTest(pickNew(official().filter(q => topicOf(q) === topic), 20), 0, 0, { practice: true, title: `${topic}: real questions` }); },
   gkPractise(topic) { startTest(gkQuestions(topic, 20), 0, 0, { practice: true, title: topic || 'General knowledge' }); },
   gkTest(topic) { startTest(gkQuestions(topic, 50), 0, 1 / 3, { title: topic || 'General knowledge' }); },
   openAlertsOf(kind) { ui.alertsOf = kind; go('alerts'); },
@@ -925,15 +1031,15 @@ const ACTIONS = {
     const [kind, name] = v.split('|');
     startTest(pickNew(inYourLanguage(askedTopics(kind).find(t => t.name === name).questions), 20), 0, 0, { practice: true, title: name });
   },
-  askedAgain(kind) { startTest(pick(askedAgain(kind), 20).map(g => inYourLanguage(g)[0]), 0, 0, { practice: true, title: 'Asked again' }); },
+  askedAgain(kind) { startTest(pickNew(askedAgain(kind).map(g => inYourLanguage(g)[0]), 20), 0, 0, { practice: true, title: 'Asked again' }); },
   async askedJob(exam) {
     const ids = pick(repeats.jobs[exam], 20).map(g => g[0]), need = [...new Set(ids.map(id => id.replace(/-\d+$/, '')))];
     try { const found = (await Promise.all(need.map(loadPaper))).flat(); startTest(ids.map(id => found.find(q => q.id === id)).filter(Boolean), 0, 0, { practice: true, title: `${exam}: asked again` }); }
     catch (e) { alert('Could not load these papers: ' + e.message); }
   },
-  englishDrill(topic) { startTest(makeEnglish(topic, topic ? 10 : 20, all('flashcards')), 0, 0, { practice: true, title: topic || 'English' }); },
-  englishReal(topic) { startTest(pick(lessonQuestions(topic), 20), 0, 0, { practice: true, title: `${topic}: real questions` }); },
-  weak(name) { startTest(isType(name) ? makeDrill(name, 20) : isLesson(name) ? makeEnglish(name, 20, all('flashcards')) : pickNew(topicQuestions(name), 20), 0, 0, { practice: true, title: name }); },
+  englishDrill(topic) { startTest(makeEnglish(topic, topic ? 10 : 20, all('flashcards'), ui.avoid), 0, 0, { practice: true, title: topic || 'English' }); },
+  englishReal(topic) { startTest(pickNew(lessonQuestions(topic), 20), 0, 0, { practice: true, title: `${topic}: real questions` }); },
+  weak(name) { startTest(isType(name) ? makeDrill(name, 20, ui.avoid) : isLesson(name) ? makeEnglish(name, 20, all('flashcards'), ui.avoid) : pickNew(topicQuestions(name), 20), 0, 0, { practice: true, title: name }); },
   practiseFound() { startTest(pickNew(found(), 20), 0, 0, { practice: true, title: `Search: ${ui.find.trim()}` }); },
   openDeck(v) { ui.english = 'cards'; ui.deck = v; ui.flipped = false; },
   answer(v) { state.test.answers[state.test.at] = +v; },
@@ -969,18 +1075,22 @@ const ACTIONS = {
   export() { exportJson(); },
   reset() {
     if (!confirm('Reset all progress? This cannot be undone unless you exported a backup.')) return;
-    state = { ...defaults(), custom: state.custom, alertsSeen: state.alertsSeen, language: state.language };
+    state = { ...defaults(), custom: state.custom, alertsSeen: state.alertsSeen, language: state.language, plan: state.plan };
     ui.dataMsg = 'Progress reset.';
   }
 };
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-act]');
   if (!b) return;
-  ACTIONS[b.dataset.act](b.dataset.v);
+  const { act, v } = b.dataset;
+  if (REMAKE.includes(act)) ui.did = { act, v, form: Object.fromEntries(FORM.map(k => [k, ui[k]])) };
+  else if (act !== 'again' && act !== 'go') ui.did = null;
+  ACTIONS[act](v);
   if (b.dataset.act !== 'go') { save(); render(); }
 });
 document.addEventListener('change', async e => {
-  const { field, topic } = e.target.dataset;
+  const { field, topic, plan } = e.target.dataset;
+  if (plan) { state.plan[plan] = plan === 'goal' ? +e.target.value : e.target.value.trim(); ui.open.add('plan'); save(); render(); return; }
   if (topic) {   // update in place so the open section stays open
     if (e.target.checked) state.syllabus[topic] = true; else delete state.syllabus[topic];
     save();

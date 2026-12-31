@@ -76,7 +76,7 @@ The `papers/upsc-*.json` files were read once from UPSC's scanned papers with te
 
 `english.js` holds the English lessons and flashcards. After changing it, run `node test_english.mjs`.
 
-`patterns.js` holds the topics on the "Most asked" screens, and `find_repeats.py` finds questions that were asked again and writes `papers/repeats.json`. Run `python find_repeats.py` after adding papers (about a minute). With `-v` it also prints the questions, so you can read them; put a wrong group in `SKIP`.
+`patterns.js` holds the topics on the "Most asked" screens, and `find_repeats.py` finds questions that were asked again and writes `papers/repeats.json`. Run `python find_repeats.py` after adding papers (about two minutes). With `-v` it also prints the questions, so you can read them; put a wrong group in `SKIP`.
 
 Update `FEATURES.md` with every change. `node test_app.mjs` fails if its main numbers do not match the app.
 

@@ -1,0 +1,752 @@
+[
+{
+"id": "psc-83-2025-1",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Who describe Kerala as a paradise of fools where everyone was happy in his ignorance, in his superstition and his age long social bondage ?",
+"options": [
+"Sahodaran Ayyappan",
+"Kumaranasan",
+"Swami Vivekananda",
+"V. T. Bhattathiripad"
+],
+"answer": 2,
+"explanation": ""
+},
+{
+"id": "psc-83-2025-2",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Who forwarded the term Cold War in 1945 to mention the diverging interests of USA and Soviet Union ?",
+"options": [
+"Winston Churchill",
+"George Orwell",
+"Vladimir lenin",
+"George F. Kennady"
+],
+"answer": 1,
+"explanation": "George Orwell used the term in his essay \"You and the Atom Bomb\" in October 1945. Churchill is known for the phrase \"iron curtain\" (1946)."
+},
+{
+"id": "psc-83-2025-3",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Who suggested that the Congress was a product of lord dufferin’s brain ?",
+"options": [
+"lala lajpat Rai",
+"Bal Gangadhar Tilak",
+"Gopal Krishna Gokhale",
+"dadabhai Naoroji"
+],
+"answer": 0,
+"explanation": "Lala Lajpat Rai said this in his book Young India, supporting the \"safety valve\" view that the Congress was started to protect British rule."
+},
+{
+"id": "psc-83-2025-4",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which port in China was considered the only authorized port for international exchange unit in the mid-19th century ?",
+"options": [
+"Shanghai",
+"Canton",
+"Shenzhen",
+"Hong Kong"
+],
+"answer": 1,
+"explanation": "Under the Canton System, China allowed Western trade only through Canton (Guangzhou). The Treaty of Nanking (1842), after the First Opium War, opened more ports."
+},
+{
+"id": "psc-83-2025-5",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "What played leading role in India’s foreign policy, in the context of Cold War confrontation ?",
+"options": [
+"ASEAN",
+"SAARC",
+"NAm",
+"IORA"
+],
+"answer": 2,
+"explanation": "India refused to join either the US or the Soviet bloc and helped to build the Non-Aligned Movement. ASEAN, SAARC and IORA are regional groups."
+},
+{
+"id": "psc-83-2025-6",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which city is declared as the First City of literature in India by UNESCO ?",
+"options": [
+"Calcutta",
+"Bombay",
+"Kottayam",
+"Kozhikode"
+],
+"answer": 3,
+"explanation": "Kozhikode was named a UNESCO City of Literature in October 2023, the first in India. Gwalior was named City of Music at the same time."
+},
+{
+"id": "psc-83-2025-7",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which among the following atmospheric layers is the densest ?",
+"options": [
+"Thermosphere",
+"Stratosphere",
+"Troposphere",
+"Ionosphere"
+],
+"answer": 2,
+"explanation": "Gravity holds most of the air near the ground, so the lowest layer, the troposphere, is the densest and has about three-fourths of the atmosphere's mass."
+},
+{
+"id": "psc-83-2025-10",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Central Institute for Horticulture is located at",
+"options": [
+"Jammu and Kashmir",
+"Assam",
+"Sikkim",
+"Nagaland"
+],
+"answer": 3,
+"explanation": "The Central Institute of Horticulture is at Medziphema in Nagaland and serves horticulture in the north-eastern region."
+},
+{
+"id": "psc-83-2025-12",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which State in India was most affected by the cyclone, Biparjoy ?",
+"options": [
+"Gujarat",
+"maharashtra",
+"Goa",
+"Karnataka"
+],
+"answer": 0,
+"explanation": "Biparjoy formed in the Arabian Sea in June 2023 and made landfall in the Kutch region of Gujarat, near Jakhau port."
+},
+{
+"id": "psc-83-2025-14",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which of the following statement is/are correct about NITI Aayog ?\ni. dmEO and NIlERd are the two attached/autonomous bodies comes under NITI Aayog.\nii. The President of India serves as the Ex-officio Chairperson of NITI Aayog.\niii. The main objective of NITI Aayog is to foster cooperative federalism and enhance the involvement of States in policy making.",
+"options": [
+"Only ii and iii",
+"Only i and ii",
+"All of the above i, ii and iii",
+"Only i and iii"
+],
+"answer": 3,
+"explanation": "Statement ii is wrong because the Prime Minister, not the President, is the Chairperson of NITI Aayog."
+},
+{
+"id": "psc-83-2025-15",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which of the following statements is/are correct about Green Revolution ?\ni. Green Revolution has helped the country in attaining self sufficiency in food grains.\nii. High yielding variety seeds were one of the most important component of Green Revolution.\niii. Gregor mendel is considered as the “Father of Green Revolution”.",
+"options": [
+"Only ii and iii",
+"Only i and ii",
+"All of the above i, ii and iii",
+"Only i and iii"
+],
+"answer": 1,
+"explanation": "Statement iii is wrong: Norman Borlaug is the Father of the Green Revolution. Gregor Mendel is the father of genetics."
+},
+{
+"id": "psc-83-2025-16",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which of the following statement is/are correct about GST ?\ni. Integrated GST (IGST) is applicable to exports and imports in India.\nii. In the GST system Input Tax Credit can be availed for purchases of goods and services used for business purposes.\niii. GST was implemented in India in the year 2017.",
+"options": [
+"Only ii and iii",
+"Only i and ii",
+"All of the above i, ii and iii",
+"Only i and iii"
+],
+"answer": 2,
+"explanation": "IGST covers inter-state supply, imports and exports. Tax paid on business purchases can be set off as input tax credit, and GST began on 1 July 2017. So all three are correct."
+},
+{
+"id": "psc-83-2025-18",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which of the following statement is/are correct about merger of Public Sector Banks in 2021 ?\ni. The above mentioned merger has not affected Indian Overseas Bank, UCO Bank, Punjab and Sind Bank and Bank of maharashtra.\nii. Andhra Bank and Corporation Bank merged with Canara Bank in 2021.\niii. The merger of dena Bank and Vijaya Bank with Bank of Baroda was a part of this merger process in 2021.",
+"options": [
+"Only i",
+"Only ii",
+"Only i and iii",
+"Only ii and iii"
+],
+"answer": 0,
+"explanation": "Andhra Bank and Corporation Bank merged with Union Bank, not Canara Bank, so ii is wrong. Dena and Vijaya Banks had already merged with Bank of Baroda in 2019, so iii is wrong."
+},
+{
+"id": "psc-83-2025-19",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which one of the following statements are correct as per the Constitution of India ? Every Judge of a High Court shall be appointed by the President by warrant under his hand and seal after :\ni. Consultation with the Chief Justice of India.\nii. Consultation with the Governor of the State concerned.\niii. Consultation with the Chief Justice of the State concerned.\niv. Consultation with the Chief minister of the State concerned.",
+"options": [
+"Only i and ii",
+"Only i and iii",
+"Only ii and iv",
+"Only i, ii and iii"
+],
+"answer": 3,
+"explanation": "Article 217 requires consultation with the Chief Justice of India, the Governor and the Chief Justice of the High Court. It does not mention the Chief Minister."
+},
+{
+"id": "psc-83-2025-20",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Consider the following statements.\nStatement 1 : No discussion shall take place in the legislature of a State with respect to the conduct of any Judge of the Supreme Court or of a High Court in the discharge of his duties.\nStatement 2 : The validity of any proceedings in the legislature of a State shall not be called in question before the Courts on the ground of any alleged irregularity of the procedure. Which of the statements given above is/are correct ?",
+"options": [
+"1 only",
+"2 only",
+"Both 1 and 2",
+"Neither 1 nor 2"
+],
+"answer": 2,
+"explanation": "Statement 1 is Article 211, and statement 2 is Article 212. Both protect the courts and the State legislature from interfering in each other's work."
+},
+{
+"id": "psc-83-2025-23",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which of the following statements are correct about the Emergency provisions of the Constitution of India ?\ni. If the President is satisfied that a grave emergency situation exists whereby the security of India or of any part of the territory thereof is threatened, make a declaration to that effect.\nii. The President shall not issue such a proclamation unless the decision of the Union Cabinet that such a proclamation may be issued has been communicated to him in writing.\niii. Every emergency proclamation issued by the President under Article 352 shall be laid before each House of Parliament and shall cease to operate at the expiration of six months unless before the expiration of that period it has been approved by resolutions of both Houses of Parliament.",
+"options": [
+"Only i and ii",
+"Only ii and iii",
+"Only i and iii",
+"All the above"
+],
+"answer": 0,
+"explanation": "Statement iii is wrong: a proclamation under Article 352 must be approved within one month, not six. After approval it stays in force for six months at a time."
+},
+{
+"id": "psc-83-2025-25",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which one of the following subjects come under the Concurrent list in the Seventh Schedule of the Constitution of India ?\ni. Fisheries\nii. Tolls\niii. Electricity\niv. Public health",
+"options": [
+"Only i and ii",
+"Only ii",
+"Only iii",
+"Only iii and iv"
+],
+"answer": 2,
+"explanation": "Electricity is in the Concurrent List. Fisheries, tolls and public health are in the State List."
+},
+{
+"id": "psc-83-2025-26",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which of the following statements are correct about the Constitution of India ?\ni. Relations between the Union and the States are given in Part XI of the Constitution.\nii. Provisions related to services under the Union and the States are given in Part XIV of the Constitution.\niii. Special Provisions relating to certain classes are given in Part XVI of the Constitution.",
+"options": [
+"Only i and ii",
+"Only ii and iii",
+"Only i and iii",
+"All the above i, ii and iii"
+],
+"answer": 3,
+"explanation": "All three are correct: Part XI is Union-State relations, Part XIV is services, and Part XVI is special provisions for classes such as SC, ST and Anglo-Indians."
+},
+{
+"id": "psc-83-2025-27",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which of the following statements are correct about the composition of the Kerala State Human Rights Commission ?\ni. Chairperson of the Commission should be a person who has been a Chief Justice or a Judge of a High Court.\nii. One member should be a person who is or has been a Judge of a High Court, or a district Judge in the State with a minimum of seven years experience as district Judge.\niii. The Governor of Kerala has appointed the first Human Rights Commission consisting of Justice J. B. Koshy as Chairperson and dr. S. Balaraman and Shri T. K. Wilson as members in 1998.",
+"options": [
+"i and ii only",
+"i and iii only",
+"ii and iii only",
+"All the above i, ii and iii"
+],
+"answer": 0,
+"explanation": "Statement iii is wrong: the first chairperson in 1998 was Justice M. M. Pareed Pillai. Justice J. B. Koshy headed the Commission much later."
+},
+{
+"id": "psc-83-2025-29",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which among the following is/are the Scheme(s) implemented by the Government of Kerala for the welfare of women ?\ni. Abhayakiranam\nii. Padavukal\niii. Snehasparsham\niv. Aswasanidhi",
+"options": [
+"Only i and ii",
+"Only ii and iii",
+"Only i and iv",
+"All the above i, ii, iii and iv"
+],
+"answer": 3,
+"explanation": "Abhayakiranam helps destitute widows, Padavukal the education of widows' children, Snehasparsham unwed mothers, and Aswasanidhi women and children who survive violence. So all four are included."
+},
+{
+"id": "psc-83-2025-30",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which of the following statements are correct about the introduction of decentralization in Kerala ?\ni. E. m. S. Namboodiripad chaired the Administrative Reforms Committee in 1957 for the newly formed State of Kerala.\nii. K. Sasidharan Nair Commission was constituted in 1996 to study and recommend changes to strengthen local governance in Kerala.\niii. “People’s Plan Campaign” was introduced on August 17, 1996 with the objective of strengthening lSGs in the State.",
+"options": [
+"Only i and ii",
+"Only ii and iii",
+"Only i and iii",
+"All the above i, ii and iii"
+],
+"answer": 2,
+"explanation": "Statement ii is wrong: the 1996 committee on decentralisation was headed by S. B. Sen. The E.M.S. committee (1957) and the People's Plan launch date are correct."
+},
+{
+"id": "psc-83-2025-32",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Name the project launched by the Kerala drugs Control department to prevent environmental pollution and health risks by following Biochemical Waste management protocols ?",
+"options": [
+"KSUdP",
+"nPROUd",
+"TRINETRA",
+"KaWaCHam"
+],
+"answer": 1,
+"explanation": "nPROUD stands for New Programme for Removal of Unused Drugs. Unused and expired medicines are collected from the public and destroyed safely."
+},
+{
+"id": "psc-83-2025-34",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "All fragments of rock ejected into the air by an erupting volcano is termed as",
+"options": [
+"lahar",
+"Pumice",
+"Tephra",
+"lava"
+],
+"answer": 2,
+"explanation": "Tephra is the general name for all material thrown into the air, from fine ash to volcanic bombs. Pumice is only one type of rock, and lahar is a volcanic mudflow."
+},
+{
+"id": "psc-83-2025-35",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "The infectious disease Chicken Pox is also called",
+"options": [
+"Variola",
+"Vaccinia",
+"Varicella",
+"myxovirus"
+],
+"answer": 2,
+"explanation": "Chicken pox is varicella, caused by the varicella-zoster virus. Variola is smallpox, and vaccinia is the virus used in the smallpox vaccine."
+},
+{
+"id": "psc-83-2025-36",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "A condition in which the liver becomes infused with fibrous tissue and is unable to repair itself is known as",
+"options": [
+"Hepatitis",
+"Cirrhosis",
+"Jaundice",
+"Hepatoma"
+],
+"answer": 1,
+"explanation": "In cirrhosis, scar tissue replaces healthy liver cells, often due to long alcohol use or hepatitis. Hepatitis is inflammation, and hepatoma is liver cancer."
+},
+{
+"id": "psc-83-2025-37",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "The mission in Kerala launched with the objective to transform the public health sector in the backdrop of the Sustainable development Goals (SdGs) 2030 of the United Nations (UN) is",
+"options": [
+"Aardram",
+"Aarogyakeralam",
+"NCd",
+"RBSK"
+],
+"answer": 0,
+"explanation": "Aardram is the health mission under the Nava Kerala programme. It turned Primary Health Centres into Family Health Centres and made government hospitals patient-friendly."
+},
+{
+"id": "psc-83-2025-39",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Choose the correct statement(s) :\ni. Newton’s laws are directly applicable only in inertial frames.\nii. Newton’s laws are directly applicable only in non-inertial frames.\niii. A bus moving with constant velocity is an example of a non-inertial frame.\niv. A bus moving with constant speed in circular path is an example of a non-inertial frame.",
+"options": [
+"Only i is correct",
+"i and iv are correct",
+"ii and iii are correct",
+"ii and iv are correct"
+],
+"answer": 1,
+"explanation": "Newton's laws hold directly only in frames without acceleration. A bus on a circular path changes direction, so it is accelerating and non-inertial. Constant velocity means an inertial frame."
+},
+{
+"id": "psc-83-2025-44",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Which one of the following alkaloid is present in Tobacco plants ?",
+"options": [
+"Nicotine",
+"Cocaine",
+"Piperine",
+"Atropine"
+],
+"answer": 0,
+"explanation": "Nicotine is found in tobacco leaves. Cocaine is from coca, piperine from black pepper and atropine from belladonna."
+},
+{
+"id": "psc-83-2025-46",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Name the youth player who won the Candidate Chess Tournament in April 2024.",
+"options": [
+"R. Praggnanandhaa",
+"Vidit Gujrathi",
+"d. Gukesh",
+"Fabiano Caruana"
+],
+"answer": 2,
+"explanation": "D. Gukesh won the Candidates at Toronto in April 2024 at the age of 17. In December 2024 he beat Ding Liren to become world champion."
+},
+{
+"id": "psc-83-2025-47",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "With which ritual art in Kerala is “muchilot Bhagavathi” associated ?",
+"options": [
+"Theyyam",
+"mudiyettu",
+"Patayani",
+"Paana"
+],
+"answer": 0,
+"explanation": "Muchilot Bhagavathi is a goddess of the Vaniya community in north Kerala, worshipped through Theyyam. Mudiyettu and Padayani belong to central and southern Kerala."
+},
+{
+"id": "psc-83-2025-48",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "What is the name of the famous Bharatanatyam artiste who is the Chancellor of “Kerala Kalamandalam” ?",
+"options": [
+"Padma Subrahmanyam",
+"mallika Sarabai",
+"Neena Kurup",
+"methil devika"
+],
+"answer": 1,
+"explanation": "Mallika Sarabhai, a Bharatanatyam and Kuchipudi dancer, was appointed Chancellor of the deemed university Kerala Kalamandalam in December 2022."
+},
+{
+"id": "psc-83-2025-49",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "What is the name of the movie that won Salim Kumar the “National Award for the Best Actor” in the year 2010 ?",
+"options": [
+"Android Kunjappan",
+"Achanurangatha Veedu",
+"Karutha Joothan",
+"Adaminte makan Abu"
+],
+"answer": 3,
+"explanation": "Salim Kumar won for playing Abu, a poor old man who longs to go on Haj, in Salim Ahamed's film ആദാമിന്റെ മകൻ അബു."
+},
+{
+"id": "psc-83-2025-50",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "In which sport is Pankaj Advani a World Champion ?",
+"options": [
+"Football",
+"Cricket",
+"Billiards",
+"Javelin throw"
+],
+"answer": 2,
+"explanation": "Pankaj Advani has won many world titles in billiards and also in snooker."
+},
+{
+"id": "psc-83-2025-52",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Quantitative Aptitude",
+"question": "What percentage of three metric tonnes in sixty quintals ?",
+"options": [
+"100%",
+"150%",
+"250%",
+"200%"
+],
+"answer": 3,
+"explanation": "1 tonne = 10 quintals, so 60 quintals = 6 tonnes. 6/3 × 100 = 200%."
+},
+{
+"id": "psc-83-2025-57",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Reasoning",
+"question": "mr. X facing East. He turns 110° in the clockwise direction and then he turns 155° in the anticlockwise direction. Which direction is he facing now ?",
+"options": [
+"East",
+"North",
+"North-East",
+"South-West"
+],
+"answer": 2,
+"explanation": "Net turn = 155° − 110° = 45° anticlockwise. From East, 45° anticlockwise is North-East."
+},
+{
+"id": "psc-83-2025-59",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Reasoning",
+"question": "If SUmmER is coded as RUNNER, then WINTER is coded as",
+"options": [
+"SUITER",
+"VIOUER",
+"SUFFER",
+"WAlKER"
+],
+"answer": 1,
+"explanation": "SUMMER to RUNNER: the first letter goes back by 1, the 3rd and 4th go forward by 1, and the rest stay. W→V, N→O, T→U gives VIOUER."
+},
+{
+"id": "psc-83-2025-61",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "English",
+"question": "Fill in the blanks with suitable article. ________ university in which she is studying is one of the best universities in the world.",
+"options": [
+"the",
+"a",
+"an",
+"no article"
+],
+"answer": 0,
+"explanation": "The clause \"in which she is studying\" tells us exactly which university, so the definite article \"the\" is needed."
+},
+{
+"id": "psc-83-2025-64",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Computer",
+"question": "Which is the correct passive voice of the sentence Ram is eating a mango ?",
+"options": [
+"A mango is eaten by Ram",
+"A mango was eaten by Ram",
+"A mango is being eaten by Ram",
+"A mango was being eaten by Ram"
+],
+"answer": 2,
+"explanation": "Present continuous passive is is/am/are + being + past participle: A mango is being eaten by Ram."
+},
+{
+"id": "psc-83-2025-65",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "English",
+"question": "Fill in the blanks with correct phrasal verb of the word given in the bracket. The meeting was ______ (cancelled) because of some personal issues of the manager.",
+"options": [
+"Called off",
+"Called out",
+"Called up",
+"Called on"
+],
+"answer": 0,
+"explanation": "Call off means cancel. Call on means visit or request, and call up means telephone."
+},
+{
+"id": "psc-83-2025-66",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "English",
+"question": "Choose the correct antonym of the word ‘luminous’.",
+"options": [
+"Shiny",
+"dark",
+"diminish",
+"Retract"
+],
+"answer": 1,
+"explanation": "Luminous means giving out light, so its opposite is dark. Shiny is close to a synonym."
+},
+{
+"id": "psc-83-2025-67",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "English",
+"question": "Choose the word with correct spelling.",
+"options": [
+"Seperate",
+"Tortioise",
+"Collage",
+"Plaigiarism"
+],
+"answer": 2,
+"explanation": "Collage, a picture made by pasting pieces, is spelt correctly. The others should be separate, tortoise and plagiarism."
+},
+{
+"id": "psc-83-2025-68",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "English",
+"question": "Fill in the blanks with suitable modal verb. Policemen ______ wear Khaki.",
+"options": [
+"will",
+"can",
+"shall",
+"must"
+],
+"answer": 3,
+"explanation": "\"Must\" shows a rule or strong duty. Wearing the uniform is compulsory for the police."
+},
+{
+"id": "psc-83-2025-69",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "English",
+"question": "Fill in the blanks with suitable idiom from the following. The announcer announces that it is time to _______ the programme.",
+"options": [
+"wrap up",
+"take sides",
+"get cold feet",
+"butter someone up"
+],
+"answer": 0,
+"explanation": "Wrap up means to finish. Get cold feet means to lose courage, and butter someone up means to flatter."
+},
+{
+"id": "psc-83-2025-91",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Computer",
+"question": "If a computer has 64KB wordlength then its memory unit has how many memory locations ?",
+"options": [
+"64000",
+"64524",
+"65536",
+"66176"
+],
+"answer": 2,
+"explanation": "Here K means 2¹⁰ = 1024, so 64K = 64 × 1024 = 65,536 locations."
+},
+{
+"id": "psc-83-2025-92",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "Identify the commonly used magnetic Ink Character Recognition (mICR) fonts from the list below.\ni. CmC-7\nii. Helvetica\niii. E-13B\niv. Code 39",
+"options": [
+"i and iii only",
+"ii only",
+"iv only",
+"ii and iv only"
+],
+"answer": 0,
+"explanation": "E-13B and CMC-7 are the two standard MICR fonts; Indian cheques use E-13B. Helvetica is an ordinary typeface, and Code 39 is a barcode."
+},
+{
+"id": "psc-83-2025-93",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "General Knowledge",
+"question": "The EBCdIC can represent up to how many different characters ?",
+"options": [
+"16",
+"256",
+"128",
+"32"
+],
+"answer": 1,
+"explanation": "EBCDIC is an 8-bit code, so it can represent 2⁸ = 256 characters. The 7-bit ASCII code represents 128."
+},
+{
+"id": "psc-83-2025-94",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Computer",
+"question": "Which of the following printer uses a physical impact while printing on paper ?",
+"options": [
+"Inkjet Printer",
+"laser Printer",
+"dot matrix Printer",
+"Thermal Printer"
+],
+"answer": 2,
+"explanation": "A dot matrix printer strikes pins on an inked ribbon against the paper, so it is an impact printer. Inkjet, laser and thermal printers do not strike the paper."
+},
+{
+"id": "psc-83-2025-97",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Computer",
+"question": "Which among the following views in mS-PowerPoint are used for organizing and rearranging slides ?\ni. Normal View\nii. Slide Sorter View\niii. Reading View\niv. Slide master View",
+"options": [
+"Only iv",
+"Only i and ii",
+"Only i and iii",
+"Only ii and iv"
+],
+"answer": 1,
+"explanation": "Slide Sorter shows all slides as thumbnails to drag, and Normal View has a thumbnail pane for the same work. Reading View is for watching, and Slide Master for common design."
+},
+{
+"id": "psc-83-2025-98",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Computer",
+"question": "Which of the following function in mS-Excel is used to count cells in a range that meets specific criteria ?",
+"options": [
+"COUNTA",
+"COUNT",
+"COUNTBlANK",
+"COUNTIF"
+],
+"answer": 3,
+"explanation": "COUNTIF(range, criteria) counts only the cells that meet the condition. COUNT counts numbers, COUNTA non-empty cells and COUNTBLANK empty cells."
+},
+{
+"id": "psc-83-2025-99",
+"exam": "Kerala PSC",
+"year": 2025,
+"subject": "Computer",
+"question": "Which tab in mS-Word 2010 allows you to format text into multiple columns ?",
+"options": [
+"Home",
+"Page layout",
+"Review",
+"Insert"
+],
+"answer": 1,
+"explanation": "In Word 2010, Columns is in the Page Setup group of the Page Layout tab, along with margins and orientation."
+}
+]

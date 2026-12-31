@@ -1,0 +1,947 @@
+[
+{
+"id": "psc-108-2024-11",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "Which of the following is the brain of the computer?",
+"options": [
+"Central Processing Unit",
+"Memory",
+"Arithmetic and Logic unit",
+"Control unit"
+],
+"answer": 0,
+"explanation": "The CPU carries out instructions and controls the whole computer, so it is called the brain. The ALU and control unit are only parts of it."
+},
+{
+"id": "psc-108-2024-12",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "Which of the following is an output device?",
+"options": [
+"Keyboard",
+"Mouse",
+"Light pen",
+"Printer"
+],
+"answer": 3,
+"explanation": "A printer gives results from the computer on paper, so it is an output device. Keyboard, mouse and light pen send data in."
+},
+{
+"id": "psc-108-2024-13",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "How many bytes does 2 kilobytes represent?",
+"options": [
+"512",
+"1024",
+"2048",
+"256"
+],
+"answer": 2,
+"explanation": "1 kilobyte = 1024 bytes, so 2 kilobytes = 2 × 1024 = 2048 bytes."
+},
+{
+"id": "psc-108-2024-14",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "Full form of URL is :",
+"options": [
+"Uniform Resource Locator",
+"Uniform Resource Link",
+"Uniform Registered Link",
+"None of these"
+],
+"answer": 0,
+"explanation": "URL is Uniform Resource Locator, the address used to find a page or file on the web."
+},
+{
+"id": "psc-108-2024-15",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "Which operating system is developed by Apple?",
+"options": [
+"Linux",
+"Window",
+"Mac OS",
+"DOS"
+],
+"answer": 2,
+"explanation": "Mac OS is Apple's system for its Macintosh computers. Windows and MS-DOS are from Microsoft, and Linux is open source."
+},
+{
+"id": "psc-108-2024-16",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "What is the name of a device that converts digital signals to analogue signals?",
+"options": [
+"Router",
+"Switch",
+"Modem",
+"Repeater"
+],
+"answer": 2,
+"explanation": "Modem is short for modulator-demodulator: it changes digital signals to analogue for the telephone line and back again. A router only directs data between networks."
+},
+{
+"id": "psc-108-2024-17",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "DPI means :",
+"options": [
+"Dots Processing Inch",
+"Dots Per Inch",
+"Diagram Per Inch",
+"None of these"
+],
+"answer": 1,
+"explanation": "DPI is dots per inch. More dots in each inch means a sharper print or scan."
+},
+{
+"id": "psc-108-2024-18",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "Every computer connected to the internet is identified by a unique four-part string, known as :",
+"options": [
+"IP address",
+"Host name",
+"Domain name",
+"None of the above"
+],
+"answer": 0,
+"explanation": "An IPv4 address has four numbers separated by dots, such as 192.168.1.1. A domain name is the easy-to-remember name linked to it."
+},
+{
+"id": "psc-108-2024-19",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "The Third-generation computers are based on :",
+"options": [
+"Transistor",
+"Integrated circuit",
+"VLSI microprocessor",
+"ULSI microprocessor"
+],
+"answer": 1,
+"explanation": "Generations by main part: first - vacuum tubes, second - transistors, third - integrated circuits, fourth - microprocessors (VLSI)."
+},
+{
+"id": "psc-108-2024-20",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "Malware is the short form for malicious software and used to refer to :",
+"options": [
+"Spyware",
+"Worm",
+"Virus",
+"All of the above"
+],
+"answer": 3,
+"explanation": "Malware covers all harmful software. A virus attaches to files, a worm spreads by itself through networks, and spyware secretly collects information."
+},
+{
+"id": "psc-108-2024-21",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "–————— is the special kind of website which offers so many services to its users.",
+"options": [
+"Web browsers",
+"Web servers",
+"Web portals",
+"None of these"
+],
+"answer": 2,
+"explanation": "A web portal, such as Yahoo, brings many services like news, mail and search together on one site. A browser is a program for viewing sites."
+},
+{
+"id": "psc-108-2024-22",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "–————— is an example of search engine.",
+"options": [
+"Yippy",
+"DuckDuckGo",
+"Bing",
+"All of these"
+],
+"answer": 3,
+"explanation": "Yippy, DuckDuckGo and Bing have all worked as web search engines, like Google."
+},
+{
+"id": "psc-108-2024-23",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "Touch Screen is –————— Type peripheral Devices.",
+"options": [
+"Input",
+"Output",
+"Memory",
+"Both Input and Output"
+],
+"answer": 3,
+"explanation": "A touch screen displays pictures and text (output) and also senses your finger's touch (input), so it is both."
+},
+{
+"id": "psc-108-2024-24",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "Norton is an example of ————— Software.",
+"options": [
+"Browser",
+"Anti-Virus",
+"Search Engine",
+"None of these"
+],
+"answer": 1,
+"explanation": "Norton is a security program that finds and removes viruses and other malware."
+},
+{
+"id": "psc-108-2024-25",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "Who is the following is known as the father of computers?",
+"options": [
+"Dennis Ritchie",
+"John Napier",
+"Charles Babbage",
+"None of these"
+],
+"answer": 2,
+"explanation": "Charles Babbage designed the Difference Engine and the Analytical Engine in the 19th century. Dennis Ritchie created the C language, and Napier invented logarithms."
+},
+{
+"id": "psc-108-2024-26",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "What do we call a collection of two or more computers that are located within a limited distance of each other and that are connected to each other directly or indirectly?",
+"options": [
+"Internet",
+"Intranet",
+"Local Area Network",
+"Wide Area Network"
+],
+"answer": 2,
+"explanation": "A LAN connects computers within a small area such as an office or school. A WAN covers cities or countries, and the Internet is the largest one."
+},
+{
+"id": "psc-108-2024-27",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "What is meant by the concept of WYSIWYG in MS Word?",
+"options": [
+"What You See Is What You Get",
+"What You Seek Is What You Give",
+"What You See Is What You Give",
+"None of the above"
+],
+"answer": 0,
+"explanation": "What You See Is What You Get: the page looks the same on the screen as it will in print."
+},
+{
+"id": "psc-108-2024-28",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "Which commands are present in Quick Access Toolbar in MS Word?",
+"options": [
+"Save",
+"Undo",
+"Redo",
+"All of the above"
+],
+"answer": 3,
+"explanation": "By default the Quick Access Toolbar has Save, Undo and Redo, and you can add more commands to it."
+},
+{
+"id": "psc-108-2024-29",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "Which of the following is an example of page orientation in word document?",
+"options": [
+"Landscape",
+"Subscript",
+"Superscript",
+"None of these"
+],
+"answer": 0,
+"explanation": "Orientation is the direction of the page: portrait (tall) or landscape (wide). Subscript and superscript are font effects."
+},
+{
+"id": "psc-108-2024-30",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "To Select all the text in MS Word document by :",
+"options": [
+"Ctrl + S",
+"Ctrl + 1",
+"Ctrl + A",
+"Ctrl + V"
+],
+"answer": 2,
+"explanation": "Ctrl + A selects all. Ctrl + S saves the file and Ctrl + V pastes."
+},
+{
+"id": "psc-108-2024-31",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "The name of a word document displays in :",
+"options": [
+"Ribbon",
+"Title bar",
+"Status bar",
+"Home tab"
+],
+"answer": 1,
+"explanation": "The title bar at the top of the window shows the document name and the program name. The status bar at the bottom shows details such as page number."
+},
+{
+"id": "psc-108-2024-32",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "What is the shortcut key for “Find and Replace” dialog box in MS Word?",
+"options": [
+"Ctrl + F",
+"Ctrl + R",
+"Ctrl + H",
+"Ctrl + Shift + F"
+],
+"answer": 2,
+"explanation": "Ctrl + H opens the Replace tab of Find and Replace. Ctrl + F is for Find only."
+},
+{
+"id": "psc-108-2024-33",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "What is the shortcut key for “Paste\" in MS Word?",
+"options": [
+"Ctrl + V",
+"Ctrl + P",
+"Ctrl + S",
+"Ctrl + E"
+],
+"answer": 0,
+"explanation": "Ctrl + V pastes. Ctrl + P is print, Ctrl + S is save and Ctrl + E centres the text."
+},
+{
+"id": "psc-108-2024-36",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "In MS Excel the intersection of a column and a row in a worksheet is called :",
+"options": [
+"Box",
+"Cell",
+"Range",
+"Page Break"
+],
+"answer": 1,
+"explanation": "A cell is where one column and one row meet, for example B3. A range is a group of cells."
+},
+{
+"id": "psc-108-2024-37",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "Which programming language is used to write a Macro in MS Excel?",
+"options": [
+"C",
+"C++",
+"Java",
+"Visual Basic"
+],
+"answer": 3,
+"explanation": "Excel macros are written in VBA, Visual Basic for Applications."
+},
+{
+"id": "psc-108-2024-39",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "In MS Excel what is the syntax for power function?",
+"options": [
+"Power (number, Power)",
+"Power = (power, number)",
+"= Power (number, Power)",
+"= Power (Power, number)"
+],
+"answer": 2,
+"explanation": "An Excel formula must begin with \"=\", and the number comes before the power: =POWER(2,3) gives 8."
+},
+{
+"id": "psc-108-2024-40",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "In which function return the remainder after a number is divided by a divisor in EXCEL?",
+"options": [
+"ROUND ( )",
+"FACT ( )",
+"MOD ( )",
+"DIV ( )"
+],
+"answer": 2,
+"explanation": "MOD gives the remainder: =MOD(10,3) gives 1. FACT gives a factorial, and ROUND rounds a number."
+},
+{
+"id": "psc-108-2024-41",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "Which Chart can be created in Excel?",
+"options": [
+"Doughnut",
+"Line",
+"Pie",
+"All of the above"
+],
+"answer": 3,
+"explanation": "Excel can draw column, bar, line, pie, doughnut and many other charts, so all three are correct."
+},
+{
+"id": "psc-108-2024-42",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "Excel displays the current cell address in the :",
+"options": [
+"Formula bar",
+"Status Bar",
+"Name Box",
+"Title Bar"
+],
+"answer": 2,
+"explanation": "The Name Box is at the left end of the formula bar and shows the active cell's address. The formula bar shows the contents."
+},
+{
+"id": "psc-108-2024-43",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "Which of these is the page setup orientation by default of the slides in PowerPoint?",
+"options": [
+"Landscape",
+"Portrait",
+"Vertical",
+"None of the above"
+],
+"answer": 0,
+"explanation": "Slides open in landscape (wide) orientation by default to match the screen. Notes and handouts are in portrait."
+},
+{
+"id": "psc-108-2024-44",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "What is a Microsoft PowerPoint?",
+"options": [
+"Spreadsheet Program",
+"Presentation Program",
+"Database Program",
+"All of the above"
+],
+"answer": 1,
+"explanation": "PowerPoint makes slide presentations. In Microsoft Office, Excel is the spreadsheet program and Access is the database program."
+},
+{
+"id": "psc-108-2024-45",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "Which of the following is called as page to create a presentation in PowerPoint?",
+"options": [
+"Sheet",
+"Slide",
+"Document",
+"None of the above"
+],
+"answer": 1,
+"explanation": "A single page of a presentation is called a slide. A sheet belongs to Excel, and a document to Word."
+},
+{
+"id": "psc-108-2024-46",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "Which of the following shortcut key is used to start the slideshow?",
+"options": [
+"Using F5 key",
+"Using F3 key",
+"Using F1 key",
+"Using F6 key"
+],
+"answer": 0,
+"explanation": "F5 starts the slide show from the first slide. F1 opens Help."
+},
+{
+"id": "psc-108-2024-47",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "Which of the following shortcut key is used to stop the slide show?",
+"options": [
+"Esc key",
+"Ctrl + O",
+"Ctrl + N",
+"Ctrl + K"
+],
+"answer": 0,
+"explanation": "Esc ends the slide show and returns to the editing window. Ctrl + O, Ctrl + N and Ctrl + K are open, new and hyperlink."
+},
+{
+"id": "psc-108-2024-48",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "Which of the following shortcut key is used for help in PowerPoint?",
+"options": [
+"F1",
+"F2",
+"F3",
+"F4"
+],
+"answer": 0,
+"explanation": "F1 is the Help key in PowerPoint, as in most Windows programs."
+},
+{
+"id": "psc-108-2024-49",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "Which is the menu to create a text box on a slide?",
+"options": [
+"View -> Text Box",
+"Tools -> Text Box",
+"Insert -> Text Box",
+"Format -> Text Box"
+],
+"answer": 2,
+"explanation": "A text box is a new object added to the slide, so the command is on the Insert menu. Format only changes how an object looks."
+},
+{
+"id": "psc-108-2024-50",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "Computer",
+"question": "PowerPoint presentation is a collection of :",
+"options": [
+"Slides and Handouts",
+"Speaker’s notes",
+"Outlines",
+"All of the above"
+],
+"answer": 3,
+"explanation": "A presentation file holds the slides along with their handouts, speaker's notes and outline, so all are correct."
+},
+{
+"id": "psc-108-2024-51",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "Malayalam Typewriter was introduced by :",
+"options": [
+"K.N. Panicker",
+"Kerala Government",
+"R. Arulappan",
+"N.S. Pandala"
+],
+"answer": 3,
+"explanation": ""
+},
+{
+"id": "psc-108-2024-52",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "Rhythmic touch method is also known as :",
+"options": [
+"Sight method",
+"Staccoto method",
+"Legato method",
+"All of the above"
+],
+"answer": 1,
+"explanation": "Staccato, a word from music, means short and separate. In this method each key is struck with a quick, sharp and even stroke."
+},
+{
+"id": "psc-108-2024-53",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "Type guide is fitted :\n(i) at the bottom of the segment\n(ii) at the top of the segment\n(iii) at the middle of the segment Which statement is false in this statement?",
+"options": [
+"Only (iii)",
+"Only (ii)",
+"Only (i)",
+"None of the above"
+],
+"answer": 2,
+"explanation": "The type guide is at the top middle of the segment, at the printing point, to keep each type bar in line. So \"at the bottom\" is the false statement."
+},
+{
+"id": "psc-108-2024-54",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "Items required for cleaning a typewriter :\n(a) Long brush, Polishing cloth\n(b) Oil can, hat pin\n(c) Petrol, Soft rag\n(d) Screw driver, Cleaning paste Which of the following is true in this?\n(i) (a) and (b)\n(ii) (b) and (c)\n(iii) (c) and (d)\n(iv) (d) and (a)",
+"options": [
+"only (i) and (ii)",
+"only (ii) and (iii)",
+"only (iii) and (iv)",
+"only (iv) and (i)"
+],
+"answer": 0,
+"explanation": "Brushes, cloth, oil can, hat pin (to clear clogged type), petrol and soft rags are cleaning materials. Set (d) is out because a screwdriver is a repair tool."
+},
+{
+"id": "psc-108-2024-55",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "Rocher Mechanism includes the functioning of the following parts :\n(i) Pinion wheel, Escapement wheel\n(ii) Escapement wheel, loose dog\n(iii) Pinion wheel, Segment slots\n(iv) Loose dog, Platen",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (iii) and (iv)",
+"Only (iv) and (i)"
+],
+"answer": 0,
+"explanation": "This mechanism controls the carriage movement through the pinion wheel, escapement wheel and dogs. Segment slots hold the type bars and the platen is the paper roller, so (iii) and (iv) are out."
+},
+{
+"id": "psc-108-2024-56",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "From the below given statements, which options are true :\n(i) When the machine is at rest, the loose dog is in action\n(ii) When the pressure on the rigid dog leaves the tooth and the loose dog catches the next tooth of the escapement wheel\n(iii) When the character key is pressed, rigid dog is in action.\n(iv) Carriage moves by one degree when loose dog leaves the tooth of the escapement wheel",
+"options": [
+"Only (i), (ii) and (iii)",
+"Only (ii), (iii) and (iv)",
+"Only (iv), (i) and (ii)",
+"All of the above"
+],
+"answer": 3,
+"explanation": "At rest the loose dog holds the escapement wheel. Pressing a key brings in the rigid dog, and on release the loose dog catches the next tooth, so the carriage moves one space."
+},
+{
+"id": "psc-108-2024-57",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "The ribbon starts to move from one spool to another spool automatically is known as :",
+"options": [
+"Reverse movement",
+"Automatic movement",
+"Automatic Reverse movement",
+"All of the above"
+],
+"answer": 2,
+"explanation": "When one spool is empty, the machine by itself reverses the direction and winds the ribbon back to the other spool. This is automatic reverse movement."
+},
+{
+"id": "psc-108-2024-58",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "The expanded form of EFTS :",
+"options": [
+"European Free Trade System",
+"Electronic Free Treasury System",
+"European Federal Temporary System",
+"Electronic Fund Transfer System"
+],
+"answer": 3,
+"explanation": "EFTS is Electronic Fund Transfer System, which moves money between bank accounts by computer without cash or cheques."
+},
+{
+"id": "psc-108-2024-61",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "The publisher told me that my mistakes wouldn’t be a problem in the future. I thought he was very kind, but later, I realized that he was giving me a left-handed compliment. What does the idiom “a left-handed compliment” mean?",
+"options": [
+"Positive feedback",
+"Insulting remark",
+"Approval",
+"Encouragement"
+],
+"answer": 1,
+"explanation": "A left-handed compliment sounds like praise but really contains an insult. The words \"but later, I realized\" show that the remark was not truly kind."
+},
+{
+"id": "psc-108-2024-62",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "Give a one word substitute for “a sudden complete failure”.",
+"options": [
+"Debacle",
+"Holocaust",
+"Malady",
+"Nemesis"
+],
+"answer": 0,
+"explanation": "A debacle is a sudden and complete failure. Holocaust means destruction on a huge scale, malady means illness, and nemesis means deserved punishment or an unbeatable enemy."
+},
+{
+"id": "psc-108-2024-63",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "Find the word which is a synonym of “Cliche”.",
+"options": [
+"Stereotype",
+"Novelty",
+"Creative",
+"Original"
+],
+"answer": 0,
+"explanation": "A cliche is a phrase or idea used so often that it has lost its freshness, close to \"stereotype\". Novelty, creative and original suggest the opposite."
+},
+{
+"id": "psc-108-2024-64",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "Fill in the blank with a suitable preposition : Negligence from the parents causes the children to look –————— affection elsewhere.",
+"options": [
+"at",
+"in",
+"with",
+"for"
+],
+"answer": 3,
+"explanation": "\"Look for\" means to search for: look for affection elsewhere. \"Look at\" means to direct the eyes towards something."
+},
+{
+"id": "psc-108-2024-66",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "Pick out the sentence which is grammatically correct :",
+"options": [
+"Between you and me, everything is a mystery",
+"Between you and I, everything is a mystery",
+"Between I and you everything is a mystery",
+"Between you and he, everything is a mystery"
+],
+"answer": 0,
+"explanation": "\"Between\" is a preposition and needs object pronouns: between you and me. \"I\" and \"he\" are subject forms, so those sentences are wrong."
+},
+{
+"id": "psc-108-2024-67",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "Fill in the blank with an apt phrasal verb : Looking past in life, I still can’t –—————. What went wrong!",
+"options": [
+"Drag out",
+"Figure out",
+"Stand out",
+"Drop out"
+],
+"answer": 1,
+"explanation": "\"Figure out\" means to understand or find the reason. \"Stand out\" means to be easily noticed, and \"drop out\" means to leave before finishing."
+},
+{
+"id": "psc-108-2024-68",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "Choose the correct spelling : They performed the last –————— with all due respect, before the body was cremated.",
+"options": [
+"rights",
+"rites",
+"writes",
+"wrights"
+],
+"answer": 1,
+"explanation": "\"Rites\" are religious ceremonies, so \"last rites\" are funeral ceremonies. \"Rights\" are things one is entitled to, and a \"wright\" is a maker."
+},
+{
+"id": "psc-108-2024-69",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "Identify the sentence which is in the passive voice :",
+"options": [
+"He has reserved his seat on the bus",
+"They had finished only half the work",
+"Let him be invited to the party",
+"I shall inform them of this"
+],
+"answer": 2,
+"explanation": "\"Let + object + be + past participle\" is the passive of an order: Invite him to the party → Let him be invited to the party. The others are active."
+},
+{
+"id": "psc-108-2024-70",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "Choose the appropriate question tag : He chose a book, –—————?",
+"options": [
+"Did he?",
+"Isn’t he?",
+"Didn’t he?",
+"Won’t he?"
+],
+"answer": 2,
+"explanation": "\"Chose\" is the simple past of \"choose\", and the sentence is positive, so the tag is \"didn't he?\""
+},
+{
+"id": "psc-108-2024-71",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "Would you mind –————— your car from the way?",
+"options": [
+"move",
+"moves",
+"moved",
+"moving"
+],
+"answer": 3,
+"explanation": "\"Mind\" is followed by the -ing form: Would you mind moving your car?"
+},
+{
+"id": "psc-108-2024-72",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "In the following sentence, supply a verb in agreement with its subject : Either the casts or the director –————— responsible.",
+"options": [
+"was",
+"were",
+"are",
+"am"
+],
+"answer": 0,
+"explanation": "With \"either ... or\", the verb agrees with the nearer subject. \"The director\" is singular, so \"was\"."
+},
+{
+"id": "psc-108-2024-73",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "Mr. Bean saw a –————— of keys lying on the floor.",
+"options": [
+"flock",
+"group",
+"bunch",
+"bundle"
+],
+"answer": 2,
+"explanation": "We say a bunch of keys. \"Flock\" is for sheep or birds, and \"bundle\" is for sticks or clothes."
+},
+{
+"id": "psc-108-2024-74",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "You must get some more questions, –————— You can’t complete your project.",
+"options": [
+"whereas",
+"otherwise",
+"however",
+"moreover"
+],
+"answer": 1,
+"explanation": "\"Otherwise\" means \"if not\": get more questions; if not, you can't complete the project. \"Moreover\" adds a point, and \"whereas\" shows a contrast."
+},
+{
+"id": "psc-108-2024-75",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "General Knowledge",
+"question": "If I had known that you were coming, :",
+"options": [
+"I would have prepared your favourite dishes",
+"I would receive you at the railway station",
+"I will take you to some important destination",
+"I would ask you to bring some sweets"
+],
+"answer": 0,
+"explanation": "Third conditional: If + had known (past perfect), then would have + past participle. So \"would have prepared\"."
+},
+{
+"id": "psc-108-2024-76",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "Fill in the blank with the correct reported speech : She asked me –—————",
+"options": [
+"if I needed lunch",
+"do you come with me",
+"does she visit this place often",
+"do you like pizza?"
+],
+"answer": 0,
+"explanation": "A reported yes/no question uses \"if\" with statement order and a past tense verb: She asked me if I needed lunch. The other options are direct questions."
+},
+{
+"id": "psc-108-2024-77",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "By the time we reached home, the thief –————— the spot.",
+"options": [
+"leave",
+"left",
+"leaves",
+"had left"
+],
+"answer": 3,
+"explanation": "The thief left before we reached home, so the earlier past action takes the past perfect: \"had left\"."
+},
+{
+"id": "psc-108-2024-78",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "Fill in the blank using an article : Ramesh is –————— MBA graduate.",
+"options": [
+"a",
+"an",
+"the",
+"of"
+],
+"answer": 1,
+"explanation": "\"MBA\" is read \"em-bee-ay\" and begins with a vowel sound, so it takes \"an\"."
+},
+{
+"id": "psc-108-2024-79",
+"exam": "Kerala PSC",
+"year": 2024,
+"subject": "English",
+"question": "His explanation was so complicated that only –————— students responded to his queries in the interactive session.",
+"options": [
+"a few",
+"little",
+"the little",
+"a little"
+],
+"answer": 0,
+"explanation": "\"Students\" is countable, so \"a few\" is used, and \"only a few\" is a fixed expression. \"Little\" and \"a little\" go with uncountable nouns."
+}
+]
