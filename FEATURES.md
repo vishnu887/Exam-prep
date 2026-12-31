@@ -145,7 +145,7 @@ Real questions from the UPSC papers and the general part of Kerala PSC papers, w
 | SSC CGL, SSC CHSL | 100 questions, 60 minutes | 1,947 | 712 | Made new |
 | SSC GD Constable | 80 questions, 60 minutes | 1,947 | 712 | Made new |
 | RRB NTPC, RRB Group D | 100 questions, 90 minutes | 1,947 | Not in the exam | Made new |
-| IBPS PO, IBPS and SBI Clerk | 100 questions, 60 minutes | Not in prelims | 712 | Made new |
+| IBPS PO, IBPS and SBI Clerk | 100 questions, 60 minutes: 20 for each section | Not in prelims | 712 | Made new |
 | IBPS RRB Office Assistant | 80 questions, 45 minutes | Not in prelims | Not in prelims | Made new |
 | UPSC Civil Services | 100 questions, 120 minutes | 445 | Not in paper 1 | Not in paper 1 |
 | UPSC CDS | Three tests: English 120, General Knowledge 120, Maths 100, each 120 minutes | 731 | 712 | Maths made new |
@@ -197,24 +197,34 @@ New practice was added for formulas the real papers ask:
 - **New questions first:** mixed drills, tests and topic practice give paper questions you have not answered yet, and repeat only when those run out
 - **Test again:** after any test you can start one with new questions, take the same one again, or practise only the ones you missed. New questions means the same kind of test, with ones you have not answered first. Some questions come back when a topic has too few others. Papers for one job have no "new questions" button.
 - **New mock test for each Kerala PSC exam:** up to 100 real questions with the same mix of subjects as that exam's papers, 45 seconds a question and −⅓ for a wrong answer
+- **Mock test series:** 81 numbered tests for 18 Kerala PSC exams, such as LD Clerk Mock 1, 2 and 3. Each has 100 real questions, 75 minutes and −⅓ for a wrong answer, and no question is in two tests of a series. Your last and best scores are shown, with a graph. When papers are added, the questions in each mock change.
+- **Weak-topic test:** 20 questions, mostly from your 5 weakest topics. It is ready once a topic has 5 or more answers and under 70% right.
+- **5-minute speed round:** 10 short questions, no maths or reasoning
 - Any paper as practice or as a timed test, with a link to the official PDF
 - Your own test: choose the exam, subject, language, number of questions, time and negative marking
 - Malayalam, English or both for mixed practice
+- **Exam screen for timed tests:** nothing else on the screen, a clock that is always visible, warnings at 10 and 5 minutes, colours for answered, skipped, not seen and marked questions, and a summary before you submit. There is a full screen button, but iPhones do not allow it.
+- **Section timers:** IBPS PO and Bank Clerk mocks give 20 minutes to each section, and you cannot go back to a finished one. You can finish a section early here; the real exam may not allow that.
+- **Sure or Guess:** mark how sure you are of an answer in a timed test. The scorecard shows whether guessing gained or lost you marks.
 - Mark for review, bookmark, clear an answer, and jump to any question
 - Quit or submit at any time. If you close the app, a running test is saved, but its clock keeps going.
 - Scorecard with score, right, wrong, skipped, accuracy and time taken, the result for each subject, and buttons to show only wrong, skipped or right answers
+- **Your marks:** marks lost to wrong answers, your score if you had skipped them, and how far you are from your target
+- **Time:** seconds on each question, and the average for each subject
 
 **Learning**
 
-- **Today's plan:** a daily goal (10 to 200 questions), what is due for revision, and the days left to your exam
+- **Today's plan:** a daily goal (10 to 200 questions), what is due for revision, the topic to study today, the days left to your exam, and your target marks out of 100 (your own, or last year's cut-off)
 - **Revision:** a question you got wrong comes back after 1, 3, 7 and 15 days. If you get it right each time, it leaves the mistake notebook. Up to 30 in one go.
 - **Last 7 days:** how many questions you answered each day, and how many were right. It starts counting when you get this update.
 - **Find a question:** search all general and UPSC questions by any word, in English or Malayalam, see the answers, and practise what you found. Papers for one job are not searched.
-- **Results and weak topics:** your last 100 tests and practice sets with scores, and the topics where you get under 70% right, each with a Practise button. Counting starts from 30 December 2026.
+- **Results and weak topics:** your last 100 tests and practice sets with scores, and the topics where you get under 70% right, each with a Practise button. Counting starts from 30 December 2026. A graph shows your last 10 timed tests of 20 or more questions.
 - **Mistake notebook:** saves wrong answers and bookmarks, and lets you try them again
+- **Report wrong answer:** saves a doubtful question with your note in a list on the Data screen, which you can copy and send. It stays on this device.
 - **Formulas:** 78 formula and method cards, with search and a self-test
 - **English:** 23 lessons and 328 flashcards, listed above
 - **Syllabus:** 54 topics to tick (Kerala PSC 15, SSC 24, RRB 15)
+- **Timetable:** shares the topics you have not ticked over the days left to your exam, and keeps the last days (15 at most) for revision. It is for the Kerala PSC, SSC or RRB syllabus.
 - **Progress:** daily streak and accuracy
 
 **Alerts**

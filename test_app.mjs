@@ -2,8 +2,8 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 const src = readFileSync(new URL('index.html', import.meta.url), 'utf8').match(/\/\/ <pure>([\s\S]*?)\/\/ <\/pure>/)[1];
-const { esc, nextStreak, liveStreak, scoreTest, parseContent, mergeById, inLanguage, CENTRAL_EXAMS, suitsCentral, fitsExam, gkTopic, isOpenJob, addTopics, weakTopics, searchQuestions, isDue, afterAnswer, daysTo, lowest } =
-  new Function(src + 'return { esc, nextStreak, liveStreak, scoreTest, parseContent, mergeById, inLanguage, CENTRAL_EXAMS, suitsCentral, fitsExam, gkTopic, isOpenJob, addTopics, weakTopics, searchQuestions, isDue, afterAnswer, daysTo, lowest };')();
+const { esc, nextStreak, liveStreak, scoreTest, parseContent, mergeById, inLanguage, CENTRAL_EXAMS, suitsCentral, fitsExam, gkTopic, isOpenJob, addTopics, weakTopics, searchQuestions, isDue, afterAnswer, daysTo, lowest, marksOf, mockSeries, timetable, dayAfter } =
+  new Function(src + 'return { esc, nextStreak, liveStreak, scoreTest, parseContent, mergeById, inLanguage, CENTRAL_EXAMS, suitsCentral, fitsExam, gkTopic, isOpenJob, addTopics, weakTopics, searchQuestions, isDue, afterAnswer, daysTo, lowest, marksOf, mockSeries, timetable, dayAfter };')();
 
 assert.equal(esc(`<a b="'">&`), '&#60;a b=&#34;&#39;&#34;&#62;&#38;');
 
@@ -33,6 +33,16 @@ assert.ok(isDue({ wrong: true }, d(12, 30)) && !isDue({ bookmarked: true }, d(12
 assert.equal(afterAnswer(undefined, true, d(12, 30)), undefined);
 assert.deepEqual([daysTo('2027-03-15', d(12, 31)), daysTo('2026-12-31', d(12, 31)), daysTo('2026-12-30', d(12, 31))], [74, 0, -1]);
 assert.deepEqual(lowest([5, 1, 4, 2], 3, x => x > 3 ? 1 : 0), [1, 2, 5]);
+
+// Marks lost to wrong answers, for all answers and for the guesses only.
+assert.deepEqual(marksOf(qs, [0, 1, 0, 0, null], 0.25), { right: 2, wrong: 2, cost: 0.5, net: 1.5 });
+assert.deepEqual(marksOf(qs, [0, 1, 0, 0, null], 0.25, i => i > 1), { right: 0, wrong: 2, cost: 0.5, net: -0.5 });
+// Timetable: every topic has a day before the exam, in order, and the last days are for revision.
+for (const [n, days] of [[15, 74], [15, 5], [24, 1], [1, 200], [0, 30]]) {
+  const plan = timetable(Array.from({ length: n }, (_, i) => i), days, d(12, 31)), last = dayAfter(d(12, 31), days - 1);
+  assert.ok(plan.study.length === n && plan.study.every((x, i) => x.from <= x.to && x.to <= last && (!i || x.from >= plan.study[i - 1].from)), `${n} topics, ${days} days`);
+  assert.ok(!plan.revise || plan.revise.to === last && plan.study.every(x => x.to < plan.revise.from));
+}
 
 const topics = addTopics({ A: { right: 1, wrong: 3 } }, [...'AABC'].map(n => ({ n, answer: 0 })), [0, 1, 0, null], x => x.n);
 assert.deepEqual(topics, { A: { right: 2, wrong: 4 }, B: { right: 1, wrong: 0 } });
@@ -67,6 +77,11 @@ assert.equal(new Set(every.map(x => x.id)).size, every.length);
 const bank = index.filter(p => !p.job).flatMap(read);
 for (const e of CENTRAL_EXAMS) for (const [name, , parts] of e.tests) for (const [subject, n] of parts)
   if (['General Knowledge', 'English'].includes(subject)) assert.ok(bank.filter(q => q.subject === subject && fitsExam(q, e)).length >= n, `${e.name} ${name} ${subject}`);
+// Numbered mocks: 100 questions each, none in two mocks, the same subjects in each, and the same tests whatever the order of the papers.
+const clerk = index.filter(p => p.exam === 'Last Grade Servants').flatMap(read), series = mockSeries(clerk), maths = series.map(m => m.filter(x => x.subject === 'Quantitative Aptitude').length);
+assert.ok(series.length >= 9 && series.every(m => m.length === 100) && new Set(series.flat().map(x => x.id)).size === series.length * 100);
+assert.ok(Math.max(...maths) - Math.min(...maths) <= 2, maths.join());
+assert.deepEqual(mockSeries([...clerk].reverse()).map(m => new Set(m.map(x => x.question)).size), series.map(m => new Set(m.map(x => x.question)).size));
 // Repeated questions: every id is real, and each group is from two or more papers.
 const paperOf = id => id.replace(/-\d+$/, ''), repeats = JSON.parse(readFileSync(new URL('papers/repeats.json', import.meta.url), 'utf8')), ids = new Set(every.map(x => x.id));
 for (const g of [...repeats.state, ...repeats.central, ...Object.values(repeats.jobs).flat()]) assert.ok(g.every(id => ids.has(id)) && new Set(g.map(paperOf)).size > 1, g[0]);
@@ -83,7 +98,9 @@ const app = readFileSync(new URL('index.html', import.meta.url), 'utf8'), n = x 
 const row = (name, list) => `| ${name} | ${list.length} | ${n(list.reduce((sum, x) => sum + x.count, 0))} |`;
 const samples = kind => [...app.match(new RegExp(`  ${kind}: \\[\\n([\\s\\S]*?)\\n  \\]`))[1].matchAll(/^    \{ id:/gm)].length;
 const types = Object.values(GROUPS).flat();
-for (const say of [row('Kerala PSC, general papers', index.filter(x => x.id.startsWith('psc-') && !x.job)), row('Kerala PSC, papers for one job', index.filter(x => x.job)), row('UPSC', index.filter(x => x.id.startsWith('upsc-'))),
+const again = new Set(repeats.state.flatMap(g => g.slice(1))), general = index.filter(x => x.id.startsWith('psc-') && !x.job), mocks = [...new Set(general.map(x => x.exam))].map(e => ['English', 'Malayalam'].reduce((sum, language) =>
+  sum + mockSeries(general.filter(x => x.exam === e && (x.language || 'English') === language).flatMap(read).filter(x => !again.has(x.id))).length, 0)).filter(Boolean);
+for (const say of [`${mocks.reduce((a, b) => a + b)} numbered tests for ${mocks.length} Kerala PSC exams`, row('Kerala PSC, general papers', index.filter(x => x.id.startsWith('psc-') && !x.job)), row('Kerala PSC, papers for one job', index.filter(x => x.job)), row('UPSC', index.filter(x => x.id.startsWith('upsc-'))),
   `| **Total** | **${index.length}** | **${n(every.length)}** |`, ...[...new Set(index.map(x => x.exam))].map(e => row(e.replace('UPSC ', ''), index.filter(x => x.exam === e))),
   `${LESSONS.length} lessons`, `${ENGLISH_CARDS.length + samples('flashcards')} flashcards`, `${QUANT_FORMULAS.length + samples('formulas')} formula and method cards`,
   `${types.length} types and ${Object.keys(MAKERS).length} kinds of question`, ...types.map(t => `| ${t.topic} | ${bank.filter(x => topicOf(x) === t.topic).length} |`),
