@@ -1,10 +1,26 @@
 {
  "checked": {
-  "Kerala PSC": "2027-01-01T06:59:27+00:00",
+  "Kerala PSC": "2027-01-01T19:54:49+00:00",
   "SSC": "2026-12-31T08:55:12+00:00",
-  "UPSC": "2027-01-01T06:59:27+00:00"
+  "UPSC": "2027-01-01T19:54:49+00:00"
  },
  "items": [
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2027-01/RL_379_2025_JCI_KKVIB.pdf",
+   "source": "Kerala PSC",
+   "type": "Ranked List",
+   "title": "JUNIOR CO-OPERATIVE INSPECTOR - STATEWIDE (Category No. 379/2025) in Kerala Khadi and Village Industries Board",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2027-01/RL_379_2025_JCI_KKVIB.pdf",
+   "date": "2027-01-01T19:54:49+00:00"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2027-01/rl_117_2025_03_ayah_01_01_27.pdf",
+   "source": "Kerala PSC",
+   "type": "Ranked List",
+   "title": "Ayah (Cat. No. 117/2025 ) in Various Departments in Pathanamthitta District.",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2027-01/rl_117_2025_03_ayah_01_01_27.pdf",
+   "date": "2027-01-01T19:54:49+00:00"
+  },
   {
    "id": "https://www.keralapsc.gov.in/sites/default/files/2026-12/scheduleforpet.pdf",
    "source": "Kerala PSC",
@@ -354,7 +370,7 @@
    "source": "Kerala PSC",
    "type": "Post",
    "hiring": true,
-   "title": "Assistant Professor in Emergency Medicine - Medical Education (Cat.No.279/2026)",
+   "title": "Assistant Professor in Emergency Medicine (I NCA-SC) - Medical Education (Cat.No.279/2026)",
    "link": "https://www.keralapsc.gov.in/sites/default/files/2027-01/noti-279-26.pdf",
    "date": "2026-12-30T00:00:00+05:30",
    "last": "2027-02-03"
@@ -364,7 +380,7 @@
    "source": "Kerala PSC",
    "type": "Post",
    "hiring": true,
-   "title": "Assistant Professor in Urdu VIII NCA-SC) - Kerala Collegiate Education (Cat.No.280/2026)",
+   "title": "Assistant Professor in Urdu (VIII NCA-SC) - Kerala Collegiate Education (Cat.No.280/2026)",
    "link": "https://www.keralapsc.gov.in/sites/default/files/2027-01/noti-280-26.pdf",
    "date": "2026-12-30T00:00:00+05:30",
    "last": "2027-02-03"
@@ -374,8 +390,168 @@
    "source": "Kerala PSC",
    "type": "Post",
    "hiring": true,
-   "title": "ssistant Professor in Radiotherapy - Medical Education (Cat.No.281&282/2026)",
+   "title": "Assistant Professor in Radiotherapy (I NCA-LC/AI & Viswakarma) - Medical Education (Cat.No.281&282/2026)",
    "link": "https://www.keralapsc.gov.in/sites/default/files/2027-01/noti-281%26282-26.pdf",
+   "date": "2026-12-30T00:00:00+05:30",
+   "last": "2027-02-03"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2027-01/noti-283-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Clinical Psychologist (II NCA-SIUCN) - Health Services (Cat.No.283/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2027-01/noti-283-26.pdf",
+   "date": "2026-12-30T00:00:00+05:30",
+   "last": "2027-02-03"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2027-01/noti-284-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Workshop Instructor/Instructor Gr.II /Demonstrator etc in Electrical Engineering (I NCA-V)-Technical Education (Cat.No.284/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2027-01/noti-284-26.pdf",
+   "date": "2026-12-30T00:00:00+05:30",
+   "last": "2027-02-03"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2027-01/noti-285-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Blood Bank Technician (II NCA-OBC) - Health Services Department (Cat.No.285/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2027-01/noti-285-26.pdf",
+   "date": "2026-12-30T00:00:00+05:30",
+   "last": "2027-02-03"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2027-01/noti-286-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Police Constable (Mounted Police) (I NCA-Muslim) - Kerala Police (Mounted Police Unit) (Cat.No.286/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2027-01/noti-286-26.pdf",
+   "date": "2026-12-30T00:00:00+05:30",
+   "last": "2027-02-03"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2027-01/noti-287-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Driver Cum Office Attendant(Mdm. ,Heavy passanger/Goods vehichle)(I NCA-LC/AI)-State Farming Corp. of Kerala Ltd.(Cat.No.287/26)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2027-01/noti-287-26.pdf",
+   "date": "2026-12-30T00:00:00+05:30",
+   "last": "2027-02-03"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2027-01/noti-288-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Caulker (I NCA-Muslim) - Kerala State Water Transport (Cat.No.288/26)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2027-01/noti-288-26.pdf",
+   "date": "2026-12-30T00:00:00+05:30",
+   "last": "2027-02-03"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2027-01/noti-289-292-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Assistant Manager (II NCA-SC/Muslim/LC/AI/V) - PART-II(SOCIETY CATEGORY) - Kerala State Co-operative Bank Ltd(Cat.No.289-292/26)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2027-01/noti-289-292-26.pdf",
+   "date": "2026-12-30T00:00:00+05:30",
+   "last": "2027-02-03"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2027-01/noti-293-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Telephone Operator (I NCA-Viswakarma) - Medical Education (Cat.No.293/26)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2027-01/noti-293-26.pdf",
+   "date": "2026-12-30T00:00:00+05:30",
+   "last": "2027-02-03"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2027-01/noti-294-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Plant Engineer (Electrical) Part-I (Grl.Category)(I NCA-E/T/B) - State Co-operative Coir Marketing Federation Ltd(Cat.No.294/26)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2027-01/noti-294-26.pdf",
+   "date": "2026-12-30T00:00:00+05:30",
+   "last": "2027-02-03"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2027-01/noti-295-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Assistant Tester Cum Gauger (IV NCA-LC/AI) - Malabar Cements Limited (Cat.No.295/26)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2027-01/noti-295-26.pdf",
+   "date": "2026-12-30T00:00:00+05:30",
+   "last": "2027-02-03"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2027-01/noti-296-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Driver Cum Office Attendant-Light Motor Vehicle (LMV) - PART-II (SOCIETY CATEGORY) (II NCA-SC) - KSCARD Bank (Cat.No.296/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2027-01/noti-296-26.pdf",
+   "date": "2026-12-30T00:00:00+05:30",
+   "last": "2027-02-03"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2027-01/noti-297-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Security Guard/ Security Guard Grade II/Watcher Grade-II (II NCA-ST) - Various Govt.Owned Comp./Corp./ Boards (Cat.No.297/26)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2027-01/noti-297-26.pdf",
+   "date": "2026-12-30T00:00:00+05:30",
+   "last": "2027-02-03"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2027-01/noti-298-299-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Junior Health Inspector Grade-II (I NCA-LC/AI&SCCC) - Health Services (Cat.No.298 & 299/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2027-01/noti-298-299-26.pdf",
+   "date": "2026-12-30T00:00:00+05:30",
+   "last": "2027-02-03"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2027-01/noti-300-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Pharmacist Grade-II (Ayurveda) (VII NCA-SCCC) - Indian Systems of Medicine (Cat.No.300/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2027-01/noti-300-26.pdf",
+   "date": "2026-12-30T00:00:00+05:30",
+   "last": "2027-02-03"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2027-01/noti-301-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Pharmacist Grade-II (Ayurveda) (III NCA-SCCC) - Indian Systems of Medicine (Cat.No.301/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2027-01/noti-301-26.pdf",
+   "date": "2026-12-30T00:00:00+05:30",
+   "last": "2027-02-03"
+  },
+  {
+   "id": "https://www.keralapsc.gov.in/sites/default/files/2027-01/noti-302-26.pdf",
+   "source": "Kerala PSC",
+   "type": "Post",
+   "hiring": true,
+   "title": "Kavadi (II NCA-Muslim) - Forest and Wildlife (Cat.No.302/2026)",
+   "link": "https://www.keralapsc.gov.in/sites/default/files/2027-01/noti-302-26.pdf",
    "date": "2026-12-30T00:00:00+05:30",
    "last": "2027-02-03"
   },
